@@ -710,6 +710,7 @@ function MobileMenu({ lang, t }: { lang: Lang; t: HomeCopy }) {
     ['#plan', t.nav.plan],
     ['#deneme', t.nav.offer],
     ['#sss', t.nav.faq],
+    [updatesPath(lang), UPDATES_LABEL[lang]],
     [legalPath(lang, 'privacy'), t.nav.privacy],
   ];
 
@@ -783,7 +784,8 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
           <a href="#plan">{t.nav.plan}</a>
           <a href="#deneme">{t.nav.offer}</a>
           <a href="#sss">{t.nav.faq}</a>
-          <a className="navLow" href={legalPath(lang, 'privacy')}>{t.nav.privacy}</a>
+          {/* Gizlilik üst çubukta yer kalmadığı için yalnız açılır menüde ve alt bilgide (Güncellemeler bağlantısı eklendi). */}
+          <a href={updatesPath(lang)}>{UPDATES_LABEL[lang]}</a>
           <LanguagePicker lang={lang} t={t} />
           <button type="button" className="iconBtn" onClick={toggleTheme} aria-label={theme === 'dark' ? t.a11y.toLight : t.a11y.toDark}>
             {theme === 'dark'
