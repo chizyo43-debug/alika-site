@@ -1767,6 +1767,13 @@ UPDATES_SECTION_OF_STAGE = {
     "duzeltildi": "coming", "gonderildi": "coming", "incelemede": "coming",
     "yayinda": "released",
 }
+# Planlananlar ve çalışmalar: src/data/plan.json'dan 9 dilde üretilir; hata ve güncelleme sayfasıyla sekme olarak bağlıdır.
+# Yorum ve oy yoktur; içerik üretimi ve yeni özelliklerin ne durumda olduğunu anlatır.
+# Sayfa anahtarı (menü ve dil seçici için); adres güncellemeler sayfasının altındadır. /roadmap/ ana sayfadaki #plan bölümüne yönlenir.
+PLAN_SLUG = "changelog-plan"
+PLAN_DATA = json.loads((SRC / "data" / "plan.json").read_text(encoding="utf-8"))
+# Yayınlananlar katlanmış satırlar olarak durur; en yeni bu kadarı görünür, gerisi "Önceki kayıtlar" altında.
+UPDATES_RELEASED_VISIBLE = 8
 MONTH_NAMES = {
     "tr": ("Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"),
     "en": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"),
@@ -1900,12 +1907,19 @@ def page_href(lang: str, slug: str) -> str:
 def locale_switch_path(target_lang: str, slug: str = "") -> str:
     if slug == UPDATES_SLUG:
         return updates_href(target_lang)
+    if slug == PLAN_SLUG:
+        return plan_href(target_lang)
     return href(target_lang, slug)
 
 
 def updates_href(lang: str) -> str:
     """Hata düzeltmeleri ve güncellemeler sayfası: Türkçe /gelisim/, diğer diller /<dil>/changelog/ (src/home/i18n/langs.ts ile aynı)."""
     return "/gelisim/" if lang == "tr" else f"/{lang}/{UPDATES_SLUG}/"
+
+
+def plan_href(lang: str) -> str:
+    """Planlananlar ve çalışmalar sayfası: Türkçe /gelisim/plan/, diğer diller /<dil>/changelog/plan/."""
+    return "/gelisim/plan/" if lang == "tr" else f"/{lang}/{UPDATES_SLUG}/plan/"
 
 
 def format_count(value: int, lang: str) -> str:
@@ -1982,7 +1996,7 @@ def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = Tr
         (content_href(lang), words["content"], current if slug == "content" else ""),
         (f"{home}#plan", words["plan"], ""),
         (f"{home}#sss", words["faq"], ""),
-        (updates_href(lang), UPDATES_LABEL[lang], current if slug == UPDATES_SLUG else ""),
+        (updates_href(lang), UPDATES_LABEL[lang], current if slug in (UPDATES_SLUG, PLAN_SLUG) else ""),
     )
     nav = "".join(f'<a href="{link}"{attr}>{esc(label)}</a>' for link, label, attr in nav_items)
     # Telefonda sağdaki deneme düğmesi gizlenir; menüde görünür. Çocukların da açtığı sayfalarda (offer=False) hiç yoktur.
@@ -2199,28 +2213,148 @@ def updates_item(item: dict, lang: str, ui: dict) -> str:
         </article>"""
 
 
+def gelisim_tabs(lang: str, active: str) -> str:
+    """İki sayfayı (düzeltmeler ve güncellemeler / planlananlar) birbirine bağlayan sekme çubuğu."""
+    labels = PLAN_DATA["ui"][lang]["tabs"]
+    tabs = ""
+    for key, target in (("updates", updates_href(lang)), ("plan", plan_href(lang))):
+        aria = ' aria-current="page"' if key == active else ""
+        tabs += f'<a class="gel-tab{" is-active" if key == active else ""}" href="{target}"{aria}>{esc(labels[key])}</a>'
+    return f'<nav class="gel-tabs" aria-label="{esc(labels["label"])}">{tabs}</nav>'
+
+
+def release_date(item: dict) -> str:
+    dates = [event["date"] for event in item["history"] if event["stage"] == "yayinda"]
+    return max(dates) if dates else max(event["date"] for event in item["history"])
+
+
+def updates_fold(item: dict, lang: str, ui: dict) -> str:
+    """Yayınlanmış kayıt: tek satırlık özet; açılınca kartın tamamı (yorumlar dahil) görünür."""
+    versions = " · ".join(
+        f'{ui["platforms"][name]} {info["version"]}' if info.get("version") else ui["platforms"][name]
+        for name, info in item["platforms"].items()
+        # Başlık zaten sürümü söylüyorsa ("Android 0.3.19") yanına yeniden yazılmaz.
+        if not (info.get("version") and info["version"] in item["text"][lang]["title"])
+    )
+    date = release_date(item)
+    meta = f"{esc(versions)} · " if versions else ""
+    return f"""
+        <details class="upd-fold">
+          <summary><span class="upd-fold-title">{esc(item["text"][lang]["title"])}</span><span class="upd-fold-meta"><span class="upd-kind upd-kind-{item['kind']}">{esc(ui["kinds"][item["kind"]])}</span> {meta}<time datetime="{date}">{esc(format_date(date, lang))}</time></span></summary>{updates_item(item, lang, ui)}
+        </details>"""
+
+
 def updates_body(lang: str) -> str:
     ui = UPDATES_DATA["ui"][lang]
+    plan_ui = PLAN_DATA["ui"][lang]
     sections = ""
     for key in ("known", "coming", "released"):
         items = [item for item in UPDATES_DATA["items"] if updates_section(item) == key]
         heading, lead = ui["sections"][key]
-        content = "".join(updates_item(item, lang, ui) for item in items) or f'<p class="upd-empty">{esc(ui["empty"])}</p>'
+        if key == "released":
+            # Kayıt sayısı arttıkça sayfa uzamasın: yayınlananlar en yeniden eskiye katlanmış satırlar.
+            items.sort(key=release_date, reverse=True)
+            content = "".join(updates_fold(item, lang, ui) for item in items[:UPDATES_RELEASED_VISIBLE])
+            older = items[UPDATES_RELEASED_VISIBLE:]
+            if older:
+                content += (
+                    f'<details class="upd-older"><summary>{esc(plan_ui["older"])} ({len(older)})</summary>'
+                    + "".join(updates_fold(item, lang, ui) for item in older)
+                    + "</details>"
+                )
+        else:
+            content = "".join(updates_item(item, lang, ui) for item in items)
+        content = content or f'<p class="upd-empty">{esc(ui["empty"])}</p>'
         sections += f"""
       <section class="upd-section upd-section-{key}" id="{key}">
         <h2>{esc(heading)}</h2>
         <p class="upd-lead">{esc(lead)}</p>{content}
       </section>"""
+    jump = " ".join(
+        f'<a href="#{key}">{esc(ui["sections"][key][0])} ({sum(1 for item in UPDATES_DATA["items"] if updates_section(item) == key)})</a>'
+        for key in ("known", "coming", "released")
+    )
     privacy = f'{legal_href(lang, "privacy")}#gelisim-sayfasi'
     return f"""
     <main id="main" class="guide-main upd-main">
+      {gelisim_tabs(lang, "updates")}
       <header class="guide-index-hero">
         <p class="eyebrow">{esc(ui["eyebrow"])}</p>
         <h1>{esc(ui["h1"])}</h1>
         <p>{esc(ui["lede"])}</p>
       </header>
-      <p class="upd-updated">{esc(ui["updated"])}: <time datetime="{UPDATES_DATA['updated']}">{esc(format_date(UPDATES_DATA['updated'], lang))}</time></p>{sections}
+      <p class="upd-updated">{esc(ui["updated"])}: <time datetime="{UPDATES_DATA['updated']}">{esc(format_date(UPDATES_DATA['updated'], lang))}</time></p>
+      <p class="upd-jump">{jump}</p>{sections}
       <aside class="guide-disclosure upd-report"><p>{ui["report"]}</p><p>{esc(ui["privacy"])} <a href="{privacy}">{esc(ui["privacy_link"])}</a></p></aside>
+    </main>
+    """
+
+
+PLAN_SECTION_OF_STEP = {"planlandi": "planned", "hazirlik": "active", "yapimda": "active", "denemede": "active", "yayinda": "done"}
+
+
+def plan_sample(sample: dict, lang: str, ui: dict) -> str:
+    """Örnek: sitede barındırılan oynatıcı sayfası (public/ornek/...), sayfa içinde ve tam sayfa açılabilir.
+    Çerçeve tembel yüklenir; oynatıcı kendiliğinden başlamaz (t=0)."""
+    caption = sample["caption"][lang]
+    return f"""
+          <figure class="plan-sample">
+            <iframe src="{sample['src']}" title="{esc(sample["title"][lang])}" loading="lazy"></iframe>
+            <figcaption><strong>{esc(ui["sample"])}:</strong> {esc(caption)} <a href="{sample['src']}" target="_blank" rel="noopener">{esc(ui["open_full"])}</a></figcaption>
+          </figure>"""
+
+
+def plan_item(item: dict, lang: str, ui: dict) -> str:
+    text = item["text"][lang]
+    step = item["step"]
+    current = PLAN_DATA["steps"].index(step)
+    steps = ""
+    for index, name in enumerate(PLAN_DATA["steps"]):
+        state = "is-done" if index < current else "is-current" if index == current else "is-next"
+        aria = ' aria-current="step"' if index == current else ""
+        steps += f'<li class="{state}"{aria}><span>{esc(ui["steps"][name])}</span></li>'
+    body = f'<p class="upd-summary">{esc(text["summary"])}</p>'
+    for key in ("now", "next"):
+        if text.get(key):
+            body += f'<h4 class="plan-sub">{esc(ui[key])}</h4><ul class="upd-points">' + "".join(f"<li>{esc(point)}</li>" for point in text[key]) + "</ul>"
+    sample = plan_sample(item["sample"], lang, ui) if item.get("sample") else ""
+    links = ""
+    if text.get("links"):
+        links = '<p class="plan-links">' + " ".join(f'<a href="{esc(target)}">{esc(label)}</a>' for label, target in text["links"]) + "</p>"
+    section = PLAN_SECTION_OF_STEP[step]
+    return f"""
+        <article class="upd-item plan-item" id="{item['id']}">
+          <p class="upd-meta"><span class="upd-kind plan-area-{item['area']}">{esc(ui["areas"][item["area"]])}</span><span class="upd-badge upd-badge-{ {"active": "coming", "planned": "planned", "done": "released"}[section] }">{esc(ui["steps"][step])}</span></p>
+          <h3>{esc(text["title"])}</h3>
+          <div class="upd-track"><ol class="upd-steps">{steps}</ol></div>
+          {body}{sample}{links}
+        </article>"""
+
+
+def plan_body(lang: str) -> str:
+    ui = PLAN_DATA["ui"][lang]
+    sections = ""
+    for key in ("active", "planned", "done"):
+        items = [item for item in PLAN_DATA["items"] if PLAN_SECTION_OF_STEP[item["step"]] == key]
+        if not items and key != "active":
+            continue
+        heading, lead = ui["sections"][key]
+        content = "".join(plan_item(item, lang, ui) for item in items) or f'<p class="upd-empty">{esc(UPDATES_DATA["ui"][lang]["empty"])}</p>'
+        sections += f"""
+      <section class="upd-section plan-section-{key}" id="{key}">
+        <h2>{esc(heading)}</h2>
+        <p class="upd-lead">{esc(lead)}</p>{content}
+      </section>"""
+    return f"""
+    <main id="main" class="guide-main upd-main plan-main">
+      {gelisim_tabs(lang, "plan")}
+      <header class="guide-index-hero">
+        <p class="eyebrow">{esc(ui["eyebrow"])}</p>
+        <h1>{esc(ui["h1"])}</h1>
+        <p>{esc(ui["lede"])}</p>
+      </header>
+      <p class="upd-updated">{esc(UPDATES_DATA["ui"][lang]["updated"])}: <time datetime="{PLAN_DATA['updated']}">{esc(format_date(PLAN_DATA['updated'], lang))}</time></p>{sections}
+      <aside class="guide-disclosure upd-report"><p>{esc(ui["note"])}</p></aside>
     </main>
     """
 
@@ -3227,8 +3361,14 @@ def build() -> None:
             DIST / updates_href(lang).strip("/") / "index.html",
             document(locales, lang, f"{ui['title']} — {BRAND_NAME.get(lang, 'AliKa')}", ui["description"], updates_body(lang), UPDATES_SLUG, updates_scripts(lang)),
         )
+        plan_ui = PLAN_DATA["ui"][lang]
+        write_page(
+            DIST / plan_href(lang).strip("/") / "index.html",
+            document(locales, lang, f"{plan_ui['title']} — {BRAND_NAME.get(lang, 'AliKa')}", plan_ui["description"], plan_body(lang), PLAN_SLUG),
+        )
     # Türkçe sayfa /gelisim/ adresinde; dil kalıbıyla yazılan /changelog/ oraya yönlenir.
     write_page(DIST / UPDATES_SLUG / "index.html", redirect_to("tr", "/gelisim/"))
+    write_page(DIST / UPDATES_SLUG / "plan" / "index.html", redirect_to("tr", "/gelisim/plan/"))
 
     guide_index_url = f"{BASE_URL}/{GUIDE_BASE}/"
     write_page(
@@ -3341,6 +3481,7 @@ def build() -> None:
         urls.append(f"{BASE_URL}{href(lang)}")
         urls.append(f"{BASE_URL}{href(lang, 'content')}")
         urls.append(f"{BASE_URL}{updates_href(lang)}")
+        urls.append(f"{BASE_URL}{plan_href(lang)}")
     urls.extend((f"{BASE_URL}/privacy/", f"{BASE_URL}/eula/", guide_index_url))
     urls.extend(f"{BASE_URL}/{name}/" for name in LEGAL_TR)
     urls.append(f"{BASE_URL}/ja/privacy/")
@@ -3359,6 +3500,7 @@ def build() -> None:
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
+    lastmod.update({f"{BASE_URL}{plan_href(lang)}": PLAN_DATA["updated"] for lang in LANGS})
     sitemap += "".join(
         f"  <url><loc>{esc(url)}</loc>{'<lastmod>' + lastmod[url] + '</lastmod>' if url in lastmod else ''}</url>\n"
         for url in unique_urls

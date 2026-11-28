@@ -4206,3 +4206,147 @@ h3 {
     height: 8px;
   }
 }
+
+/* Gelişim sayfaları: sekmeler (düzeltmeler ve güncellemeler / planlananlar), katlanan yayınlananlar, plan kartları */
+.gel-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 28px;
+  padding: 6px;
+  width: fit-content;
+  max-width: 100%;
+  background: #eef2f8;
+  border-radius: 999px;
+}
+
+.gel-tab {
+  padding: 9px 18px;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.gel-tab:hover {
+  background: #fff;
+}
+
+.gel-tab.is-active {
+  color: #fff;
+  background: var(--navy);
+}
+
+.upd-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.upd-fold,
+.upd-older {
+  margin: 12px 0 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.upd-fold > summary,
+.upd-older > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  padding: 14px 20px;
+  cursor: pointer;
+}
+
+.upd-fold-title {
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.upd-fold-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.upd-fold[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.upd-fold > .upd-item {
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+.upd-older {
+  background: transparent;
+}
+
+.upd-older > summary {
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.upd-older > .upd-fold {
+  margin: 0 12px 12px;
+}
+
+.upd-badge-planned {
+  color: #1d3f7a;
+  background: #e3ecfb;
+}
+
+.plan-sub {
+  margin: 18px 0 6px;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.plan-sample {
+  margin: 20px 0 0;
+}
+
+.plan-sample iframe {
+  display: block;
+  width: 100%;
+  height: clamp(560px, 78vh, 760px);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.plan-sample figcaption {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.plan-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 18px 0 0;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .gel-tabs {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  .gel-tab {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .upd-fold > summary,
+  .upd-older > summary {
+    padding: 12px 14px;
+  }
+}

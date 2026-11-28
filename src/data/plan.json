@@ -1,0 +1,1042 @@
+{
+  "_note": "Planlananlar ve çalışmalar sayfası (/gelisim/plan/, /<dil>/changelog/plan/). tools/build.py okur. step: planlandi | hazirlik | yapimda | denemede | yayinda. Yayına çıkan iş gelisim.json'a taşınır.",
+  "updated": "2026-11-28",
+  "steps": [
+    "planlandi",
+    "hazirlik",
+    "yapimda",
+    "denemede",
+    "yayinda"
+  ],
+  "ui": {
+    "tr": {
+      "tabs": {
+        "label": "Gelişim sayfaları",
+        "updates": "Düzeltmeler ve güncellemeler",
+        "plan": "Planlananlar ve çalışmalar"
+      },
+      "older": "Önceki kayıtlar",
+      "title": "Planlananlar ve çalışmalar",
+      "description": "AliKa'da şu an üzerinde çalıştıklarımız ve sıradaki işler: ders anlatım videoları, soru çözüm animasyonları, İngilizce kursu, aile oyunları ve ne durumda oldukları.",
+      "eyebrow": "Yol haritası",
+      "h1": "Planlananlar ve çalışmalar",
+      "lede": "Şu an neyi hazırladığımızı, hangi aşamada olduğunu ve sırada ne olduğunu burada paylaşıyoruz. Tarih sözü vermiyoruz; bir iş yayına çıkınca «Düzeltmeler ve güncellemeler» sayfasına taşınır.",
+      "steps": {
+        "planlandi": "Planlandı",
+        "hazirlik": "Hazırlık",
+        "yapimda": "Yapımda",
+        "denemede": "Denemede",
+        "yayinda": "Yayında"
+      },
+      "sections": {
+        "active": [
+          "Üzerinde çalıştıklarımız",
+          "Hazırlığı ya da yapımı süren, denemesi yapılan işler."
+        ],
+        "planned": [
+          "Planlananlar",
+          "Sırada olan, henüz başlamadığımız işler."
+        ],
+        "done": [
+          "Tamamlananlar",
+          "Yayına çıkan işler."
+        ]
+      },
+      "areas": {
+        "icerik": "İçerik",
+        "uygulama": "Uygulama",
+        "oyun": "Oyun"
+      },
+      "now": "Şu an",
+      "next": "Sırada",
+      "sample": "Örnek",
+      "note": "Planlar değişebilir; öncelikleri kullanıcılardan gelen geri bildirime göre belirliyoruz. Önerinizi destek@alika.tr adresine yazabilirsiniz.",
+      "open_full": "Tam sayfa aç"
+    },
+    "en": {
+      "tabs": {
+        "label": "Development pages",
+        "updates": "Fixes and updates",
+        "plan": "Roadmap"
+      },
+      "older": "Earlier entries",
+      "title": "Roadmap: what we are working on",
+      "description": "What we are working on for AliKa and what comes next: lesson videos, step-by-step solution animations, an English course, family games, and where each one stands.",
+      "eyebrow": "Roadmap",
+      "h1": "What we are working on",
+      "lede": "Here we share what we are preparing, which stage it is at and what comes next. We do not promise dates; once something is released it moves to the “Fixes and updates” page.",
+      "steps": {
+        "planlandi": "Planned",
+        "hazirlik": "Preparing",
+        "yapimda": "In production",
+        "denemede": "Testing",
+        "yayinda": "Released"
+      },
+      "sections": {
+        "active": [
+          "In progress",
+          "Work being prepared, produced or tested."
+        ],
+        "planned": [
+          "Planned",
+          "Next in line; not started yet."
+        ],
+        "done": [
+          "Completed",
+          "Work that has been released."
+        ]
+      },
+      "areas": {
+        "icerik": "Content",
+        "uygulama": "App",
+        "oyun": "Game"
+      },
+      "now": "Now",
+      "next": "Next",
+      "sample": "Sample",
+      "note": "Plans may change; we set priorities based on user feedback. You can send suggestions to destek@alika.tr.",
+      "open_full": "Open full page"
+    },
+    "de": {
+      "tabs": {
+        "label": "Entwicklungsseiten",
+        "updates": "Fehlerbehebungen und Updates",
+        "plan": "Roadmap"
+      },
+      "older": "Frühere Einträge",
+      "title": "Roadmap: woran wir arbeiten",
+      "description": "Woran wir bei AliKa arbeiten und was als Nächstes kommt: Lernvideos, Lösungsanimationen, ein Englischkurs, Familienspiele und der jeweilige Stand.",
+      "eyebrow": "Roadmap",
+      "h1": "Woran wir arbeiten",
+      "lede": "Hier zeigen wir, was wir vorbereiten, in welcher Phase es ist und was als Nächstes kommt. Wir versprechen keine Termine; sobald etwas veröffentlicht ist, wandert es auf die Seite „Fehlerbehebungen und Updates“.",
+      "steps": {
+        "planlandi": "Geplant",
+        "hazirlik": "Vorbereitung",
+        "yapimda": "In Arbeit",
+        "denemede": "Im Test",
+        "yayinda": "Veröffentlicht"
+      },
+      "sections": {
+        "active": [
+          "In Arbeit",
+          "Vorhaben in Vorbereitung, Produktion oder im Test."
+        ],
+        "planned": [
+          "Geplant",
+          "Als Nächstes an der Reihe, noch nicht begonnen."
+        ],
+        "done": [
+          "Abgeschlossen",
+          "Bereits veröffentlicht."
+        ]
+      },
+      "areas": {
+        "icerik": "Inhalte",
+        "uygulama": "App",
+        "oyun": "Spiel"
+      },
+      "now": "Aktueller Stand",
+      "next": "Als Nächstes",
+      "sample": "Beispiel",
+      "note": "Pläne können sich ändern; Prioritäten richten wir nach dem Feedback der Nutzer. Vorschläge gern an destek@alika.tr.",
+      "open_full": "Ganze Seite öffnen"
+    },
+    "es": {
+      "tabs": {
+        "label": "Páginas de desarrollo",
+        "updates": "Correcciones y novedades",
+        "plan": "Hoja de ruta"
+      },
+      "older": "Entradas anteriores",
+      "title": "Hoja de ruta: en qué trabajamos",
+      "description": "En qué trabajamos en AliKa y qué viene después: vídeos de clase, animaciones de resolución, un curso de inglés, juegos en familia y en qué punto está cada uno.",
+      "eyebrow": "Hoja de ruta",
+      "h1": "En qué trabajamos",
+      "lede": "Aquí contamos qué estamos preparando, en qué fase está y qué viene después. No prometemos fechas; cuando algo se publica pasa a la página «Correcciones y novedades».",
+      "steps": {
+        "planlandi": "Planificado",
+        "hazirlik": "Preparación",
+        "yapimda": "En producción",
+        "denemede": "En pruebas",
+        "yayinda": "Publicado"
+      },
+      "sections": {
+        "active": [
+          "En curso",
+          "Trabajos en preparación, producción o pruebas."
+        ],
+        "planned": [
+          "Planificado",
+          "Lo siguiente; aún no ha empezado."
+        ],
+        "done": [
+          "Completado",
+          "Trabajos ya publicados."
+        ]
+      },
+      "areas": {
+        "icerik": "Contenido",
+        "uygulama": "App",
+        "oyun": "Juego"
+      },
+      "now": "Ahora",
+      "next": "Siguiente",
+      "sample": "Ejemplo",
+      "note": "Los planes pueden cambiar; fijamos las prioridades según los comentarios de los usuarios. Puede enviar sugerencias a destek@alika.tr.",
+      "open_full": "Abrir en página completa"
+    },
+    "fr": {
+      "tabs": {
+        "label": "Pages de suivi",
+        "updates": "Correctifs et mises à jour",
+        "plan": "Feuille de route"
+      },
+      "older": "Entrées précédentes",
+      "title": "Feuille de route : nos chantiers",
+      "description": "Ce sur quoi nous travaillons pour AliKa et la suite : vidéos de cours, animations de correction, cours d'anglais, jeux en famille et où en est chacun.",
+      "eyebrow": "Feuille de route",
+      "h1": "Nos chantiers en cours",
+      "lede": "Nous indiquons ici ce que nous préparons, à quelle étape cela se trouve et ce qui suit. Nous ne promettons pas de dates ; une fois publié, un élément passe sur la page « Correctifs et mises à jour ».",
+      "steps": {
+        "planlandi": "Prévu",
+        "hazirlik": "Préparation",
+        "yapimda": "En production",
+        "denemede": "En test",
+        "yayinda": "Publié"
+      },
+      "sections": {
+        "active": [
+          "En cours",
+          "Travaux en préparation, en production ou en test."
+        ],
+        "planned": [
+          "Prévu",
+          "À venir ; pas encore commencé."
+        ],
+        "done": [
+          "Terminé",
+          "Travaux déjà publiés."
+        ]
+      },
+      "areas": {
+        "icerik": "Contenu",
+        "uygulama": "Application",
+        "oyun": "Jeu"
+      },
+      "now": "Actuellement",
+      "next": "Ensuite",
+      "sample": "Exemple",
+      "note": "Les plans peuvent évoluer ; nos priorités suivent les retours des utilisateurs. Vos suggestions sont les bienvenues à destek@alika.tr.",
+      "open_full": "Ouvrir en pleine page"
+    },
+    "pt": {
+      "tabs": {
+        "label": "Páginas de desenvolvimento",
+        "updates": "Correções e novidades",
+        "plan": "Roteiro"
+      },
+      "older": "Registros anteriores",
+      "title": "Roteiro: no que estamos trabalhando",
+      "description": "No que estamos trabalhando no AliKa e o que vem a seguir: vídeos de aula, animações de resolução, curso de inglês, jogos em família e a situação de cada um.",
+      "eyebrow": "Roteiro",
+      "h1": "No que estamos trabalhando",
+      "lede": "Aqui mostramos o que estamos preparando, em que fase está e o que vem depois. Não prometemos datas; quando algo é publicado, passa para a página «Correções e novidades».",
+      "steps": {
+        "planlandi": "Planejado",
+        "hazirlik": "Preparação",
+        "yapimda": "Em produção",
+        "denemede": "Em teste",
+        "yayinda": "Publicado"
+      },
+      "sections": {
+        "active": [
+          "Em andamento",
+          "Trabalhos em preparação, produção ou teste."
+        ],
+        "planned": [
+          "Planejado",
+          "Próximos da fila; ainda não começaram."
+        ],
+        "done": [
+          "Concluído",
+          "Trabalhos já publicados."
+        ]
+      },
+      "areas": {
+        "icerik": "Conteúdo",
+        "uygulama": "App",
+        "oyun": "Jogo"
+      },
+      "now": "Agora",
+      "next": "A seguir",
+      "sample": "Exemplo",
+      "note": "Os planos podem mudar; definimos as prioridades com base no retorno dos usuários. Envie sugestões para destek@alika.tr.",
+      "open_full": "Abrir em página inteira"
+    },
+    "ru": {
+      "tabs": {
+        "label": "Страницы разработки",
+        "updates": "Исправления и обновления",
+        "plan": "Планы"
+      },
+      "older": "Более ранние записи",
+      "title": "Планы: над чем мы работаем",
+      "description": "Над чем мы работаем в AliKa и что дальше: видеоуроки, анимации решений, курс английского, семейные игры и на каком этапе каждая работа.",
+      "eyebrow": "Планы",
+      "h1": "Над чем мы работаем",
+      "lede": "Здесь мы рассказываем, что готовим, на каком это этапе и что будет дальше. Сроков не обещаем; после выпуска работа переходит на страницу «Исправления и обновления».",
+      "steps": {
+        "planlandi": "В планах",
+        "hazirlik": "Подготовка",
+        "yapimda": "В работе",
+        "denemede": "Тестирование",
+        "yayinda": "Выпущено"
+      },
+      "sections": {
+        "active": [
+          "В работе",
+          "Готовится, производится или тестируется."
+        ],
+        "planned": [
+          "В планах",
+          "Следующие задачи; ещё не начаты."
+        ],
+        "done": [
+          "Готово",
+          "Уже выпущено."
+        ]
+      },
+      "areas": {
+        "icerik": "Контент",
+        "uygulama": "Приложение",
+        "oyun": "Игра"
+      },
+      "now": "Сейчас",
+      "next": "Дальше",
+      "sample": "Пример",
+      "note": "Планы могут меняться; приоритеты мы определяем по отзывам пользователей. Предложения можно присылать на destek@alika.tr.",
+      "open_full": "Открыть на всю страницу"
+    },
+    "ja": {
+      "tabs": {
+        "label": "開発状況ページ",
+        "updates": "不具合修正とアップデート",
+        "plan": "ロードマップ"
+      },
+      "older": "以前の記録",
+      "title": "ロードマップ:取り組み中の内容",
+      "description": "AliKaで現在取り組んでいること、次に予定していること(授業動画、解き方アニメーション、英語コース、家族向けゲーム)とそれぞれの進み具合。",
+      "eyebrow": "ロードマップ",
+      "h1": "取り組み中の内容",
+      "lede": "準備中のもの、その段階、次の予定をここで公開しています。日付はお約束しません。公開されたものは「不具合修正とアップデート」ページに移ります。",
+      "steps": {
+        "planlandi": "予定",
+        "hazirlik": "準備中",
+        "yapimda": "制作中",
+        "denemede": "テスト中",
+        "yayinda": "公開済み"
+      },
+      "sections": {
+        "active": [
+          "取り組み中",
+          "準備・制作・テストを進めているもの。"
+        ],
+        "planned": [
+          "予定",
+          "次に取りかかる予定で、まだ始めていないもの。"
+        ],
+        "done": [
+          "完了",
+          "公開済みのもの。"
+        ]
+      },
+      "areas": {
+        "icerik": "コンテンツ",
+        "uygulama": "アプリ",
+        "oyun": "ゲーム"
+      },
+      "now": "現在",
+      "next": "次の予定",
+      "sample": "サンプル",
+      "note": "予定は変わることがあります。優先順位はユーザーの皆さまのご意見をもとに決めています。ご提案は destek@alika.tr までお寄せください。",
+      "open_full": "全画面で開く"
+    },
+    "ko": {
+      "tabs": {
+        "label": "개발 현황 페이지",
+        "updates": "오류 수정 및 업데이트",
+        "plan": "로드맵"
+      },
+      "older": "이전 기록",
+      "title": "로드맵: 진행 중인 작업",
+      "description": "AliKa에서 지금 진행 중인 작업과 다음 계획(수업 영상, 풀이 애니메이션, 영어 과정, 가족 게임)과 각 작업의 진행 상황.",
+      "eyebrow": "로드맵",
+      "h1": "진행 중인 작업",
+      "lede": "준비 중인 작업과 그 단계, 다음 계획을 여기에서 공유합니다. 날짜는 약속하지 않으며, 공개된 작업은 ‘오류 수정 및 업데이트’ 페이지로 옮겨집니다.",
+      "steps": {
+        "planlandi": "계획",
+        "hazirlik": "준비 중",
+        "yapimda": "제작 중",
+        "denemede": "테스트 중",
+        "yayinda": "공개"
+      },
+      "sections": {
+        "active": [
+          "진행 중",
+          "준비, 제작 또는 테스트 중인 작업."
+        ],
+        "planned": [
+          "계획",
+          "다음 순서로, 아직 시작하지 않은 작업."
+        ],
+        "done": [
+          "완료",
+          "이미 공개된 작업."
+        ]
+      },
+      "areas": {
+        "icerik": "콘텐츠",
+        "uygulama": "앱",
+        "oyun": "게임"
+      },
+      "now": "현재",
+      "next": "다음 계획",
+      "sample": "예시",
+      "note": "계획은 바뀔 수 있으며, 우선순위는 사용자 의견을 바탕으로 정합니다. 제안은 destek@alika.tr 로 보내 주세요.",
+      "open_full": "전체 페이지로 열기"
+    }
+  },
+  "items": [
+    {
+      "id": "ders-videolari",
+      "area": "icerik",
+      "step": "yapimda",
+      "text": {
+        "tr": {
+          "title": "Ders anlatım videoları",
+          "summary": "Konuları kısa, sahneli anlatım videolarıyla anlatıyoruz. İlk ders 7. sınıf Fen Bilimleri; videolar YouTube'daki AliKa Ders kanalında ve sitedeki Ders videoları sayfasında yayınlanıyor.",
+          "now": [
+            "7. sınıf Fen Bilimleri'nde ilk 8 konunun videosu yayında.",
+            "Fen Bilimleri'nin kalan konularının anlatım metinleri yazıldı; seslendirme ve görüntü yapımı sürüyor."
+          ],
+          "next": [
+            "7. sınıfın öteki dersleri: Matematik, Sosyal Bilgiler, Türkçe, Din Kültürü, Teknoloji ve Tasarım, İngilizce.",
+            "Videoları uygulamanın içinde izleme: videolar soru paketleri gibi indirilecek; çocuk bir soruyu yanlış yaptığında o konunun videosu önerilecek."
+          ],
+          "links": [
+            [
+              "Ders videoları",
+              "/ders/"
+            ],
+            [
+              "AliKa Ders YouTube kanalı",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Lesson videos",
+          "summary": "We explain topics in short, scene-based lesson videos. The first subject is Grade 7 Science (in Turkish); the videos are published on the AliKa Ders YouTube channel.",
+          "now": [
+            "Videos for the first 8 topics of Grade 7 Science are live.",
+            "Scripts for the remaining Science topics are written; voice-over and video production are under way."
+          ],
+          "next": [
+            "The other Grade 7 subjects: Mathematics, Social Studies, Turkish, Religious Culture, Technology and Design, English.",
+            "Watching videos inside the app: videos will download like question packs, and when a child answers a question wrongly, the video for that topic will be suggested."
+          ],
+          "links": [
+            [
+              "AliKa Ders YouTube channel (Turkish)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "de": {
+          "title": "Lernvideos",
+          "summary": "Wir erklären Themen in kurzen Lernvideos mit Szenen. Das erste Fach ist Naturwissenschaften der 7. Klasse (auf Türkisch); die Videos erscheinen auf dem YouTube-Kanal AliKa Ders.",
+          "now": [
+            "Die Videos zu den ersten 8 Themen der Naturwissenschaften (7. Klasse) sind online.",
+            "Die Texte für die übrigen Themen sind geschrieben; Vertonung und Videoproduktion laufen."
+          ],
+          "next": [
+            "Die übrigen Fächer der 7. Klasse: Mathematik, Sozialkunde, Türkisch, Religionskunde, Technik und Design, Englisch.",
+            "Videos in der App: Sie werden wie Fragepakete heruntergeladen; beantwortet ein Kind eine Frage falsch, wird das Video zum Thema vorgeschlagen."
+          ],
+          "links": [
+            [
+              "YouTube-Kanal AliKa Ders (Türkisch)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "es": {
+          "title": "Vídeos de clase",
+          "summary": "Explicamos los temas con vídeos cortos por escenas. La primera asignatura es Ciencias de 7.º curso (en turco); los vídeos se publican en el canal de YouTube AliKa Ders.",
+          "now": [
+            "Ya están publicados los vídeos de los 8 primeros temas de Ciencias de 7.º.",
+            "Los guiones de los demás temas de Ciencias están escritos; la locución y la producción de vídeo están en marcha."
+          ],
+          "next": [
+            "Las demás asignaturas de 7.º: Matemáticas, Ciencias Sociales, Turco, Cultura Religiosa, Tecnología y Diseño, Inglés.",
+            "Ver los vídeos dentro de la app: se descargarán como los paquetes de preguntas y, cuando el niño falle una pregunta, se le sugerirá el vídeo del tema."
+          ],
+          "links": [
+            [
+              "Canal de YouTube AliKa Ders (en turco)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "fr": {
+          "title": "Vidéos de cours",
+          "summary": "Nous expliquons les notions dans de courtes vidéos mises en scène. La première matière est les sciences de 7e année (en turc) ; les vidéos sont publiées sur la chaîne YouTube AliKa Ders.",
+          "now": [
+            "Les vidéos des 8 premiers thèmes de sciences (7e année) sont en ligne.",
+            "Les textes des autres thèmes de sciences sont écrits ; la voix off et la réalisation sont en cours."
+          ],
+          "next": [
+            "Les autres matières de 7e année : mathématiques, sciences sociales, turc, culture religieuse, technologie et design, anglais.",
+            "Regarder les vidéos dans l'application : elles se téléchargeront comme les paquets de questions et, quand l'enfant se trompe à une question, la vidéo du thème lui sera proposée."
+          ],
+          "links": [
+            [
+              "Chaîne YouTube AliKa Ders (en turc)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "pt": {
+          "title": "Vídeos de aula",
+          "summary": "Explicamos os conteúdos em vídeos curtos com cenas. A primeira matéria é Ciências do 7.º ano (em turco); os vídeos são publicados no canal do YouTube AliKa Ders.",
+          "now": [
+            "Os vídeos dos 8 primeiros temas de Ciências do 7.º ano já estão no ar.",
+            "Os roteiros dos demais temas de Ciências estão escritos; a narração e a produção dos vídeos estão em andamento."
+          ],
+          "next": [
+            "As outras matérias do 7.º ano: Matemática, Estudos Sociais, Turco, Cultura Religiosa, Tecnologia e Design, Inglês.",
+            "Assistir aos vídeos dentro do app: eles serão baixados como os pacotes de questões e, quando a criança errar uma questão, o vídeo do tema será sugerido."
+          ],
+          "links": [
+            [
+              "Canal do YouTube AliKa Ders (em turco)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "ru": {
+          "title": "Видеоуроки",
+          "summary": "Мы объясняем темы в коротких видеоуроках со сценами. Первый предмет — естествознание 7-го класса (на турецком); видео выходят на YouTube-канале AliKa Ders.",
+          "now": [
+            "Опубликованы видео по первым 8 темам естествознания 7-го класса.",
+            "Сценарии остальных тем написаны; идут озвучка и производство видео."
+          ],
+          "next": [
+            "Другие предметы 7-го класса: математика, обществознание, турецкий язык, религиозная культура, технология и дизайн, английский.",
+            "Просмотр видео в приложении: видео будут загружаться как пакеты вопросов, а после неверного ответа ребёнку будет предложено видео по теме."
+          ],
+          "links": [
+            [
+              "YouTube-канал AliKa Ders (на турецком)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "ja": {
+          "title": "授業動画",
+          "summary": "単元を短い場面仕立ての授業動画で説明しています。最初の教科はトルコの7年生理科(トルコ語)で、YouTubeのAliKa Dersチャンネルで公開しています。",
+          "now": [
+            "7年生理科の最初の8単元の動画を公開しました。",
+            "残りの理科の単元の台本は完成し、ナレーションと動画制作を進めています。"
+          ],
+          "next": [
+            "7年生のほかの教科:数学、社会、トルコ語、宗教文化、技術・デザイン、英語。",
+            "アプリ内での視聴:動画は問題パックと同じようにダウンロードされ、問題を間違えたときにその単元の動画をおすすめします。"
+          ],
+          "links": [
+            [
+              "YouTube AliKa Dersチャンネル(トルコ語)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        },
+        "ko": {
+          "title": "수업 영상",
+          "summary": "단원을 짧은 장면형 수업 영상으로 설명합니다. 첫 과목은 튀르키예 7학년 과학(튀르키예어)이며, YouTube AliKa Ders 채널에 공개하고 있습니다.",
+          "now": [
+            "7학년 과학 첫 8개 단원 영상이 공개되었습니다.",
+            "나머지 과학 단원의 대본은 완성되었고, 내레이션과 영상 제작이 진행 중입니다."
+          ],
+          "next": [
+            "7학년 다른 과목: 수학, 사회, 튀르키예어, 종교 문화, 기술·디자인, 영어.",
+            "앱 안에서 영상 보기: 영상은 문제 팩처럼 내려받으며, 문제를 틀리면 해당 단원 영상을 추천합니다."
+          ],
+          "links": [
+            [
+              "YouTube AliKa Ders 채널(튀르키예어)",
+              "https://www.youtube.com/@AliKaDers"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "cozum-animasyonlari",
+      "area": "icerik",
+      "step": "yapimda",
+      "sample": {
+        "src": "/assets/ornek/cozum-animasyonu/index.html?dosya=./ornek.cozum-sahne.jsonl&paket=./ornek.jsonl&t=0",
+        "title": {
+          "tr": "Çözüm animasyonu örneği",
+          "en": "Solution animation sample",
+          "de": "Beispiel einer Lösungsanimation",
+          "es": "Ejemplo de animación de resolución",
+          "fr": "Exemple d'animation de correction",
+          "pt": "Exemplo de animação de resolução",
+          "ru": "Пример анимации решения",
+          "ja": "解き方アニメーションのサンプル",
+          "ko": "풀이 애니메이션 예시"
+        },
+        "caption": {
+          "tr": "5. sınıf Fen Bilimleri, hücre konusu. «Hücre sınırı seçiliyor, mitokondri seçilemiyor» sorusunun çözümü. Oynat'a basın; sahneler arasında ileri geri gidebilirsiniz.",
+          "en": "Grade 5 Science, cells (in Turkish): a question about what a school microscope can and cannot show. Press play; you can move back and forth between scenes.",
+          "de": "Naturwissenschaften, 5. Klasse, Zelle (auf Türkisch): eine Frage dazu, was ein Schulmikroskop zeigen kann und was nicht. Auf „Abspielen“ drücken; zwischen den Szenen kann vor- und zurückgesprungen werden.",
+          "es": "Ciencias de 5.º, la célula (en turco): una pregunta sobre lo que un microscopio escolar puede y no puede mostrar. Pulse reproducir; puede avanzar y retroceder entre escenas.",
+          "fr": "Sciences, 5e année, la cellule (en turc) : une question sur ce qu'un microscope d'école permet de voir ou non. Appuyez sur lecture ; vous pouvez avancer et reculer entre les scènes.",
+          "pt": "Ciências do 5.º ano, a célula (em turco): uma questão sobre o que um microscópio escolar consegue ou não mostrar. Aperte o play; dá para avançar e voltar entre as cenas.",
+          "ru": "Естествознание, 5-й класс, клетка (на турецком): вопрос о том, что можно и чего нельзя увидеть в школьный микроскоп. Нажмите «Воспроизвести»; между сценами можно переходить вперёд и назад.",
+          "ja": "5年生理科「細胞」(トルコ語):学校の顕微鏡で見えるもの・見えないものを問う問題です。再生を押してください。場面は前後に移動できます。",
+          "ko": "5학년 과학 ‘세포’(튀르키예어): 학교 현미경으로 보이는 것과 보이지 않는 것을 묻는 문제입니다. 재생을 누르세요. 장면 사이를 앞뒤로 이동할 수 있습니다."
+        }
+      },
+      "text": {
+        "tr": {
+          "title": "Soru çözüm animasyonları",
+          "summary": "Her soru için adım adım ilerleyen hareketli bir çözüm hazırlıyoruz: soruda neye bakılacağı, hangi bilginin kullanılacağı ve yanlış seçeneklerin neden yanlış olduğu gösteriliyor.",
+          "now": [
+            "Sitede paylaşılan 106 paketteki yaklaşık 28 bin soru sırayla işleniyor.",
+            "İlk 10 paket hazır: 5. sınıf Bilişim Teknolojileri ve Yazılım, Din Kültürü ve Ahlak Bilgisi, Fen Bilimleri ve İngilizce (yaklaşık 2 000 soru)."
+          ],
+          "next": [
+            "Kalan paketler.",
+            "Animasyonların uygulamada oynatılması: çocuk bir soruyu yanlış yaptığında o sorunun çözümü gösterilecek."
+          ]
+        },
+        "en": {
+          "title": "Step-by-step solution animations",
+          "summary": "For every question we prepare an animated, step-by-step solution: what to look at in the question, which knowledge to use and why the wrong options are wrong.",
+          "now": [
+            "About 28,000 questions in the 106 packs shared on this site are being processed in order.",
+            "The first 10 packs are ready: Grade 5 IT and Software, Religious Culture and Ethics, Science and English (about 2,000 questions)."
+          ],
+          "next": [
+            "The remaining packs.",
+            "Playing the animations in the app: when a child answers a question wrongly, the solution to that question will be shown."
+          ]
+        },
+        "de": {
+          "title": "Schritt-für-Schritt-Lösungsanimationen",
+          "summary": "Für jede Frage erstellen wir eine animierte Lösung Schritt für Schritt: worauf man in der Frage achten muss, welches Wissen man braucht und warum die falschen Antworten falsch sind.",
+          "now": [
+            "Rund 28.000 Fragen aus den 106 auf dieser Website geteilten Paketen werden der Reihe nach bearbeitet.",
+            "Die ersten 10 Pakete sind fertig: 5. Klasse Informatik, Religionskunde und Ethik, Naturwissenschaften und Englisch (rund 2.000 Fragen)."
+          ],
+          "next": [
+            "Die übrigen Pakete.",
+            "Animationen in der App: Beantwortet ein Kind eine Frage falsch, wird die Lösung dieser Frage gezeigt."
+          ]
+        },
+        "es": {
+          "title": "Animaciones de resolución paso a paso",
+          "summary": "Para cada pregunta preparamos una resolución animada paso a paso: en qué fijarse, qué conocimiento usar y por qué las opciones incorrectas son incorrectas.",
+          "now": [
+            "Se están procesando por orden unas 28 000 preguntas de los 106 paquetes compartidos en este sitio.",
+            "Los 10 primeros paquetes están listos: 5.º curso, Informática, Cultura Religiosa y Ética, Ciencias e Inglés (unas 2000 preguntas)."
+          ],
+          "next": [
+            "Los paquetes restantes.",
+            "Reproducir las animaciones en la app: cuando el niño falle una pregunta, se le mostrará su resolución."
+          ]
+        },
+        "fr": {
+          "title": "Animations de correction pas à pas",
+          "summary": "Pour chaque question, nous préparons une correction animée pas à pas : ce qu'il faut regarder, quelle connaissance utiliser et pourquoi les mauvaises réponses sont fausses.",
+          "now": [
+            "Environ 28 000 questions des 106 paquets partagés sur ce site sont traitées dans l'ordre.",
+            "Les 10 premiers paquets sont prêts : 5e année, informatique, culture religieuse et morale, sciences et anglais (environ 2 000 questions)."
+          ],
+          "next": [
+            "Les paquets restants.",
+            "Lecture des animations dans l'application : quand l'enfant se trompe, la correction de la question lui sera montrée."
+          ]
+        },
+        "pt": {
+          "title": "Animações de resolução passo a passo",
+          "summary": "Para cada questão preparamos uma resolução animada passo a passo: o que observar, que conhecimento usar e por que as alternativas erradas estão erradas.",
+          "now": [
+            "Cerca de 28 mil questões dos 106 pacotes compartilhados neste site estão sendo processadas em ordem.",
+            "Os 10 primeiros pacotes estão prontos: 5.º ano, Informática, Cultura Religiosa e Ética, Ciências e Inglês (cerca de 2 mil questões)."
+          ],
+          "next": [
+            "Os pacotes restantes.",
+            "Reproduzir as animações no app: quando a criança errar uma questão, a resolução dela será mostrada."
+          ]
+        },
+        "ru": {
+          "title": "Пошаговые анимации решений",
+          "summary": "Для каждого вопроса мы готовим анимированное пошаговое решение: на что смотреть в вопросе, какие знания применить и почему неверные варианты неверны.",
+          "now": [
+            "По порядку обрабатываются около 28 000 вопросов из 106 пакетов, опубликованных на сайте.",
+            "Первые 10 пакетов готовы: 5-й класс, информатика, религиозная культура и этика, естествознание и английский (около 2000 вопросов)."
+          ],
+          "next": [
+            "Остальные пакеты.",
+            "Анимации в приложении: после неверного ответа ребёнку будет показано решение этого вопроса."
+          ]
+        },
+        "ja": {
+          "title": "ステップごとの解き方アニメーション",
+          "summary": "問題ごとに、ステップを追って進む解き方アニメーションを作っています。問題のどこを見るか、どの知識を使うか、誤りの選択肢がなぜ誤りかを示します。",
+          "now": [
+            "このサイトで公開している106パック、約2万8千問を順番に作業しています。",
+            "最初の10パックが完成しました:5年生の情報技術、宗教文化・道徳、理科、英語(約2,000問)。"
+          ],
+          "next": [
+            "残りのパック。",
+            "アプリでの再生:問題を間違えたとき、その問題の解き方を表示します。"
+          ]
+        },
+        "ko": {
+          "title": "단계별 풀이 애니메이션",
+          "summary": "문제마다 단계별로 진행되는 풀이 애니메이션을 만들고 있습니다. 문제에서 무엇을 봐야 하는지, 어떤 지식을 쓰는지, 오답 선택지가 왜 틀렸는지 보여 줍니다.",
+          "now": [
+            "이 사이트에 공개한 106개 팩, 약 2만 8천 문제를 순서대로 작업하고 있습니다.",
+            "첫 10개 팩이 완성되었습니다: 5학년 정보 기술, 종교 문화·윤리, 과학, 영어(약 2,000문제)."
+          ],
+          "next": [
+            "나머지 팩.",
+            "앱에서 재생: 문제를 틀리면 그 문제의 풀이를 보여 줍니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "ingilizce-kursu",
+      "area": "icerik",
+      "step": "yapimda",
+      "text": {
+        "tr": {
+          "title": "İngilizce kursu",
+          "summary": "Sıfırdan başlayan, kısa ve sesli derslerden oluşan bir İngilizce kursu hazırlıyoruz. Dersleri kursun öğretmeni Mira anlatıyor.",
+          "now": [
+            "Başlangıç seviyesi tamam: 6 ünite, 40 ders.",
+            "Birinci seviye: 10 ünitenin 6'sı tamam, 7. ünite yapımda."
+          ],
+          "next": [
+            "Birinci seviyenin kalan üniteleri, ardından üst seviyeler.",
+            "Kursun uygulamaya eklenmesi."
+          ]
+        },
+        "en": {
+          "title": "English course",
+          "summary": "We are preparing an English course for complete beginners, made of short lessons with audio. The lessons are taught by the course teacher, Mira.",
+          "now": [
+            "The starter level is complete: 6 units, 40 lessons.",
+            "Level 1: 6 of 10 units are complete; unit 7 is in production."
+          ],
+          "next": [
+            "The remaining Level 1 units, then the higher levels.",
+            "Adding the course to the app."
+          ]
+        },
+        "de": {
+          "title": "Englischkurs",
+          "summary": "Wir bereiten einen Englischkurs für absolute Anfänger vor, mit kurzen Lektionen und Audio. Durch die Lektionen führt die Kurslehrerin Mira.",
+          "now": [
+            "Die Einstiegsstufe ist fertig: 6 Einheiten, 40 Lektionen.",
+            "Stufe 1: 6 von 10 Einheiten sind fertig, Einheit 7 ist in Arbeit."
+          ],
+          "next": [
+            "Die übrigen Einheiten von Stufe 1, danach die höheren Stufen.",
+            "Der Kurs kommt in die App."
+          ]
+        },
+        "es": {
+          "title": "Curso de inglés",
+          "summary": "Estamos preparando un curso de inglés desde cero, con lecciones cortas y audio. Las lecciones las imparte la profesora del curso, Mira.",
+          "now": [
+            "El nivel inicial está terminado: 6 unidades, 40 lecciones.",
+            "Nivel 1: 6 de 10 unidades terminadas; la unidad 7 está en producción."
+          ],
+          "next": [
+            "Las unidades restantes del nivel 1 y después los niveles superiores.",
+            "Incorporar el curso a la app."
+          ]
+        },
+        "fr": {
+          "title": "Cours d'anglais",
+          "summary": "Nous préparons un cours d'anglais pour grands débutants, fait de courtes leçons audio. Les leçons sont présentées par Mira, l'enseignante du cours.",
+          "now": [
+            "Le niveau de démarrage est terminé : 6 unités, 40 leçons.",
+            "Niveau 1 : 6 unités sur 10 terminées ; l'unité 7 est en production."
+          ],
+          "next": [
+            "Les unités restantes du niveau 1, puis les niveaux supérieurs.",
+            "L'ajout du cours dans l'application."
+          ]
+        },
+        "pt": {
+          "title": "Curso de inglês",
+          "summary": "Estamos preparando um curso de inglês do zero, com aulas curtas e áudio. As aulas são apresentadas pela professora do curso, Mira.",
+          "now": [
+            "O nível inicial está pronto: 6 unidades, 40 aulas.",
+            "Nível 1: 6 de 10 unidades prontas; a unidade 7 está em produção."
+          ],
+          "next": [
+            "As unidades restantes do nível 1 e, depois, os níveis seguintes.",
+            "Incluir o curso no app."
+          ]
+        },
+        "ru": {
+          "title": "Курс английского",
+          "summary": "Мы готовим курс английского с нуля из коротких уроков со звуком. Уроки ведёт преподаватель курса Мира.",
+          "now": [
+            "Начальный уровень готов: 6 разделов, 40 уроков.",
+            "Уровень 1: готовы 6 из 10 разделов, раздел 7 в работе."
+          ],
+          "next": [
+            "Остальные разделы уровня 1, затем следующие уровни.",
+            "Добавление курса в приложение."
+          ]
+        },
+        "ja": {
+          "title": "英語コース",
+          "summary": "初めて英語を学ぶ人向けに、短い音声つきレッスンで構成した英語コースを作っています。レッスンはコースの先生ミラが案内します。",
+          "now": [
+            "入門レベルが完成しました:6ユニット、40レッスン。",
+            "レベル1:10ユニット中6ユニットが完成し、ユニット7を制作中です。"
+          ],
+          "next": [
+            "レベル1の残りのユニット、その後に上のレベル。",
+            "コースのアプリへの追加。"
+          ]
+        },
+        "ko": {
+          "title": "영어 과정",
+          "summary": "처음 시작하는 사람을 위한, 짧은 음성 수업으로 이루어진 영어 과정을 만들고 있습니다. 수업은 과정 선생님 미라가 진행합니다.",
+          "now": [
+            "입문 단계 완성: 6개 단원, 40개 수업.",
+            "1단계: 10개 단원 중 6개 완성, 7단원 제작 중."
+          ],
+          "next": [
+            "1단계의 나머지 단원, 이어서 상위 단계.",
+            "과정을 앱에 추가."
+          ]
+        }
+      }
+    },
+    {
+      "id": "aile-oyunlari",
+      "area": "oyun",
+      "step": "denemede",
+      "text": {
+        "tr": {
+          "title": "Ortak ekranda aile oyunları",
+          "summary": "Ailenin aynı ekranın başında birlikte oynayabileceği oyunlar geliştiriyoruz; ilki bir aile bilgi yarışması.",
+          "now": [
+            "Deneme sürümü Windows'ta çalışıyor; testlerimiz sürüyor."
+          ],
+          "next": [
+            "Telefonu kumanda olarak kullanma (Android).",
+            "Yeni oyunlar."
+          ]
+        },
+        "en": {
+          "title": "Family games on a shared screen",
+          "summary": "We are developing games the whole family can play together in front of one screen; the first is a family quiz.",
+          "now": [
+            "A test version runs on Windows; our testing continues."
+          ],
+          "next": [
+            "Using a phone as a controller (Android).",
+            "More games."
+          ]
+        },
+        "de": {
+          "title": "Familienspiele auf einem gemeinsamen Bildschirm",
+          "summary": "Wir entwickeln Spiele, die die ganze Familie gemeinsam vor einem Bildschirm spielen kann; das erste ist ein Familienquiz.",
+          "now": [
+            "Eine Testversion läuft unter Windows; unsere Tests laufen weiter."
+          ],
+          "next": [
+            "Das Handy als Controller (Android).",
+            "Weitere Spiele."
+          ]
+        },
+        "es": {
+          "title": "Juegos en familia en una pantalla compartida",
+          "summary": "Desarrollamos juegos para que toda la familia juegue junta frente a una misma pantalla; el primero es un concurso de preguntas en familia.",
+          "now": [
+            "Una versión de prueba funciona en Windows; seguimos con las pruebas."
+          ],
+          "next": [
+            "Usar el móvil como mando (Android).",
+            "Más juegos."
+          ]
+        },
+        "fr": {
+          "title": "Jeux en famille sur un écran partagé",
+          "summary": "Nous développons des jeux auxquels toute la famille peut jouer ensemble devant un même écran ; le premier est un quiz familial.",
+          "now": [
+            "Une version d'essai fonctionne sous Windows ; nos tests se poursuivent."
+          ],
+          "next": [
+            "Utiliser le téléphone comme manette (Android).",
+            "D'autres jeux."
+          ]
+        },
+        "pt": {
+          "title": "Jogos em família em uma tela compartilhada",
+          "summary": "Estamos desenvolvendo jogos para a família jogar junta diante da mesma tela; o primeiro é um quiz em família.",
+          "now": [
+            "Uma versão de teste funciona no Windows; os testes continuam."
+          ],
+          "next": [
+            "Usar o celular como controle (Android).",
+            "Mais jogos."
+          ]
+        },
+        "ru": {
+          "title": "Семейные игры на общем экране",
+          "summary": "Мы разрабатываем игры, в которые вся семья может играть вместе перед одним экраном; первая — семейная викторина.",
+          "now": [
+            "Тестовая версия работает в Windows; тестирование продолжается."
+          ],
+          "next": [
+            "Телефон как пульт (Android).",
+            "Новые игры."
+          ]
+        },
+        "ja": {
+          "title": "共有画面で遊ぶ家族ゲーム",
+          "summary": "家族みんなでひとつの画面を囲んで遊べるゲームを開発しています。最初は家族クイズです。",
+          "now": [
+            "テスト版がWindowsで動いており、テストを続けています。"
+          ],
+          "next": [
+            "スマートフォンをコントローラーとして使う機能(Android)。",
+            "新しいゲーム。"
+          ]
+        },
+        "ko": {
+          "title": "함께 보는 화면의 가족 게임",
+          "summary": "온 가족이 한 화면 앞에서 함께 즐길 수 있는 게임을 개발하고 있습니다. 첫 게임은 가족 퀴즈입니다.",
+          "now": [
+            "테스트 버전이 Windows에서 작동하며 테스트를 계속하고 있습니다."
+          ],
+          "next": [
+            "휴대폰을 컨트롤러로 사용(Android).",
+            "새 게임."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lise-icerikleri",
+      "area": "icerik",
+      "step": "hazirlik",
+      "text": {
+        "tr": {
+          "title": "Lise ders içerikleri",
+          "summary": "Ortaokuldan sonra lise içeriklerine geçiyoruz. İlk olarak 11. sınıfla deneme üretimi yapıyoruz; kalite hedefini tutturunca öteki sınıflara geçeceğiz.",
+          "now": [
+            "11. sınıf için program kaynakları toplandı; deneme üretimi hazırlanıyor."
+          ],
+          "next": [
+            "9, 10 ve 12. sınıflar."
+          ]
+        },
+        "en": {
+          "title": "High school content",
+          "summary": "After middle school we are moving on to high school content (Turkish curriculum). We start with a pilot for Grade 11 and will move on to the other grades once it meets our quality target.",
+          "now": [
+            "Curriculum sources for Grade 11 are collected; the pilot production is being prepared."
+          ],
+          "next": [
+            "Grades 9, 10 and 12."
+          ]
+        },
+        "de": {
+          "title": "Inhalte für die Oberstufe",
+          "summary": "Nach der Mittelstufe folgen Inhalte für die Oberstufe (türkischer Lehrplan). Wir beginnen mit einem Pilot für die 11. Klasse und gehen zu den anderen Klassen über, sobald er unser Qualitätsziel erreicht.",
+          "now": [
+            "Die Lehrplanquellen für die 11. Klasse sind gesammelt; die Pilotproduktion wird vorbereitet."
+          ],
+          "next": [
+            "Klassen 9, 10 und 12."
+          ]
+        },
+        "es": {
+          "title": "Contenidos de bachillerato",
+          "summary": "Tras la secundaria pasamos a los contenidos de bachillerato (currículo turco). Empezamos con un piloto de 11.º y seguiremos con los demás cursos cuando alcance nuestro objetivo de calidad.",
+          "now": [
+            "Las fuentes curriculares de 11.º están reunidas; se prepara la producción piloto."
+          ],
+          "next": [
+            "Cursos 9.º, 10.º y 12.º."
+          ]
+        },
+        "fr": {
+          "title": "Contenus pour le lycée",
+          "summary": "Après le collège, nous passons aux contenus du lycée (programme turc). Nous commençons par un pilote en 11e année et passerons aux autres niveaux une fois notre objectif de qualité atteint.",
+          "now": [
+            "Les sources du programme de 11e année sont réunies ; la production pilote se prépare."
+          ],
+          "next": [
+            "9e, 10e et 12e années."
+          ]
+        },
+        "pt": {
+          "title": "Conteúdos do ensino médio",
+          "summary": "Depois do ensino fundamental, passamos aos conteúdos do ensino médio (currículo turco). Começamos com um piloto do 11.º ano e seguiremos para os demais anos quando ele atingir nossa meta de qualidade.",
+          "now": [
+            "As fontes curriculares do 11.º ano foram reunidas; a produção piloto está sendo preparada."
+          ],
+          "next": [
+            "9.º, 10.º e 12.º anos."
+          ]
+        },
+        "ru": {
+          "title": "Материалы для старшей школы",
+          "summary": "После средней школы мы переходим к материалам для старшей школы (турецкая программа). Начинаем с пилота для 11-го класса и перейдём к другим классам, когда он достигнет нашей цели по качеству.",
+          "now": [
+            "Источники программы для 11-го класса собраны; готовится пилотное производство."
+          ],
+          "next": [
+            "9, 10 и 12-й классы."
+          ]
+        },
+        "ja": {
+          "title": "高校の学習コンテンツ",
+          "summary": "中学校に続いて、高校のコンテンツ(トルコのカリキュラム)に取りかかります。まず11年生で試作し、品質目標を満たしたらほかの学年に進みます。",
+          "now": [
+            "11年生の学習指導資料を集め、試作の準備をしています。"
+          ],
+          "next": [
+            "9・10・12年生。"
+          ]
+        },
+        "ko": {
+          "title": "고등학교 학습 콘텐츠",
+          "summary": "중학교에 이어 고등학교 콘텐츠(튀르키예 교육과정)를 준비합니다. 먼저 11학년으로 시범 제작을 하고, 품질 목표를 달성하면 다른 학년으로 넓힙니다.",
+          "now": [
+            "11학년 교육과정 자료를 모았고, 시범 제작을 준비하고 있습니다."
+          ],
+          "next": [
+            "9, 10, 12학년."
+          ]
+        }
+      }
+    }
+  ]
+}
