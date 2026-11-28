@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çözüm animasyonu örneği — AliKa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="stil.css?v=e5">
+<style>.soru-secimi,#denetimDurumu,#kimlikUyari,#denetimPaneli,#taramaPaneli{display:none!important}</style>
+</head>
+<body>
+<header class="ust">
+  <h1><span class="ust-uzun">Çözüm animasyonu</span> <small>örnek</small></h1>
+  <label class="soru-secimi">
+    <span class="ust-uzun">Soru</span>
+    <select id="soruSec" aria-label="Soru seçimi"></select>
+  </label>
+  <button type="button" id="denetimDurumu" class="denetim-durumu" title="Öz denetim sonucu"></button>
+  <p id="kimlikUyari" class="kimlik-uyari" role="status" hidden></p>
+</header>
+<div id="hataSeridi" class="hata-seridi" hidden></div>
+
+<main id="govde">
+  <section id="soruKarti" class="kart soru-karti" aria-label="Soru" data-mod="acik"></section>
+
+  <section id="sahneKarti" class="kart sahne-karti" aria-label="Sahne">
+    <div class="sk-ust">
+      <div id="tepsi" class="tepsi"></div>
+      <h2 id="sahneBaslik" class="sahne-baslik"></h2>
+      <div class="rozet-yeri"><div id="rozet" class="rozet"></div></div>
+    </div>
+    <div id="kokBandi" class="kok-bandi iz-kabi"></div>
+    <div id="ustSerit" class="ust-serit"></div>
+    <div id="sahneIc" class="sahne-ic"></div>
+    <div id="altBolme" class="alt-bolme"></div>
+    <div id="akilda"></div>
+    <div id="dusunKutu" class="dusun-kutu" hidden></div>
+  </section>
+
+  <section id="tahta" class="tahta" aria-label="Tahta">
+    <div id="tahtaBaslik" class="tahta-baslik"></div>
+    <div id="tahtaSatirlar" class="tahta-satirlar iz-kabi"></div>
+  </section>
+</main>
+
+<footer class="alt">
+  <p id="altyazi" class="altyazi" aria-live="off"></p>
+  <nav class="denetimler" aria-label="Oynatma denetimleri">
+    <div class="dugmeler">
+      <button type="button" id="bastan" title="Baştan" aria-label="Baştan">↺<span class="yazi"> Baştan</span></button>
+      <button type="button" id="onceki" title="Önceki sahne (←)" aria-label="Önceki sahne">◀<span class="yazi"> Önceki</span></button>
+      <button type="button" id="oynat" class="ana" title="Oynat / duraklat (boşluk)">▶ Oynat</button>
+      <button type="button" id="sonraki" title="Sonraki sahne (→)" aria-label="Sonraki sahne"><span class="yazi">Sonraki </span>▶</button>
+    </div>
+    <div id="noktalar" class="noktalar" role="tablist" aria-label="Sahneler"></div>
+    <div id="hizlar" class="hizlar" role="group" aria-label="Hız">
+      <button type="button" data-hiz="0.75">0,75×</button>
+      <button type="button" data-hiz="1" class="secili">1×</button>
+      <button type="button" data-hiz="1.5">1,5×</button>
+    </div>
+  </nav>
+</footer>
+
+<div id="ucusKatmani" class="ucus-katmani" aria-hidden="true"></div>
+<aside id="denetimPaneli" class="denetim-paneli" hidden></aside>
+<aside id="taramaPaneli" class="tarama-paneli" hidden></aside>
+
+<!-- Betik ya da stil değişince sürüm ekini (?v=…) hepsinde birlikte artırın: tarayıcı eski sayfayla yeni betiği karıştırmasın. -->
+<script src="ortak.js?v=e6"></script>
+<script src="yukle.js?v=e5"></script>
+<script src="derle.js?v=e5"></script>
+<script src="modeller.js?v=e5"></script>
+<script src="gorsel.js?v=e5"></script>
+<script src="ekler.js?v=e5"></script>
+<script src="tarama.js?v=e5"></script>
+<script src="motor.js?v=e5"></script>
+</body>
+</html>

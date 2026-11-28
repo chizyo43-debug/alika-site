@@ -365,7 +365,10 @@ function start(cfg: Config): void {
     if (!item.querySelector('[data-votes]')) continue;
     const sorun = item.dataset.item ?? '';
     markVote(item, readVote(sorun));
-    void refreshCounts(item);
+    // Katlanmış (yayınlanmış) kayıtların sayıları ancak açılınca sorulur; kayıt arttıkça istek sayısı büyümesin.
+    const fold = item.closest('details');
+    if (fold && !fold.open) fold.addEventListener('toggle', () => void refreshCounts(item), { once: true });
+    else void refreshCounts(item);
     item.querySelectorAll<HTMLButtonElement>('[data-vote]').forEach((button) => {
       button.addEventListener('click', async () => {
         const tur = button.dataset.vote ?? '';
