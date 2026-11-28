@@ -1759,8 +1759,8 @@ DERS_UPDATED = ("2026-11-18", "18 Kasım 2026")
 UPDATES_SLUG = "changelog"
 UPDATES_DATA = json.loads((SRC / "data" / "gelisim.json").read_text(encoding="utf-8"))
 UPDATES_LABEL = {
-    "tr": "Güncellemeler", "en": "Updates", "de": "Updates", "es": "Actualizaciones", "fr": "Mises à jour",
-    "pt": "Atualizações", "ru": "Обновления", "ja": "アップデート", "ko": "업데이트",
+    "tr": "Güncellemeler", "en": "Updates", "de": "Updates", "es": "Novedades", "fr": "Mises à jour",
+    "pt": "Novidades", "ru": "Обновления", "ja": "アップデート", "ko": "업데이트",
 }
 UPDATES_SECTION_OF_STAGE = {
     "bildirildi": "known", "dogrulandi": "known", "duzeltiliyor": "known", "tekrarlanamadi": "known", "kismen": "known",
@@ -1982,6 +1982,7 @@ def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = Tr
         (content_href(lang), words["content"], current if slug == "content" else ""),
         (f"{home}#plan", words["plan"], ""),
         (f"{home}#sss", words["faq"], ""),
+        (updates_href(lang), UPDATES_LABEL[lang], current if slug == UPDATES_SLUG else ""),
     )
     nav = "".join(f'<a href="{link}"{attr}>{esc(label)}</a>' for link, label, attr in nav_items)
     # Telefonda sağdaki deneme düğmesi gizlenir; menüde görünür. Çocukların da açtığı sayfalarda (offer=False) hiç yoktur.

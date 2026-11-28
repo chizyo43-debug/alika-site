@@ -157,7 +157,8 @@ a {
 }
 
 .topNav > a:not(.pill) {
-  padding: 8px 12px;
+  /* 10 px: Güncellemeler bağlantısıyla en uzun dil (İspanyolca) de logoyu sıkıştırmadan sığar. */
+  padding: 8px 10px;
   border-radius: 10px;
   font-weight: 700;
   font-size: 15px;
