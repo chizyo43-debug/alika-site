@@ -747,10 +747,11 @@
       "id": "windows-1-2-22",
       "kind": "guncelleme",
       "votes": false,
-      "platforms": {"windows": {"stage": "incelemede", "version": "1.2.22"}},
+      "platforms": {"windows": {"stage": "yayinda", "version": "1.2.22"}},
       "history": [
         {"date": "2026-11-19", "platform": "windows", "stage": "gonderildi"},
-        {"date": "2026-11-19", "platform": "windows", "stage": "incelemede"}
+        {"date": "2026-11-19", "platform": "windows", "stage": "incelemede"},
+        {"date": "2026-11-28", "platform": "windows", "stage": "yayinda"}
       ],
       "text": {
         "tr": {
