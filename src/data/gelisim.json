@@ -1,0 +1,858 @@
+{
+  "_note": "alika.tr/gelisim (diğer diller: /<dil>/changelog/) sayfasının verisi. Her kayıtta platform başına güncel aşama ve geçmiş; metinler 9 dilde. Bildirenin adı yazılmaz; güvenlik açıkları düzeltme yayınlanmadan anlatılmaz.",
+  "updated": "2026-11-28",
+  "stages": ["bildirildi", "dogrulandi", "duzeltiliyor", "duzeltildi", "gonderildi", "incelemede", "yayinda"],
+  "side_stages": ["tekrarlanamadi", "kismen"],
+  "firebase": {
+    "apiKey": "AIzaSyBXyPwcsrPaUOOJiVEaDqg16j1H7Hd3HQ0",
+    "authDomain": "alika-topluluk.firebaseapp.com",
+    "projectId": "alika-topluluk",
+    "appId": "1:733477408735:web:32077c1d5cb57975767e6a"
+  },
+  "ui": {
+    "tr": {
+      "title": "Hata düzeltmeleri ve güncellemeler",
+      "description": "AliKa'da bilinen sorunlar, yoldaki düzeltmeler ve yayınlanan güncellemeler: Android ve Windows için her kaydın hangi aşamada olduğunu buradan izleyin.",
+      "eyebrow": "Android ve Windows · Gelişmeler",
+      "h1": "Hata düzeltmeleri ve güncellemeler",
+      "lede": "Bildirdiğiniz sorunları ve yaptığımız değişiklikleri burada açıkça paylaşıyoruz: bir sorun ne zaman bildirildi, düzeltildi mi, mağazaya gönderildi mi, yayında mı.",
+      "updated": "Son güncelleme",
+      "sections": {
+        "known": ["Bilinen sorunlar", "Bildirilen sorunlar ve düzeltmelerinin hangi aşamada olduğu."],
+        "coming": ["Yolda olanlar", "Mağazaya gönderilen ya da hazırlanan güncellemeler ve geliştirmeler."],
+        "released": ["Yayınlananlar", "Google Play ve Microsoft Store'da yayında olan güncellemeler."]
+      },
+      "empty": "Şu anda bu bölümde kayıt yok.",
+      "kinds": {"sorun": "Hata", "gelistirme": "Geliştirme", "guncelleme": "Güncelleme"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Bildirildi",
+        "dogrulandi": "Doğrulandı",
+        "duzeltiliyor": "Düzeltiliyor",
+        "duzeltildi": "Düzeltildi",
+        "gonderildi": "Mağazaya gönderildi",
+        "incelemede": "İncelemede",
+        "yayinda": "Yayında",
+        "tekrarlanamadi": "Tekrarlanamadı",
+        "kismen": "Kısmen düzeldi"
+      },
+      "version": "Sürüm",
+      "meanwhile": "O zamana kadar ne yapabilirsiniz?",
+      "history": "Geçmiş",
+      "votes_label": "Sizde de oldu mu?",
+      "vote_var": "Bende de var",
+      "vote_duzeldi": "Bende düzeldi",
+      "vote_note": "Oy vermek için Google ile giriş istenir; oyunuz yalnızca sayıya eklenir.",
+      "comments": "Yorumlar",
+      "no_comments": "Henüz onaylanmış yorum yok.",
+      "other_lang": "Diğer dillerdeki yorumlar",
+      "load_error": "Yorumlar şu anda yüklenemedi.",
+      "write": "Yorum yaz",
+      "sign_in": "Google ile giriş yap",
+      "sign_out": "Çıkış yap",
+      "signed_in_as": "Giriş yapan:",
+      "comment_kinds": {"var": "Bende de vardı", "duzeldi": "Bende düzeldi", "devam": "Bende devam ediyor", "yorum": "Yorum"},
+      "comment_kind_label": "Durumunuz",
+      "comment_label": "Yorumunuz",
+      "comment_hint": "Telefon numarası, e-posta ya da çocuğunuzla ilgili kişisel bilgi yazmayın.",
+      "show_name": "Adım görünsün (adım ve soyadımın baş harfi)",
+      "anonymous": "AliKa kullanıcısı",
+      "send": "Gönder",
+      "sending": "Gönderiliyor…",
+      "sent": "Yorumunuz alındı. Onaylandıktan sonra burada görünecek.",
+      "send_error": "Gönderilemedi. Lütfen biraz sonra tekrar deneyin.",
+      "sign_in_error": "Giriş yapılamadı. Açılır pencereye izin verip tekrar deneyin.",
+      "privacy": "Giriş yalnızca yorum ve oy içindir; AliKa uygulaması hesap istemez. Google'dan yalnızca adınızı alırız, e-posta adresiniz sayfada görünmez. Yorumlar biz onayladıktan sonra yayınlanır.",
+      "privacy_link": "Gizlilik",
+      "report": "Bir sorun mu gördünüz? <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> adresine yazın ya da Instagram'dan bize mesaj gönderin."
+    },
+    "en": {
+      "title": "Bug fixes and updates",
+      "description": "Known issues, fixes on the way and released updates for AliKa: see which stage each item is at on Android and Windows.",
+      "eyebrow": "Android and Windows · Progress",
+      "h1": "Bug fixes and updates",
+      "lede": "We share the problems you report and the changes we make openly here: when a problem was reported, whether it is fixed, sent to the store, or live.",
+      "updated": "Last updated",
+      "sections": {
+        "known": ["Known issues", "Reported problems and how far each fix has got."],
+        "coming": ["On the way", "Updates and improvements sent to the store or being prepared."],
+        "released": ["Released", "Updates that are live on Google Play and the Microsoft Store."]
+      },
+      "empty": "Nothing in this section right now.",
+      "kinds": {"sorun": "Bug", "gelistirme": "Improvement", "guncelleme": "Update"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Reported",
+        "dogrulandi": "Confirmed",
+        "duzeltiliyor": "Being fixed",
+        "duzeltildi": "Fixed",
+        "gonderildi": "Sent to store",
+        "incelemede": "In review",
+        "yayinda": "Live",
+        "tekrarlanamadi": "Could not reproduce",
+        "kismen": "Partly fixed"
+      },
+      "version": "Version",
+      "meanwhile": "What you can do until then",
+      "history": "History",
+      "votes_label": "Did this happen to you?",
+      "vote_var": "I have it too",
+      "vote_duzeldi": "Fixed for me",
+      "vote_note": "Voting asks you to sign in with Google; your vote only adds to the count.",
+      "comments": "Comments",
+      "no_comments": "No approved comments yet.",
+      "other_lang": "Comments in other languages",
+      "load_error": "Comments could not be loaded right now.",
+      "write": "Write a comment",
+      "sign_in": "Sign in with Google",
+      "sign_out": "Sign out",
+      "signed_in_as": "Signed in as:",
+      "comment_kinds": {"var": "I had it too", "duzeldi": "Fixed for me", "devam": "Still happening", "yorum": "Comment"},
+      "comment_kind_label": "Your status",
+      "comment_label": "Your comment",
+      "comment_hint": "Do not write phone numbers, email addresses or personal details about your child.",
+      "show_name": "Show my name (first name and last initial)",
+      "anonymous": "AliKa user",
+      "send": "Send",
+      "sending": "Sending…",
+      "sent": "Thank you. Your comment will appear here once it is approved.",
+      "send_error": "Could not send. Please try again a little later.",
+      "sign_in_error": "Sign-in failed. Allow the pop-up window and try again.",
+      "privacy": "Sign-in is only for comments and votes; the AliKa app needs no account. We only take your name from Google, and your email address is never shown. Comments are published after we approve them.",
+      "privacy_link": "Privacy",
+      "report": "Found a problem? Write to <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> or send us a message on Instagram."
+    },
+    "de": {
+      "title": "Fehlerbehebungen und Updates",
+      "description": "Bekannte Probleme, kommende Korrekturen und veröffentlichte Updates von AliKa: Sehen Sie für Android und Windows, in welcher Phase jeder Eintrag ist.",
+      "eyebrow": "Android und Windows · Fortschritt",
+      "h1": "Fehlerbehebungen und Updates",
+      "lede": "Hier teilen wir offen die Probleme, die Sie melden, und die Änderungen, die wir machen: wann ein Problem gemeldet wurde, ob es behoben, an den Store gesendet oder veröffentlicht ist.",
+      "updated": "Zuletzt aktualisiert",
+      "sections": {
+        "known": ["Bekannte Probleme", "Gemeldete Probleme und wie weit die Korrektur jeweils ist."],
+        "coming": ["Unterwegs", "Updates und Verbesserungen, die an den Store gesendet wurden oder in Vorbereitung sind."],
+        "released": ["Veröffentlicht", "Updates, die bei Google Play und im Microsoft Store verfügbar sind."]
+      },
+      "empty": "Derzeit gibt es hier keine Einträge.",
+      "kinds": {"sorun": "Fehler", "gelistirme": "Verbesserung", "guncelleme": "Update"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Gemeldet",
+        "dogrulandi": "Bestätigt",
+        "duzeltiliyor": "Wird behoben",
+        "duzeltildi": "Behoben",
+        "gonderildi": "An Store gesendet",
+        "incelemede": "In Prüfung",
+        "yayinda": "Verfügbar",
+        "tekrarlanamadi": "Nicht reproduzierbar",
+        "kismen": "Teilweise behoben"
+      },
+      "version": "Version",
+      "meanwhile": "Was Sie bis dahin tun können",
+      "history": "Verlauf",
+      "votes_label": "Ist Ihnen das auch passiert?",
+      "vote_var": "Habe ich auch",
+      "vote_duzeldi": "Bei mir behoben",
+      "vote_note": "Zum Abstimmen melden Sie sich mit Google an; Ihre Stimme zählt nur zur Summe.",
+      "comments": "Kommentare",
+      "no_comments": "Noch keine freigegebenen Kommentare.",
+      "other_lang": "Kommentare in anderen Sprachen",
+      "load_error": "Kommentare konnten gerade nicht geladen werden.",
+      "write": "Kommentar schreiben",
+      "sign_in": "Mit Google anmelden",
+      "sign_out": "Abmelden",
+      "signed_in_as": "Angemeldet als:",
+      "comment_kinds": {"var": "Hatte ich auch", "duzeldi": "Bei mir behoben", "devam": "Besteht weiter", "yorum": "Kommentar"},
+      "comment_kind_label": "Ihr Stand",
+      "comment_label": "Ihr Kommentar",
+      "comment_hint": "Schreiben Sie keine Telefonnummern, E-Mail-Adressen oder persönlichen Angaben über Ihr Kind.",
+      "show_name": "Meinen Namen zeigen (Vorname und Initiale des Nachnamens)",
+      "anonymous": "AliKa-Nutzer",
+      "send": "Senden",
+      "sending": "Wird gesendet…",
+      "sent": "Danke. Ihr Kommentar erscheint hier, sobald er freigegeben ist.",
+      "send_error": "Senden fehlgeschlagen. Bitte versuchen Sie es etwas später erneut.",
+      "sign_in_error": "Anmeldung fehlgeschlagen. Erlauben Sie das Pop-up-Fenster und versuchen Sie es erneut.",
+      "privacy": "Die Anmeldung dient nur Kommentaren und Stimmen; die AliKa-App braucht kein Konto. Von Google übernehmen wir nur Ihren Namen, Ihre E-Mail-Adresse wird nie angezeigt. Kommentare erscheinen erst nach unserer Freigabe.",
+      "privacy_link": "Datenschutz",
+      "report": "Ein Problem entdeckt? Schreiben Sie an <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> oder senden Sie uns eine Nachricht auf Instagram."
+    },
+    "es": {
+      "title": "Correcciones y actualizaciones",
+      "description": "Problemas conocidos, correcciones en camino y actualizaciones publicadas de AliKa: consulta en qué etapa está cada elemento en Android y Windows.",
+      "eyebrow": "Android y Windows · Avances",
+      "h1": "Correcciones y actualizaciones",
+      "lede": "Aquí compartimos abiertamente los problemas que nos comunicas y los cambios que hacemos: cuándo se informó un problema, si está corregido, enviado a la tienda o publicado.",
+      "updated": "Última actualización",
+      "sections": {
+        "known": ["Problemas conocidos", "Problemas comunicados y en qué punto está cada corrección."],
+        "coming": ["En camino", "Actualizaciones y mejoras enviadas a la tienda o en preparación."],
+        "released": ["Publicado", "Actualizaciones disponibles en Google Play y Microsoft Store."]
+      },
+      "empty": "No hay elementos en esta sección por ahora.",
+      "kinds": {"sorun": "Error", "gelistirme": "Mejora", "guncelleme": "Actualización"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Comunicado",
+        "dogrulandi": "Confirmado",
+        "duzeltiliyor": "En corrección",
+        "duzeltildi": "Corregido",
+        "gonderildi": "Enviado a la tienda",
+        "incelemede": "En revisión",
+        "yayinda": "Publicado",
+        "tekrarlanamadi": "No reproducible",
+        "kismen": "Corregido en parte"
+      },
+      "version": "Versión",
+      "meanwhile": "Qué puedes hacer mientras tanto",
+      "history": "Historial",
+      "votes_label": "¿Te ha pasado?",
+      "vote_var": "A mí también",
+      "vote_duzeldi": "Ya se me arregló",
+      "vote_note": "Para votar se pide iniciar sesión con Google; tu voto solo se suma al total.",
+      "comments": "Comentarios",
+      "no_comments": "Aún no hay comentarios aprobados.",
+      "other_lang": "Comentarios en otros idiomas",
+      "load_error": "No se pudieron cargar los comentarios ahora.",
+      "write": "Escribir un comentario",
+      "sign_in": "Iniciar sesión con Google",
+      "sign_out": "Cerrar sesión",
+      "signed_in_as": "Sesión iniciada como:",
+      "comment_kinds": {"var": "A mí también me pasó", "duzeldi": "Ya se me arregló", "devam": "Me sigue pasando", "yorum": "Comentario"},
+      "comment_kind_label": "Tu situación",
+      "comment_label": "Tu comentario",
+      "comment_hint": "No escribas números de teléfono, correos ni datos personales de tu hijo o hija.",
+      "show_name": "Mostrar mi nombre (nombre e inicial del apellido)",
+      "anonymous": "Usuario de AliKa",
+      "send": "Enviar",
+      "sending": "Enviando…",
+      "sent": "Gracias. Tu comentario aparecerá aquí cuando se apruebe.",
+      "send_error": "No se pudo enviar. Inténtalo de nuevo un poco más tarde.",
+      "sign_in_error": "No se pudo iniciar sesión. Permite la ventana emergente e inténtalo de nuevo.",
+      "privacy": "El inicio de sesión es solo para comentar y votar; la app AliKa no necesita cuenta. De Google solo tomamos tu nombre y tu correo nunca se muestra. Los comentarios se publican después de que los aprobemos.",
+      "privacy_link": "Privacidad",
+      "report": "¿Has visto un problema? Escribe a <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> o envíanos un mensaje por Instagram."
+    },
+    "fr": {
+      "title": "Corrections et mises à jour",
+      "description": "Problèmes connus, corrections en route et mises à jour publiées d'AliKa : voyez à quelle étape se trouve chaque élément sur Android et Windows.",
+      "eyebrow": "Android et Windows · Avancement",
+      "h1": "Corrections et mises à jour",
+      "lede": "Nous partageons ici ouvertement les problèmes que vous signalez et les changements que nous faisons : quand un problème a été signalé, s'il est corrigé, envoyé au store ou publié.",
+      "updated": "Dernière mise à jour",
+      "sections": {
+        "known": ["Problèmes connus", "Problèmes signalés et où en est chaque correction."],
+        "coming": ["En route", "Mises à jour et améliorations envoyées au store ou en préparation."],
+        "released": ["Publié", "Mises à jour disponibles sur Google Play et le Microsoft Store."]
+      },
+      "empty": "Rien dans cette section pour le moment.",
+      "kinds": {"sorun": "Bug", "gelistirme": "Amélioration", "guncelleme": "Mise à jour"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Signalé",
+        "dogrulandi": "Confirmé",
+        "duzeltiliyor": "En cours de correction",
+        "duzeltildi": "Corrigé",
+        "gonderildi": "Envoyé au store",
+        "incelemede": "En examen",
+        "yayinda": "Disponible",
+        "tekrarlanamadi": "Non reproduit",
+        "kismen": "Corrigé en partie"
+      },
+      "version": "Version",
+      "meanwhile": "Ce que vous pouvez faire d'ici là",
+      "history": "Historique",
+      "votes_label": "Cela vous est-il arrivé ?",
+      "vote_var": "Moi aussi",
+      "vote_duzeldi": "Corrigé chez moi",
+      "vote_note": "Pour voter, connectez-vous avec Google ; votre vote s'ajoute seulement au total.",
+      "comments": "Commentaires",
+      "no_comments": "Aucun commentaire validé pour l'instant.",
+      "other_lang": "Commentaires dans d'autres langues",
+      "load_error": "Impossible de charger les commentaires pour le moment.",
+      "write": "Écrire un commentaire",
+      "sign_in": "Se connecter avec Google",
+      "sign_out": "Se déconnecter",
+      "signed_in_as": "Connecté en tant que :",
+      "comment_kinds": {"var": "Je l'ai eu aussi", "duzeldi": "Corrigé chez moi", "devam": "Toujours présent", "yorum": "Commentaire"},
+      "comment_kind_label": "Votre situation",
+      "comment_label": "Votre commentaire",
+      "comment_hint": "N'écrivez pas de numéro de téléphone, d'adresse e-mail ni d'informations personnelles sur votre enfant.",
+      "show_name": "Afficher mon nom (prénom et initiale du nom)",
+      "anonymous": "Utilisateur AliKa",
+      "send": "Envoyer",
+      "sending": "Envoi…",
+      "sent": "Merci. Votre commentaire apparaîtra ici une fois validé.",
+      "send_error": "Envoi impossible. Réessayez un peu plus tard.",
+      "sign_in_error": "Connexion impossible. Autorisez la fenêtre pop-up et réessayez.",
+      "privacy": "La connexion sert uniquement aux commentaires et aux votes ; l'application AliKa ne demande pas de compte. Nous ne prenons que votre nom chez Google et votre adresse e-mail n'est jamais affichée. Les commentaires sont publiés après notre validation.",
+      "privacy_link": "Confidentialité",
+      "report": "Vous avez vu un problème ? Écrivez à <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> ou envoyez-nous un message sur Instagram."
+    },
+    "pt": {
+      "title": "Correções e atualizações",
+      "description": "Problemas conhecidos, correções a caminho e atualizações publicadas do AliKa: veja em que etapa está cada item no Android e no Windows.",
+      "eyebrow": "Android e Windows · Andamento",
+      "h1": "Correções e atualizações",
+      "lede": "Aqui compartilhamos abertamente os problemas que você relata e as mudanças que fazemos: quando um problema foi relatado, se foi corrigido, enviado à loja ou publicado.",
+      "updated": "Última atualização",
+      "sections": {
+        "known": ["Problemas conhecidos", "Problemas relatados e em que ponto está cada correção."],
+        "coming": ["A caminho", "Atualizações e melhorias enviadas à loja ou em preparação."],
+        "released": ["Publicado", "Atualizações disponíveis no Google Play e na Microsoft Store."]
+      },
+      "empty": "Nada nesta seção no momento.",
+      "kinds": {"sorun": "Erro", "gelistirme": "Melhoria", "guncelleme": "Atualização"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Relatado",
+        "dogrulandi": "Confirmado",
+        "duzeltiliyor": "Em correção",
+        "duzeltildi": "Corrigido",
+        "gonderildi": "Enviado à loja",
+        "incelemede": "Em análise",
+        "yayinda": "Publicado",
+        "tekrarlanamadi": "Não reproduzido",
+        "kismen": "Corrigido em parte"
+      },
+      "version": "Versão",
+      "meanwhile": "O que você pode fazer até lá",
+      "history": "Histórico",
+      "votes_label": "Isso aconteceu com você?",
+      "vote_var": "Comigo também",
+      "vote_duzeldi": "Já corrigiu para mim",
+      "vote_note": "Para votar é preciso entrar com o Google; seu voto só entra na contagem.",
+      "comments": "Comentários",
+      "no_comments": "Ainda não há comentários aprovados.",
+      "other_lang": "Comentários em outros idiomas",
+      "load_error": "Não foi possível carregar os comentários agora.",
+      "write": "Escrever um comentário",
+      "sign_in": "Entrar com o Google",
+      "sign_out": "Sair",
+      "signed_in_as": "Conectado como:",
+      "comment_kinds": {"var": "Comigo também aconteceu", "duzeldi": "Já corrigiu para mim", "devam": "Ainda acontece", "yorum": "Comentário"},
+      "comment_kind_label": "Sua situação",
+      "comment_label": "Seu comentário",
+      "comment_hint": "Não escreva números de telefone, e-mails nem dados pessoais do seu filho ou filha.",
+      "show_name": "Mostrar meu nome (nome e inicial do sobrenome)",
+      "anonymous": "Usuário do AliKa",
+      "send": "Enviar",
+      "sending": "Enviando…",
+      "sent": "Obrigado. Seu comentário aparecerá aqui depois de aprovado.",
+      "send_error": "Não foi possível enviar. Tente de novo um pouco mais tarde.",
+      "sign_in_error": "Não foi possível entrar. Permita a janela pop-up e tente de novo.",
+      "privacy": "O login serve só para comentar e votar; o app AliKa não pede conta. Do Google pegamos apenas o seu nome, e seu e-mail nunca aparece. Os comentários são publicados depois da nossa aprovação.",
+      "privacy_link": "Privacidade",
+      "report": "Viu um problema? Escreva para <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> ou mande uma mensagem pelo Instagram."
+    },
+    "ru": {
+      "title": "Исправления и обновления",
+      "description": "Известные проблемы, исправления на подходе и вышедшие обновления AliKa: на каком этапе находится каждая запись для Android и Windows.",
+      "eyebrow": "Android и Windows · Ход работ",
+      "h1": "Исправления и обновления",
+      "lede": "Здесь мы открыто показываем проблемы, о которых вы сообщаете, и изменения, которые вносим: когда сообщили о проблеме, исправлена ли она, отправлена в магазин или уже вышла.",
+      "updated": "Обновлено",
+      "sections": {
+        "known": ["Известные проблемы", "Сообщённые проблемы и на каком этапе их исправление."],
+        "coming": ["На подходе", "Обновления и улучшения, отправленные в магазин или готовящиеся."],
+        "released": ["Вышло", "Обновления, доступные в Google Play и Microsoft Store."]
+      },
+      "empty": "Сейчас в этом разделе ничего нет.",
+      "kinds": {"sorun": "Ошибка", "gelistirme": "Улучшение", "guncelleme": "Обновление"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "Сообщено",
+        "dogrulandi": "Подтверждено",
+        "duzeltiliyor": "Исправляется",
+        "duzeltildi": "Исправлено",
+        "gonderildi": "Отправлено в магазин",
+        "incelemede": "На проверке",
+        "yayinda": "Доступно",
+        "tekrarlanamadi": "Не воспроизводится",
+        "kismen": "Исправлено частично"
+      },
+      "version": "Версия",
+      "meanwhile": "Что можно сделать до исправления",
+      "history": "История",
+      "votes_label": "У вас тоже так было?",
+      "vote_var": "У меня тоже",
+      "vote_duzeldi": "У меня исправилось",
+      "vote_note": "Для голосования нужен вход через Google; ваш голос только добавляется к счётчику.",
+      "comments": "Комментарии",
+      "no_comments": "Одобренных комментариев пока нет.",
+      "other_lang": "Комментарии на других языках",
+      "load_error": "Не удалось загрузить комментарии.",
+      "write": "Написать комментарий",
+      "sign_in": "Войти через Google",
+      "sign_out": "Выйти",
+      "signed_in_as": "Вы вошли как:",
+      "comment_kinds": {"var": "У меня тоже было", "duzeldi": "У меня исправилось", "devam": "Всё ещё есть", "yorum": "Комментарий"},
+      "comment_kind_label": "Ваша ситуация",
+      "comment_label": "Ваш комментарий",
+      "comment_hint": "Не пишите номера телефонов, адреса почты и личные данные о ребёнке.",
+      "show_name": "Показывать моё имя (имя и первая буква фамилии)",
+      "anonymous": "Пользователь AliKa",
+      "send": "Отправить",
+      "sending": "Отправка…",
+      "sent": "Спасибо. Комментарий появится здесь после одобрения.",
+      "send_error": "Не удалось отправить. Попробуйте чуть позже.",
+      "sign_in_error": "Не удалось войти. Разрешите всплывающее окно и попробуйте снова.",
+      "privacy": "Вход нужен только для комментариев и голосов; приложению AliKa аккаунт не нужен. Из Google мы берём только ваше имя, адрес почты нигде не показывается. Комментарии публикуются после нашего одобрения.",
+      "privacy_link": "Конфиденциальность",
+      "report": "Заметили проблему? Напишите на <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> или отправьте нам сообщение в Instagram."
+    },
+    "ja": {
+      "title": "不具合の修正とアップデート",
+      "description": "AliKaの既知の不具合、準備中の修正、公開済みのアップデート。AndroidとWindowsで各項目がどの段階にあるかを確認できます。",
+      "eyebrow": "Android・Windows · 進捗",
+      "h1": "不具合の修正とアップデート",
+      "lede": "お寄せいただいた不具合と私たちの変更をここで公開しています。いつ報告されたか、修正済みか、ストアに提出したか、公開されたかがわかります。",
+      "updated": "最終更新",
+      "sections": {
+        "known": ["既知の不具合", "報告された不具合と、それぞれの修正の進み具合です。"],
+        "coming": ["公開準備中", "ストアに提出済み、または準備中のアップデートと改善です。"],
+        "released": ["公開済み", "Google PlayとMicrosoft Storeで公開中のアップデートです。"]
+      },
+      "empty": "現在、この欄に項目はありません。",
+      "kinds": {"sorun": "不具合", "gelistirme": "改善", "guncelleme": "アップデート"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "報告済み",
+        "dogrulandi": "確認済み",
+        "duzeltiliyor": "修正中",
+        "duzeltildi": "修正済み",
+        "gonderildi": "ストアに提出",
+        "incelemede": "審査中",
+        "yayinda": "公開中",
+        "tekrarlanamadi": "再現できず",
+        "kismen": "一部修正"
+      },
+      "version": "バージョン",
+      "meanwhile": "修正までにできること",
+      "history": "経過",
+      "votes_label": "同じことが起きましたか？",
+      "vote_var": "私も起きた",
+      "vote_duzeldi": "直った",
+      "vote_note": "投票にはGoogleでのログインが必要です。投票は件数に加わるだけです。",
+      "comments": "コメント",
+      "no_comments": "承認済みのコメントはまだありません。",
+      "other_lang": "ほかの言語のコメント",
+      "load_error": "現在コメントを読み込めません。",
+      "write": "コメントを書く",
+      "sign_in": "Googleでログイン",
+      "sign_out": "ログアウト",
+      "signed_in_as": "ログイン中：",
+      "comment_kinds": {"var": "私も起きた", "duzeldi": "直った", "devam": "まだ起きている", "yorum": "コメント"},
+      "comment_kind_label": "状況",
+      "comment_label": "コメント",
+      "comment_hint": "電話番号、メールアドレス、お子さまの個人情報は書かないでください。",
+      "show_name": "名前を表示する（名と姓の頭文字）",
+      "anonymous": "AliKaユーザー",
+      "send": "送信",
+      "sending": "送信中…",
+      "sent": "ありがとうございます。承認後にここに表示されます。",
+      "send_error": "送信できませんでした。少し時間をおいてもう一度お試しください。",
+      "sign_in_error": "ログインできませんでした。ポップアップを許可してもう一度お試しください。",
+      "privacy": "ログインはコメントと投票のためだけです。AliKaアプリにアカウントは不要です。Googleからはお名前だけを受け取り、メールアドレスは表示しません。コメントは私たちが承認した後に公開されます。",
+      "privacy_link": "プライバシー",
+      "report": "不具合を見つけましたか？ <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a> にメールするか、Instagramでメッセージをお送りください。"
+    },
+    "ko": {
+      "title": "오류 수정과 업데이트",
+      "description": "AliKa의 알려진 문제, 준비 중인 수정, 출시된 업데이트를 Android와 Windows별로 어느 단계에 있는지 확인하세요.",
+      "eyebrow": "Android · Windows · 진행 상황",
+      "h1": "오류 수정과 업데이트",
+      "lede": "알려 주신 문제와 저희가 바꾼 내용을 여기서 공개합니다. 언제 신고되었는지, 수정되었는지, 스토어에 제출되었는지, 출시되었는지 알 수 있습니다.",
+      "updated": "마지막 업데이트",
+      "sections": {
+        "known": ["알려진 문제", "신고된 문제와 각 수정이 어느 단계에 있는지 보여 줍니다."],
+        "coming": ["출시 준비 중", "스토어에 제출되었거나 준비 중인 업데이트와 개선 사항입니다."],
+        "released": ["출시됨", "Google Play와 Microsoft Store에 출시된 업데이트입니다."]
+      },
+      "empty": "지금은 이 항목에 내용이 없습니다.",
+      "kinds": {"sorun": "오류", "gelistirme": "개선", "guncelleme": "업데이트"},
+      "platforms": {"android": "Android", "windows": "Windows"},
+      "stages": {
+        "bildirildi": "신고됨",
+        "dogrulandi": "확인됨",
+        "duzeltiliyor": "수정 중",
+        "duzeltildi": "수정됨",
+        "gonderildi": "스토어 제출",
+        "incelemede": "심사 중",
+        "yayinda": "출시됨",
+        "tekrarlanamadi": "재현 안 됨",
+        "kismen": "일부 수정"
+      },
+      "version": "버전",
+      "meanwhile": "수정 전까지 할 수 있는 일",
+      "history": "경과",
+      "votes_label": "같은 일을 겪으셨나요?",
+      "vote_var": "저도 그래요",
+      "vote_duzeldi": "해결됐어요",
+      "vote_note": "투표하려면 Google 로그인이 필요하며, 투표는 숫자에만 더해집니다.",
+      "comments": "댓글",
+      "no_comments": "아직 승인된 댓글이 없습니다.",
+      "other_lang": "다른 언어 댓글",
+      "load_error": "지금은 댓글을 불러올 수 없습니다.",
+      "write": "댓글 쓰기",
+      "sign_in": "Google로 로그인",
+      "sign_out": "로그아웃",
+      "signed_in_as": "로그인:",
+      "comment_kinds": {"var": "저도 겪었어요", "duzeldi": "해결됐어요", "devam": "아직 그래요", "yorum": "댓글"},
+      "comment_kind_label": "상황",
+      "comment_label": "댓글",
+      "comment_hint": "전화번호, 이메일 주소, 자녀의 개인 정보는 쓰지 마세요.",
+      "show_name": "이름 표시 (이름과 성의 첫 글자)",
+      "anonymous": "AliKa 사용자",
+      "send": "보내기",
+      "sending": "보내는 중…",
+      "sent": "감사합니다. 승인되면 여기에 표시됩니다.",
+      "send_error": "보내지 못했습니다. 잠시 후 다시 시도해 주세요.",
+      "sign_in_error": "로그인하지 못했습니다. 팝업 창을 허용하고 다시 시도해 주세요.",
+      "privacy": "로그인은 댓글과 투표에만 쓰이며, AliKa 앱은 계정이 필요 없습니다. Google에서는 이름만 받고 이메일 주소는 표시하지 않습니다. 댓글은 저희가 승인한 뒤 게시됩니다.",
+      "privacy_link": "개인정보 처리방침",
+      "report": "문제를 발견하셨나요? <a href=\"mailto:destek@alika.tr\">destek@alika.tr</a>로 메일을 보내거나 Instagram 메시지를 보내 주세요."
+    }
+  },
+  "items": [
+    {
+      "id": "android-pil-izni",
+      "kind": "sorun",
+      "votes": true,
+      "platforms": {"android": {"stage": "duzeltildi"}},
+      "history": [
+        {"date": "2026-11-27", "platform": "android", "stage": "bildirildi"},
+        {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
+        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Pil izni verildiği hâlde “Verilmedi” görünüyor",
+          "summary": "Bazı Android telefonlarda pil kısıtlaması kaldırıldığı hâlde izin ekranındaki “Pil optimizasyonu muafiyeti” satırı “Verilmedi” görünüyor ve kurulum bu adımda ilerlemiyor. Xiaomi, Redmi ve POCO için elle onay (“Ayarı yaptım”) 0.3.19 ile geldi; Android 16 yüklü bir Galaxy A55'te 0.3.19 ile yaptığımız denemede sorun çıkmadı. Sonraki sürümde pil, tam alarm ve kaldırma koruması adımları hiçbir telefonda kurulumu durdurmayacak.",
+          "meanwhile": "Ayarlar > Uygulamalar > AliKa > Pil bölümünde “Kısıtlanmamış”ı seçin, telefonu yeniden başlatın ve AliKa'yı yeniden açın. AliKa'yı Google Play'den 0.3.19'a güncelleyin; eski uygulamayı silmenize gerek yok."
+        },
+        "en": {
+          "title": "Battery permission shows “Not granted” even though it was given",
+          "summary": "On some Android phones the “Battery optimisation exemption” row on the permissions screen shows “Not granted” even after battery restrictions are removed, and setup does not move past this step. A manual confirmation (“I did it”) for Xiaomi, Redmi and POCO came with 0.3.19, and our test of 0.3.19 on a Galaxy A55 with Android 16 showed no problem. In the next version, the battery, exact alarm and uninstall protection steps will not stop setup on any phone.",
+          "meanwhile": "In Settings > Apps > AliKa > Battery, choose “Unrestricted”, restart the phone and open AliKa again. Update AliKa to 0.3.19 from Google Play; there is no need to uninstall the old app."
+        },
+        "de": {
+          "title": "Akku-Berechtigung zeigt „Nicht erteilt“, obwohl sie erteilt ist",
+          "summary": "Auf manchen Android-Handys zeigt die Zeile „Ausnahme von der Akkuoptimierung“ im Berechtigungsbildschirm „Nicht erteilt“, auch wenn die Akkubeschränkung aufgehoben ist, und die Einrichtung kommt hier nicht weiter. Eine manuelle Bestätigung („Erledigt“) für Xiaomi, Redmi und POCO kam mit 0.3.19; in unserem Test von 0.3.19 auf einem Galaxy A55 mit Android 16 trat kein Problem auf. In der nächsten Version halten die Schritte Akku, exakter Alarm und Deinstallationsschutz die Einrichtung auf keinem Handy mehr auf.",
+          "meanwhile": "Wählen Sie unter Einstellungen > Apps > AliKa > Akku „Uneingeschränkt“, starten Sie das Handy neu und öffnen Sie AliKa erneut. Aktualisieren Sie AliKa bei Google Play auf 0.3.19; die alte App müssen Sie nicht deinstallieren."
+        },
+        "es": {
+          "title": "El permiso de batería aparece como «No concedido» aunque se dio",
+          "summary": "En algunos móviles Android, la fila «Exención de optimización de batería» de la pantalla de permisos aparece como «No concedido» aunque se quitó la restricción de batería, y la configuración no avanza de este paso. Con 0.3.19 llegó una confirmación manual («Ya lo hice») para Xiaomi, Redmi y POCO, y en nuestra prueba de 0.3.19 en un Galaxy A55 con Android 16 no hubo problemas. En la próxima versión, los pasos de batería, alarma exacta y protección contra desinstalación no detendrán la configuración en ningún móvil.",
+          "meanwhile": "En Ajustes > Aplicaciones > AliKa > Batería, elige «Sin restricciones», reinicia el móvil y vuelve a abrir AliKa. Actualiza AliKa a 0.3.19 desde Google Play; no hace falta desinstalar la app anterior."
+        },
+        "fr": {
+          "title": "L'autorisation batterie affiche « Non accordée » alors qu'elle est donnée",
+          "summary": "Sur certains téléphones Android, la ligne « Exemption d'optimisation de la batterie » de l'écran des autorisations affiche « Non accordée » même après la levée des restrictions de batterie, et la configuration ne dépasse pas cette étape. Une confirmation manuelle (« C'est fait ») pour Xiaomi, Redmi et POCO est arrivée avec 0.3.19, et notre test de 0.3.19 sur un Galaxy A55 sous Android 16 n'a montré aucun problème. Dans la prochaine version, les étapes batterie, alarme exacte et protection contre la désinstallation ne bloqueront plus la configuration sur aucun téléphone.",
+          "meanwhile": "Dans Paramètres > Applications > AliKa > Batterie, choisissez « Non restreinte », redémarrez le téléphone et rouvrez AliKa. Mettez AliKa à jour vers 0.3.19 depuis Google Play ; inutile de désinstaller l'ancienne application."
+        },
+        "pt": {
+          "title": "A permissão de bateria aparece como “Não concedida” mesmo depois de dada",
+          "summary": "Em alguns celulares Android, a linha “Isenção de otimização de bateria” na tela de permissões aparece como “Não concedida” mesmo depois de removida a restrição de bateria, e a configuração não passa desta etapa. Uma confirmação manual (“Já fiz”) para Xiaomi, Redmi e POCO chegou com a 0.3.19, e no nosso teste da 0.3.19 em um Galaxy A55 com Android 16 não houve problema. Na próxima versão, as etapas de bateria, alarme exato e proteção contra desinstalação não vão travar a configuração em nenhum celular.",
+          "meanwhile": "Em Configurações > Apps > AliKa > Bateria, escolha “Sem restrições”, reinicie o celular e abra o AliKa de novo. Atualize o AliKa para a 0.3.19 pelo Google Play; não é preciso desinstalar o app antigo."
+        },
+        "ru": {
+          "title": "Разрешение для батареи отображается как «Не предоставлено», хотя оно дано",
+          "summary": "На некоторых телефонах Android строка «Исключение из оптимизации батареи» на экране разрешений показывает «Не предоставлено», даже когда ограничения батареи сняты, и настройка не идёт дальше этого шага. В 0.3.19 появилось ручное подтверждение («Я сделал») для Xiaomi, Redmi и POCO; в нашей проверке 0.3.19 на Galaxy A55 с Android 16 проблем не было. В следующей версии шаги «Батарея», «Точный будильник» и «Защита от удаления» не будут останавливать настройку ни на одном телефоне.",
+          "meanwhile": "В разделе Настройки > Приложения > AliKa > Батарея выберите «Без ограничений», перезагрузите телефон и снова откройте AliKa. Обновите AliKa до 0.3.19 в Google Play; удалять старое приложение не нужно."
+        },
+        "ja": {
+          "title": "電池の許可を出しても「未許可」と表示される",
+          "summary": "一部のAndroidスマホでは、電池の制限を外しても許可画面の「電池の最適化の除外」が「未許可」のままで、セットアップがこの手順から進みません。Xiaomi・Redmi・POCO向けの手動確認（「設定しました」）は0.3.19で追加済みで、Android 16のGalaxy A55で0.3.19を試したところ問題はありませんでした。次のバージョンでは、電池・正確なアラーム・削除防止の手順で、どのスマホでもセットアップが止まらなくなります。",
+          "meanwhile": "設定 > アプリ > AliKa > 電池 で「制限なし」を選び、スマホを再起動してからAliKaを開き直してください。Google PlayでAliKaを0.3.19に更新してください。古いアプリを削除する必要はありません。"
+        },
+        "ko": {
+          "title": "배터리 권한을 허용해도 '허용 안 됨'으로 표시됨",
+          "summary": "일부 Android 휴대폰에서 배터리 제한을 해제해도 권한 화면의 '배터리 최적화 예외' 항목이 '허용 안 됨'으로 표시되고 설정이 이 단계에서 넘어가지 않습니다. Xiaomi·Redmi·POCO용 수동 확인('설정했어요')은 0.3.19에 추가되었고, Android 16 Galaxy A55에서 0.3.19를 시험했을 때 문제가 없었습니다. 다음 버전에서는 배터리, 정확한 알람, 삭제 방지 단계 때문에 어떤 휴대폰에서도 설정이 멈추지 않습니다.",
+          "meanwhile": "설정 > 애플리케이션 > AliKa > 배터리에서 '제한 없음'을 선택하고 휴대폰을 다시 시작한 뒤 AliKa를 다시 여세요. Google Play에서 AliKa를 0.3.19로 업데이트하세요. 기존 앱을 삭제할 필요는 없습니다."
+        }
+      }
+    },
+    {
+      "id": "android-go-ustte-gosterme",
+      "kind": "sorun",
+      "votes": true,
+      "platforms": {"android": {"stage": "duzeltildi"}},
+      "history": [
+        {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
+        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Android Go telefonlarda kurulum “Üstte gösterme” adımında kalıyor",
+          "summary": "Android Go sürümlü bazı telefonlar “Diğer uygulamaların üzerinde göster” iznini vermiyor; kurulum bu adımda kilitleniyordu. Sonraki sürümde bu adım ebeveyn onayıyla geçilebilecek, kilit ekranı için de Ayar Bekçisi uyarısı gösterilecek.",
+          "meanwhile": "Düzeltme yayına çıkana kadar bu telefonlarda kurulum tamamlanamayabilir. destek@alika.tr adresine yazarsanız düzeltme çıktığında size haber veririz."
+        },
+        "en": {
+          "title": "On Android Go phones, setup stops at the “Display over other apps” step",
+          "summary": "Some phones running Android Go do not grant the “Display over other apps” permission, so setup got stuck at this step. In the next version this step can be passed with the parent's approval, and the settings guard will show a warning for the lock screen.",
+          "meanwhile": "Until the fix is released, setup may not finish on these phones. Write to destek@alika.tr and we will let you know when the fix is out."
+        },
+        "de": {
+          "title": "Auf Android-Go-Handys bleibt die Einrichtung bei „Über anderen Apps einblenden“ stehen",
+          "summary": "Manche Handys mit Android Go erteilen die Berechtigung „Über anderen Apps einblenden“ nicht, daher blieb die Einrichtung bei diesem Schritt hängen. In der nächsten Version lässt sich der Schritt mit Zustimmung der Eltern überspringen, und der Einstellungswächter zeigt für den Sperrbildschirm einen Hinweis.",
+          "meanwhile": "Bis die Korrektur erscheint, lässt sich die Einrichtung auf diesen Handys eventuell nicht abschließen. Schreiben Sie an destek@alika.tr, dann melden wir uns, sobald sie verfügbar ist."
+        },
+        "es": {
+          "title": "En móviles Android Go, la configuración se detiene en «Mostrar sobre otras apps»",
+          "summary": "Algunos móviles con Android Go no conceden el permiso «Mostrar sobre otras apps», así que la configuración se quedaba bloqueada en este paso. En la próxima versión este paso se podrá pasar con la aprobación de los padres, y el guardián de ajustes mostrará un aviso para la pantalla de bloqueo.",
+          "meanwhile": "Hasta que salga la corrección, puede que la configuración no termine en estos móviles. Escribe a destek@alika.tr y te avisaremos cuando esté disponible."
+        },
+        "fr": {
+          "title": "Sur les téléphones Android Go, la configuration bloque à « Afficher par-dessus les autres applis »",
+          "summary": "Certains téléphones sous Android Go n'accordent pas l'autorisation « Afficher par-dessus les autres applis », et la configuration restait bloquée à cette étape. Dans la prochaine version, cette étape pourra être passée avec l'accord du parent, et le gardien des réglages affichera un avertissement pour l'écran de verrouillage.",
+          "meanwhile": "En attendant la correction, la configuration peut ne pas aboutir sur ces téléphones. Écrivez à destek@alika.tr et nous vous préviendrons dès sa sortie."
+        },
+        "pt": {
+          "title": "Em celulares Android Go, a configuração para em “Sobrepor a outros apps”",
+          "summary": "Alguns celulares com Android Go não concedem a permissão “Sobrepor a outros apps”, e a configuração travava nesta etapa. Na próxima versão, esta etapa poderá ser pulada com a aprovação do responsável, e o guardião de configurações mostrará um aviso para a tela de bloqueio.",
+          "meanwhile": "Até a correção sair, a configuração pode não terminar nesses celulares. Escreva para destek@alika.tr e avisaremos quando ela estiver disponível."
+        },
+        "ru": {
+          "title": "На телефонах с Android Go настройка останавливается на шаге «Поверх других приложений»",
+          "summary": "Некоторые телефоны с Android Go не дают разрешение «Поверх других приложений», и настройка застревала на этом шаге. В следующей версии этот шаг можно будет пройти с согласия родителя, а страж настроек покажет предупреждение для экрана блокировки.",
+          "meanwhile": "Пока исправление не вышло, настройка на этих телефонах может не завершиться. Напишите на destek@alika.tr, и мы сообщим, когда оно появится."
+        },
+        "ja": {
+          "title": "Android Goのスマホで「他のアプリの上に重ねて表示」の手順から進まない",
+          "summary": "Android Goを搭載した一部のスマホは「他のアプリの上に重ねて表示」を許可できず、セットアップがこの手順で止まっていました。次のバージョンでは保護者の承認でこの手順を進められ、ロック画面について設定ガードが注意を表示します。",
+          "meanwhile": "修正が公開されるまで、これらのスマホではセットアップを完了できない場合があります。destek@alika.tr までご連絡いただければ、公開時にお知らせします。"
+        },
+        "ko": {
+          "title": "Android Go 휴대폰에서 '다른 앱 위에 표시' 단계에서 설정이 멈춤",
+          "summary": "Android Go를 쓰는 일부 휴대폰은 '다른 앱 위에 표시' 권한을 허용하지 않아 설정이 이 단계에서 멈췄습니다. 다음 버전에서는 부모 승인으로 이 단계를 넘어갈 수 있고, 잠금 화면에 대해 설정 가드가 안내를 표시합니다.",
+          "meanwhile": "수정이 출시될 때까지 이 휴대폰에서는 설정을 마치지 못할 수 있습니다. destek@alika.tr로 연락 주시면 출시될 때 알려 드리겠습니다."
+        }
+      }
+    },
+    {
+      "id": "android-0-3-19",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {"android": {"stage": "yayinda", "version": "0.3.19"}},
+      "history": [
+        {"date": "2026-11-19", "platform": "android", "stage": "gonderildi"},
+        {"date": "2026-11-19", "platform": "android", "stage": "incelemede"},
+        {"date": "2026-11-28", "platform": "android", "stage": "yayinda"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Daha güçlü koruma: AliKa zorla durdurulsa ya da bellek temizlense de kendiliğinden geri gelir; kilit ve süreler korunur. Kurulumda yeni “Kendini yeniden başlatma” adımı var.",
+            "Ayar Bekçisi kapanırsa çocuk telefonu onarım ekranına geçer, ebeveyne uyarı gider.",
+            "Paylaşım saatleri: ortak telefonda çocuk modu yalnız seçtiğiniz gün ve saatlerde açılır.",
+            "Android TV'de yeni oyun Tarih Yolu; TV kilidi ve kumanda ekranları düzeldi.",
+            "Aile cihazları birbirini daha iyi bulur.",
+            "Xiaomi, Redmi ve POCO'da pil adımı için elle onay (“Ayarı yaptım”)."
+          ]
+        },
+        "en": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Stronger protection: if AliKa is force-stopped or memory is cleared, it comes back by itself; locks and time limits are kept. Setup has a new “Restart itself” step.",
+            "If the settings guard is turned off, the child phone shows a repair screen and the parent is alerted.",
+            "Sharing hours: on a shared phone, child mode runs only in the hours you pick.",
+            "New Android TV game History Road (questions in Turkish for now); TV lock and remote screens fixed.",
+            "Family devices find each other more reliably.",
+            "Manual confirmation (“I did it”) for the battery step on Xiaomi, Redmi and POCO."
+          ]
+        },
+        "de": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Stärkerer Schutz: Wird AliKa zwangsweise beendet oder der Speicher geleert, startet es von selbst neu; Sperren und Zeitlimits bleiben. Neuer Einrichtungsschritt „Selbst neu starten“.",
+            "Ist der Einstellungswächter aus, zeigt das Kinderhandy eine Reparaturseite und die Eltern werden gewarnt.",
+            "Teilzeiten: Auf einem geteilten Handy gilt der Kindermodus nur zu den gewählten Zeiten.",
+            "Neues Android-TV-Spiel Weg der Geschichte (Fragen vorerst auf Türkisch); TV-Sperre und Fernbedienung verbessert.",
+            "Familiengeräte finden sich zuverlässiger.",
+            "Manuelle Bestätigung („Erledigt“) für den Akku-Schritt bei Xiaomi, Redmi und POCO."
+          ]
+        },
+        "es": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Protección más fuerte: si AliKa se fuerza a detener o se libera la memoria, vuelve sola; los bloqueos y límites se mantienen. Nuevo paso «Reiniciarse sola».",
+            "Si se desactiva el guardián de ajustes, el móvil del niño muestra una pantalla de reparación y se avisa a los padres.",
+            "Horario de préstamo: en un móvil compartido, el modo infantil solo funciona en las horas elegidas.",
+            "Nuevo juego de Android TV, Camino de la Historia (preguntas en turco por ahora); bloqueo de TV y mando corregidos.",
+            "Los dispositivos de la familia se encuentran con más fiabilidad.",
+            "Confirmación manual («Ya lo hice») para el paso de batería en Xiaomi, Redmi y POCO."
+          ]
+        },
+        "fr": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Protection renforcée : si AliKa est arrêtée de force ou la mémoire vidée, elle revient seule ; verrous et limites sont conservés. Nouvelle étape « Redémarrage automatique ».",
+            "Si le gardien des réglages est coupé, le mobile de l'enfant affiche un écran de réparation et le parent est averti.",
+            "Horaires de prêt : sur un mobile partagé, le mode enfant ne s'active qu'aux heures choisies.",
+            "Nouveau jeu Android TV, Route de l'Histoire (questions en turc pour l'instant) ; verrou TV corrigé.",
+            "Les appareils de la famille se trouvent plus facilement.",
+            "Confirmation manuelle (« C'est fait ») pour l'étape batterie sur Xiaomi, Redmi et POCO."
+          ]
+        },
+        "pt": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Proteção mais forte: se o AliKa for forçado a parar ou a memória for limpa, ele volta sozinho; bloqueios e limites são mantidos. Novo passo “Reiniciar sozinho”.",
+            "Se o guardião de configurações for desligado, o celular da criança mostra uma tela de reparo e o responsável é avisado.",
+            "Horário de compartilhamento: em um celular compartilhado, o modo criança só funciona nas horas escolhidas.",
+            "Novo jogo no Android TV, Caminho da História (perguntas em turco por enquanto); bloqueio da TV e controle remoto corrigidos.",
+            "Os dispositivos da família se encontram com mais confiabilidade.",
+            "Confirmação manual (“Já fiz”) para a etapa de bateria em Xiaomi, Redmi e POCO."
+          ]
+        },
+        "ru": {
+          "title": "Android 0.3.19",
+          "points": [
+            "Надёжнее защита: если AliKa принудительно остановить или очистить память, она сама запускается снова; блокировки и лимиты сохраняются. Новый шаг настройки «Самостоятельный перезапуск».",
+            "Если страж настроек выключен, телефон ребёнка показывает экран восстановления, а родитель получает предупреждение.",
+            "Часы общего доступа: на общем телефоне детский режим работает только в выбранные часы.",
+            "Новая игра для Android TV «Путь истории» (вопросы пока на турецком); исправлены блокировка ТВ и пульт.",
+            "Семейные устройства надёжнее находят друг друга.",
+            "Ручное подтверждение («Я сделал») для шага «Батарея» на Xiaomi, Redmi и POCO."
+          ]
+        },
+        "ja": {
+          "title": "Android 0.3.19",
+          "points": [
+            "保護を強化：AliKa を強制停止したりメモリを解放したりしても自動で戻り、ロックと時間制限は保たれます。設定に「自動で再起動」の手順を追加しました。",
+            "設定ガードがオフになると、子どものスマホに修復画面が出て保護者に通知されます。",
+            "共有時間：家族で共有するスマホで、子どもモードを選んだ時間だけ有効にできます。",
+            "Android TV の新ゲーム「歴史の道」（問題は現在トルコ語のみ）。TV ロックとリモコン画面を修正しました。",
+            "家族の端末同士がより確実につながります。",
+            "Xiaomi・Redmi・POCOで電池の手順に手動確認（「設定しました」）を追加しました。"
+          ]
+        },
+        "ko": {
+          "title": "Android 0.3.19",
+          "points": [
+            "보호 강화: AliKa가 강제 종료되거나 메모리가 정리되어도 스스로 다시 시작되며, 잠금과 시간 제한은 유지됩니다. 설정에 '스스로 다시 시작' 단계가 추가되었습니다.",
+            "설정 가드가 꺼지면 아이 휴대폰에 복구 화면이 나타나고 부모에게 알림이 갑니다.",
+            "공유 시간: 함께 쓰는 휴대폰에서 아이 모드가 선택한 시간에만 켜집니다.",
+            "Android TV 새 게임 '역사의 길'(문제는 현재 터키어만 제공), TV 잠금과 리모컨 화면 수정.",
+            "가족 기기끼리 더 안정적으로 연결됩니다.",
+            "Xiaomi·Redmi·POCO에서 배터리 단계에 수동 확인('설정했어요')이 추가되었습니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "windows-1-2-22",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {"windows": {"stage": "incelemede", "version": "1.2.22"}},
+      "history": [
+        {"date": "2026-11-19", "platform": "windows", "stage": "gonderildi"},
+        {"date": "2026-11-19", "platform": "windows", "stage": "incelemede"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Aile ağı daha güvenilir: ağ sıfırlanınca eski kayıtlar her cihazdan silinir, yeniden eklenen cihaz hemen kabul edilir, cihazlar birbirini bulur.",
+            "Ebeveyn panelindeki Cihazlar kutusu canlı yenilenir; ebeveyn telefonu PC'de ve ortak ekranda adıyla görünür.",
+            "PC'den gönderilen kilit, kilit kaldırma ve ödevler çocuk telefonunda doğru uygulanır.",
+            "Ortak ekran kapatılıp açılınca oyun yeniden kurulur; ortak ekran açıkken maskot ve sayaç üstte kalmaz.",
+            "Gizli bir pencere artık tam ekran sayılıp sayacı engellemez.",
+            "Kütüphanede ülke kodu yerine ülke adı görünür; «Ölçekli değildir.» notu içeriğin dilinde yazılır."
+          ]
+        },
+        "en": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "A more reliable family network: resetting it removes old entries on every device, a re-added device is accepted at once, and devices find each other.",
+            "The Devices box in the parent panel refreshes live; the parent's phone shows by name on the PC and on the shared screen.",
+            "Lock, unlock and homework sent from the PC are applied correctly on the child's phone.",
+            "Closing and reopening the shared screen sets the game up again; the mascot and timer no longer stay on top of it.",
+            "A hidden window no longer counts as full screen and blocks the timer.",
+            "The Library shows country names instead of codes; the “Not to scale.” note appears in the content's language."
+          ]
+        },
+        "de": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Zuverlässigeres Familiennetz: Beim Zurücksetzen verschwinden alte Einträge auf allen Geräten, ein neu hinzugefügtes Gerät wird sofort angenommen und die Geräte finden sich.",
+            "Das Feld Geräte im Elternbereich aktualisiert sich live; das Elternhandy erscheint auf dem PC und dem gemeinsamen Bildschirm mit Namen.",
+            "Vom PC gesendete Sperren, Entsperrungen und Hausaufgaben werden auf dem Kinderhandy richtig angewendet.",
+            "Nach Schließen und Öffnen des gemeinsamen Bildschirms wird das Spiel neu eingerichtet; Maskottchen und Zähler bleiben nicht davor.",
+            "Ein verborgenes Fenster gilt nicht mehr als Vollbild und blockiert den Zähler nicht.",
+            "Die Bibliothek zeigt Ländernamen statt Codes; der Hinweis „Nicht maßstabsgetreu.“ erscheint in der Sprache des Inhalts."
+          ]
+        },
+        "es": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Red familiar más fiable: al restablecerla se borran las entradas antiguas en todos los dispositivos, un dispositivo añadido de nuevo se acepta al momento y los dispositivos se encuentran.",
+            "El cuadro Dispositivos del panel de padres se actualiza en vivo; el móvil del padre aparece con su nombre en el PC y en la pantalla compartida.",
+            "El bloqueo, el desbloqueo y los deberes enviados desde el PC se aplican bien en el móvil del niño.",
+            "Al cerrar y volver a abrir la pantalla compartida, el juego se prepara de nuevo; la mascota y el contador ya no quedan delante.",
+            "Una ventana oculta ya no cuenta como pantalla completa ni bloquea el contador.",
+            "La Biblioteca muestra nombres de países en vez de códigos; la nota «No está a escala.» aparece en el idioma del contenido."
+          ]
+        },
+        "fr": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Réseau familial plus fiable : la réinitialisation efface les anciennes entrées sur chaque appareil, un appareil rajouté est accepté aussitôt et les appareils se trouvent.",
+            "La zone Appareils du panneau parent se met à jour en direct ; le téléphone du parent apparaît par son nom sur le PC et l'écran partagé.",
+            "Verrouillage, déverrouillage et devoirs envoyés depuis le PC s'appliquent correctement sur le téléphone de l'enfant.",
+            "Fermer puis rouvrir l'écran partagé relance le jeu ; la mascotte et le compteur ne restent plus devant.",
+            "Une fenêtre masquée ne compte plus comme plein écran et ne bloque plus le compteur.",
+            "La Bibliothèque affiche le nom des pays au lieu des codes ; la mention « Pas à l'échelle. » est dans la langue du contenu."
+          ]
+        },
+        "pt": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Rede familiar mais confiável: ao redefini-la, os registros antigos somem de todos os dispositivos, um dispositivo adicionado de novo é aceito na hora e os dispositivos se encontram.",
+            "A caixa Dispositivos do painel dos pais atualiza ao vivo; o celular do responsável aparece com o nome no PC e na tela compartilhada.",
+            "Bloqueio, desbloqueio e lições enviados pelo PC são aplicados corretamente no celular da criança.",
+            "Fechar e reabrir a tela compartilhada prepara o jogo de novo; o mascote e o contador não ficam mais na frente.",
+            "Uma janela oculta não conta mais como tela cheia nem bloqueia o contador.",
+            "A Biblioteca mostra nomes de países em vez de códigos; a nota «Fora de escala.» aparece no idioma do conteúdo."
+          ]
+        },
+        "ru": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Надёжнее семейная сеть: при сбросе старые записи удаляются на всех устройствах, повторно добавленное устройство принимается сразу, устройства находят друг друга.",
+            "Поле «Устройства» в родительской панели обновляется на лету; телефон родителя виден по имени на ПК и на общем экране.",
+            "Блокировка, разблокировка и задания с ПК правильно применяются на телефоне ребёнка.",
+            "После закрытия и повторного открытия общего экрана игра настраивается заново; талисман и таймер больше не остаются поверх.",
+            "Скрытое окно больше не считается полноэкранным и не блокирует таймер.",
+            "В библиотеке вместо кодов стран показаны названия; пометка «Не в масштабе.» пишется на языке материала."
+          ]
+        },
+        "ja": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "家族ネットワークがより確実に：リセットすると古い登録がすべての端末から消え、追加し直した端末はすぐ受け入れられ、端末同士が互いを見つけます。",
+            "保護者パネルの「デバイス」欄がその場で更新され、保護者のスマホが PC と共有画面に名前で表示されます。",
+            "PC から送ったロック・ロック解除・宿題が子どものスマホで正しく適用されます。",
+            "共有画面を閉じて開き直すとゲームが準備し直され、マスコットとタイマーが前面に残りません。",
+            "隠れたウィンドウが全画面と見なされてタイマーを妨げることはなくなりました。",
+            "ライブラリで国コードの代わりに国名を表示し、「縮尺どおりではありません。」の注記は教材の言語で表示されます。"
+          ]
+        },
+        "ko": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "가족 네트워크가 더 안정적입니다: 초기화하면 모든 기기에서 이전 기록이 지워지고, 다시 추가한 기기는 바로 승인되며, 기기끼리 서로를 찾습니다.",
+            "부모 패널의 기기 상자가 실시간으로 새로 고쳐지고, 부모 휴대폰이 PC와 공유 화면에 이름으로 표시됩니다.",
+            "PC에서 보낸 잠금, 잠금 해제, 숙제가 아이 휴대폰에 올바르게 적용됩니다.",
+            "공유 화면을 닫았다가 다시 열면 게임이 새로 준비되고, 마스코트와 타이머가 앞에 남지 않습니다.",
+            "숨겨진 창은 더 이상 전체 화면으로 간주되어 타이머를 막지 않습니다.",
+            "라이브러리에 국가 코드 대신 국가 이름이 표시되고, '실제 비율과 다릅니다.' 안내는 콘텐츠 언어로 나옵니다."
+          ]
+        }
+      }
+    }
+  ]
+}

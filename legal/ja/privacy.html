@@ -29,7 +29,7 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 <body>
 <p><a href="/ja/">← AliKa</a> · <a href="/privacy/" hreflang="en" lang="en">English</a> · <a href="/gizlilik/" hreflang="tr" lang="tr">Türkçe</a></p>
 <h1>プライバシーポリシー — AliKa</h1>
-<p class="meta"><strong>最終更新日：</strong>2026年11月4日<br>
+<p class="meta"><strong>最終更新日：</strong>2026年11月28日<br>
 <strong>事業者：</strong>ErenKa Software（代表者：Ercan Güler、所在国：トルコ共和国）<br>
 <strong>お問い合わせ：</strong><a href="mailto:destek@alika.tr">destek@alika.tr</a></p>
 
@@ -78,6 +78,7 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 <tr><td>Anthropic PBC（Claude）</td><td>米国</td><td>ErenKa Software が実行したときだけ、サポートメールを読んで要約し返信案を作る AI 作業。要約に送信者の名前とアドレスは含めません。返信はすべて人が確認して送ります。</td></tr>
 <tr><td>Zoho（EU データセンター）</td><td>EU</td><td>destek@alika.tr からの返信の送信のみ</td></tr>
 <tr><td>Cloudflare, Inc.</td><td>米国</td><td>Web サイト www.alika.tr のアクセス集計のみ（第7節）</td></tr>
+<tr><td>Google LLC（Firebase Authentication、Cloud Firestore EU リージョン）</td><td>米国の事業者。コメントと投票は EU で保存</td><td>アップデートページのコメントと投票（任意、第7節）</td></tr>
 </table>
 <p>各国の個人情報保護制度については、個人情報保護委員会が公表している外国の制度の情報もご参照ください。アプリには広告ネットワークや第三者の分析 SDK は入っていません。データを販売したり、広告や分析の事業者と共有したりすることはありません。</p>
 
@@ -86,6 +87,11 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 
 <h2>7. Web サイト（www.alika.tr）</h2>
 <p>この節は Web サイトだけに当てはまり、アプリには当てはまりません。アクセス数を数えるために Cloudflare Web Analytics を使っています。Cloudflare によると、このサービスは指標の収集に Cookie やローカルストレージを使わず、IP アドレスなどによる閲覧者の識別も行いません。ErenKa Software が見るのは、ページビュー数、参照元、国、端末の種類などの集計値だけです。</p>
+<h3 id="gelisim-sayfasi">不具合の修正とアップデートのページでのコメントと投票</h3>
+<p>「アップデート」ページ（www.alika.tr/ja/changelog/ とほかの言語版）でコメントを書いたり「私も起きた／直った」に投票したりするのは任意で、Google アカウントでのログインが必要です。ページを読むだけならログインは不要です。AliKa アプリはこのログインを使わず、アカウントも不要です。</p>
+<p>ログインには Google LLC の Firebase Authentication を使います。ログインの際、Google からアカウント名、メールアドレス、プロフィール写真のアドレスがこのサービスの記録に渡されます。ErenKa Software はこれらを、コメントと投票が誰のものかを区別し不正を防ぐためだけに保持します。メールアドレスがページに表示されることはありません。</p>
+<p>コメントを送ると、コメント本文、ページの言語、選んだ状況（例：「直った」）、送信時刻、Firebase のユーザー ID、「名前を表示する」を選んだ場合は名と姓の頭文字が、Google Cloud Firestore（EU リージョン）に保存されます。コメントは「承認待ち」として保存され、ErenKa Software が承認した後にだけ公開されます。承認の際、ErenKa Software はコメントの事前確認と翻訳に Anthropic PBC の AI「Claude」を使うことがあります。送るのはコメント本文と言語だけで、メールアドレスは送りません。投票すると Firebase のユーザー ID、選択、時刻が保存され、ページには合計数だけが表示されます。ログイン状態と投票内容はブラウザー内にも保存されます。</p>
+<p>コメント、投票、ログイン記録の削除をご希望の場合は <a href="mailto:destek@alika.tr">destek@alika.tr</a> までご連絡ください。電話番号、メールアドレス、お子さまの個人情報を含むコメントは公開しません。</p>
 
 <h2>8. 開示・訂正・削除などのご請求</h2>
 <ul>

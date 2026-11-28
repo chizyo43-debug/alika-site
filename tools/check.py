@@ -853,7 +853,9 @@ def main() -> None:
 
     # Ziyaretçiyi GitHub deposuna götüren bağlantı ve içerik üretim yöntemi notu sitede yer almaz.
     # (Nunito lisans metni /assets/brand/OFL.txt kendi kaynak adresini taşır; sayfa değildir.)
-    hidden_mentions = re.compile(r"(github\.com|yapay zekâ ile|prepared with AI|human-reviewed|insan incelemesinden geçtiği|insan incelemesi yapılmadı|insan incelemesi ve)", re.I)
+    # Firebase giriş paketi sağlayıcı adını tırnak içinde yalın "github.com" olarak taşır; bu bir bağlantı
+    # değildir. Tırnakla çevrili yalın ad dışındaki her github.com (ör. https://github.com/...) yakalanır.
+    hidden_mentions = re.compile(r"((?<![`'\"])github\.com|github\.com(?![`'\"])|yapay zekâ ile|prepared with AI|human-reviewed|insan incelemesinden geçtiği|insan incelemesi yapılmadı|insan incelemesi ve)", re.I)
     for page in (*DIST.rglob("*.html"), *DIST.rglob("*.json"), *(DIST / "assets").glob("*.js")):
         if hidden_mentions.search(page.read_text(encoding="utf-8")):
             errors.append(f"GitHub link or AI-production note in {page}")
