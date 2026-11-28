@@ -3780,3 +3780,429 @@ h3 {
     border-width: 12px 0 12px 20px;
   }
 }
+
+/* Hata düzeltmeleri ve güncellemeler (/gelisim/, /<dil>/updates/) */
+.upd-updated {
+  margin: -28px 0 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.upd-section {
+  margin: 48px 0 0;
+}
+
+.upd-section h2 {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+}
+
+.upd-lead,
+.upd-empty,
+.upd-muted,
+.upd-note {
+  color: var(--muted);
+}
+
+.upd-note {
+  margin: 8px 0 0;
+  font-size: 0.88rem;
+}
+
+.upd-item {
+  margin: 20px 0 0;
+  padding: 24px 26px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 36px rgba(7, 17, 38, 0.06);
+}
+
+.upd-item h3 {
+  margin: 6px 0 14px;
+  color: var(--navy);
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  line-height: 1.25;
+}
+
+.upd-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.upd-kind,
+.upd-platform,
+.upd-badge,
+.upd-version,
+.upd-comment-kind {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.upd-kind {
+  color: #fff;
+  background: var(--navy);
+}
+
+.upd-kind-sorun {
+  background: #b3261e;
+}
+
+.upd-kind-gelistirme {
+  background: #1d6fb8;
+}
+
+.upd-platform,
+.upd-version {
+  color: var(--navy);
+  background: var(--surface);
+}
+
+.upd-track {
+  margin: 0 0 14px;
+}
+
+.upd-track-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: var(--navy);
+}
+
+.upd-badge-known {
+  color: #7a1a14;
+  background: #fde7e5;
+}
+
+.upd-badge-coming {
+  color: #6b4100;
+  background: #fff1d6;
+}
+
+.upd-badge-released {
+  color: #0f5c32;
+  background: #ddf4e6;
+}
+
+.upd-steps {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: upd-step;
+}
+
+.upd-steps li {
+  position: relative;
+  padding-top: 12px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.3;
+}
+
+.upd-steps li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--surface);
+  border-radius: 999px;
+}
+
+.upd-steps li.is-done::before {
+  background: var(--cyan);
+}
+
+.upd-steps li.is-current::before {
+  background: var(--navy);
+}
+
+.upd-steps li.is-current {
+  color: var(--navy);
+  font-weight: 850;
+}
+
+.upd-summary {
+  margin: 0 0 12px;
+}
+
+.upd-points {
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+}
+
+.upd-points li + li {
+  margin-top: 6px;
+}
+
+.upd-meanwhile {
+  margin: 14px 0;
+  padding: 14px 16px;
+  color: var(--navy);
+  background: #e9f7f9;
+  border-left: 4px solid var(--cyan);
+  border-radius: var(--radius-sm);
+}
+
+.upd-meanwhile p {
+  margin: 6px 0 0;
+}
+
+.upd-history {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.upd-history summary,
+.upd-other-lang summary {
+  cursor: pointer;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.upd-history ol {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+}
+
+.upd-votes {
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.upd-votes-label {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-weight: 850;
+}
+
+.upd-vote-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.upd-vote,
+.upd-write,
+.upd-link {
+  font: inherit;
+  cursor: pointer;
+}
+
+.upd-vote {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-weight: 800;
+}
+
+.upd-vote b {
+  min-width: 1ch;
+  color: var(--muted);
+  font-weight: 850;
+}
+
+.upd-vote[aria-pressed="true"] {
+  background: #e9f7f9;
+  border-color: var(--cyan);
+}
+
+.upd-vote:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.upd-comments {
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.upd-comments h4 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.upd-comment-items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.upd-comment {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.upd-comment p {
+  margin: 4px 0 0;
+}
+
+.upd-comment.is-pending {
+  opacity: 0.8;
+}
+
+.upd-comment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.upd-comment-meta strong {
+  color: var(--navy);
+}
+
+.upd-comment-kind {
+  min-height: 22px;
+  color: var(--navy);
+  background: var(--surface);
+}
+
+.upd-comment-kind-var,
+.upd-comment-kind-devam {
+  color: #7a1a14;
+  background: #fde7e5;
+}
+
+.upd-comment-kind-duzeldi {
+  color: #0f5c32;
+  background: #ddf4e6;
+}
+
+.upd-other-lang {
+  margin: 10px 0 0;
+}
+
+.upd-write {
+  min-height: 44px;
+  margin: 12px 0 0;
+  padding: 0 16px;
+  color: var(--navy);
+  background: transparent;
+  border: 1px dashed var(--navy);
+  border-radius: 12px;
+  font-weight: 800;
+}
+
+.upd-form {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 16px;
+  background: var(--snow);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.upd-form label {
+  display: grid;
+  gap: 4px;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.upd-form select,
+.upd-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.upd-form .upd-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.upd-form .button {
+  justify-self: start;
+}
+
+.upd-signed {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.upd-link {
+  padding: 0;
+  margin-left: 6px;
+  color: var(--navy);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+}
+
+.upd-status:empty {
+  display: none;
+}
+
+.upd-status,
+.upd-error {
+  margin: 8px 0 0;
+  color: #b3261e;
+  font-weight: 700;
+}
+
+.upd-report p {
+  margin: 0;
+}
+
+.upd-report p + p {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .upd-item {
+    padding: 18px 16px;
+  }
+
+  .upd-steps {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+  }
+
+  .upd-steps li {
+    padding: 0 0 0 18px;
+  }
+
+  .upd-steps li::before {
+    top: 4px;
+    right: auto;
+    width: 8px;
+    height: 8px;
+  }
+}

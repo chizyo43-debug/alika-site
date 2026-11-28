@@ -1752,6 +1752,30 @@ HOWTO_GROUPS = (
 
 DERS_PATH = "ders"
 DERS_UPDATED = ("2026-11-18", "18 Kasım 2026")
+
+# Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
+# yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
+# Yorum ve oylar ayrı, faturasız "alika-topluluk" Firebase projesinde; yorumlar onaylandıktan sonra görünür.
+UPDATES_SLUG = "changelog"
+UPDATES_DATA = json.loads((SRC / "data" / "gelisim.json").read_text(encoding="utf-8"))
+UPDATES_LABEL = {
+    "tr": "Güncellemeler", "en": "Updates", "de": "Updates", "es": "Actualizaciones", "fr": "Mises à jour",
+    "pt": "Atualizações", "ru": "Обновления", "ja": "アップデート", "ko": "업데이트",
+}
+UPDATES_SECTION_OF_STAGE = {
+    "bildirildi": "known", "dogrulandi": "known", "duzeltiliyor": "known", "tekrarlanamadi": "known", "kismen": "known",
+    "duzeltildi": "coming", "gonderildi": "coming", "incelemede": "coming",
+    "yayinda": "released",
+}
+MONTH_NAMES = {
+    "tr": ("Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"),
+    "en": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"),
+    "de": ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"),
+    "es": ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"),
+    "fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"),
+    "pt": ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"),
+    "ru": ("января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"),
+}
 DERS_CHANNEL_URL = "https://www.youtube.com/@AliKaDers"
 # AliKa Ders: YouTube'daki AliKa Ders kanalının konu anlatımı videoları, sınıf › ders › ünite sırasıyla.
 # Kanal "çocuklar için" ayarlıdır; bu sayfayı çocuk da açabilir. Bu yüzden sayfada deneme düğmesi,
@@ -1874,7 +1898,14 @@ def page_href(lang: str, slug: str) -> str:
 
 
 def locale_switch_path(target_lang: str, slug: str = "") -> str:
+    if slug == UPDATES_SLUG:
+        return updates_href(target_lang)
     return href(target_lang, slug)
+
+
+def updates_href(lang: str) -> str:
+    """Hata düzeltmeleri ve güncellemeler sayfası: Türkçe /gelisim/, diğer diller /<dil>/changelog/ (src/home/i18n/langs.ts ile aynı)."""
+    return "/gelisim/" if lang == "tr" else f"/{lang}/{UPDATES_SLUG}/"
 
 
 def format_count(value: int, lang: str) -> str:
@@ -2012,6 +2043,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
         {school_link}
         {howto_link}
         <a href="{content_href(lang)}">{esc(words["content"])}</a>
+        <a href="{updates_href(lang)}">{esc(UPDATES_LABEL[lang])}</a>
         <a href="{home}#iletisim">{esc(words["support"])}</a>
         <a href="{legal_href(lang, 'privacy')}">{esc(words["privacy"])}</a>
         <a href="{legal_href(lang, 'terms')}">{esc(words["terms"])}</a>
@@ -2036,12 +2068,13 @@ def play_store_url(lang: str, campaign_id: str, medium: str) -> str:
     return f"{PLAY_STORE_BASE_URL}&hl={lang}&referrer={referrer}"
 
 
-def document(locales: dict[str, dict], lang: str, title: str, description: str, body: str, slug: str = "") -> str:
+def document(locales: dict[str, dict], lang: str, title: str, description: str, body: str, slug: str = "", extra_body: str = "") -> str:
+    # locale_switch_path, bir sayfanın her dildeki adresidir (çoğu sayfada href ile aynı; güncellemeler sayfasında Türkçe /gelisim/).
     alternates = "\n".join(
-        f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}{href(code, slug)}">'
+        f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}{locale_switch_path(code, slug)}">'
         for code in LANGS
-    ) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}{href(X_DEFAULT_LANG, slug)}">'
-    canonical = f"{BASE_URL}{href(lang, slug)}"
+    ) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}{locale_switch_path(X_DEFAULT_LANG, slug)}">'
+    canonical = f"{BASE_URL}{locale_switch_path(lang, slug)}"
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -2068,11 +2101,141 @@ def document(locales: dict[str, dict], lang: str, title: str, description: str, 
 <body{' class="content-route"' if slug == "content" else ''}>
   {header(locales, lang, slug)}
   {body}
-  {footer(locales, lang)}
+  {footer(locales, lang)}{extra_body}
   <script src="/assets/site.js" defer></script>
 </body>
 </html>
 """
+
+
+def format_date(iso: str, lang: str) -> str:
+    year, month, day = (int(part) for part in iso.split("-"))
+    if lang == "ja":
+        return f"{year}年{month}月{day}日"
+    if lang == "ko":
+        return f"{year}년 {month}월 {day}일"
+    name = MONTH_NAMES[lang][month - 1]
+    if lang == "en":
+        return f"{day} {name} {year}"
+    if lang == "de":
+        return f"{day}. {name} {year}"
+    if lang in ("es", "pt"):
+        return f"{day} de {name} de {year}"
+    return f"{day} {name} {year}"
+
+
+def updates_section(item: dict) -> str:
+    """Bir kayıt, her platformda yayına çıkınca "Yayınlananlar"a geçer. O zamana kadar hata kayıtları
+    (düzeltilmiş olsalar da yayındaki sürümü kullananlar yaşadığı için) "Bilinen sorunlar"da, güncelleme
+    ve geliştirmeler "Yolda olanlar"da durur; ne kadar ilerlediğini aşama çubuğu gösterir."""
+    if all(info["stage"] == "yayinda" for info in item["platforms"].values()):
+        return "released"
+    return "known" if item["kind"] == "sorun" else "coming"
+
+
+def updates_track(item: dict, platform: str, info: dict, ui: dict) -> str:
+    stage = info["stage"]
+    section = UPDATES_SECTION_OF_STAGE[stage]
+    version = f'<span class="upd-version">{esc(ui["version"])} {esc(info["version"])}</span>' if info.get("version") else ""
+    head = (
+        f'<p class="upd-track-head"><strong>{esc(ui["platforms"][platform])}</strong>'
+        f'<span class="upd-badge upd-badge-{section}">{esc(ui["stages"][stage])}</span>{version}</p>'
+    )
+    if stage in UPDATES_DATA["side_stages"]:
+        return f'<div class="upd-track">{head}</div>'
+    # Hata kayıtları bildirimden başlar; güncelleme kayıtları mağazaya gönderimden.
+    stages = UPDATES_DATA["stages"] if item["kind"] != "guncelleme" else UPDATES_DATA["stages"][4:]
+    current = stages.index(stage)
+    steps = ""
+    for index, name in enumerate(stages):
+        state = "is-done" if index < current else "is-current" if index == current else "is-next"
+        aria = ' aria-current="step"' if index == current else ""
+        steps += f'<li class="{state}"{aria}><span>{esc(ui["stages"][name])}</span></li>'
+    return f'<div class="upd-track">{head}<ol class="upd-steps">{steps}</ol></div>'
+
+
+def updates_item(item: dict, lang: str, ui: dict) -> str:
+    text = item["text"][lang]
+    section = updates_section(item)
+    platforms = "".join(f'<span class="upd-platform">{esc(ui["platforms"][name])}</span>' for name in item["platforms"])
+    tracks = "".join(updates_track(item, name, info, ui) for name, info in item["platforms"].items())
+    body = f'<p class="upd-summary">{esc(text["summary"])}</p>' if text.get("summary") else ""
+    if text.get("points"):
+        body += '<ul class="upd-points">' + "".join(f"<li>{esc(point)}</li>" for point in text["points"]) + "</ul>"
+    meanwhile = ""
+    if text.get("meanwhile") and section != "released":
+        meanwhile = f'<aside class="upd-meanwhile"><strong>{esc(ui["meanwhile"])}</strong><p>{esc(text["meanwhile"])}</p></aside>'
+    history = "".join(
+        f'<li><time datetime="{event["date"]}">{esc(format_date(event["date"], lang))}</time>'
+        f' · {esc(ui["platforms"][event["platform"]])} · {esc(ui["stages"][event["stage"]])}</li>'
+        for event in item["history"]
+    )
+    votes = ""
+    if item.get("votes"):
+        votes = f"""
+          <div class="upd-votes" data-votes>
+            <p class="upd-votes-label">{esc(ui["votes_label"])}</p>
+            <div class="upd-vote-row">
+              <button type="button" class="upd-vote" data-vote="var" aria-pressed="false">{esc(ui["vote_var"])} <b data-count="var" aria-live="polite"></b></button>
+              <button type="button" class="upd-vote" data-vote="duzeldi" aria-pressed="false">{esc(ui["vote_duzeldi"])} <b data-count="duzeldi" aria-live="polite"></b></button>
+            </div>
+            <p class="upd-note">{esc(ui["vote_note"])}</p>
+          </div>"""
+    return f"""
+        <article class="upd-item" id="{item['id']}" data-item="{item['id']}">
+          <p class="upd-meta"><span class="upd-kind upd-kind-{item['kind']}">{esc(ui["kinds"][item["kind"]])}</span>{platforms}</p>
+          <h3>{esc(text["title"])}</h3>
+          {tracks}
+          {body}
+          {meanwhile}
+          <details class="upd-history"><summary>{esc(ui["history"])}</summary><ol>{history}</ol></details>{votes}
+          <section class="upd-comments" data-comments aria-label="{esc(ui["comments"])}">
+            <h4>{esc(ui["comments"])}</h4>
+            <div class="upd-comment-list" data-comment-list></div>
+            <button type="button" class="upd-write" data-write>{esc(ui["write"])}</button>
+            <div data-form-slot></div>
+          </section>
+        </article>"""
+
+
+def updates_body(lang: str) -> str:
+    ui = UPDATES_DATA["ui"][lang]
+    sections = ""
+    for key in ("known", "coming", "released"):
+        items = [item for item in UPDATES_DATA["items"] if updates_section(item) == key]
+        heading, lead = ui["sections"][key]
+        content = "".join(updates_item(item, lang, ui) for item in items) or f'<p class="upd-empty">{esc(ui["empty"])}</p>'
+        sections += f"""
+      <section class="upd-section upd-section-{key}" id="{key}">
+        <h2>{esc(heading)}</h2>
+        <p class="upd-lead">{esc(lead)}</p>{content}
+      </section>"""
+    privacy = f'{legal_href(lang, "privacy")}#gelisim-sayfasi'
+    return f"""
+    <main id="main" class="guide-main upd-main">
+      <header class="guide-index-hero">
+        <p class="eyebrow">{esc(ui["eyebrow"])}</p>
+        <h1>{esc(ui["h1"])}</h1>
+        <p>{esc(ui["lede"])}</p>
+      </header>
+      <p class="upd-updated">{esc(ui["updated"])}: <time datetime="{UPDATES_DATA['updated']}">{esc(format_date(UPDATES_DATA['updated'], lang))}</time></p>{sections}
+      <aside class="guide-disclosure upd-report"><p>{ui["report"]}</p><p>{esc(ui["privacy"])} <a href="{privacy}">{esc(ui["privacy_link"])}</a></p></aside>
+    </main>
+    """
+
+
+def updates_scripts(lang: str) -> str:
+    """Yorum ve oy betiğinin ayarı: sayfa dili, arayüz metinleri ve herkese açık Firebase web yapılandırması."""
+    config = {
+        "lang": lang,
+        "ui": UPDATES_DATA["ui"][lang],
+        "firebase": UPDATES_DATA["firebase"],
+        "privacyHref": f'{legal_href(lang, "privacy")}#gelisim-sayfasi',
+    }
+    data = json.dumps(config, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f"""
+  <script type="application/json" id="gelisim-config">{data}</script>
+  <script type="module" src="/assets/gelisim.js"></script>"""
 
 
 
@@ -3058,6 +3221,13 @@ def build() -> None:
         write_page(base / "content" / "index.html", document(locales, lang, f"{title} — {BRAND_NAME.get(lang, 'AliKa')}", CONTENT_SEO_DESCRIPTION[lang], content_page(lang, c, catalog), "content"))
         for slug in REDIRECT_ANCHORS:
             write_page(base / slug / "index.html", redirect_document(lang, slug))
+        ui = UPDATES_DATA["ui"][lang]
+        write_page(
+            DIST / updates_href(lang).strip("/") / "index.html",
+            document(locales, lang, f"{ui['title']} — {BRAND_NAME.get(lang, 'AliKa')}", ui["description"], updates_body(lang), UPDATES_SLUG, updates_scripts(lang)),
+        )
+    # Türkçe sayfa /gelisim/ adresinde; dil kalıbıyla yazılan /changelog/ oraya yönlenir.
+    write_page(DIST / UPDATES_SLUG / "index.html", redirect_to("tr", "/gelisim/"))
 
     guide_index_url = f"{BASE_URL}/{GUIDE_BASE}/"
     write_page(
@@ -3169,6 +3339,7 @@ def build() -> None:
     for lang in LANGS:
         urls.append(f"{BASE_URL}{href(lang)}")
         urls.append(f"{BASE_URL}{href(lang, 'content')}")
+        urls.append(f"{BASE_URL}{updates_href(lang)}")
     urls.extend((f"{BASE_URL}/privacy/", f"{BASE_URL}/eula/", guide_index_url))
     urls.extend(f"{BASE_URL}/{name}/" for name in LEGAL_TR)
     urls.append(f"{BASE_URL}/ja/privacy/")
@@ -3186,6 +3357,7 @@ def build() -> None:
     lastmod.update({f"{BASE_URL}/{ja_guide['path']}/": ja_guide["updated"][0] for ja_guide in JA_GUIDES})
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
+    lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
     sitemap += "".join(
         f"  <url><loc>{esc(url)}</loc>{'<lastmod>' + lastmod[url] + '</lastmod>' if url in lastmod else ''}</url>\n"
         for url in unique_urls

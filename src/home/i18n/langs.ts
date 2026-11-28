@@ -26,6 +26,23 @@ export function contentPath(lang: Lang): string {
   return lang === 'tr' ? '/icerik/' : `/${lang}/content/`;
 }
 
+/* Hata düzeltmeleri ve güncellemeler sayfası (tools/build.py üretir): Türkçe /gelisim/, diğer diller /<dil>/changelog/. */
+export function updatesPath(lang: Lang): string {
+  return lang === 'tr' ? '/gelisim/' : `/${lang}/changelog/`;
+}
+
+export const UPDATES_LABEL: Record<Lang, string> = {
+  tr: 'Güncellemeler',
+  en: 'Updates',
+  de: 'Updates',
+  es: 'Actualizaciones',
+  fr: 'Mises à jour',
+  pt: 'Atualizações',
+  ru: 'Обновления',
+  ja: 'アップデート',
+  ko: '업데이트',
+};
+
 /* Yasal metinler: Türkçe sayfa Türkçe sürümü, Japonca gizlilik Japonca özeti, diğer diller İngilizce sürümü açar. */
 export function legalPath(lang: Lang, kind: 'privacy' | 'terms'): string {
   if (lang === 'tr') return kind === 'privacy' ? '/gizlilik/' : '/kullanim-kosullari/';

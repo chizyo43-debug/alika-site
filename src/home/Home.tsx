@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode, type RefObject } from 'react';
 import { microsoftStoreUrl, playStoreUrl } from '../store-campaign';
-import { contentPath, GUIDE_PATHS, homePath, LANG_NAMES, LANGS, legalPath, type Lang } from './i18n/langs';
+import { contentPath, GUIDE_PATHS, homePath, LANG_NAMES, LANGS, legalPath, UPDATES_LABEL, updatesPath, type Lang } from './i18n/langs';
 import type { AudienceId, ControlFeature, FamilyFeature, HomeCopy, LearningFeature, PlanStatus, ScreenId, SocialId, TvGame, VideoKey } from './i18n/types';
 import socialData from '../data/social.json';
 
@@ -1200,6 +1200,7 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               {t.footer.schools && <a href="/okullar/">{t.footer.schools}</a>}
               {t.footer.howto && <a href="/nasil-kullanilir/">{t.footer.howto}</a>}
               <a href={contentPath(lang)}>{t.footer.content}</a>
+              <a href={updatesPath(lang)}>{UPDATES_LABEL[lang]}</a>
               <a href={`mailto:${SUPPORT_EMAIL}`}>{t.footer.email}</a>
             </div>
             <div>
