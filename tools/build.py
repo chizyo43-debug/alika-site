@@ -1752,7 +1752,7 @@ HOWTO_GROUPS = (
 )
 
 DERS_PATH = "ders"
-DERS_UPDATED = ("2026-11-18", "18 Kasım 2026")
+DERS_UPDATED = ("2026-12-01", "1 Aralık 2026")
 
 # Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
 # yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
@@ -1873,6 +1873,120 @@ DERS_SECTIONS = (
                 "outcome": "FB.7.2.3",
                 "questions": 5,
                 "summary": "Hız treni vagonu aynı yükseklikteki ikinci tepeye neden çıkamıyor? Konum ve hızın birlikte nasıl değiştiğini, kinetik ve potansiyel enerjinin birbirine dönüşmesini, mekanik enerjiyi ve sürtünmede enerjinin ısı yoluyla çevreye aktarılmasını öğreniyoruz. Çubuklar nitel, hesap yok.",
+            },
+        )},
+        {"key": "vucudumuzdaki-sistemler", "title": "3. Ünite: Vücudumuzdaki Sistemler", "videos": (
+            {
+                "code": "f7-t09",
+                "title": "Sindirim sistemi: organlar ve görevleri",
+                "youtube": "P3JgufoK4ig",
+                "duration": ("13:49", "PT13M49S"),
+                "published": "2026-11-28",
+                "outcome": "FB.7.3.1",
+                "questions": 5,
+                "summary": "Yuttuğumuz bir lokma hemen mideye mi düşer? Aşçıyla sindirim hattının gözlem haritasını çıkarırken yedi duraklı sindirim kanalını ve organların görevlerini, fiziksel ve kimyasal sindirimin farkını, karaciğer ve pankreasın nasıl yardım ettiğini (safra enzim değildir) ve emilimin sindirimden farkını öğreniyoruz. Şemadaki kutular organların gerçek biçimini ya da uzunluğunu göstermez.",
+            },
+            {
+                "code": "f7-t10",
+                "title": "Sindirim sağlığı: bilgiyi araştırmak ve doğrulamak",
+                "youtube": "94kUoGZDpNA",
+                "duration": ("11:54", "PT11M54S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.2",
+                "questions": 5,
+                "summary": "Çok beğenilen bir sağlık paylaşımına hemen inanmalı mıyız? Araştırmacıyla sindirim sağlığı için tek bir merak sorusu seçmeyi, uygun kaynağı bulmayı, bilgiyi bağımsız bir kaynaktan doğrulamayı ve kaynağıyla kaydetmeyi öğreniyoruz; kopyalanmış sayfaların ve beğeni sayısının kanıt olmadığını görüyoruz.",
+            },
+            {
+                "code": "f7-t11",
+                "title": "Dolaşım sistemi: kalp, kan ve damarlar",
+                "youtube": "t77jCJ5E4sM",
+                "duration": ("12:01", "PT12M1S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.3",
+                "questions": 5,
+                "summary": "Bileğimizdeki düzenli vuruş bize ne anlatır? Atölye rehberiyle kalbin, kanın ve damarların görevlerini, küçük ve büyük dolaşımı, kandaki oksijen oranının nerede artıp nerede azaldığını ve kanın bileşenlerinin görevlerini öğreniyoruz. Şemalardaki renkler kanın gerçek rengini göstermez.",
+            },
+            {
+                "code": "f7-t12",
+                "title": "Kan ve organ bağışının önemi",
+                "youtube": "yPOasu9p5EQ",
+                "duration": ("11:57", "PT11M57S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.4",
+                "questions": 5,
+                "summary": "Kan bağışı neden toplumsal bir dayanışmadır? Pano editörüyle gönüllülüğü, bir düşünceyi gerekçe ve güvenilir bilgiyle sınamayı, kan bağışı ile organ bağışı için hangi kaynağa bakacağımızı ve baskısız, saygılı bir mesaj yazmayı öğreniyoruz.",
+            },
+            {
+                "code": "f7-t13",
+                "title": "Dolaşım sağlığı: güvenilir bilgi toplama",
+                "youtube": "TeUxFup5xzw",
+                "duration": ("12:04", "PT12M4S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.5",
+                "questions": 5,
+                "summary": "Bir okul bültenindeki sağlık cümlesinin dayanağı görünmüyorsa ne yaparız? Bülten editörüyle dolaşım sağlığını destekleyen alışkanlıklar üzerine açık bir soru kurmayı, uygun aracı seçmeyi, bilgiyi ikinci bir kaynakla doğrulamayı ve ölçülü bir mesaj yazmayı öğreniyoruz.",
+            },
+            {
+                "code": "f7-t14",
+                "title": "Solunum sistemi: organlar ve görevleri",
+                "youtube": "jP-7LRrtXLc",
+                "duration": ("11:35", "PT11M35S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.6",
+                "questions": 5,
+                "summary": "Aldığımız hava akciğerlere hangi yoldan ulaşır? Maketçiyle burun, yutak, gırtlak, soluk borusu ve akciğerlerin görevlerini, oksijen ile karbon dioksidin hangi yöne geçtiğini ve akciğerin oksijen üretmediğini öğreniyoruz. Model bütün ayrıntıları göstermez.",
+            },
+            {
+                "code": "f7-t15",
+                "title": "Solunum sağlığı ve bağımlılık farkındalığı",
+                "youtube": "9WRCzjvR2Ms",
+                "duration": ("12:17", "PT12M17S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.7",
+                "questions": 5,
+                "summary": "Solunum sağlığımız için neye dikkat etmeliyiz? Afiş tasarımcısıyla temiz ve dumansız ortamın önemini, güvenilir bilgi aracını seçmeyi, bir iddiayı doğrulamayı ve bağımlılık konusunda suçlamayan, saygılı bir farkındalık mesajı hazırlamayı öğreniyoruz.",
+            },
+            {
+                "code": "f7-t16",
+                "title": "Boşaltım sistemi: organlar ve görevleri",
+                "youtube": "PB4kYj5DL1k",
+                "duration": ("11:59", "PT11M59S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.8",
+                "questions": 5,
+                "summary": "Vücudumuzda oluşan atıklar nasıl uzaklaştırılır? Sergi görevlisiyle böbrek, üreter, mesane ve üretranın görevlerini, idrarın izlediği yolu, akciğer, deri, karaciğer ve kalın bağırsağın katkılarını ve dışkı ile idrarın farkını öğreniyoruz.",
+            },
+            {
+                "code": "f7-t17",
+                "title": "Boşaltım sağlığı: güvenilir bilgi toplama",
+                "youtube": "GuNHKH6Q4tA",
+                "duration": ("10:52", "PT10M52S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.3.9",
+                "questions": 5,
+                "summary": "İki farklı sağlık önerisi görünce hangisine güveniriz? Kütüphane gönüllüsüyle boşaltım sağlığını destekleyen alışkanlıkları, herkes için tek bir su miktarı söylenemeyeceğini, bilgi aracını seçmeyi, ikinci kaynakla doğrulamayı ve kaynaklı kayıt tutmayı öğreniyoruz.",
+            },
+        )},
+        {"key": "isigin-kirilmasi-ve-mercekler", "title": "4. Ünite: Işığın Kırılması ve Mercekler", "videos": (
+            {
+                "code": "f7-t18",
+                "title": "Işığın kırılması: normal ve açılar",
+                "youtube": "mSSfGdOfP48",
+                "duration": ("12:11", "PT12M11S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.4.1",
+                "questions": 5,
+                "summary": "Bardaktaki kalem neden kırık gibi görünür? Sergi sorumlusuyla ortam sınırını, gelen ve kırılan ışını, normali, gelme ve kırılma açılarını, ışının normale ne zaman yaklaşıp ne zaman uzaklaştığını ve prizmanın beyaz ışıktaki renkleri ayırabildiğini öğreniyoruz. Çizimlerdeki açılar temsilîdir.",
+            },
+            {
+                "code": "f7-t19",
+                "title": "Mercekler: türleri ve kullanım alanları",
+                "youtube": "tx9srIKJYag",
+                "duration": ("12:02", "PT12M2S"),
+                "published": "2026-12-01",
+                "outcome": "FB.7.4.2, FB.7.4.3",
+                "questions": 5,
+                "summary": "İnce ve kalın kenarlı mercek nasıl ayırt edilir? Sergi görevlisiyle mercek türlerini, paralel ışınların mercekten sonra nereye yöneldiğini, odağı ve büyüteç, mikroskop, teleskop, kamera, gözlük gibi araçların ne işe yaradığını öğreniyoruz. Merceklerle Güneş’e asla bakılmaz.",
             },
         )},
     )},
@@ -2880,7 +2994,7 @@ def ders_body() -> str:
             {howto_embed(video, DERS_PATH)}
             <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>
             <p>{esc(video['summary'])}</p>
-            <p class="ders-meta">Konu anlatımı + {video['questions']} yazılı sorusu · {esc(video['duration'][0])} · Öğrenme çıktısı {esc(video['outcome'])}</p>
+            <p class="ders-meta">Konu anlatımı + {video['questions']} yazılı sorusu · {esc(video['duration'][0])} · Öğrenme {'çıktıları' if ',' in video['outcome'] else 'çıktısı'} {esc(video['outcome'])}</p>
             <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>
           </article>"""
             units += f"""
@@ -3446,7 +3560,7 @@ def build() -> None:
         guide_document(
             locales,
             "Konu Anlatımı Videoları: 7. Sınıf Fen Bilimleri",
-            "7. sınıf Fen Bilimleri konu anlatımı videoları: Uzay Çağı ve Kuvvet ve Enerjiyi Keşfedelim üniteleri, her konuda çözümlü yazılı soruları.",
+            "7. sınıf Fen Bilimleri konu anlatımı videoları: uzay, kuvvet ve enerji, vücut sistemleri, ışık ve mercekler; her konuda çözümlü yazılı soruları.",
             ders_url,
             ders_body(),
             schema_type="WebPage",
