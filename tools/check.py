@@ -843,6 +843,32 @@ def main() -> None:
     if re.search(r'name="robots" content="[^"]*noindex', root_page, re.I):
         errors.append("Turkish home page must not be noindex")
 
+    # Yapay zekâ aramasında görünürlük: AliKa nedir? sayfası, llms.txt ve robots.txt.
+    about_page = DIST / "alika-nedir" / "index.html"
+    about_text = about_page.read_text(encoding="utf-8") if about_page.exists() else ""
+    for marker in ('"@type":"Organization"', '"@type":"SoftwareApplication"', '"@type":"FAQPage"', '"@type":"HowTo"', '<link rel="canonical" href="https://www.alika.tr/alika-nedir/"'):
+        if marker not in about_text:
+            errors.append(f"AliKa nedir? page is missing {marker}")
+    if about_text.count('"@type":"HowTo"') != 2:
+        errors.append("AliKa nedir? page must carry the Windows and Android HowTo schemas")
+    for match in re.findall(r'<script type="application/ld\+json">(.*?)</script>', about_text, re.S):
+        json.loads(match)
+    if "/alika-nedir/</loc>" not in sitemap_text:
+        errors.append("Sitemap must list /alika-nedir/")
+    # Sahte puan ya da yorum şeması yayımlanmaz; övgü bağımsız kaynaklardan gelir.
+    for page in DIST.rglob("*.html"):
+        if re.search(r'"@type":"(AggregateRating|Review)"', page.read_text(encoding="utf-8")):
+            errors.append(f"Rating or review schema must not be published: {page}")
+    llms = (DIST / "llms.txt").read_text(encoding="utf-8") if (DIST / "llms.txt").exists() else ""
+    if not llms.startswith("# AliKa\n\n> ") or "https://www.alika.tr/alika-nedir/" not in llms:
+        errors.append("llms.txt is missing or malformed")
+    robots = (DIST / "robots.txt").read_text(encoding="utf-8")
+    for bot in ("Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "*"):
+        if f"User-agent: {bot}\nAllow: /\n" not in robots:
+            errors.append(f"robots.txt must allow {bot}")
+    if "Disallow" in robots or "Sitemap: https://www.alika.tr/sitemap.xml" not in robots:
+        errors.append("robots.txt must not disallow anything and must name the sitemap")
+
     check_store_cid(errors)
     social_footer_pages = check_social(errors, home_bundle_text)
 

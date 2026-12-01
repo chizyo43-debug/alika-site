@@ -4350,3 +4350,45 @@ h3 {
     padding: 12px 14px;
   }
 }
+
+/* AliKa nedir? sayfası (/alika-nedir/): olgu tablosu, adım listeleri ve sık sorulanlar. */
+.about-facts {
+  width: 100%;
+  max-width: 760px;
+  border-collapse: collapse;
+}
+
+.about-facts th,
+.about-facts td {
+  padding: 10px 12px 10px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  color: #334155;
+  line-height: 1.6;
+}
+
+.about-facts th {
+  width: 1%;
+  padding-right: 16px;
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.about-page ol,
+.about-page ul {
+  max-width: 760px;
+  padding-left: 1.3em;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.about-page li + li {
+  margin-top: 8px;
+}
+
+.about-page h3 {
+  margin: 22px 0 0;
+  color: var(--navy);
+  font-size: 1.15rem;
+}
