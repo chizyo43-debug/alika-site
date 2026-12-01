@@ -1,6 +1,6 @@
 {
   "_note": "Planlananlar ve çalışmalar sayfası (/gelisim/plan/, /<dil>/changelog/plan/). tools/build.py okur. step: planlandi | hazirlik | yapimda | denemede | yayinda. Yayına çıkan iş gelisim.json'a taşınır.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "steps": [
     "planlandi",
     "hazirlik",
@@ -416,7 +416,7 @@
           "title": "Ders anlatım videoları",
           "summary": "Konuları kısa, sahneli anlatım videolarıyla anlatıyoruz. İlk ders 7. sınıf Fen Bilimleri; videolar YouTube'daki AliKa Ders kanalında ve sitedeki Ders videoları sayfasında yayınlanıyor.",
           "now": [
-            "7. sınıf Fen Bilimleri'nde ilk 8 konunun videosu yayında.",
+            "7. sınıf Fen Bilimleri'nde ilk 19 konunun videosu yayında.",
             "Fen Bilimleri'nin kalan konularının anlatım metinleri yazıldı; seslendirme ve görüntü yapımı sürüyor."
           ],
           "next": [
@@ -438,7 +438,7 @@
           "title": "Lesson videos",
           "summary": "We explain topics in short, scene-based lesson videos. The first subject is Grade 7 Science (in Turkish); the videos are published on the AliKa Ders YouTube channel.",
           "now": [
-            "Videos for the first 8 topics of Grade 7 Science are live.",
+            "Videos for the first 19 topics of Grade 7 Science are live.",
             "Scripts for the remaining Science topics are written; voice-over and video production are under way."
           ],
           "next": [
@@ -456,7 +456,7 @@
           "title": "Lernvideos",
           "summary": "Wir erklären Themen in kurzen Lernvideos mit Szenen. Das erste Fach ist Naturwissenschaften der 7. Klasse (auf Türkisch); die Videos erscheinen auf dem YouTube-Kanal AliKa Ders.",
           "now": [
-            "Die Videos zu den ersten 8 Themen der Naturwissenschaften (7. Klasse) sind online.",
+            "Die Videos zu den ersten 19 Themen der Naturwissenschaften (7. Klasse) sind online.",
             "Die Texte für die übrigen Themen sind geschrieben; Vertonung und Videoproduktion laufen."
           ],
           "next": [
@@ -474,7 +474,7 @@
           "title": "Vídeos de clase",
           "summary": "Explicamos los temas con vídeos cortos por escenas. La primera asignatura es Ciencias de 7.º curso (en turco); los vídeos se publican en el canal de YouTube AliKa Ders.",
           "now": [
-            "Ya están publicados los vídeos de los 8 primeros temas de Ciencias de 7.º.",
+            "Ya están publicados los vídeos de los 19 primeros temas de Ciencias de 7.º.",
             "Los guiones de los demás temas de Ciencias están escritos; la locución y la producción de vídeo están en marcha."
           ],
           "next": [
@@ -492,7 +492,7 @@
           "title": "Vidéos de cours",
           "summary": "Nous expliquons les notions dans de courtes vidéos mises en scène. La première matière est les sciences de 7e année (en turc) ; les vidéos sont publiées sur la chaîne YouTube AliKa Ders.",
           "now": [
-            "Les vidéos des 8 premiers thèmes de sciences (7e année) sont en ligne.",
+            "Les vidéos des 19 premiers thèmes de sciences (7e année) sont en ligne.",
             "Les textes des autres thèmes de sciences sont écrits ; la voix off et la réalisation sont en cours."
           ],
           "next": [
@@ -510,7 +510,7 @@
           "title": "Vídeos de aula",
           "summary": "Explicamos os conteúdos em vídeos curtos com cenas. A primeira matéria é Ciências do 7.º ano (em turco); os vídeos são publicados no canal do YouTube AliKa Ders.",
           "now": [
-            "Os vídeos dos 8 primeiros temas de Ciências do 7.º ano já estão no ar.",
+            "Os vídeos dos 19 primeiros temas de Ciências do 7.º ano já estão no ar.",
             "Os roteiros dos demais temas de Ciências estão escritos; a narração e a produção dos vídeos estão em andamento."
           ],
           "next": [
@@ -528,7 +528,7 @@
           "title": "Видеоуроки",
           "summary": "Мы объясняем темы в коротких видеоуроках со сценами. Первый предмет — естествознание 7-го класса (на турецком); видео выходят на YouTube-канале AliKa Ders.",
           "now": [
-            "Опубликованы видео по первым 8 темам естествознания 7-го класса.",
+            "Опубликованы видео по первым 19 темам естествознания 7-го класса.",
             "Сценарии остальных тем написаны; идут озвучка и производство видео."
           ],
           "next": [
@@ -546,7 +546,7 @@
           "title": "授業動画",
           "summary": "単元を短い場面仕立ての授業動画で説明しています。最初の教科はトルコの7年生理科(トルコ語)で、YouTubeのAliKa Dersチャンネルで公開しています。",
           "now": [
-            "7年生理科の最初の8単元の動画を公開しました。",
+            "7年生理科の最初の19単元の動画を公開しました。",
             "残りの理科の単元の台本は完成し、ナレーションと動画制作を進めています。"
           ],
           "next": [
@@ -564,7 +564,7 @@
           "title": "수업 영상",
           "summary": "단원을 짧은 장면형 수업 영상으로 설명합니다. 첫 과목은 튀르키예 7학년 과학(튀르키예어)이며, YouTube AliKa Ders 채널에 공개하고 있습니다.",
           "now": [
-            "7학년 과학 첫 8개 단원 영상이 공개되었습니다.",
+            "7학년 과학 첫 19개 단원 영상이 공개되었습니다.",
             "나머지 과학 단원의 대본은 완성되었고, 내레이션과 영상 제작이 진행 중입니다."
           ],
           "next": [
