@@ -49,6 +49,16 @@ The site can use Cloudflare Web Analytics, a cookieless JS beacon. The DNS for
   `https://static.cloudflareinsights.com` (script) and
   `https://cloudflareinsights.com` (connect).
 
+## AI search visibility (GEO) and IndexNow
+
+- `/alika-nedir/`, `/llms.txt` and `robots.txt` come from `tools/about_page.py`. Every fact there must
+  already be on the site (home copy, guides, how-to videos); no prices, ratings or reviews.
+- IndexNow key: `src/data/indexnow.json` (public by design). The build writes it to `/<key>.txt`.
+- After each deploy, the `indexnow` job in `.github/workflows/pages.yml` runs
+  `python tools/indexnow.py --recent 2`: pages whose sitemap `lastmod` changed in the last two days
+  are reported to Bing and other IndexNow engines. It never fails the deploy. Pages without
+  `lastmod` can be reported by hand: `python tools/indexnow.py https://www.alika.tr/<path>/`.
+
 ## Social links
 
 The social profile URLs and their icons live in `src/data/social.json`. The home
