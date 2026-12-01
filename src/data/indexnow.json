@@ -1,0 +1,4 @@
+{
+  "_note": "IndexNow (https://www.indexnow.org) anahtarı. Gizli değildir: sitede /<key>.txt olarak herkese açık durur ve Bing/Yandex adresi doğrulamak için onu okur. tools/build.py dosyayı yazar, tools/indexnow.py değişen adresleri bildirir, tools/check.py dosyayı denetler. Anahtar değişirse eski dosya bir süre daha yayında kalmalı.",
+  "key": "72b1d175bb2199a674fbbd59c0bc5548"
+}

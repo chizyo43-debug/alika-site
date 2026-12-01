@@ -3472,6 +3472,9 @@ def build() -> None:
     )
     # llms.txt (https://llmstxt.org): kısa ürün özeti ve önemli sayfalar, kök dizinde.
     write_page(DIST / "llms.txt", llms_txt())
+    # IndexNow anahtar dosyası (/<key>.txt): Bing ve Yandex bildirimin siteden geldiğini bununla doğrular.
+    indexnow_key = json.loads((SRC / "data" / "indexnow.json").read_text(encoding="utf-8"))["key"]
+    write_page(DIST / f"{indexnow_key}.txt", indexnow_key)
 
     write_page(DIST / "404.html", not_found_document(locales))
 

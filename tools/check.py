@@ -866,6 +866,11 @@ def main() -> None:
     for bot in ("Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "*"):
         if f"User-agent: {bot}\nAllow: /\n" not in robots:
             errors.append(f"robots.txt must allow {bot}")
+    indexnow_key = json.loads((ROOT / "src" / "data" / "indexnow.json").read_text(encoding="utf-8")).get("key", "")
+    if not re.fullmatch(r"[a-f0-9]{32}", indexnow_key):
+        errors.append("indexnow.json: key must be 32 lowercase hex characters")
+    elif not (DIST / f"{indexnow_key}.txt").exists() or (DIST / f"{indexnow_key}.txt").read_text(encoding="utf-8") != indexnow_key:
+        errors.append("IndexNow key file is missing or does not contain only the key")
     if "Disallow" in robots or "Sitemap: https://www.alika.tr/sitemap.xml" not in robots:
         errors.append("robots.txt must not disallow anything and must name the sitemap")
 

@@ -60,3 +60,21 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # IndexNow: yayından sonra site haritasında son 2 günde değişen (lastmod) adresleri Bing ve
+  # IndexNow'a katılan arama motorlarına bildirir. Başarısız olursa yayını bozmaz.
+  indexnow:
+    runs-on: ubuntu-latest
+    needs: deploy
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wait for the new site to be served
+        run: sleep 60
+      - name: Notify IndexNow
+        run: python tools/indexnow.py --recent 2
