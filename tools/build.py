@@ -9,6 +9,7 @@ import stat
 from pathlib import Path
 from urllib.parse import quote
 
+from about_page import ABOUT_DESCRIPTION, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED, about_body, about_schemas, llms_txt, robots_txt
 from content_catalog import build_content_catalog
 
 
@@ -2045,6 +2046,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
     school_link = f'<a href="/okullar/">{esc(words["schools"])}</a>' if words.get("schools") else ""
     howto_link = f'<a href="/{HOWTO_PATH}/">{esc(words["howto"])}</a>' if words.get("howto") else ""
     tokushoho_link = '<a href="/ja/tokushoho/">特定商取引法に基づく表記</a>' if lang == "ja" else ""
+    about_link = f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>' if lang == "tr" else ""
     return f"""
     <footer class="site-footer">
       <div class="footer-brand">
@@ -2053,6 +2055,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
       </div>
       <div class="footer-links">
         <a href="{home}#hakkimizda">{esc(words["about"])}</a>
+        {about_link}
         <a href="{home}#sss">{esc(words["faq"])}</a>
         {guide_link}
         {school_link}
@@ -2375,7 +2378,7 @@ def updates_scripts(lang: str) -> str:
 
 
 
-def guide_document(locales: dict[str, dict], title: str, description: str, canonical: str, body: str, lang: str = "tr", schema_type: str = "Article", updated: tuple[str, str] = GUIDE_UPDATED, offer: bool = True) -> str:
+def guide_document(locales: dict[str, dict], title: str, description: str, canonical: str, body: str, lang: str = "tr", schema_type: str = "Article", updated: tuple[str, str] = GUIDE_UPDATED, offer: bool = True, extra_schemas: tuple[str, ...] = ()) -> str:
     article_schema = {
         "@context": "https://schema.org",
         "@type": schema_type,
@@ -2409,7 +2412,7 @@ def guide_document(locales: dict[str, dict], title: str, description: str, canon
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{esc(og_image_alt(lang))}">
-  <script type="application/ld+json">{json.dumps(article_schema, ensure_ascii=False, separators=(",", ":"))}</script>
+  <script type="application/ld+json">{json.dumps(article_schema, ensure_ascii=False, separators=(",", ":"))}</script>{"".join(f"{chr(10)}  {schema}" for schema in extra_schemas)}
 </head>
 <body>
   {header(locales, lang, offer=offer)}
@@ -3452,6 +3455,24 @@ def build() -> None:
         ),
     )
 
+    # AliKa nedir?: arama motorları ve yapay zekâ asistanları için olgusal tanıtım, kurulum adımları ve SSS.
+    about_url = f"{BASE_URL}/{ABOUT_PATH}/"
+    write_page(
+        DIST / ABOUT_PATH / "index.html",
+        guide_document(
+            locales,
+            ABOUT_TITLE,
+            ABOUT_DESCRIPTION,
+            about_url,
+            about_body(microsoft_store_url("tr", "site_alika_nedir_tr"), play_store_url("tr", "site_alika_nedir_tr", "alika_nedir")),
+            schema_type="WebPage",
+            updated=ABOUT_UPDATED,
+            extra_schemas=tuple(about_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
+        ),
+    )
+    # llms.txt (https://llmstxt.org): kısa ürün özeti ve önemli sayfalar, kök dizinde.
+    write_page(DIST / "llms.txt", llms_txt())
+
     write_page(DIST / "404.html", not_found_document(locales))
 
     # Uygulamadaki sabit, Türkçe ve anlaşılır içerik adresi.
@@ -3488,6 +3509,7 @@ def build() -> None:
     urls.append(f"{BASE_URL}/ja/tokushoho/")
     urls.extend(f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/" for guide in PUBLISHED_GUIDES)
     urls.append(school_url)
+    urls.append(about_url)
     urls.append(howto_url)
     urls.append(ders_url)
     urls.append(uk_guide_url)
@@ -3497,6 +3519,7 @@ def build() -> None:
     # lastmod yalnız gerçek güncelleme tarihi bilinen sayfalara (rehberler) yazılır; derleme günü yazılmaz.
     lastmod = {f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/": guide.get("updated", GUIDE_UPDATED)[0] for guide in PUBLISHED_GUIDES}
     lastmod.update({f"{BASE_URL}/{ja_guide['path']}/": ja_guide["updated"][0] for ja_guide in JA_GUIDES})
+    lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
@@ -3507,7 +3530,8 @@ def build() -> None:
     )
     sitemap += "</urlset>\n"
     write_page(DIST / "sitemap.xml", sitemap)
-    write_page(DIST / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
+    # Arama ve yapay zekâ tarayıcıları (Googlebot, Bingbot, Google-Extended, GPTBot, OAI-SearchBot, ChatGPT-User) açıkça izinli.
+    write_page(DIST / "robots.txt", robots_txt())
 
     generated = sum(1 for p in DIST.rglob("*") if p.is_file())
     print(f"Built {generated} files in {DIST}")
