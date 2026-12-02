@@ -39,9 +39,9 @@ FACTS = (
     ("Ne", "Ebeveyn kontrolü ve öğrenme uygulaması: ekran süresi planı + soru çözerek kontrollü ek süre."),
     ("Kimin", "ErenKa Software (AliKa ekibi). Destek: destek@alika.tr."),
     ("Platformlar", "Windows 10 ve Windows 11 (Microsoft Store); Android telefon ve tablet (Google Play); Android TV ve Windows ortak ekranda aile oyunları. iPhone, iPad ve Mac sürümü yok."),
-    ("Ücret", "Ücretli. Windows: Microsoft Store’dan tek seferlik satın alma, 7 gün ücretsiz deneme. Android: aile aboneliği, 14 gün ücretsiz deneme, 10 eşleşmiş aile cihazı. Windows satın alımı Android’i kapsamaz. Güncel fiyat mağaza sayfasında."),
-    ("Yaş", "5–18 yaş; dil, görünüm ve maskot yaşa göre değişir."),
-    ("Hazır içerik", "Türkiye ortaokul (5–8. sınıf) konu anlatımları ve soruları, 8. sınıf için LGS 2027 deneme paketi; Japonya ve Güney Kore ortaokul (7–9. sınıf) müfredatları; 6–10 yaş için görsel etkinlikler (ön sürüm). Kendi sorularınızı Excel ya da CSV ile ekleyebilirsiniz."),
+    ("Ücret", "Ücretli. Windows: abonelik değil; Microsoft Store’dan tek seferlik satın alma, 7 gün ücretsiz deneme. Android: aile aboneliği, 14 gün ücretsiz deneme, 10 eşleşmiş aile cihazı. Windows satın alımı Android’i kapsamaz. Güncel fiyat mağaza sayfasında."),
+    ("Yaş", "Uygulama 5–18 yaş içindir; dil, görünüm ve maskot yaşa göre değişir. Hazır ders içeriği ise yalnız ortaokul içindir (aşağıya bakın)."),
+    ("Hazır içerik", "Türkiye ortaokul (5–8. sınıf) konu anlatımları ve soruları; 8. sınıf için LGS 2027 deneme paketi; 7. sınıf için LGS 2028 hazırlık paketi; Japonya ve Güney Kore ortaokul (7–9. sınıf) müfredatları; 6–10 yaş için görsel etkinlikler (ön sürüm). Dersler: Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler (8. sınıfta T.C. İnkılap Tarihi ve Atatürkçülük), İngilizce, Din Kültürü ve Ahlak Bilgisi, Bilişim Teknolojileri ve Yazılım (5–6. sınıf) ya da Teknoloji ve Tasarım (7–8. sınıf). Lise (9–12. sınıf) hazır içeriği yok. Kendi sorularınızı Excel ya da CSV ile ekleyebilirsiniz."),
     ("Gizlilik", "Reklam ve üçüncü taraf takip yok; AliKa hesabı ya da e-posta kaydı yok; kullanım, profil ve öğrenme verileri cihazda kalır."),
     ("Bağlantı", "Aile cihazları aynı Wi‑Fi’da QR ya da kodla eşleşir; hesap ve bulut gerekmez; ev dışından uzaktan yönetim yok."),
 )
@@ -66,21 +66,22 @@ FAQ = (
     ),
     (
         "Soru çözerek süre kazanma nasıl çalışır?",
-        "Ebeveyn bir dakika ek süre için kaç doğru cevap gerektiğini ve günlük kazanılabilecek üst sınırı seçer. "
+        "Kural “1 dakika ek süre için gereken doğru cevap sayısı”dır: ebeveyn bu sayıyı ve günlük kazanılabilecek üst sınırı seçer. "
         "Çocuk soru çözer; doğru cevaplar bu kurala göre ek süreye dönüşür, yanlış cevap süre kazandırmaz ve ek süre günlük üst sınırı aşmaz. "
         "Android’de günlük soru sınırı ve üst üste yanlışlarda küçük bir süre cezası da açılabilir. Deneme sınavının sonuç karnesi ölçüm içindir, süre ödülü vermez.",
     ),
     (
         "Ücretli mi, deneme süresi var mı?",
-        "Evet, AliKa ücretlidir ve her platform kendi mağazasından alınır. Windows sürümü Microsoft Store’dan tek seferlik satın alınır ve 7 gün ücretsiz denenebilir. "
+        "Evet, AliKa ücretlidir ve her platform kendi mağazasından alınır. Windows sürümü abonelik değildir: Microsoft Store’dan tek seferlik satın alınır ve 7 gün ücretsiz denenebilir. "
         "Android’de aile aboneliği 14 gün ücretsiz denemeyle başlar ve 10 eşleşmiş aile cihazını kapsar; deneme bitmeden iptal edilirse ücret alınmaz. "
         "Windows satın alımı Android’i kapsamaz. Güncel fiyat mağaza sayfasında yazar.",
     ),
     (
         "Hangi dersler ve sınıflar için hazır içerik var?",
-        "Türkiye ortaokul müfredatı (5–8. sınıf) için derslere göre konu anlatımları ve sorular, 8. sınıf için LGS 2027 deneme paketi; "
+        "Türkiye ortaokul müfredatı (5–8. sınıf) için derslere göre konu anlatımları ve sorular, 8. sınıf için LGS 2027 deneme paketi, 7. sınıf için LGS 2028 hazırlık paketi (deneme formları ve ünite setleri); "
+        "Dersler: Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler (8. sınıfta T.C. İnkılap Tarihi ve Atatürkçülük), İngilizce, Din Kültürü ve Ahlak Bilgisi, Bilişim Teknolojileri ve Yazılım (5–6. sınıf) ya da Teknoloji ve Tasarım (7–8. sınıf). "
         "Japonya ortaokul (中学校 1–3, 7–9. sınıf, Japonca) ve Güney Kore ortaokul (중학교 1–3, 7–9. sınıf, Korece; 9. sınıf ön hazırlık) müfredatları. "
-        "6–10 yaş için okuma gerektirmeyen görsel etkinlikler ön sürüm olarak indirilebilir. İlkokul ve lise ders içerikleri plan aşamasındadır. "
+        "6–10 yaş için okuma gerektirmeyen görsel etkinlikler ön sürüm olarak indirilebilir. İlkokul ve lise ders içerikleri plan aşamasındadır; bugün lise (9–12. sınıf) için hazır içerik yoktur. "
         "Paketler alika.tr/icerik sayfasından indirilir; kendi sorularınızı Excel şablonuyla ya da CSV ile de ekleyebilirsiniz.",
     ),
     (
@@ -129,7 +130,7 @@ HOWTO_WINDOWS = (
     ("Rıza ve gizlilik", "Rıza ve gizlilik adımını okuyup onaylayın."),
     ("Çocuğun adı ve sınıfı", "Çocuğunuzun adını ve sınıfını girin; görünüm ve içerik buna göre ayarlanır."),
     ("Ekran süresi ve uyku saati", "Günlük ekran süresini ve uyku saatini belirleyin."),
-    ("Soru çözerek süre kazanma", "Bir dakika için kaç doğru cevap gerektiğini ve günlük üst sınırı seçin."),
+    ("Soru çözerek süre kazanma", "1 dakika ek süre için gereken doğru cevap sayısını ve günlük üst sınırı seçin."),
     ("Uygulama ve internet korumaları", "Uygulama kurallarını, web korumasını ve güvenli aramayı ayarlayın."),
     ("Güvenli Mod", "Güvenli Mod’u açın: çocuk hesabı standart hesaba geçer ve çocuk AliKa’yı durduramaz ya da kaldıramaz."),
     ("Diğer cihazlar ve özet", "İsterseniz diğer aile cihazlarını bağlayın, özeti kontrol edin. Ebeveyn panelini sonradan görev çubuğundaki AliKa simgesine sağ tıklayıp “Ebeveyn Panelini Aç” ile ve PIN’inizle açarsınız."),
@@ -141,7 +142,7 @@ HOWTO_ANDROID = (
     ("Açık bilgilendirme", "AliKa’nın ne yaptığını anlatan açık bilgilendirmeyi okuyup onaylayın."),
     ("Çocuğun adı ve sınıfı", "Çocuğunuzun adını ve sınıfını girin."),
     ("Ekran süresi ve uyku saati", "Günlük ekran süresini ve uyku saatini belirleyin."),
-    ("Soru çözerek süre kazanma", "Bir dakika için kaç doğru cevap gerektiğini, günlük üst sınırı ve günlük soru sınırını seçin."),
+    ("Soru çözerek süre kazanma", "1 dakika ek süre için gereken doğru cevap sayısını, günlük üst sınırı ve günlük soru sınırını seçin."),
     ("Uygulama ve internet korumaları", "Uygulama kurallarını ve web filtresini ayarlayın; filtre engellediğiniz siteleri kapatır, Google, YouTube ve Bing’de güvenli aramayı zorlar."),
     ("Gerekli izinler", "Kullanım erişimi, bildirim ve web filtresi için bir kez istenen VPN iznini verin; filtreleme cihazda yapılır, veri dışarı gönderilmez."),
     ("Diğer cihazlar ve özet", "İsterseniz ebeveyn telefonunu ve diğer aile cihazlarını aynı Wi‑Fi’da QR ya da kodla eşleştirin, özeti kontrol edin. Ebeveyn telefonunda kurulum 6 adımdır."),
@@ -272,7 +273,7 @@ def about_body(store_url: str, play_url: str) -> str:
           <ol>
             <li><strong>Kuralı birlikte koyun.</strong> Günlük süreyi, uygulamaları, uyku saatini ve görevleri ebeveyn belirler.</li>
             <li><strong>Plan görünür olur.</strong> Çocuk kalan süresini ve ne zaman duracağını önceden görür; sürpriz kesinti olmaz.</li>
-            <li><strong>Soru çöz, süre kazan.</strong> Kaç doğru cevabın bir dakika ettiğini ve günlük üst sınırı ebeveyn seçer; ek süre bu sınırı aşmaz.</li>
+            <li><strong>Soru çöz, süre kazan.</strong> Ebeveyn 1 dakika ek süre için gereken doğru cevap sayısını ve günlük üst sınırı seçer; ek süre bu sınırı aşmaz.</li>
             <li><strong>Haftayı konuşun.</strong> Raporlar kullanımı ve öğrenmeyi birlikte gösterir.</li>
           </ol>
         </section>
@@ -310,6 +311,13 @@ def llms_txt() -> str:
 > {SUMMARY}
 
 AliKa (Türkçe marka adı: AliKa Ebeveyn Kontrolü; İngilizce: AliKa Parental Control) is a paid parental control and learning app for Windows 10/11 and Android, made by ErenKa Software. Parents set daily screen time, app rules, bedtime and tasks; the child sees the plan and can earn limited extra time by answering school questions under a rule and daily cap the parent sets. No ads, no AliKa account, core data stays on the device. There is no iPhone, iPad or Mac version.
+
+Key facts that are often confused:
+
+- Pricing: the Windows version is NOT a subscription; it is a one-time purchase in the Microsoft Store (7-day free trial). Android is a family subscription in Google Play (14-day free trial, 10 paired family devices). The Windows purchase does not include Android.
+- Reward rule: the parent sets how many correct answers are needed for 1 minute of extra time, plus a daily cap. Wrong answers never earn time.
+- Ages vs. grades: the app is designed for ages 5–18, but ready-made school content covers middle school only: Türkiye grades 5–8 (Turkish curriculum, LGS exam practice), Japan and South Korea grades 7–9. There is no high-school (grades 9–12) content for Türkiye.
+- No remote management from outside the home and no location tracking; family devices pair on the same Wi‑Fi.
 
 ## Bir bakışta
 
