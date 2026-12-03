@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-11-20", "20 Kasım 2026")
+HOWTO_UPDATED = ("2026-12-03", "3 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1743,6 +1743,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Ebeveyn paneli → Kütüphane → İçerik Ekle: doğrulanmış içerik indirme, ChatGPT ile soru bankası ya da “İçe Aktar” ile CSV dosyası. Eklenen içerik Onay Bekleyenler’e düşer; “Kullanıma aç” ya da “Reddet”. Kendi sorularınız için Sorular → Soru bankası → “Soru ekle” ya da “Toplu ekle”."),
                 ("Android", "Profil → Ebeveyn araçları → Sorular → Kütüphane ve içerik: kartın istem hazırlayıcısı ülkeye, sınıfa ve derse göre istem hazırlar; “CSV ile konu anlatımı ve soru ekle” dosyaları alır. Önizlemede “Onayla ve Kütüphane’ye ekle”. Çocuk “Kütüphanemi aç” ile okur."),
+            ),
+        },
+        {
+            "code": "c4",
+            "title": "Okulda işlenen konular ve soru kapsamı",
+            "youtube": "FMhGwh_ntfM",
+            "duration": ("1:12", "PT1M12S"),
+            "published": "2026-11-20",
+            "summary": "Soruların yalnız okulda işlenen konulardan gelmesini sağlayabilirsiniz. “Yalnız işlenen konulardan soru sor” kapalıyken onaylı Kütüphane’nin tamamı kullanılır; açıkken ödül testi, günlük tekrar ve sınav yalnız işlendi diye işaretlenen konulardan sorar. Hiç konu işaretli değilse çocuk soru çözmeden önce kendi konularını seçer. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Sorular → “Öğrenilen konular ve soru kapsamı”. “Kütüphanedeki konular” listesinde bütün sınıfı, bir dersi ya da tek konuyu işaretlersiniz; “İşlenen konular” listesinde tarih ve “Geri al” var. Çocuk Öğrenme Merkezi → “Okulda işlediklerim” ile kendi konularını seçer."),
+                ("Android", "Profil → Ebeveyn araçları → Sorular → aynı kart. Çocuk ana ekrandaki “Okulda işlediklerim” düğmesiyle konularını işaretler; bu işaretler panelde “çocuk işaretledi” etiketiyle görünür. Sizin koyduğunuz işareti çocuk kaldıramaz."),
             ),
         },
     )},
