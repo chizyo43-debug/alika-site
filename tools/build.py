@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-03", "3 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-04", "4 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1755,6 +1755,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Ebeveyn paneli → Sorular → “Öğrenilen konular ve soru kapsamı”. “Kütüphanedeki konular” listesinde bütün sınıfı, bir dersi ya da tek konuyu işaretlersiniz; “İşlenen konular” listesinde tarih ve “Geri al” var. Çocuk Öğrenme Merkezi → “Okulda işlediklerim” ile kendi konularını seçer."),
                 ("Android", "Profil → Ebeveyn araçları → Sorular → aynı kart. Çocuk ana ekrandaki “Okulda işlediklerim” düğmesiyle konularını işaretler; bu işaretler panelde “çocuk işaretledi” etiketiyle görünür. Sizin koyduğunuz işareti çocuk kaldıramaz."),
+            ),
+        },
+        {
+            "code": "c5",
+            "title": "Deneme sınavı ve LGS denemesi",
+            "youtube": "6g554bwbtK0",
+            "duration": ("1:22", "PT1M22S"),
+            "published": "2026-12-04",
+            "summary": "İki tür sınav planlayabilirsiniz. Deneme sınavı Kütüphane’deki onaylı sorulardan hazırlanır; süreyi, soru sayısını ve dersleri siz seçersiniz. LGS denemesi, alika.tr’den Kütüphane’ye eklenen LGS paketindeki formlarla, sözel ve sayısal iki oturum hâlinde gerçek sınav sırasıyla yapılır. Bitince sonuç karnesi görünür. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Deneme sınavı: “Deneme sınavını etkinleştir”, süre, soru sayısı, dersler; tarih ve saat girip “Sınav ekle”, sonra “Kaydet”. “Sınavı başlat” sınavı hemen açar. Aynı sayfadaki “LGS denemesi” kartında form, kapsam ve ara seçilip “Takvime ekle”. Sonuçlar “Geçmiş sınav sonuçları” ve “LGS sonuçları” listelerinde."),
+                ("Android", "Profil → Ek özellikler → “Sınav modu”. Kartlar Profil → Ebeveyn araçları → Sorular’da. Çocuk çözdüğü LGS denemelerinin sonucuna ana ekrandaki “Denemelerim” düğmesinden bakar."),
             ),
         },
     )},
