@@ -1795,6 +1795,18 @@ HOWTO_GROUPS = (
                 ("Android", "Profil → Ek özellikler → “Odak modu”. Ayarlar Kurallar → “Odak modu” kartında. Çocuk ana ekrandaki “Odak modu” düğmesiyle başlar (“Hazırım, odağı başlat”)."),
             ),
         },
+        {
+            "code": "d3",
+            "title": "Süre hediye etme ve rozetler",
+            "youtube": "r3BR8BZjAIc",
+            "duration": ("1:07", "PT1M7S"),
+            "published": "2026-12-04",
+            "summary": "Çocuğa yalnız o gün geçerli ek süre hediye edebilirsiniz; hediye uyku saatini aşmaz. Rozetleri siz vermezsiniz: çocuk soru çözdükçe ve üst üste günlerde çalıştıkça kendiliğinden açılır. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Ödüller → “Süre hediye et”: ek sürenin hedefini seçin (toplam süre ya da süre sınırı olan bir uygulama veya site), hazır sürelerden birine basın ya da dakikayı yazıp “Ver”e basın. “Bugünkü ek süreler” kartındaki “Sıfırla”, bugün verilen ve kazanılan bütün ek süreyi siler. Seri ve açılan rozetler aynı sayfada."),
+                ("Android", "Panel ana sayfası → “Süre hediye et”: hazır süreler. Çocuk ana ekranındaki “Rozetlerim” kartında kazandığı ve devam eden rozetleri görür; seri ve rozet sayısı Profil → “Ödüller ve hedefler” bölümünde."),
+            ),
+        },
     )},
     {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": ()},
     {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
