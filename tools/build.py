@@ -1783,6 +1783,18 @@ HOWTO_GROUPS = (
                 ("Android", "Profil → Ek özellikler → “Gerçek hayat görevleri” ve “Ödev kapısı”. Görevler Panel → “Dış dünya görevleri” kartında (“Çocuğa ata”, “Onayla”, “Geri gönder”). Çocuk ana ekrandaki görev kartında “Tamamladım”a basar."),
             ),
         },
+        {
+            "code": "d2",
+            "title": "Odak modu",
+            "youtube": "mNpi7uHlavo",
+            "duration": ("1:04", "PT1M4S"),
+            "published": "2026-12-04",
+            "summary": "Odak modunda çocuk ekranı kendi isteğiyle bırakır. Ekrandan uzak kaldığı süre ölçülür; ödül için en kısa süreyi geçerse ekran süresi kazanır. Ödül oranını, günlük tavanı ve iki oturum arasındaki beklemeyi siz seçersiniz. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Çalışma planı → “Odak Modu”: ödül için en kısa süre, ödül oranı, günlük ödül tavanı, iki oturum arası bekleme; “Kaydet”. Çocuk soru çözme penceresindeki “Odağı Başlat” ile başlar, dönünce “Odağı Bitir”e basar. Arada başka bir pencereye geçerse oturum kesilir ve ödül verilmez."),
+                ("Android", "Profil → Ek özellikler → “Odak modu”. Ayarlar Kurallar → “Odak modu” kartında. Çocuk ana ekrandaki “Odak modu” düğmesiyle başlar (“Hazırım, odağı başlat”)."),
+            ),
+        },
     )},
     {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": ()},
     {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
