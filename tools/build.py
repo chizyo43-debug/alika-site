@@ -1770,7 +1770,20 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "gorev-ve-odul", "title": "Görev ve ödül", "lead": "Görevler, odak modu, süre hediye etme ve raporlar.", "videos": ()},
+    {"key": "gorev-ve-odul", "title": "Görev ve ödül", "lead": "Görevler, odak modu, süre hediye etme ve raporlar.", "videos": (
+        {
+            "code": "d1",
+            "title": "Görevler ve “önce ödev” kapısı",
+            "youtube": "ofJs2U46q0E",
+            "duration": ("1:13", "PT1M13S"),
+            "published": "2026-12-04",
+            "summary": "Çocuğunuza evde ya da dışarıda yapılacak görevler verirsiniz. Çocuk tamamladığını bildirir; siz onaylayınca ödül süresi eklenir. AliKa görevin yapıldığını kendisi ölçmez, son karar sizindir. Ödev kapısı açıkken bekleyen ödev veya görev bitene kadar serbest ekran süresi kullanılamaz. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Görevler → “Yeni görev”: görev adı, tür (genel görev, kitap bitirme, ekran dışı görev · 2×), ödül süresi, “Görevi ekle”. “Görev listesi”nde “Onayla” ya da “Reddet”. “Görev ayarları”nda günlük sınırlar ve ödev kapısı. Çocuk Öğrenme Merkezi → “Görevler”de “Tamamladım”a basar."),
+                ("Android", "Profil → Ek özellikler → “Gerçek hayat görevleri” ve “Ödev kapısı”. Görevler Panel → “Dış dünya görevleri” kartında (“Çocuğa ata”, “Onayla”, “Geri gönder”). Çocuk ana ekrandaki görev kartında “Tamamladım”a basar."),
+            ),
+        },
+    )},
     {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": ()},
     {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
 )
