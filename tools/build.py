@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-05", "5 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-06", "6 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1832,7 +1832,20 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": ()},
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": (
+        {
+            "code": "e1",
+            "title": "Cihaz ekleme: QR ve 6 haneli kod",
+            "youtube": "IWBuZ0jumyY",
+            "duration": ("1:27", "PT1M27S"),
+            "published": "2026-12-06",
+            "summary": "Aileye yeni cihaz, abonelik hangi telefondaysa o telefondan eklenir. Katılacak cihaz bir QR kodu gösterir, abonelik telefonu bu kodu okutur; iki ekranda aynı 6 haneli doğrulama kodu görünürse eşleşmeyi onaylarsınız. Önce Windows bilgisayar, sonra çocuğun telefonu.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → menünün altındaki “Cihaz ekle” → “Telefonu bağla”: QR kodu ve 6 haneli kısa kod (3 dakika geçerli). Telefonda kod onaylanınca iki ekrandaki doğrulama kodunu karşılaştırıp “Kodlar aynı, onayla”. İki cihaz aynı Wi-Fi ağında olmalı."),
+                ("Android", "Abonelik telefonu: Cihazlar → “Cihaz Ekle” ile QR kodunu okutun ya da “6 haneli kısa kodla eşleştir” ile bilgisayardaki kodu girin; cihaza ailedeki adını verip “Adı kaydet ve bitir”. Çocuğun telefonu: o telefondaki ebeveyn paneli → Cihazlar → “Aileye Katıl”; çıkan QR kodunu abonelik telefonunda okutun, doğrulama kodları aynıysa “Onayla ve Katıl”. Ekleme sırasında abonelik telefonu internete bağlı olmalı."),
+            ),
+        },
+    )},
     {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
 )
 
