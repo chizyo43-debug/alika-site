@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-04", "4 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-05", "5 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1805,6 +1805,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Ebeveyn paneli → Ödüller → “Süre hediye et”: ek sürenin hedefini seçin (toplam süre ya da süre sınırı olan bir uygulama veya site), hazır sürelerden birine basın ya da dakikayı yazıp “Ver”e basın. “Bugünkü ek süreler” kartındaki “Sıfırla”, bugün verilen ve kazanılan bütün ek süreyi siler. Seri ve açılan rozetler aynı sayfada."),
                 ("Android", "Panel ana sayfası → “Süre hediye et”: hazır süreler. Çocuk ana ekranındaki “Rozetlerim” kartında kazandığı ve devam eden rozetleri görür; seri ve rozet sayısı Profil → “Ödüller ve hedefler” bölümünde."),
+            ),
+        },
+        {
+            "code": "d4",
+            "title": "Rapor ve Öğrenme ekranları",
+            "youtube": "qS3cmAja190",
+            "duration": ("1:10", "PT1M10S"),
+            "published": "2026-12-05",
+            "summary": "Rapor, cihazın ne kadar ve ne zaman kullanıldığını gösterir. Öğrenme ise çözülen soruları, güçlü ve zayıf konuları ve çalışma önerilerini bir araya getirir. Az soru çözülen konular için yorum yapılmaz. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Rapor: dönemi seçin (son 7 / 30 gün); günlere göre ekran süresi, bugünün saatlik kullanımı, en çok kullanılan uygulamalar, son olaylar, konu bazlı soru başarısı (baştan beri) ve tarama geçmişi (“Yalnız video” süzgeci). Ebeveyn paneli → Öğrenme: çözülen soru, doğruluk oranı, çalışılan gün, sınav; zayıf ve güçlü konular, çalışma önceliği ve kendini geliştirme planı."),
+                ("Android", "Panel ana sayfası → “Raporlar”: Haftalık Rapor, Web / Video Geçmişi ve Olaylar sekmeleri. Aynı sayfadaki “Öğrenme” kartı, Windows’taki Öğrenme sayfasıyla aynı içeriği açar."),
             ),
         },
     )},
