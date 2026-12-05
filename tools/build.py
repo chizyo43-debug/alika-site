@@ -1819,6 +1819,18 @@ HOWTO_GROUPS = (
                 ("Android", "Panel ana sayfası → “Raporlar”: Haftalık Rapor, Web / Video Geçmişi ve Olaylar sekmeleri. Aynı sayfadaki “Öğrenme” kartı, Windows’taki Öğrenme sayfasıyla aynı içeriği açar."),
             ),
         },
+        {
+            "code": "d5",
+            "title": "Çalışma planı",
+            "youtube": "hQZ5-FuZn34",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-05",
+            "summary": "Çalışma planı, her ders için haftalık soru hedefini ve hangi gün hangi konunun çalışılacağını tutar; AliKa günün tekrar sorularını ve haftalık sınavı bu plana göre hazırlar. Plan her hafta yeniden kaydedilmelidir: kaydedilmeyen haftada günün tekrarı ve haftalık sınav durur, pazar akşamı hatırlatma gelir. Önce Windows’ta, sonra Android’de.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Çalışma planı: “Çalışma Planı” anahtarı; “Bu haftanın soru hedefleri”nde “Ders ekle” ile ders ve haftalık soru sayısı; “Haftalık takvim”de gün, saat, tür (Çalışma, Ödev, Sınav), ders ve konu; “Sınavlar ve zayıf konular”da haftalık sınav günü, zayıf konu eşiği ve “Zayıf konu seti yazdır”; Kaydet. Çocuk için “Günün tekrarı”, Öğrenme Merkezi kapalıyken sistem tepsisindeki AliKa menüsünde."),
+                ("Android", "Profil → Ebeveyn araçları → Ek özellikler → “Çalışma planı”; ardından Sorular → “Çalışma planı ve haftalık takvim”: haftalık hedefler (Ders:Soru), takvim dilimleri, zayıf konu eşiği ve PDF çalışma kâğıdı; Kaydet. Çocuk günün konularını ana ekrandaki “Bugünkü çalışmalarım” kartından açar."),
+            ),
+        },
     )},
     {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim ve kardeş profilleri.", "videos": ()},
     {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
