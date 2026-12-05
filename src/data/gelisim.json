@@ -1,6 +1,6 @@
 {
   "_note": "alika.tr/gelisim (diğer diller: /<dil>/changelog/) sayfasının verisi. Her kayıtta platform başına güncel aşama ve geçmiş; metinler 9 dilde. Bildirenin adı yazılmaz; güvenlik açıkları düzeltme yayınlanmadan anlatılmaz.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-06",
   "stages": ["bildirildi", "dogrulandi", "duzeltiliyor", "duzeltildi", "gonderildi", "incelemede", "yayinda"],
   "side_stages": ["tekrarlanamadi", "kismen"],
   "firebase": {
@@ -520,11 +520,13 @@
       "id": "android-pil-izni",
       "kind": "sorun",
       "votes": true,
-      "platforms": {"android": {"stage": "duzeltildi"}},
+      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
       "history": [
         {"date": "2026-11-27", "platform": "android", "stage": "bildirildi"},
         {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
-        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"}
+        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"},
+        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
+        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
       ],
       "text": {
         "tr": {
@@ -578,10 +580,12 @@
       "id": "android-go-ustte-gosterme",
       "kind": "sorun",
       "votes": true,
-      "platforms": {"android": {"stage": "duzeltildi"}},
+      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
       "history": [
         {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
-        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"}
+        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"},
+        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
+        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
       ],
       "text": {
         "tr": {
@@ -851,6 +855,246 @@
             "공유 화면을 닫았다가 다시 열면 게임이 새로 준비되고, 마스코트와 타이머가 앞에 남지 않습니다.",
             "숨겨진 창은 더 이상 전체 화면으로 간주되어 타이머를 막지 않습니다.",
             "라이브러리에 국가 코드 대신 국가 이름이 표시되고, '실제 비율과 다릅니다.' 안내는 콘텐츠 언어로 나옵니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "windows-1-2-24",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {"windows": {"stage": "incelemede", "version": "1.2.24"}},
+      "history": [
+        {"date": "2026-12-06", "platform": "windows", "stage": "gonderildi"},
+        {"date": "2026-12-06", "platform": "windows", "stage": "incelemede"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Yeni marka simgesi: kepli A.",
+            "Kilit ekranı: «Ebeveyn girişi» PIN kutusu her ekran boyutunda görünür; süresi devam eden uygulama için «… ile devam et» düğmesi var; tam kilitte arka plandaki sesler kısılır.",
+            "Bir uygulamaya günlük toplamdan uzun süre verildiyse ya da «Toplam süreden ayrı» işaretliyse, toplam bitince o uygulama kendi süresi bitene kadar açık kalır.",
+            "Ek süre kilidi açmazsa nedeni gösterilir; süre aktarma açılıp kapatılabilir ve günlük tavan seçilebilir.",
+            "İlkokul: yaş seçimi, 6 yaş için öğrenilen harfler, soruları sesli okuma, ses paketini dosyadan ekleme.",
+            "Web panelinde «PIN'i unuttum»: kurtarma koduyla yeni PIN (kod artık 8 karakter).",
+            "Kurulum sırasında uyku kilidi gelmez; varsayılan uyku saati 23:00; pencere başlığı seçilen dilde.",
+            "Soru penceresi tek kopya açılır; kütüphane onayında toplu kaldırma."
+          ]
+        },
+        "en": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "New brand icon: the graduation-cap A.",
+            "Lock screen: the \"Parent sign-in\" PIN box is visible on every screen size; a \"Continue with …\" button appears for an app that still has time; background sounds are muted during a full lock.",
+            "If an app was given more time than the daily total, or \"Separate from total time\" is ticked, that app stays open until its own time runs out after the total ends.",
+            "When extra time does not unlock the screen, the reason is shown; time transfer can be turned on or off with a daily cap.",
+            "Primary school: age selection, learned letters for age 6, questions read aloud, and adding a voice pack from a file.",
+            "\"I forgot my PIN\" in the web panel: set a new PIN with the recovery code (now 8 characters).",
+            "No bedtime lock during setup; default bedtime is 23:00; the window title follows the chosen language.",
+            "The question window opens only once; bulk removal in Library approval."
+          ]
+        },
+        "de": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Neues Markensymbol: das A mit Doktorhut.",
+            "Sperrbildschirm: Das PIN-Feld unter „Eltern-Anmeldung“ ist bei jeder Bildschirmgröße sichtbar; für eine App mit Restzeit gibt es „Mit … fortfahren“; bei voller Sperre werden Hintergrundtöne stummgeschaltet.",
+            "Hat eine App mehr Zeit als das Tagesgesamt oder ist „Getrennt von der Gesamtzeit“ markiert, bleibt sie nach Ende des Gesamts offen, bis ihre eigene Zeit abläuft.",
+            "Hebt Zusatzzeit die Sperre nicht auf, wird der Grund angezeigt; Zeitübertragung lässt sich ein- und ausschalten, mit Tageshöchstwert.",
+            "Grundschule: Altersauswahl, gelernte Buchstaben für 6-Jährige, vorgelesene Fragen und Sprachpaket aus Datei hinzufügen.",
+            "„PIN vergessen“ im Web-Panel: neue PIN mit dem Wiederherstellungscode (jetzt 8 Zeichen).",
+            "Keine Schlafenszeit-Sperre während der Einrichtung; Standard-Schlafenszeit 23:00; der Fenstertitel folgt der gewählten Sprache.",
+            "Das Fragenfenster öffnet sich nur einmal; Mehrfachentfernen in der Bibliotheksfreigabe."
+          ]
+        },
+        "es": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Nuevo icono de marca: la A con birrete.",
+            "Pantalla de bloqueo: el cuadro de PIN de «Acceso para padres» se ve en cualquier tamaño de pantalla; aparece «Continuar con …» para una app que aún tiene tiempo; los sonidos de fondo se silencian en el bloqueo total.",
+            "Si una app tiene más tiempo que el total diario, o está marcado «Separado del tiempo total», sigue abierta al acabar el total hasta que se agote su propio tiempo.",
+            "Si el tiempo extra no desbloquea la pantalla, se muestra el motivo; la transferencia de tiempo se puede activar o desactivar, con un tope diario.",
+            "Primaria: selección de edad, letras aprendidas para 6 años, preguntas leídas en voz alta y añadir un paquete de voz desde un archivo.",
+            "«Olvidé mi PIN» en el panel web: nuevo PIN con el código de recuperación (ahora de 8 caracteres).",
+            "Sin bloqueo de hora de dormir durante la configuración; hora de dormir predeterminada 23:00; el título de la ventana sigue el idioma elegido.",
+            "La ventana de preguntas se abre una sola vez; eliminación múltiple en la aprobación de la Biblioteca."
+          ]
+        },
+        "fr": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Nouvelle icône de marque : le A au mortier.",
+            "Écran de verrouillage : la zone PIN de « Accès parent » est visible sur toutes les tailles d'écran ; un bouton « Continuer avec … » apparaît pour une appli qui a encore du temps ; les sons d'arrière-plan sont coupés en verrouillage complet.",
+            "Si une appli a reçu plus de temps que le total quotidien, ou si « Séparé du temps total » est coché, elle reste ouverte après la fin du total jusqu'à la fin de son propre temps.",
+            "Quand le temps supplémentaire ne déverrouille pas l'écran, la raison s'affiche ; le transfert de temps peut être activé ou désactivé, avec un plafond quotidien.",
+            "École primaire : choix de l'âge, lettres apprises pour 6 ans, questions lues à voix haute et ajout d'un pack vocal depuis un fichier.",
+            "« J’ai oublié mon code PIN » dans le panneau web : nouveau PIN avec le code de récupération (désormais 8 caractères).",
+            "Pas de verrouillage du coucher pendant l'installation ; heure du coucher par défaut 23:00 ; le titre de la fenêtre suit la langue choisie.",
+            "La fenêtre de questions ne s'ouvre qu'une fois ; suppression groupée dans l'approbation de la Bibliothèque."
+          ]
+        },
+        "pt": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Novo ícone da marca: o A com capelo.",
+            "Tela de bloqueio: a caixa de PIN de \"Acesso dos pais\" aparece em qualquer tamanho de tela; há o botão \"Continuar com …\" para um app que ainda tem tempo; os sons de fundo são silenciados no bloqueio total.",
+            "Se um app recebeu mais tempo que o total diário, ou \"Separado do tempo total\" está marcado, ele fica aberto após o fim do total até acabar o próprio tempo.",
+            "Quando o tempo extra não desbloqueia a tela, o motivo é mostrado; a transferência de tempo pode ser ligada ou desligada, com limite diário.",
+            "Ensino fundamental I: escolha da idade, letras aprendidas para 6 anos, perguntas lidas em voz alta e pacote de voz adicionado de um arquivo.",
+            "\"Esqueci o PIN\" no painel web: novo PIN com o código de recuperação (agora com 8 caracteres).",
+            "Sem bloqueio de hora de dormir durante a configuração; hora de dormir padrão 23:00; o título da janela segue o idioma escolhido.",
+            "A janela de perguntas abre uma só vez; remoção em lote na aprovação da Biblioteca."
+          ]
+        },
+        "ru": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "Новый значок бренда: буква A в академической шапочке.",
+            "Экран блокировки: поле PIN «Вход для родителей» видно при любом размере экрана; для приложения, у которого ещё есть время, есть кнопка «Продолжить с …»; при полной блокировке фоновые звуки приглушаются.",
+            "Если приложению дано больше времени, чем дневной лимит, или отмечено «Отдельно от общего времени», после окончания общего времени оно остаётся открытым, пока не кончится его собственное время.",
+            "Если дополнительное время не снимает блокировку, показывается причина; перенос времени можно включать и выключать, с дневным пределом.",
+            "Начальная школа: выбор возраста, выученные буквы для 6 лет, чтение вопросов вслух и добавление голосового пакета из файла.",
+            "«Я забыл PIN-код» в веб-панели: новый PIN по коду восстановления (теперь 8 символов).",
+            "Во время настройки нет блокировки отхода ко сну; время сна по умолчанию 23:00; заголовок окна на выбранном языке.",
+            "Окно вопросов открывается только один раз; массовое удаление при одобрении в Библиотеке."
+          ]
+        },
+        "ja": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "新しいブランドアイコン：角帽をかぶった A。",
+            "ロック画面：「保護者ログイン」の PIN 欄がどの画面サイズでも表示されます。時間が残っているアプリには「… で続ける」ボタンが出ます。完全ロック中は背景の音が消音されます。",
+            "アプリに1日の合計より長い時間を設定した場合、または「合計時間とは別」にチェックした場合、合計が終わってもそのアプリは自分の時間が終わるまで使えます。",
+            "追加時間でロックが解除されないときは理由が表示されます。時間の受け渡しはオン／オフでき、1日の上限も選べます。",
+            "小学校：年齢の選択、6歳向けの習った文字、問題の読み上げ、音声パックのファイルからの追加。",
+            "Web パネルに「PINを忘れた」：回復コードで新しい PIN を設定（コードは8文字に）。",
+            "セットアップ中は就寝ロックがかかりません。就寝時刻の既定は 23:00、ウィンドウのタイトルは選んだ言語で表示されます。",
+            "問題ウィンドウは1つだけ開きます。ライブラリの承認でまとめて削除できます。"
+          ]
+        },
+        "ko": {
+          "title": "Windows 1.2.24",
+          "points": [
+            "새 브랜드 아이콘: 학사모를 쓴 A.",
+            "잠금 화면: '보호자 로그인' PIN 입력란이 모든 화면 크기에서 보입니다. 시간이 남은 앱에는 '… 계속하기' 버튼이 나타나고, 전체 잠금 중에는 배경 소리가 음소거됩니다.",
+            "앱에 하루 전체 시간보다 긴 시간을 주었거나 '총 시간과 별도'를 선택하면, 전체 시간이 끝난 뒤에도 그 앱은 자기 시간이 끝날 때까지 열려 있습니다.",
+            "추가 시간으로 잠금이 풀리지 않으면 이유가 표시됩니다. 시간 이전은 켜고 끌 수 있고 하루 상한을 정할 수 있습니다.",
+            "초등학교: 나이 선택, 6세용 배운 글자, 문제 소리 내어 읽기, 파일에서 음성 팩 추가.",
+            "웹 패널의 'PIN을 잊었습니다': 복구 코드로 새 PIN 설정(코드는 이제 8자).",
+            "설정 중에는 취침 잠금이 걸리지 않습니다. 기본 취침 시간은 23:00이며 창 제목은 선택한 언어로 표시됩니다.",
+            "문제 창은 한 번만 열립니다. 라이브러리 승인에서 여러 항목을 한꺼번에 삭제할 수 있습니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "android-0-3-20",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
+      "history": [
+        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
+        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
+      ],
+      "text": {
+        "tr": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Yeni simge: kepli A.",
+            "Ebeveyn telefonundan ağ üzerinden ek süre verebilirsiniz; ek süre kilidi açmazsa nedeni görünür.",
+            "Bir uygulamaya günlük toplamdan uzun süre verildiyse ya da «Toplam süreden ayrı» işaretliyse, toplam bitince o uygulama kendi süresi kadar açık kalır.",
+            "İlkokul: yaş seçimi, 6 yaş için harfler, soruları sesli okuma.",
+            "Uyku saatinde PIN ile izin verilen uygulamanın sesi kesilmez.",
+            "Kurulum her telefonda tamamlanır."
+          ]
+        },
+        "en": {
+          "title": "Android 0.3.20",
+          "points": [
+            "New icon: the graduation-cap A.",
+            "Give extra time from the parent phone over the network; if it does not unlock, the reason is shown.",
+            "If an app has more time than the daily total, or \"Separate from total time\" is ticked, it stays open for its own time after the total ends.",
+            "Primary school: age selection, letters for age 6, questions read aloud.",
+            "At bedtime, an app allowed with the PIN keeps its sound.",
+            "Setup completes on every phone."
+          ]
+        },
+        "de": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Neues Symbol: das A mit Doktorhut.",
+            "Extrazeit vom Elternhandy über das Netzwerk geben; entsperrt sie nicht, wird der Grund angezeigt.",
+            "Hat eine App mehr Zeit als das Tagesgesamt oder ist „Getrennt von der Gesamtzeit“ markiert, bleibt sie nach dem Gesamt für ihre eigene Zeit offen.",
+            "Grundschule: Altersauswahl, Buchstaben für 6-Jährige, vorgelesene Fragen.",
+            "Zur Schlafenszeit behält eine per PIN erlaubte App ihren Ton.",
+            "Die Einrichtung klappt auf jedem Handy."
+          ]
+        },
+        "es": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Nuevo icono: la A con birrete.",
+            "Da tiempo extra desde el móvil del padre por la red; si no desbloquea, se muestra el motivo.",
+            "Si una app tiene más tiempo que el total diario, o está marcado «Separado del tiempo total», sigue abierta su propio tiempo al acabar el total.",
+            "Primaria: selección de edad, letras para 6 años, preguntas leídas en voz alta.",
+            "A la hora de dormir, una app permitida con PIN conserva el sonido.",
+            "La configuración termina en todos los móviles."
+          ]
+        },
+        "fr": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Nouvelle icône : le A au mortier.",
+            "Donnez du temps en plus depuis le téléphone du parent via le réseau ; s'il ne déverrouille pas, la raison s'affiche.",
+            "Si une appli a plus de temps que le total quotidien, ou si « Séparé du temps total » est coché, elle reste ouverte pour son propre temps.",
+            "École primaire : choix de l'âge, lettres pour 6 ans, questions lues à voix haute.",
+            "Au coucher, une appli autorisée par PIN garde le son.",
+            "L'installation aboutit sur chaque téléphone."
+          ]
+        },
+        "pt": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Novo ícone: o A com capelo.",
+            "Dê tempo extra pelo celular dos pais via rede; se não desbloquear, o motivo aparece.",
+            "Se um app tem mais tempo que o total diário, ou \"Separado do tempo total\" está marcado, ele fica aberto pelo próprio tempo após o total.",
+            "Ensino fundamental I: escolha da idade, letras para 6 anos, perguntas lidas em voz alta.",
+            "Na hora de dormir, um app liberado com PIN mantém o som.",
+            "A configuração termina em qualquer celular."
+          ]
+        },
+        "ru": {
+          "title": "Android 0.3.20",
+          "points": [
+            "Новый значок: буква A в академической шапочке.",
+            "Дополнительное время можно дать с телефона родителя по сети; если блокировка не снята, видна причина.",
+            "Если у приложения больше времени, чем дневной лимит, или отмечено «Отдельно от общего времени», оно остаётся открытым своё время.",
+            "Начальная школа: выбор возраста, буквы для 6 лет, чтение вопросов вслух.",
+            "Во время сна приложение, разрешённое по PIN, не теряет звук.",
+            "Настройка завершается на любом телефоне."
+          ]
+        },
+        "ja": {
+          "title": "Android 0.3.20",
+          "points": [
+            "新しいアイコン：角帽をかぶった A。",
+            "保護者のスマホからネットワーク経由で追加時間をあげられます。解除されないときは理由が表示されます。",
+            "アプリに1日の合計より長い時間がある場合、または「合計時間とは別」にチェックした場合、合計が終わってもそのアプリは自分の時間だけ使えます。",
+            "小学校：年齢の選択、6歳向けの文字、問題の読み上げ。",
+            "就寝時間に PIN で許可したアプリの音が消えません。",
+            "どのスマホでもセットアップを完了できます。"
+          ]
+        },
+        "ko": {
+          "title": "Android 0.3.20",
+          "points": [
+            "새 아이콘: 학사모를 쓴 A.",
+            "보호자 휴대폰에서 네트워크로 추가 시간을 줄 수 있습니다. 잠금이 풀리지 않으면 이유가 표시됩니다.",
+            "앱에 하루 전체 시간보다 긴 시간이 있거나 '총 시간과 별도'를 선택하면, 전체 시간이 끝나도 그 앱은 자기 시간만큼 열려 있습니다.",
+            "초등학교: 나이 선택, 6세용 글자, 문제 소리 내어 읽기.",
+            "취침 시간에 PIN으로 허용한 앱의 소리가 꺼지지 않습니다.",
+            "모든 휴대폰에서 설정을 마칠 수 있습니다."
           ]
         }
       }
