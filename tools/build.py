@@ -1832,7 +1832,7 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri ve çocuğun gördüğü ekranlar.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar ve kendi telefonunuzu çocuğa verirken paylaşım modu.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
@@ -1867,6 +1867,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Kilit ekranında “Neden kilitli?”, bugünkü kullanım ve “Ebeveyninden mesaj”; kilidi ebeveyn “Ebeveyn girişi” ve PIN ile açar. Kalan süre sayacını gizlemek için ebeveyn paneli → Ayarlar → Genel → “Kalan süre sayacını ekranda göster”. Çocuk kilitte “Aileme mesaj gönder” ile yazar; teslim, okundu ve yanıt “Mesajlarım”da görünür, okundu ve yanıtı aynı bilgisayardaki ebeveyn paneli yazar."),
                 ("Android", "Kilit ekranı engelli uygulamada, uygulama ya da günlük süre bitince ve uyku saatinde gelir. Kalan süre bildirimde görünür; süre baloncuğu ebeveyn paneli → Ayarlar → “Yüzen süre baloncuğu” ile açılır. Çocuk kilitte “Ebeveynime geri bildirim gönder” ile ya da baloncuğa dokunarak yazar; mesaj ebeveyn telefonuna AliKa bildirimi olarak gelir. Mesajlar yalnız aynı ağdaki eşleşmiş aile cihazları arasında gider."),
+            ),
+        },
+        {
+            "code": "e5",
+            "title": "Paylaşım modu: kendi telefonunuzu çocuğa verirken",
+            "youtube": "aVK6kotzbpU",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-08",
+            "summary": "Telefon sizinse ve çocuğunuz ara sıra kullanıyorsa paylaşım modu, telefon çocuktayken yalnız izin verdiğiniz uygulamaları ve süreyi açar. “Çocuğa açık uygulamalar” listesi boşsa engellediklerinizin dışındaki bütün uygulamalar açılır; arama, mesaj ve ayarlar her zaman açıktır. Telefonu geri aldığınızda AliKa PIN’inizle kendi kullanımınıza dönersiniz; sizin kullanımınız çocuğun süresinden düşmez. Yalnız Android.",
+            "where": (
+                ("Windows", "Windows’ta paylaşım modu yoktur. Aynı bilgisayarı kullanan kardeşler için “Kardeşler: profil ekleme ve geçiş” videosuna bakın."),
+                ("Android", "Kurulumdaki “Bu telefon kimin?” adımında “Ortak kullanılan telefon” ya da ebeveyn paneli → Profil → Ebeveyn araçları → “Paylaşım” → “Paylaşım modu açık”. Aynı ekranda “Engelli uygulamalar”, “Çocuğa açık uygulamalar”, “Günlük temel süre”, “Soru ödülleri dahil günlük tavan” ve “Kaydet”; “Paylaşım saatleri”nde “Yalnız belirlediğim saatlerde”. Telefonu verirken AliKa ana ekranındaki ya da hızlı ayarlardaki “Çocuğa ver”; geri alırken üstteki “Ebeveyn olarak kullan” ve AliKa PIN’i (telefonun ekran kilidi şifresi değil). Ebeveyn modu ekran kapanınca biter."),
             ),
         },
     )},
