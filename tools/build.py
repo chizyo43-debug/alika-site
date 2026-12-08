@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-06", "6 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-08", "8 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1843,6 +1843,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Ebeveyn paneli → menünün altındaki “Cihaz ekle” → “Telefonu bağla”: QR kodu ve 6 haneli kısa kod (3 dakika geçerli). Telefonda kod onaylanınca iki ekrandaki doğrulama kodunu karşılaştırıp “Kodlar aynı, onayla”. İki cihaz aynı Wi-Fi ağında olmalı."),
                 ("Android", "Abonelik telefonu: Cihazlar → “Cihaz Ekle” ile QR kodunu okutun ya da “6 haneli kısa kodla eşleştir” ile bilgisayardaki kodu girin; cihaza ailedeki adını verip “Adı kaydet ve bitir”. Çocuğun telefonu: o telefondaki ebeveyn paneli → Cihazlar → “Aileye Katıl”; çıkan QR kodunu abonelik telefonunda okutun, doğrulama kodları aynıysa “Onayla ve Katıl”. Ekleme sırasında abonelik telefonu internete bağlı olmalı."),
+            ),
+        },
+        {
+            "code": "e3",
+            "title": "Kardeşler: profil ekleme ve geçiş",
+            "youtube": "xalz9z3UUSQ",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-08",
+            "summary": "Aynı Windows bilgisayarı kullanan kardeşlere ayrı profil açın: her profilin günlük süresi, uyku saati, soru ayarları, kazanılan süresi, raporları ve kütüphanesi ayrıdır. Yeni profil yaşına uygun önerilen ayarlarla başlar; dil, internet filtresi ve izinli siteler bütün aile için ortaktır. Bilgisayarda aynı anda tek profil etkindir. Yalnız Windows.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → Aile ve Profiller: “Çocuklar” bölümünde etkin profil “Aktif” etiketiyle görünür. Yeni kardeş için “Çocuk Ekle” kartına ad ve yaş (5–18) yazıp “Çocuk Ekle”. Bilgisayarı diğer çocuk kullanacaksa onun satırında “Geç”; ardından Kurallar sayfasında o çocuğun süresine ve uyku saatine bakıp Kaydet. “Düzenle” ad ve yaşı değiştirir; “Arşivle” profili saklar, “Geri Al” ile döner; “Kalıcı Sil” yalnız arşivdeki profilde ve ebeveyn PIN’iyle."),
+                ("Android", "Android’de çocuk profili yoktur; her telefon tek çocuğa aittir. Çocuğun telefonunu aileye eklemek için “Cihaz ekleme: QR ve 6 haneli kod” videosuna bakın."),
             ),
         },
     )},
