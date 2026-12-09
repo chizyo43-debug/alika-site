@@ -2191,6 +2191,15 @@ button.videoThumb {
   text-underline-offset: 8px;
 }
 
+/* WhatsApp destek hattı (yalnız tr): e-posta satırının altında, biraz daha küçük. */
+.waRow {
+  margin-top: 14px;
+}
+
+.waRow .mail {
+  font-size: clamp(18px, 2.4vw, 26px);
+}
+
 /* Altbilgi: marka, site haritası, yasal */
 .foot {
   border-top: 1px solid var(--line);

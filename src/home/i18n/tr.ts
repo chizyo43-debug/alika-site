@@ -343,9 +343,10 @@ const tr: HomeCopy = {
   contact: {
     eyebrow: 'İletişim',
     title: 'Birlikte geliştirelim.',
-    lead: 'Hata bildirimi, geliştirme fikri ya da eleştiri için en hızlı yol e-posta.',
+    lead: 'Soru, hata bildirimi, geliştirme fikri ya da eleştiri için bize e-postayla ya da WhatsApp’tan yazabilirsiniz.',
     copy: 'Kopyala',
     copied: 'Kopyalandı',
+    whatsapp: 'WhatsApp: +90 540 104 12 83',
   },
   footer: {
     tagline: 'Kısıtlamıyoruz, planlıyoruz. Windows ve Android için ebeveyn kontrolü ve öğrenme; reklamsız, AliKa hesabı gerekmez.',
@@ -364,6 +365,7 @@ const tr: HomeCopy = {
     howto: 'Nasıl kullanılır',
     content: 'Hazır içerik',
     email: 'E-posta',
+    whatsapp: 'WhatsApp',
     privacy: 'Gizlilik',
     terms: 'Kullanım koşulları',
     follow: 'AliKa sosyal medyada',
