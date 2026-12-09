@@ -439,6 +439,8 @@ HOME_I18N = SRC / "home" / "i18n"
 # Sosyal medya hesapları: ana sayfa altlığı, ana sayfa JSON-LD sameAs ve tools/check.py ile aynı liste.
 # Erişilebilir adlar dil dosyasındaki footer.social bloğundan okunur.
 SOCIAL_PROFILES = json.loads((SRC / "data" / "social.json").read_text(encoding="utf-8"))["profiles"]
+# WhatsApp Business destek hattı (+90 540 104 12 83); src/home/Home.tsx WHATSAPP_URL ile aynı.
+WHATSAPP_URL = "https://wa.me/905401041283"
 # Ana sayfadaki GUIDE_PATHS ile aynı: yalnız gerçekten var olan rehberler.
 GUIDE_LINKS = {"tr": "/rehber/", "en": "/en/guides/windows-child-screen-time/", "ja": "/ja/guides/family-screen-time-rules/"}
 # Yasal metinler: Türkçe sayfalar Türkçe sürüme, diğer diller İngilizceye bağlanır.
@@ -2435,6 +2437,11 @@ def footer(locales: dict[str, dict], lang: str) -> str:
     howto_link = f'<a href="/{HOWTO_PATH}/">{esc(words["howto"])}</a>' if words.get("howto") else ""
     tokushoho_link = '<a href="/ja/tokushoho/">特定商取引法に基づく表記</a>' if lang == "ja" else ""
     about_link = f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>' if lang == "tr" else ""
+    # WhatsApp Business destek hattı: yalnız tr dil dosyasında footer.whatsapp tanımlıysa (src/home/Home.tsx ile aynı adres).
+    whatsapp_link = (
+        f' · <a href="{WHATSAPP_URL}" target="_blank" rel="noopener">{esc(words["whatsapp"])}</a>'
+        if words.get("whatsapp") else ""
+    )
     return f"""
     <footer class="site-footer">
       <div class="footer-brand">
@@ -2455,7 +2462,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
         <a href="{legal_href(lang, 'terms')}">{esc(words["terms"])}</a>
         {tokushoho_link}
       </div>
-      <p>© 2026 ErenKa Software · <a href="mailto:destek@alika.tr">destek@alika.tr</a></p>
+      <p>© 2026 ErenKa Software · <a href="mailto:destek@alika.tr">destek@alika.tr</a>{whatsapp_link}</p>
     </footer>
     """
 

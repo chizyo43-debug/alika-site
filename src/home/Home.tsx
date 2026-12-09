@@ -5,6 +5,9 @@ import type { AudienceId, ControlFeature, FamilyFeature, HomeCopy, LearningFeatu
 import socialData from '../data/social.json';
 
 const SUPPORT_EMAIL = 'destek@alika.tr';
+/* WhatsApp Business destek hattı (+90 540 104 12 83); yalnız metni tanımlı dilde (tr) gösterilir.
+   tools/build.py WHATSAPP_URL ile aynı kalmalı. */
+const WHATSAPP_URL = 'https://wa.me/905401041283';
 
 /* AliKa'nın sosyal medya hesapları (src/data/social.json; sabit sayfaların altlığı da aynı listeyi kullanır).
    Simgeler satır içi SVG'dir: üçüncü taraf betik, yazı tipi ya da istek yoktur. */
@@ -1155,6 +1158,11 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
           <h2>{t.contact.title}</h2>
           <p className="contactLead">{t.contact.lead}</p>
           <CopyEmail t={t} />
+          {t.contact.whatsapp && (
+            <div className="mailRow waRow">
+              <a className="mail" href={WHATSAPP_URL} target="_blank" rel="noopener">{t.contact.whatsapp}</a>
+            </div>
+          )}
         </section>
       </main>
 
@@ -1204,6 +1212,7 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               <a href={contentPath(lang)}>{t.footer.content}</a>
               <a href={updatesPath(lang)}>{UPDATES_LABEL[lang]}</a>
               <a href={`mailto:${SUPPORT_EMAIL}`}>{t.footer.email}</a>
+              {t.footer.whatsapp && <a href={WHATSAPP_URL} target="_blank" rel="noopener">{t.footer.whatsapp}</a>}
             </div>
             <div>
               <h3>{t.footer.legal}</h3>
