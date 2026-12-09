@@ -441,6 +441,8 @@ HOME_I18N = SRC / "home" / "i18n"
 SOCIAL_PROFILES = json.loads((SRC / "data" / "social.json").read_text(encoding="utf-8"))["profiles"]
 # WhatsApp Business destek hattı (+90 540 104 12 83); src/home/Home.tsx WHATSAPP_URL ile aynı.
 WHATSAPP_URL = "https://wa.me/905401041283"
+# WhatsApp duyuru kanalı «AliKa»; src/home/Home.tsx WHATSAPP_CHANNEL_URL ile aynı.
+WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029VbDm5zVBlHpWojd3aS3T"
 # Ana sayfadaki GUIDE_PATHS ile aynı: yalnız gerçekten var olan rehberler.
 GUIDE_LINKS = {"tr": "/rehber/", "en": "/en/guides/windows-child-screen-time/", "ja": "/ja/guides/family-screen-time-rules/"}
 # Yasal metinler: Türkçe sayfalar Türkçe sürüme, diğer diller İngilizceye bağlanır.
@@ -2442,6 +2444,10 @@ def footer(locales: dict[str, dict], lang: str) -> str:
         f' · <a href="{WHATSAPP_URL}" target="_blank" rel="noopener">{esc(words["whatsapp"])}</a>'
         if words.get("whatsapp") else ""
     )
+    whatsapp_channel_link = (
+        f' · <a href="{WHATSAPP_CHANNEL_URL}" target="_blank" rel="noopener">{esc(words["whatsappChannel"])}</a>'
+        if words.get("whatsappChannel") else ""
+    )
     return f"""
     <footer class="site-footer">
       <div class="footer-brand">
@@ -2462,7 +2468,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
         <a href="{legal_href(lang, 'terms')}">{esc(words["terms"])}</a>
         {tokushoho_link}
       </div>
-      <p>© 2026 ErenKa Software · <a href="mailto:destek@alika.tr">destek@alika.tr</a>{whatsapp_link}</p>
+      <p>© 2026 ErenKa Software · <a href="mailto:destek@alika.tr">destek@alika.tr</a>{whatsapp_link}{whatsapp_channel_link}</p>
     </footer>
     """
 

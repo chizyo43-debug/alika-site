@@ -2200,6 +2200,17 @@ button.videoThumb {
   font-size: clamp(18px, 2.4vw, 26px);
 }
 
+/* WhatsApp duyuru kanalı (yalnız tr): destek hattının altında küçük bağlantı. */
+.waChannel {
+  margin-top: 12px;
+  font-size: 17px;
+}
+
+.waChannel a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 /* Altbilgi: marka, site haritası, yasal */
 .foot {
   border-top: 1px solid var(--line);

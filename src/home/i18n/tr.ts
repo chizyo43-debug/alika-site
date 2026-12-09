@@ -347,6 +347,7 @@ const tr: HomeCopy = {
     copy: 'Kopyala',
     copied: 'Kopyalandı',
     whatsapp: 'WhatsApp: +90 540 104 12 83',
+    whatsappChannel: 'Yenilikler için WhatsApp kanalımızı takip edin →',
   },
   footer: {
     tagline: 'Kısıtlamıyoruz, planlıyoruz. Windows ve Android için ebeveyn kontrolü ve öğrenme; reklamsız, AliKa hesabı gerekmez.',
@@ -366,6 +367,7 @@ const tr: HomeCopy = {
     content: 'Hazır içerik',
     email: 'E-posta',
     whatsapp: 'WhatsApp',
+    whatsappChannel: 'WhatsApp Kanalı',
     privacy: 'Gizlilik',
     terms: 'Kullanım koşulları',
     follow: 'AliKa sosyal medyada',

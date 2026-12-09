@@ -150,8 +150,8 @@ export interface HomeCopy {
   faq: { title: string; lead: string; items: { q: string; a: string }[] };
   /* Yalnız yayımlanmış rehberleri olan dillerde ana sayfada rehber bandı çıkar. */
   guides?: { title: string; lead: string; all: string; items: { href: string; title: string; body: string }[] };
-  /* whatsapp: yalnız WhatsApp Business destek hattı olan dilde (tr); bağlantı metni. */
-  contact: { eyebrow: string; title: string; lead: string; copy: string; copied: string; whatsapp?: string };
+  /* whatsapp / whatsappChannel: yalnız WhatsApp Business destek hattı ve duyuru kanalı olan dilde (tr); bağlantı metinleri. */
+  contact: { eyebrow: string; title: string; lead: string; copy: string; copied: string; whatsapp?: string; whatsappChannel?: string };
   footer: {
     tagline: string;
     product: string;
@@ -173,6 +173,8 @@ export interface HomeCopy {
     email: string;
     /* Yalnız WhatsApp Business destek hattı olan dilde (tr). */
     whatsapp?: string;
+    /* Yalnız WhatsApp duyuru kanalı olan dilde (tr). */
+    whatsappChannel?: string;
     privacy: string;
     terms: string;
     /* Yalnız Japonca: 特定商取引法に基づく表記 (/ja/tokushoho/). */
