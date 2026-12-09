@@ -1832,7 +1832,7 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu ve isteğe bağlı ek özellikler.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler ve AliKa TV.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
@@ -1891,6 +1891,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Windows’ta bu menü yoktur; her özelliğin açma anahtarı kendi sayfasındadır."),
                 ("Android", "Ebeveyn paneli → Profil → Ebeveyn araçları → “Ek özellikler”. Çocuğun telefonunda “Çocuk için” başlığında Odak modu, Hafta sonu havuzu, Çalışma planı, Ödev kapısı, Gerçek hayat görevleri ve Sınav modu; “Aile” başlığında Aile anlaşması ve Aile ligi. Kendi telefonunuzda yalnız “Aile” başlığı: Aile TV ve Aile ligi. Açtığınız özelliğin ayarları panelde görünür; örneğin Odak modu Kurallar sekmesinde."),
+            ),
+        },
+        {
+            "code": "e7",
+            "title": "AliKa TV: Android TV’yi kurma ve telefondan kilit saatlerini yönetme",
+            "youtube": "nQabUSJVBtQ",
+            "duration": ("1:43", "PT1M43S"),
+            "published": "2026-12-09",
+            "summary": "AliKa TV yalnız Android TV ya da Google TV olan televizyonlarda çalışır. AliKa’yı televizyondaki Google Play’den kurar, ilk açılıştaki izinleri verir ve televizyonu QR kodla ebeveyn telefonuna eşleştirirsiniz. Kilidin başlama saatini ve eve dönüş saatinizi telefondan seçer, hafta sonunu serbest bırakabilirsiniz; saat seçmezseniz hafta içi gündüz için hazır bir kilit çalışır. Kilit saatlerinde canlı yayın ve uydu açık kalır, diğer uygulamalar kapanır. Televizyonu telefondan hemen kilitleyebilir ya da bir süre açabilir, telefon yanınızda değilken TV ebeveyn PIN’iyle kısa süre açabilirsiniz.",
+            "where": (
+                ("Android TV", "Televizyondaki Google Play → AliKa. İlk açılışta “TV korumasını kur” ekranındaki izinler; ardından televizyonda çıkan QR kodu ebeveyn telefonunda Cihazlar → Cihaz ekle ile okutun, kodlar aynıysa televizyonda “Evet, eşleştir”, telefonda “Adı kaydet ve bitir”."),
+                ("Android", "Ebeveyn telefonunda Cihazlar → Uzaktan Yönetim → televizyonu seçin → “Televizyon erişimi”: kilit ve dönüş saatleri, “Hafta sonu serbest olsun”, “TV düzenini kaydet”; aynı ekranda Kilitle, Sonraki kilit saatine kadar aç, geçici açma ve TV ebeveyn PIN’i. Bu ayarlar Ek özellikler menüsünde Aile TV açıkken görünür; Aile TV baştan açıktır."),
             ),
         },
     )},
