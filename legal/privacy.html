@@ -28,7 +28,7 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 <body>
 <p><a href="/">← AliKa</a> · <a href="/gizlilik/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/ja/privacy/" hreflang="ja" lang="ja">日本語</a></p>
 <h1>Privacy Policy — AliKa</h1>
-<p class="meta"><strong>Last updated:</strong> 28.11.2026<br>
+<p class="meta"><strong>Last updated:</strong> 09.12.2026<br>
 <strong>Publisher:</strong> ErenKa Software<br>
 <strong>Contact:</strong> <a href="mailto:destek@alika.tr">destek@alika.tr</a></p>
 
@@ -137,7 +137,11 @@ through an AliKa-operated cloud service. The feature can be turned off by the pa
 tablets and TVs, AliKa uses a limited licensing service. It processes a random AliKa
 family identifier, a random AliKa device identifier, a SHA-256 digest of the device
 public key, the device role, revocation status, and the Google Play product,
-subscription status and paid-period end time. Purchase and refresh tokens are retained
+subscription status and paid-period end time. It also keeps the day on which each Android
+device last renewed its licence (the calendar date in UTC only, with no time of day), so that we
+can see that the service works and which device places are no longer used. No IP address, usage
+or activity is stored with it, and the day is deleted when the device is removed from the
+family. Purchase and refresh tokens are retained
 only as SHA-256 digests; their plain values are not stored. Google account names and
 email addresses are not collected by the licensing service.</p>
 <p>This metadata is used only for app functionality, subscription verification,
