@@ -1558,7 +1558,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-08", "8 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-09", "9 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1832,7 +1832,7 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar ve kendi telefonunuzu çocuğa verirken paylaşım modu.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu ve isteğe bağlı ek özellikler.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
@@ -1879,6 +1879,18 @@ HOWTO_GROUPS = (
             "where": (
                 ("Windows", "Windows’ta paylaşım modu yoktur. Aynı bilgisayarı kullanan kardeşler için “Kardeşler: profil ekleme ve geçiş” videosuna bakın."),
                 ("Android", "Kurulumdaki “Bu telefon kimin?” adımında “Ortak kullanılan telefon” ya da ebeveyn paneli → Profil → Ebeveyn araçları → “Paylaşım” → “Paylaşım modu açık”. Aynı ekranda “Engelli uygulamalar”, “Çocuğa açık uygulamalar”, “Günlük temel süre”, “Soru ödülleri dahil günlük tavan” ve “Kaydet”; “Paylaşım saatleri”nde “Yalnız belirlediğim saatlerde”. Telefonu verirken AliKa ana ekranındaki ya da hızlı ayarlardaki “Çocuğa ver”; geri alırken üstteki “Ebeveyn olarak kullan” ve AliKa PIN’i (telefonun ekran kilidi şifresi değil). Ebeveyn modu ekran kapanınca biter."),
+            ),
+        },
+        {
+            "code": "e6",
+            "title": "Ek özellikler menüsü: isteğe bağlı özellikleri açma ve kapatma",
+            "youtube": "veNz4GaWv-g",
+            "duration": ("1:17", "PT1M17S"),
+            "published": "2026-12-08",
+            "summary": "Süre, uygulamalar, uyku saati, web filtresi ve sorular hep açıktır; odak modu, hafta sonu havuzu, çalışma planı, ödev kapısı, gerçek hayat görevleri, sınav modu, aile anlaşması, aile ligi ve Aile TV gibi isteğe bağlı özellikleri Ek özellikler menüsünden açıp kapatırsınız. Başlangıçta gerçek hayat görevleri ve Aile TV açık, diğerleri kapalıdır. Kapattığınız özellik panelde görünmez ve çocuğun telefonunda çalışmaz; ayarları silinmez, yeniden açınca kaldığı yerden devam eder. Yalnız Android.",
+            "where": (
+                ("Windows", "Windows’ta bu menü yoktur; her özelliğin açma anahtarı kendi sayfasındadır."),
+                ("Android", "Ebeveyn paneli → Profil → Ebeveyn araçları → “Ek özellikler”. Çocuğun telefonunda “Çocuk için” başlığında Odak modu, Hafta sonu havuzu, Çalışma planı, Ödev kapısı, Gerçek hayat görevleri ve Sınav modu; “Aile” başlığında Aile anlaşması ve Aile ligi. Kendi telefonunuzda yalnız “Aile” başlığı: Aile TV ve Aile ligi. Açtığınız özelliğin ayarları panelde görünür; örneğin Odak modu Kurallar sekmesinde."),
             ),
         },
     )},
