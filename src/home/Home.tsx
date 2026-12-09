@@ -8,6 +8,8 @@ const SUPPORT_EMAIL = 'destek@alika.tr';
 /* WhatsApp Business destek hattı (+90 540 104 12 83); yalnız metni tanımlı dilde (tr) gösterilir.
    tools/build.py WHATSAPP_URL ile aynı kalmalı. */
 const WHATSAPP_URL = 'https://wa.me/905401041283';
+/* WhatsApp duyuru kanalı «AliKa» (tek yönlü: sürüm, video, içerik duyuruları); tools/build.py WHATSAPP_CHANNEL_URL ile aynı. */
+const WHATSAPP_CHANNEL_URL = 'https://whatsapp.com/channel/0029VbDm5zVBlHpWojd3aS3T';
 
 /* AliKa'nın sosyal medya hesapları (src/data/social.json; sabit sayfaların altlığı da aynı listeyi kullanır).
    Simgeler satır içi SVG'dir: üçüncü taraf betik, yazı tipi ya da istek yoktur. */
@@ -1163,6 +1165,11 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               <a className="mail" href={WHATSAPP_URL} target="_blank" rel="noopener">{t.contact.whatsapp}</a>
             </div>
           )}
+          {t.contact.whatsappChannel && (
+            <p className="waChannel">
+              <a href={WHATSAPP_CHANNEL_URL} target="_blank" rel="noopener">{t.contact.whatsappChannel}</a>
+            </p>
+          )}
         </section>
       </main>
 
@@ -1213,6 +1220,7 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               <a href={updatesPath(lang)}>{UPDATES_LABEL[lang]}</a>
               <a href={`mailto:${SUPPORT_EMAIL}`}>{t.footer.email}</a>
               {t.footer.whatsapp && <a href={WHATSAPP_URL} target="_blank" rel="noopener">{t.footer.whatsapp}</a>}
+              {t.footer.whatsappChannel && <a href={WHATSAPP_CHANNEL_URL} target="_blank" rel="noopener">{t.footer.whatsappChannel}</a>}
             </div>
             <div>
               <h3>{t.footer.legal}</h3>
