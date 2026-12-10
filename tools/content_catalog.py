@@ -48,8 +48,8 @@ GAME_PATH = re.compile(r"^games/(?P<slug>[a-z0-9-]+)/dist/(?P<lang>[a-z]{2})/(?P
 REQUIREMENTS = {
     "lessons": {"windows": "1.2.12", "android": "0.3.11"},
     "lgs": {"windows": "1.2.12", "android": "0.3.11"},
-    # İki öbekli TYMM kodları ve lgsSet Windows 1.2.15'te; Android'e bir sonraki Play sürümüyle gelecek.
-    "lgsPrep": {"windows": "1.2.15", "android": None},
+    # İki öbekli TYMM kodları ve lgsSet Windows 1.2.15'te; Android'de 0.3.19'dan beri (10 Aralık 2026'da cihazda denendi).
+    "lgsPrep": {"windows": "1.2.15", "android": "0.3.19"},
     "primary": {"windows": "1.2.12", "android": None},
     "games": {"windows": "1.2.12", "android_tv": "in-app"},
 }
