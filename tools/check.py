@@ -488,8 +488,26 @@ def main() -> None:
             errors.append("Lesson page: every video needs its own poster image on the site")
         if "<iframe" in ders_text or "youtube.com/embed" in ders_text:
             errors.append("Lesson page must not load the YouTube player before a click")
-        if ders_text.count('"@type":"VideoObject"') != len(ders_ids):
-            errors.append("Lesson page: VideoObject schema count does not match the videos")
+        if '"@type":"VideoObject"' in ders_text:
+            errors.append("Lesson index must not repeat the VideoObject schema of the unit pages")
+        # Ünite sayfaları: her video tam bir kez, VideoObject ile; /ders/ kuralları aynen geçerli.
+        unit_ids = []
+        for unit_page in sorted((DIST / "ders").glob("*/*/index.html")):
+            unit_text = unit_page.read_text(encoding="utf-8")
+            ids = re.findall(r'<div class="yt-embed" data-youtube="([^"]*)"', unit_text)
+            unit_ids += ids
+            if unit_text.count('"@type":"VideoObject"') != len(ids) or not ids:
+                errors.append(f"Unit page: VideoObject schema count does not match the videos: {unit_page}")
+            if "<iframe" in unit_text or "youtube.com/embed" in unit_text:
+                errors.append(f"Unit page must not load the YouTube player before a click: {unit_page}")
+            unit_main = unit_text.split('<main id="main"', 1)[-1].split("</main>", 1)[0]
+            if re.search(r"apps\.microsoft\.com|play\.google\.com|ücretsiz dene|deneyin|indirin", unit_main, re.I) or "#deneme" in unit_text:
+                errors.append(f"Unit page must not carry store links, a trial button or sales language: {unit_page}")
+            relative = unit_page.parent.relative_to(DIST).as_posix()
+            if f"/{relative}/</loc>" not in sitemap_text or f'href="/{relative}/"' not in ders_text:
+                errors.append(f"Unit page must be in the sitemap and linked from /ders/: {unit_page}")
+        if sorted(unit_ids) != sorted(ders_ids):
+            errors.append("Unit pages and the lesson index must list the same videos")
         if "/ders/</loc>" not in sitemap_text:
             errors.append("Sitemap must list /ders/")
         main_part = ders_text.split('<main id="main"', 1)[-1].split("</main>", 1)[0]

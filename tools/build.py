@@ -1998,7 +1998,7 @@ HOWTO_GROUPS = (
 )
 
 DERS_PATH = "ders"
-DERS_UPDATED = ("2026-12-01", "1 Aralık 2026")
+DERS_UPDATED = ("2026-12-10", "10 Aralık 2026")
 
 # Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
 # yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
@@ -3391,39 +3391,85 @@ def howto_body() -> str:
     """
 
 
+# Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
+DERS_UNIT_COPY = {
+    "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
+                  "Roket ve uydular, teleskop, uzay kirliliği, yıldızlar ve galaksiler."),
+    "kuvvet-ve-enerji": ("fiziksel anlamda iş, kinetik ve potansiyel enerji, enerji dönüşümü ve enerjinin korunumu",
+                         "İş, kinetik ve potansiyel enerji, enerji dönüşümü ve korunumu."),
+    "vucudumuzdaki-sistemler": ("sindirim, dolaşım, solunum ve boşaltım sistemleri, güvenilir sağlık bilgisi ve kan ve organ bağışı",
+                                "Sindirim, dolaşım, solunum ve boşaltım sistemleri."),
+    "isigin-kirilmasi-ve-mercekler": ("ışığın kırılması, normal ve açılar, mercek türleri ve kullanım alanları",
+                                      "Işığın kırılması, mercek türleri ve kullanım alanları."),
+    "maddenin-dogasina-yolculuk": ("atomun yapısı, element ve bileşik, periyodik tablo, formüller, karışımlar ve ayırma yöntemleri",
+                                   "Atom, element, bileşik, periyodik tablo ve karışımlar."),
+    "elektriklenme": ("elektrik yükleri, temaslı ve temassız elektriklenme deneyleri",
+                      "Elektrik yükleri, temaslı ve temassız elektriklenme."),
+    "surdurulebilir-yasam-ve-enerji": ("besin zinciri ve besin ağı, enerji aktarımı ve su tasarrufu",
+                                       "Besin zinciri ve ağı, enerji aktarımı, su tasarrufu."),
+}
+
+
+def ders_unit_href(section: dict, unit: dict) -> str:
+    return f"/{DERS_PATH}/{section['key']}/{unit['key']}/"
+
+
+def ders_unit_name(unit: dict) -> str:
+    """"1. Ünite: Uzay Çağı" → "Uzay Çağı"."""
+    return unit["title"].split(": ", 1)[1]
+
+
+def ders_units() -> list[tuple[dict, dict]]:
+    return [(section, unit) for section in DERS_SECTIONS for unit in section["units"]]
+
+
+def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
+    """Tek video. Özet ve VideoObject yalnız ünite sayfasında (detailed) yer alır; /ders/ listesinde yinelenmez."""
+    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]} · Öğrenme {"çıktıları" if "," in video["outcome"] else "çıktısı"} {video["outcome"]}'
+    extra = ""
+    if detailed:
+        schema = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": f"{section['title']}: {video['title']}",
+            "description": video["summary"],
+            "thumbnailUrl": f"{BASE_URL}/videos/{DERS_PATH}/{video['code']}.webp",
+            "uploadDate": f"{video['published']}T10:00:00+03:00",
+            "duration": video["duration"][1],
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{video['youtube']}",
+            "inLanguage": "tr-TR",
+            "educationalLevel": "7. sınıf",
+            "learningResourceType": "Konu anlatımı",
+        }
+        extra = (
+            f'\n            <p>{esc(video["summary"])}</p>'
+            f'\n            <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>'
+        )
+    level = "h2" if detailed else "h4"
+    return f"""
+          <article class="howto-video" id="{video['code']}">
+            <{level}>{esc(video['title'])}</{level}>
+            {howto_embed(video, DERS_PATH)}
+            <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>{extra}
+            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>
+          </article>"""
+
+
+def ders_disclosure() -> str:
+    return f"""<aside class="guide-disclosure"><strong>Not:</strong> Konu anlatımları Türkiye Yüzyılı Maarif Modeli öğretim programına göre hazırlanır. Sorular AliKa’nın kendi örnekleridir, herhangi bir sınavdan alınmamıştır; puanlamayı okul belirler. Hata bulursanız <a href="mailto:destek@alika.tr">destek@alika.tr</a> adresine yazabilirsiniz. Son güncelleme: {DERS_UPDATED[1]}.</aside>"""
+
+
 def ders_body() -> str:
     """AliKa Ders: sınıf › ders › ünite sırasıyla konu anlatımı videoları. Çocuk da açabilir; satış dili yok."""
     sections = ""
     for section in DERS_SECTIONS:
         units = ""
         for unit in section["units"]:
-            items = ""
-            for video in unit["videos"]:
-                schema = {
-                    "@context": "https://schema.org",
-                    "@type": "VideoObject",
-                    "name": f"{section['title']}: {video['title']}",
-                    "description": video["summary"],
-                    "thumbnailUrl": f"{BASE_URL}/videos/{DERS_PATH}/{video['code']}.webp",
-                    "uploadDate": f"{video['published']}T10:00:00+03:00",
-                    "duration": video["duration"][1],
-                    "embedUrl": f"https://www.youtube-nocookie.com/embed/{video['youtube']}",
-                    "inLanguage": "tr-TR",
-                    "educationalLevel": "7. sınıf",
-                    "learningResourceType": "Konu anlatımı",
-                }
-                items += f"""
-          <article class="howto-video" id="{video['code']}">
-            <h4>{esc(video['title'])}</h4>
-            {howto_embed(video, DERS_PATH)}
-            <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>
-            <p>{esc(video['summary'])}</p>
-            <p class="ders-meta">Konu anlatımı + {video['questions']} yazılı sorusu · {esc(video['duration'][0])} · Öğrenme {'çıktıları' if ',' in video['outcome'] else 'çıktısı'} {esc(video['outcome'])}</p>
-            <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>
-          </article>"""
+            items = "".join(ders_video_card(section, video, False) for video in unit["videos"])
             units += f"""
         <section class="ders-unit" id="{unit['key']}">
-          <h3>{esc(unit['title'])}</h3>{items}
+          <h3><a href="{ders_unit_href(section, unit)}">{esc(unit['title'])}</a></h3>
+          <p>{esc(DERS_UNIT_COPY[unit['key']][1])} <a href="{ders_unit_href(section, unit)}">Anlatım özetleri →</a></p>{items}
         </section>"""
         sections += f"""
       <section class="howto-group" id="{section['key']}">
@@ -3436,7 +3482,35 @@ def ders_body() -> str:
         <h1>Konu anlatımı videoları</h1>
         <p>Her videoda bir konuyu kısa bir hikâye ve görsellerle anlatıyor, ardından yazılı sorularını adım adım çözüyoruz. Videolar sınıf, ders ve ünite sırasıyla dizildi. Hepsi YouTube’daki <a href="{DERS_CHANNEL_URL}" target="_blank" rel="noopener">AliKa Ders kanalında</a>.</p>
       </header>{sections}
-      <aside class="guide-disclosure"><strong>Not:</strong> Konu anlatımları Türkiye Yüzyılı Maarif Modeli öğretim programına göre hazırlanır. Sorular AliKa’nın kendi örnekleridir, herhangi bir sınavdan alınmamıştır; puanlamayı okul belirler. Hata bulursanız <a href="mailto:destek@alika.tr">destek@alika.tr</a> adresine yazabilirsiniz. Son güncelleme: {DERS_UPDATED[1]}.</aside>
+      {ders_disclosure()}
+    </main>
+    """
+
+
+def ders_unit_body(section: dict, unit: dict) -> str:
+    """Tek ünitenin videoları ve özetleri; /ders/ kuralı burada da geçerli (satış dili, mağaza bağlantısı yok)."""
+    units = section["units"]
+    index = units.index(unit)
+    videos = "".join(ders_video_card(section, video, True) for video in unit["videos"])
+    questions = sum(video["questions"] for video in unit["videos"])
+    neighbours = []
+    if index:
+        neighbours.append(f'<li><a href="{ders_unit_href(section, units[index - 1])}">← {esc(units[index - 1]["title"])}</a></li>')
+    if index + 1 < len(units):
+        neighbours.append(f'<li><a href="{ders_unit_href(section, units[index + 1])}">{esc(units[index + 1]["title"])} →</a></li>')
+    neighbours.append(f'<li><a href="/{DERS_PATH}/">Bütün konu anlatımı videoları</a></li>')
+    return f"""
+    <main id="main" class="guide-main">
+      <nav class="guide-breadcrumb" aria-label="Sayfa yolu"><a href="/">AliKa</a><span>›</span><a href="/{DERS_PATH}/">Konu anlatımı</a></nav>
+      <header class="guide-index-hero">
+        <p class="eyebrow">{esc(section['title'])} · {index + 1}. Ünite</p>
+        <h1>{esc(ders_unit_name(unit))}: 7. sınıf Fen Bilimleri konu anlatımı</h1>
+        <p>Bu ünitede {esc(DERS_UNIT_COPY[unit['key']][0])} anlatılıyor. {len(unit['videos'])} videoda toplam {questions} yazılı sorusu adım adım çözülüyor.</p>
+      </header>
+      <section class="howto-group ders-unit">{videos}
+      </section>
+      <ul class="guide-links">{"".join(neighbours)}</ul>
+      {ders_disclosure()}
     </main>
     """
 
@@ -3998,6 +4072,26 @@ def build() -> None:
         ),
     )
 
+    # Ünite sayfaları: /ders/<sınıf-ders>/<ünite>/.
+    for section, unit in ders_units():
+        unit_url = f"{BASE_URL}{ders_unit_href(section, unit)}"
+        name = ders_unit_name(unit)
+        write_page(
+            DIST / ders_unit_href(section, unit).strip("/") / "index.html",
+            guide_document(
+                locales,
+                f"7. Sınıf Fen: {name} Konu Anlatımı",
+                f"7. sınıf Fen Bilimleri {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
+                unit_url,
+                ders_unit_body(section, unit),
+                schema_type="WebPage",
+                updated=DERS_UPDATED,
+                offer=False,
+                short_brand=True,
+                extra_schemas=(breadcrumb_schema(("AliKa", f"{BASE_URL}/"), ("Konu anlatımı", ders_url), (name, unit_url)),),
+            ),
+        )
+
     # AliKa nedir?: arama motorları ve yapay zekâ asistanları için olgusal tanıtım, kurulum adımları ve SSS.
     about_url = f"{BASE_URL}/{ABOUT_PATH}/"
     write_page(
@@ -4059,6 +4153,7 @@ def build() -> None:
     urls.append(about_url)
     urls.append(howto_url)
     urls.append(ders_url)
+    urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
     urls.append(uk_guide_url)
     urls.extend(ja_guide_urls)
     unique_urls = list(dict.fromkeys(urls))
@@ -4070,6 +4165,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
+    lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
     lastmod.update({f"{BASE_URL}{plan_href(lang)}": PLAN_DATA["updated"] for lang in LANGS})
     sitemap += "".join(
