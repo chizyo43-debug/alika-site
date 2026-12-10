@@ -3426,6 +3426,36 @@ h3 {
   font-weight: 800;
 }
 
+/* LGS net hesaplayıcı */
+.lgs-net input {
+  width: 100%;
+  max-width: 6.5em;
+  min-height: 40px;
+  padding: 6px 8px;
+  font: inherit;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid rgba(21, 32, 43, 0.35);
+  border-radius: 8px;
+}
+
+.lgs-net tbody th small {
+  display: block;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.lgs-net-total {
+  margin-top: 14px;
+  font-size: 1.1rem;
+  color: var(--navy);
+}
+
+.lgs-net-warning {
+  color: #a3262a;
+  font-weight: 800;
+}
+
 /* Karşılaştırma tablosu: telefonda yana kaydırmadan bütün sütunlar birlikte görünür. */
 .guide-table-fit table {
   min-width: 0;

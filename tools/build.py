@@ -1045,12 +1045,12 @@ GUIDES = (
         # "short_path": alika.tr/lgs/ kısa adresi bu rehbere yönlenir.
         "slug": "evde-lgs-denemesi",
         "short_path": "lgs",
-        "updated": ("2026-11-12", "12 Kasım 2026"),
+        "updated": ("2026-12-10", "10 Aralık 2026"),
         "campaign_id": "site_rehber_lgs_tr",
         "platform": "both",
         "eyebrow": "LGS 2027 · 8. sınıf ve 7. sınıf velileri için",
-        "title": "Evde LGS Denemesi: İki Oturumlu, Süreli Prova Nasıl Yapılır?",
-        "description": "8. sınıf öğrencisi evde sınav düzeninde LGS denemesi çözebilir: sözel ve sayısal oturum, süre, ara ve net hesabı. LGS 2027 paketi, kurulum ve sonucu okuma.",
+        "title": "Evde LGS Denemesi: Süreli Prova ve Net Hesaplama",
+        "description": "LGS denemesini evde sınav düzeninde çözdürün: sözel ve sayısal oturum, süre, ara, net hesaplayıcı ve yazdırılabilir takip tablosu.",
         "video": "lgs-denemesi",
         "video_label": "Evde LGS provası · 0:45",
         "video_heading": "Denemeyi videoda görün",
@@ -1095,7 +1095,8 @@ GUIDES = (
             ("Kurulum", (
                 "AliKa’yı Windows bilgisayara ya da Android telefona kurun. LGS 2027 paketi için AliKa Windows 1.2.12 ya da Android 0.3.11 ve sonraki bir sürüm gerekir.",
                 "İçerik sayfasından LGS paketini indirin. ZIP dosyasını çıkarmayın: AliKa’da “İçerik ekle”yi açıp ZIP dosyasını doğrudan seçin ya da ZIP’i hazır klasöre koyup “Hazır klasörü tara”yı kullanın.",
-                "Paket eklenince formlar ebeveyn panelindeki “LGS denemesi” kartında görünür.",
+                "Deneme sınavı bölümü başlangıçta kapalıdır. Android’de ebeveyn panelinde “Ek özellikler”den “Sınav modu”nu açın. Windows’ta panelin “Deneme sınavı” sayfasındaki “Deneme sınavını etkinleştir” anahtarını açıp kaydedin.",
+                "Paket eklenip bölüm açılınca formlar “LGS denemesi” kartında görünür.",
             )),
             ("Bu paketin yapmadıkları", (
                 "Sorular AliKa için hazırlanmış özgün sorulardır; MEB’in çıkmış LGS soruları değildir. AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur.",
@@ -1103,9 +1104,11 @@ GUIDES = (
                 "Sonuçlar cihazınızda kalır; Türkiye geneli sıralama ya da yüzdelik dilim hesaplanmaz. Okulun ya da kursun denemelerinin yerini tutmaz; evde sınav düzenine alışmak için ek bir provadır.",
             )),
         ),
-        "links": ("Paketler", (
+        "calculator": "lgs-net",
+        "links": ("Paketler ve ders videoları", (
             ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/icerik/#lgs"),
             ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/icerik/#lgs-2028"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
         )),
         "printable": {
             "title": "LGS deneme takip tablosu",
@@ -1115,9 +1118,68 @@ GUIDES = (
             "rows": tuple((f"Form {n}", "", "", "", "", "", "") for n in range(1, 11)),
         },
         "related": (
+            ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
-            ("Ara tatilde ekran süresi planı", "ara-tatil-ekran-suresi-plani"),
+        ),
+    },
+    {
+        "slug": "evde-deneme-sinavi",
+        "updated": ("2026-12-10", "10 Aralık 2026"),
+        "campaign_id": "site_rehber_deneme_tr",
+        "platform": "both",
+        "eyebrow": "5–8. sınıf velileri için",
+        "title": "Evde Deneme Sınavı: Ders, Soru Sayısı ve Süreyi Siz Seçin",
+        "description": "Çocuğunuz için evde deneme sınavı planlayın: tarih ve saat, dersler, soru sayısı, süre; sonunda konu konu sonuç karnesi.",
+        "lede": (
+            "Evde küçük bir deneme, çocuğun hangi konuda zorlandığını görmenin en kısa yoludur. "
+            "Bu rehber, AliKa’nın “Deneme sınavı” bölümüyle böyle bir sınavın nasıl planlandığını, çocuğun ne gördüğünü ve sonucun nasıl okunduğunu anlatır."
+        ),
+        "sections": (
+            ("Kısa cevap", (
+                "Ebeveyn panelinden tarih ve saati, dersleri, soru sayısını ve süreyi siz seçersiniz. Saati gelince sınav çocuğun ekranında açılır. Bitince sonuç karnesi doğru, yanlış ve boş sayılarını konu konu gösterir.",
+                "Sorular AliKa’daki soru bankanızdan gelir: 5–8. sınıf için hazır ders paketleri ya da kendi eklediğiniz sorular.",
+            )),
+            ("Sorular nereden gelir?", (
+                "Hazır ders paketlerini İçerik sayfasından sınıf ve derse göre indirip AliKa’ya eklersiniz. Kendi sorularınızı Excel ya da CSV ile de ekleyebilirsiniz.",
+                "Sınav, seçtiğiniz derslerin bankadaki sorularından hazırlanır; çocuğun daha önce doğru çözdüğü sorular da gelebilir. Bu ekranda seçim ders düzeyindedir. Henüz işlenmemiş konuların sorulmasını istemiyorsanız yalnız işlenen dönemin paketlerini yükleyin.",
+            )),
+            ("Sınavı planlamak", (
+                "Deneme sınavı bölümü başlangıçta kapalıdır. Android’de ebeveyn panelinde “Ek özellikler”den “Sınav modu”nu açın. Windows’ta panelin “Deneme sınavı” sayfasındaki “Deneme sınavını etkinleştir” anahtarını açın.",
+                "Süreyi ve soru sayısını belirleyin, dersleri seçin (hiç seçmezseniz bütün dersler kullanılır), tarih ve saati girip “Sınav ekle”ye basın ve kaydedin. Başlangıç değeri 40 dakika ve 20 sorudur.",
+            )),
+            ("Sınav günü", (
+                "Saat yaklaşırken hatırlatma bildirimi gelir; saati gelince çocuk sınavı kendi ekranından başlatır. Android’de sınav sırasında yalnız sınav ekranı açılır.",
+                "Çocuk emin olmadığı soruyu boş bırakabilir. Süre dolunca sınav tamamlanır. Saatinden sonraki bir saat içinde başlatılmayan sınav kaçırılmış sayılır.",
+            )),
+            ("Sonucu okumak", (
+                "Karnede toplam doğru sayısı ve yüzdesi, konu konu doğru, yanlış ve boş dökümü ve soruların açıklamaları bulunur. Geçmiş sonuçlar ebeveyn panelinde durur.",
+                "Tek bir yüzdeye bakmak yerine konu satırlarına bakın: yanlışı ve boşu en çok olan bir iki konuyu seçip sonraki haftanın tekrarına koyun. Bir hafta sonra aynı dersten kısa bir sınavla yeniden ölçebilirsiniz.",
+            )),
+            ("LGS denemesinden farkı", (
+                "Buradaki deneme sınavını kendiniz kurarsınız: ders, soru sayısı ve süre sizdedir. LGS denemesi ise ayrı bir paketle gelen, sözel ve sayısal iki oturumlu, net hesaplı 90 soruluk bir provadır.",
+            )),
+            ("Neleri yapmaz?", (
+                "Sorular MEB’in sınav soruları değildir; AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur. Türkiye geneli sıralama ya da yüzdelik dilim hesaplanmaz.",
+                "Deneme sınavı bir ölçümdür; soru çözerek kazanılan ek süre kurallarını değiştirmez. Konuyu öğretmek yine çocuğun dersine, öğretmenine ve size kalır.",
+            )),
+        ),
+        "links": ("İlgili sayfalar", (
+            ("5–8. sınıf ders paketleri — İçerik sayfası", "/icerik/"),
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "/rehber/evde-lgs-denemesi/"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
+        )),
+        "printable": {
+            "title": "Deneme sınavı takip tablosu",
+            "note": "Yazdırın; her sınavdan sonra çocukla birlikte doldurun ve tekrar edilecek konuyu seçin.",
+            "button": "Tabloyu yazdırın",
+            "columns": ("Sınav", "Tarih", "Dersler", "Soru", "Doğru", "Yanlış", "Boş", "Tekrar edilecek konu"),
+            "rows": tuple((f"{n}.", "", "", "", "", "", "", "") for n in range(1, 9)),
+        },
+        "related": (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
+            ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
+            ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
         ),
     },
     {
@@ -2885,6 +2947,40 @@ def guide_index_body() -> str:
     """
 
 
+# LGS oturumlarındaki dersler: (anahtar, ad, soru sayısı, ağırlık katsayısı).
+LGS_NET_SUBJECTS = (
+    ("turkce", "Türkçe", 20, 4),
+    ("matematik", "Matematik", 20, 4),
+    ("fen", "Fen Bilimleri", 20, 4),
+    ("inkilap", "İnkılap Tarihi", 10, 1),
+    ("din", "Din Kültürü", 10, 1),
+    ("ingilizce", "İngilizce", 10, 1),
+)
+
+
+def lgs_net_calculator() -> str:
+    """Tarayıcıda çalışan net hesaplayıcı (src/scripts/site.js); girilen sayılar hiçbir yere gönderilmez."""
+    def field(name: str, label: str, kind: str, count: int) -> str:
+        return (f'<input type="number" min="0" max="{count}" step="1" inputmode="numeric" data-net-{kind} '
+                f'aria-label="{esc(name)} {label} sayısı">')
+
+    rows = "".join(
+        f'<tr data-net-row data-count="{count}" data-weight="{weight}"><th scope="row">{esc(name)} <small>{count} soru</small></th>'
+        f'<td>{field(name, "doğru", "d", count)}</td><td>{field(name, "yanlış", "y", count)}</td><td><output data-net-out>–</output></td></tr>'
+        for _key, name, count, weight in LGS_NET_SUBJECTS
+    )
+    return (
+        '<section class="lgs-net" id="net-hesaplama" data-net-calculator><h2>LGS net hesaplama</h2>'
+        '<p>Her ders için doğru ve yanlış sayısını yazın. Net = doğru − yanlış ÷ 3. Ağırlıklı nette Türkçe, Matematik ve Fen Bilimleri 4 kat, '
+        'diğer dersler 1 kat sayılır. Bu bir LGS puanı tahmini değildir. Yazdığınız sayılar cihazınızdan çıkmaz.</p>'
+        '<div class="guide-table guide-table-fit"><table><thead><tr><th scope="col">Ders</th><th scope="col">Doğru</th><th scope="col">Yanlış</th>'
+        f'<th scope="col">Net</th></tr></thead><tbody>{rows}</tbody></table></div>'
+        '<p class="lgs-net-total" aria-live="polite">Toplam net: <strong data-net-total>–</strong> · Ağırlıklı net: <strong data-net-weighted>–</strong></p>'
+        '<p class="lgs-net-warning" data-net-warning role="alert" hidden>Bir derste doğru ve yanlış toplamı soru sayısını aşıyor ya da sayı geçersiz; o ders toplama katılmadı.</p>'
+        '<noscript><p>Hesaplayıcı için JavaScript gerekir; yukarıdaki formülle elle de hesaplayabilirsiniz.</p></noscript></section>'
+    )
+
+
 def guide_article_body(guide: dict) -> str:
     sections = "".join(
         f'<section><h2>{esc(heading)}</h2>{"".join(f"<p>{esc(paragraph)}</p>" for paragraph in paragraphs)}</section>'
@@ -2901,7 +2997,7 @@ def guide_article_body(guide: dict) -> str:
         if short else ""
     )
     player = (
-        f'<video controls preload="none" playsinline poster="{video}.webp" aria-label="{esc(guide["video_label"])}"><source src="{video}.mp4" type="video/mp4">'
+        f'<video controls preload="none" playsinline poster="{video}.webp" aria-label="{esc(guide.get("video_label", ""))}"><source src="{video}.mp4" type="video/mp4">'
         f'<track kind="captions" src="{video}.tr.vtt" srclang="tr" label="Türkçe"></video>'
     )
     video_aside = (
@@ -2939,6 +3035,7 @@ def guide_article_body(guide: dict) -> str:
         f'<section><h2>{esc(links[0])}</h2><ul class="guide-links">{"".join(f"<li><a href=\"{esc(href)}\">{esc(label)}</a></li>" for label, href in links[1])}</ul></section>'
         if links else ""
     )
+    calculator_section = lgs_net_calculator() if guide.get("calculator") == "lgs-net" else ""
     product = guide.get("product")
     product_section = (
         f'<section><h2>{esc(product[0])}</h2>{"".join(f"<p>{esc(paragraph)}</p>" for paragraph in product[1])}</section>'
@@ -3005,6 +3102,7 @@ def guide_article_body(guide: dict) -> str:
           <p class="guide-disclosure"><strong>Açıklık notu:</strong> Bu içerik AliKa’nın geliştiricisi ErenKa Software tarafından hazırlanmıştır. {disclosure}</p>
         </header>
         {sections}
+        {calculator_section}
         {links_section}
         {printable_section}
         {related_section}
@@ -3819,7 +3917,7 @@ def build() -> None:
         guide_document(
             locales,
             "Türkçe Ebeveyn Rehberleri",
-            "Türkçe ebeveyn rehberleri: Windows ve Android’de ekran süresi, ailece plan, tatiller, ilk telefon, 15 yaş düzenlemesi, Family Link farkı ve evde LGS denemesi.",
+            "Türkçe ebeveyn rehberleri: Windows ve Android’de ekran süresi, ailece plan, tatiller, ilk telefon, 15 yaş düzenlemesi, Family Link, deneme sınavı ve LGS.",
             guide_index_url,
             guide_index_body(),
         ),

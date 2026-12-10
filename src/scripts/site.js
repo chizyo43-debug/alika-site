@@ -228,6 +228,41 @@
     refresh();
   });
 
+  // LGS net hesaplayıcı: net = doğru − yanlış ÷ 3; yalnız tarayıcıda hesaplanır.
+  document.querySelectorAll("[data-net-calculator]").forEach((box) => {
+    const rows = [...box.querySelectorAll("[data-net-row]")];
+    const format = (value) => value.toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const update = () => {
+      let total = 0;
+      let weighted = 0;
+      let used = false;
+      let invalid = false;
+      rows.forEach((row) => {
+        const inputs = [...row.querySelectorAll("input")];
+        const out = row.querySelector("[data-net-out]");
+        const [right, wrong] = inputs.map((input) => Number(input.value || 0));
+        const empty = inputs.every((input) => input.value === "" && !input.validity.badInput);
+        const bad = inputs.some((input) => input.validity.badInput) || !Number.isInteger(right) || !Number.isInteger(wrong)
+          || right < 0 || wrong < 0 || right + wrong > Number(row.dataset.count);
+        if (empty || bad) {
+          out.textContent = "–";
+          invalid = invalid || (bad && !empty);
+          return;
+        }
+        const net = right - wrong / 3;
+        out.textContent = format(net);
+        total += net;
+        weighted += net * Number(row.dataset.weight);
+        used = true;
+      });
+      box.querySelector("[data-net-total]").textContent = used ? format(total) : "–";
+      box.querySelector("[data-net-weighted]").textContent = used ? format(weighted) : "–";
+      box.querySelector("[data-net-warning]").hidden = !invalid;
+    };
+    box.addEventListener("input", update);
+    update();
+  });
+
   // Nasıl kullanılır videoları: sayfada yalnız kapak görseli durur; oynat düğmesine basılınca
   // oynatıcı youtube-nocookie.com adresinden yüklenir. Betik çalışmazsa bağlantı videoyu YouTube'da açar.
   document.querySelectorAll("[data-youtube]").forEach((box) => {

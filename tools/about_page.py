@@ -154,6 +154,8 @@ KEY_LINKS = (
     ("/nasil-kullanilir/", "Nasıl kullanılır", "Kurulum ve kullanım videoları; hangi işin Windows’ta ve Android’de hangi menüde olduğu."),
     ("/icerik/", "Hazır içerik", "Ders, LGS, ilkokul ve oyun paketleri; indirme ve uygulamaya ekleme."),
     ("/rehber/", "Ebeveyn rehberleri", "Windows ve Android’de ekran süresi, ailece plan, ilk telefon, Family Link farkı, evde LGS denemesi."),
+    ("/rehber/evde-deneme-sinavi/", "Evde deneme sınavı", "Tarih, ders, soru sayısı ve süre seçimi; konu konu sonuç karnesi (5–8. sınıf)."),
+    ("/rehber/evde-lgs-denemesi/", "Evde LGS denemesi", "İki oturumlu süreli prova, net hesaplayıcı ve takip tablosu."),
     ("/rehber/family-link-alika-farki/", "Google Family Link ile AliKa farkı", "Ücret, hesap, uzaktan yönetim, konum ve verinin yeri karşılaştırması."),
     ("/rehber/soru-cozerek-ekran-suresi-kazanma/", "Soru çözerek ekran süresi kazanma", "Ödül kuralı, günlük üst sınır ve yanlış cevap."),
     ("/ders/", "Konu anlatımı videoları", "7. sınıf Fen Bilimleri konu anlatımı videoları."),

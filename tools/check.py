@@ -66,6 +66,7 @@ GUIDE_SLUGS = (
     "yariyil-tatili-ekran-suresi",
     "family-link-alika-farki",
     "evde-lgs-denemesi",
+    "evde-deneme-sinavi",
 )
 SCHOOL_KIT_PDF = "aile-ekran-plani-veli-notu.pdf"
 ARA_TATIL_KIT_PDF = "ara-tatil-ekran-plani-veli-notu.pdf"
@@ -410,6 +411,7 @@ def main() -> None:
         "yariyil-tatili-ekran-suresi": ("site_rehber_yariyil_tr", True),
         "family-link-alika-farki": ("site_rehber_family_link_tr", True),
         "evde-lgs-denemesi": ("site_rehber_lgs_tr", True),
+        "evde-deneme-sinavi": ("site_rehber_deneme_tr", True),
     }
     for slug in GUIDE_SLUGS:
         page = DIST / "rehber" / slug / "index.html"
