@@ -1604,6 +1604,17 @@ HOWTO_GROUPS = (
             ),
         },
         {
+            "code": "a6",
+            "title": "Android izinleri: hangisi ne için?",
+            "youtube": "dNlVHYknKH4",
+            "duration": ("2:36", "PT2M36S"),
+            "published": "2026-12-10",
+            "summary": "Kurulumun sonundaki İzin sihirbazında her iznin ne için gerektiği ve ne yaptığı. Kullanım erişimi, üstte gösterme ve bildirim izni her telefonda istenir; kullanım erişimi mesajları okumaz. Pil optimizasyonu muafiyeti, alarmlar ve kaldırma koruması çocuğun telefonunda istenir, ebeveyn telefonunda isteğe bağlıdır. Kamera, kendini yeniden başlatma ve ayar bekçisi isteğe bağlıdır; bazı telefonlarda üreticiye özel ayar ve arka planda ekran açma da çıkar. Bu sürümde kullanım erişimi ve üstte gösterme ebeveyn telefonunda da istenir; bir sonraki güncellemeyle ikisi orada isteğe bağlı olacak.",
+            "where": (
+                ("Android", "Kurulumun sonunda İzin sihirbazı açılır; her satırdaki “Ayarlara git” ilgili Android ayarını açar, izni verip AliKa’ya dönün. Web filtresini açınca sistem VPN onayı, sesli yabancı dil sorusunda mikrofon izni istenir."),
+            ),
+        },
+        {
             "code": "a4",
             "title": "Windows ebeveyn paneli: hangi iş hangi menüde?",
             "youtube": "tc7fwZvUw5s",
@@ -1836,7 +1847,7 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler ve AliKa TV.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler, AliKa TV ve ikinci ebeveyn telefonu.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
@@ -1907,6 +1918,17 @@ HOWTO_GROUPS = (
             "where": (
                 ("Android TV", "Televizyondaki Google Play → AliKa. İlk açılışta “TV korumasını kur” ekranındaki izinler; ardından televizyonda çıkan QR kodu ebeveyn telefonunda Cihazlar → Cihaz ekle ile okutun, kodlar aynıysa televizyonda “Evet, eşleştir”, telefonda “Adı kaydet ve bitir”."),
                 ("Android", "Ebeveyn telefonunda Cihazlar → Uzaktan Yönetim → televizyonu seçin → “Televizyon erişimi”: kilit ve dönüş saatleri, “Hafta sonu serbest olsun”, “TV düzenini kaydet”; aynı ekranda Kilitle, Sonraki kilit saatine kadar aç, geçici açma ve TV ebeveyn PIN’i. Bu ayarlar Ek özellikler menüsünde Aile TV açıkken görünür; Aile TV baştan açıktır."),
+            ),
+        },
+        {
+            "code": "e8",
+            "title": "İkinci ebeveyn telefonu: eşinizin telefonunu aileye ekleme",
+            "youtube": "3GbNCIDo--0",
+            "duration": ("1:17", "PT1M17S"),
+            "published": "2026-12-10",
+            "summary": "İkinci ebeveynin telefonu yeni bir abonelik almadan aynı aileye katılır. Telefonda abonelik ekranında “Aile aboneliğine katıl”ı ve “Ebeveynin telefonu”nu seçer, çıkan QR kodu abonelik telefonuna okutursunuz; iki ekrandaki kodlar aynıysa onaylarsınız. Kısa kurulumda yalnız kendi PIN’inizi belirlersiniz. İkinci ebeveyn telefonu aynı Wi-Fi ağındayken çocuk cihazlarını kilitleyebilir, ek süre verebilir ve mesaj yazabilir. Yeni cihaz eklemek, aboneliği yönetmek ve aileyi sıfırlamak yalnız abonelik telefonundan yapılır.",
+            "where": (
+                ("Android", "İkinci telefonda: Google Play → AliKa → abonelik ekranında “Aile aboneliğine katıl” → “Ebeveynin telefonu”. Abonelik telefonunda: Cihazlar → Cihaz Ekle ile QR kodu okutun; ikinci telefonda “Onayla ve Katıl”, abonelik telefonunda “Adı kaydet ve bitir”. Yönetim: Cihazlar → Uzaktan Yönetim."),
             ),
         },
     )},
