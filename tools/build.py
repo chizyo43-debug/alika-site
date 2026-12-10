@@ -1119,6 +1119,7 @@ GUIDES = (
             "rows": tuple((f"Form {n}", "", "", "", "", "", "") for n in range(1, 11)),
         },
         "related": (
+            ("LGS’ye hazırlık: evde haftalık çalışma düzeni", "lgs-hazirlik-evde-calisma-duzeni"),
             ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
@@ -1180,6 +1181,71 @@ GUIDES = (
         "related": (
             ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
+            ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
+        ),
+    },
+    {
+        "slug": "lgs-hazirlik-evde-calisma-duzeni",
+        "updated": ("2026-12-10", "10 Aralık 2026"),
+        "campaign_id": "site_rehber_lgs_hazirlik_tr",
+        "platform": "both",
+        "eyebrow": "LGS’ye hazırlanan çocukların velileri için",
+        "title": "LGS’ye Hazırlık: Evde Haftalık Çalışma Düzeni",
+        "description": "Veliler için LGS hazırlık düzeni: haftalık plan, kısa tekrar, deneme günü ve sonuçtan konu seçme.",
+        "lede": (
+            "LGS hazırlığında velinin işi konuyu yeniden anlatmak değil, düzenin yürümesine yardım etmektir. "
+            "Aşağıdaki haftalık düzen bir öneridir ve uygulama gerektirmez; çocuğun okuluna, kursuna ve uyku saatine göre kısaltın."
+        ),
+        "sections": (
+            ("Kısa cevap", (
+                "Haftayı üçe bölün: hafta içi kısa ve düzenli çalışma, haftada bir yanlışlara dönüş, belirli aralıklarla süre tutulan bir deneme. Denemeden sonra bir iki konu seçip sonraki haftaya koyun.",
+            )),
+            ("Haftalık plan nasıl kurulur?", (
+                "Haftanın başında çocukla birlikte hangi gün hangi dersin çalışılacağını yazın. Sayısal (Matematik, Fen Bilimleri) ve sözel (Türkçe, T.C. İnkılap Tarihi ve Atatürkçülük, Din Kültürü, İngilizce) dersleri haftaya yayın.",
+                "Hedefi saatle değil işle koyun: “Matematikten 20 soru ve yanlışlarına bakmak” gibi. Küçük bir hedefi tutturmak, büyük bir hedefi ertelemekten iyidir.",
+                "En az bir günü ya da bir akşamı boş bırakın. Uyku saati plana dahil değildir; ondan kısılmaz.",
+            )),
+            ("Kısa tekrar ve yanlış defteri", (
+                "Yanlış ya da boş kalan soruyu işaretleyin ve birkaç gün sonra çözüme bakmadan yeniden çözdürün. İkinci denemede de takılıyorsa konu anlatımına dönülür.",
+                "“Neden yanlış?” sorusunun cevabını çocuğa söyletin: bilgi eksiği mi, soruyu yanlış okuma mı, süre mi? Her birinin çözümü farklıdır.",
+            )),
+            ("Deneme günü", (
+                "Denemeyi hep aynı koşulda yapın: sessiz bir yer, süre tutulur, telefon başka odada, bitince net hesaplanır. Net = doğru − yanlış ÷ 3.",
+                "Tam deneme uzun sürer; her hafta yapmak şart değildir. Arada tek dersten kısa bir deneme de eksik konuyu gösterir. Okul ve kurs denemelerini de aynı tabloya yazın.",
+            )),
+            ("Sonuçtan konu seçmek", (
+                "Toplam nete değil ünitelere bakın. Yanlış ve boşun en çok biriktiği bir iki üniteyi seçip sonraki haftanın planına yazın; hepsini birden kapatmaya çalışmayın.",
+                "Bir iki hafta sonra aynı üniteden kısa bir ölçüm yapın. Netleri çocuğu başkasıyla kıyaslamak için değil, kendi önceki sonucuyla karşılaştırmak için kullanın.",
+            )),
+            ("AliKa ile (isteğe bağlı): Çalışma planı", (
+                "AliKa’da “Çalışma planı” ders başına haftalık soru hedefini ve hangi gün hangi konunun çalışılacağını tutar; günün tekrar sorularını ve haftalık sınavı bu plana göre hazırlar. Plan her hafta yeniden kaydedilmelidir: kaydedilmeyen haftada günün tekrarı ve haftalık sınav durur, pazar akşamı hatırlatma gelir.",
+                "Windows’ta ebeveyn panelinde “Çalışma planı” sayfasından, Android’de “Ek özellikler”den “Çalışma planı”nı açtıktan sonra Sorular bölümünden kurulur. Zayıf konuları Windows’ta yazdırabilir, Android’de PDF çalışma kâğıdı olarak paylaşabilirsiniz.",
+            )),
+            ("AliKa ile: LGS deneme paketleri", (
+                "8. sınıflar için LGS 2027 deneme paketinde on form vardır (900 soru); sonuçta ünite ve seviye dökümü görünür. AliKa Windows 1.2.12 ya da Android 0.3.11 ve sonrası gerekir.",
+                "7. sınıflar için LGS 2028 hazırlık paketi (beş form ve ünite setleri) ayrıdır; şimdilik yalnız Windows’ta çalışır ve AliKa Windows 1.2.15 ve sonrasını gerektirir.",
+            )),
+            ("Bu düzen neyi vaat etmez?", (
+                "Hiçbir plan belirli bir puanı ya da okulu garanti etmez. AliKa’nın soruları MEB’in sınav soruları değildir ve AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur. Sınav tarihi, kapsam ve kurallar için MEB’in güncel duyurularına bakın.",
+            )),
+        ),
+        "links": ("İlgili sayfalar", (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "/rehber/evde-lgs-denemesi/"),
+            ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/icerik/#lgs"),
+            ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/icerik/#lgs-2028"),
+            ("Çalışma planı ve diğer bölümlerin kullanım videoları", "/nasil-kullanilir/"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
+        )),
+        "printable": {
+            "title": "Haftalık çalışma tablosu",
+            "note": "Yazdırın; haftanın başında birlikte doldurun, sonunda neyin yapıldığını işaretleyin.",
+            "button": "Tabloyu yazdırın",
+            "columns": ("Gün", "Ders", "Konu", "Hedef soru", "Yapıldı", "Tekrar edilecek"),
+            "rows": tuple((day, "", "", "", "", "") for day in ("Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar")),
+        },
+        "related": (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
+            ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
         ),
     },

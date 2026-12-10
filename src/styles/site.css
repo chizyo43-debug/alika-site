@@ -3482,6 +3482,13 @@ h3 {
   }
 }
 
+/* Metin içindeki bağlantılar fark edilsin. */
+.inline-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+
 .guide-print-button {
   margin-top: 18px;
   border: 0;

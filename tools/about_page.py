@@ -155,6 +155,7 @@ KEY_LINKS = (
     ("/icerik/", "Hazır içerik", "Ders, LGS, ilkokul ve oyun paketleri; indirme ve uygulamaya ekleme."),
     ("/rehber/", "Ebeveyn rehberleri", "Windows ve Android’de ekran süresi, ailece plan, ilk telefon, Family Link farkı, evde LGS denemesi."),
     ("/rehber/evde-deneme-sinavi/", "Evde deneme sınavı", "Tarih, ders, soru sayısı ve süre seçimi; konu konu sonuç karnesi (5–8. sınıf)."),
+    ("/rehber/lgs-hazirlik-evde-calisma-duzeni/", "LGS’ye hazırlık düzeni", "Haftalık plan, kısa tekrar, deneme günü ve sonuçtan konu seçme."),
     ("/rehber/evde-lgs-denemesi/", "Evde LGS denemesi", "İki oturumlu süreli prova, net hesaplayıcı ve takip tablosu."),
     ("/rehber/family-link-alika-farki/", "Google Family Link ile AliKa farkı", "Ücret, hesap, uzaktan yönetim, konum ve verinin yeri karşılaştırması."),
     ("/rehber/soru-cozerek-ekran-suresi-kazanma/", "Soru çözerek ekran süresi kazanma", "Ödül kuralı, günlük üst sınır ve yanlış cevap."),
@@ -278,6 +279,17 @@ def about_body(store_url: str, play_url: str) -> str:
             <li><strong>Plan görünür olur.</strong> Çocuk kalan süresini ve ne zaman duracağını önceden görür; sürpriz kesinti olmaz.</li>
             <li><strong>Soru çöz, süre kazan.</strong> Ebeveyn 1 dakika ek süre için gereken doğru cevap sayısını ve günlük üst sınırı seçer; ek süre bu sınırı aşmaz.</li>
             <li><strong>Haftayı konuşun.</strong> Raporlar kullanımı ve öğrenmeyi birlikte gösterir.</li>
+          </ol>
+        </section>
+        <section class="inline-links" aria-labelledby="ogrenme-duzeni">
+          <h2 id="ogrenme-duzeni">AliKa’nın öğrenme düzeni</h2>
+          <p>Parçalar bu sırayla kullanılabilir; hepsini kullanmak zorunda değilsiniz.</p>
+          <ol>
+            <li><strong>Konu anlatımı.</strong> <a href="/ders/">7. sınıf Fen Bilimleri videoları</a> ve hazır <a href="/icerik/">ders paketlerindeki</a> notlar.</li>
+            <li><strong>Soru.</strong> Çocuk soruları kendi ekranında çözer; küçük yaşlar için <a href="/etkinlikler/gorsel-mantik/">görsel mantık etkinlikleri</a> vardır.</li>
+            <li><strong>Deneme.</strong> Tarihini ve derslerini sizin seçtiğiniz <a href="/rehber/evde-deneme-sinavi/">deneme sınavı</a> ya da <a href="/rehber/evde-lgs-denemesi/">LGS denemesi</a>.</li>
+            <li><strong>Karne.</strong> Sonuçta konu konu doğru, yanlış ve boş görünür.</li>
+            <li><strong>Tekrar.</strong> Zayıf çıkan konuları <a href="/rehber/lgs-hazirlik-evde-calisma-duzeni/">haftalık çalışma planına</a> siz eklersiniz.</li>
           </ol>
         </section>
         <section aria-labelledby="kurulum-windows">

@@ -219,7 +219,7 @@ def activity_body(content_root: Path) -> str:
           <p>Birkaç soru yeter; sıkıldığında bırakıp başka gün devam edin.</p>
         </section>
         <section><h2>Paketteki etkinlik türleri</h2><p>Pakette 600 soru vardır; 2×2, 3×3 ve 4×4 kartlarla kolaydan zora gider.</p>{groups}</section>
-        <section><h2>AliKa’da kullanmak</h2>
+        <section class="inline-links"><h2>AliKa’da kullanmak</h2>
           <p>Paketi <a href="/icerik/#ilkokul">İçerik sayfasından</a> indirip AliKa’ya eklersiniz; çocuk soruları kendi ekranında çözer ve ek süre, sizin koyduğunuz kurala göre verilir. AliKa Windows 1.2.12 ya da Android 0.3.12 ve sonrası gerekir.</p>
         </section>
       </article>
