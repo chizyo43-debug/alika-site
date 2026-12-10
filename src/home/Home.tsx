@@ -1216,6 +1216,7 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               {guides && <a href={guides}>{t.footer.guides}</a>}
               {t.footer.schools && <a href="/okullar/">{t.footer.schools}</a>}
               {t.footer.howto && <a href="/nasil-kullanilir/">{t.footer.howto}</a>}
+              {t.footer.lessons && <a href="/ders/">{t.footer.lessons}</a>}
               <a href={contentPath(lang)}>{t.footer.content}</a>
               <a href={updatesPath(lang)}>{UPDATES_LABEL[lang]}</a>
               <a href={`mailto:${SUPPORT_EMAIL}`}>{t.footer.email}</a>

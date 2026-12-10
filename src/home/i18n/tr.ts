@@ -364,6 +364,7 @@ const tr: HomeCopy = {
     guides: 'Rehberler',
     schools: 'Okullar için',
     howto: 'Nasıl kullanılır',
+    lessons: 'Ders videoları',
     content: 'Hazır içerik',
     email: 'E-posta',
     whatsapp: 'WhatsApp',
