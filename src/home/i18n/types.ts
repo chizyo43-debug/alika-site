@@ -169,6 +169,8 @@ export interface HomeCopy {
     schools?: string;
     /* Yalnız "Nasıl kullanılır" sayfası olan dilde (tr). */
     howto?: string;
+    /* Yalnız ders videoları sayfası olan dilde (tr): /ders/. */
+    lessons?: string;
     content: string;
     email: string;
     /* Yalnız WhatsApp Business destek hattı olan dilde (tr). */

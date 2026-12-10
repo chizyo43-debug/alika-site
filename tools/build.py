@@ -1104,8 +1104,8 @@ GUIDES = (
             )),
         ),
         "links": ("Paketler", (
-            ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/content/#lgs"),
-            ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/content/#lgs-2028"),
+            ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/icerik/#lgs"),
+            ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/icerik/#lgs-2028"),
         )),
         "printable": {
             "title": "LGS deneme takip tablosu",
@@ -2320,6 +2320,9 @@ def page_href(lang: str, slug: str) -> str:
 
 
 def locale_switch_path(target_lang: str, slug: str = "") -> str:
+    # Türkçe içerik kataloğunun asıl adresi /icerik/ (menü ve uygulama oraya bağlanır); /content/ kopyası canonical ile onu gösterir.
+    if slug == "content":
+        return content_href(target_lang)
     if slug == UPDATES_SLUG:
         return updates_href(target_lang)
     if slug == PLAN_SLUG:
@@ -2459,6 +2462,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
     guide_link = f'<a href="{guide}">{esc(words["guides"])}</a>' if guide else ""
     school_link = f'<a href="/okullar/">{esc(words["schools"])}</a>' if words.get("schools") else ""
     howto_link = f'<a href="/{HOWTO_PATH}/">{esc(words["howto"])}</a>' if words.get("howto") else ""
+    lessons_link = f'<a href="/{DERS_PATH}/">{esc(words["lessons"])}</a>' if words.get("lessons") else ""
     tokushoho_link = '<a href="/ja/tokushoho/">特定商取引法に基づく表記</a>' if lang == "ja" else ""
     about_link = f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>' if lang == "tr" else ""
     # WhatsApp Business destek hattı: yalnız tr dil dosyasında footer.whatsapp tanımlıysa (src/home/Home.tsx ile aynı adres).
@@ -2483,6 +2487,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
         {guide_link}
         {school_link}
         {howto_link}
+        {lessons_link}
         <a href="{content_href(lang)}">{esc(words["content"])}</a>
         <a href="{updates_href(lang)}">{esc(UPDATES_LABEL[lang])}</a>
         <a href="{home}#iletisim">{esc(words["support"])}</a>
@@ -2801,7 +2806,9 @@ def updates_scripts(lang: str) -> str:
 
 
 
-def guide_document(locales: dict[str, dict], title: str, description: str, canonical: str, body: str, lang: str = "tr", schema_type: str = "Article", updated: tuple[str, str] = GUIDE_UPDATED, offer: bool = True, extra_schemas: tuple[str, ...] = ()) -> str:
+def guide_document(locales: dict[str, dict], title: str, description: str, canonical: str, body: str, lang: str = "tr", schema_type: str = "Article", updated: tuple[str, str] = GUIDE_UPDATED, offer: bool = True, extra_schemas: tuple[str, ...] = (), short_brand: bool = False) -> str:
+    # Uzun rehber başlıkları arama sonucunda kesilmesin diye marka eki kısalır.
+    suffix = "AliKa" if short_brand or lang != "tr" else BRAND_NAME["tr"]
     article_schema = {
         "@context": "https://schema.org",
         "@type": schema_type,
@@ -2819,7 +2826,7 @@ def guide_document(locales: dict[str, dict], title: str, description: str, canon
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0A1631">
-  <title>{esc(title)} — {BRAND_NAME["tr" if lang == "tr" else "en"]}</title>
+  <title>{esc(title)} — {suffix}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{canonical}">
   <link rel="stylesheet" href="/assets/site.css">
@@ -2845,6 +2852,16 @@ def guide_document(locales: dict[str, dict], title: str, description: str, canon
 </body>
 </html>
 """
+
+
+def breadcrumb_schema(*crumbs: tuple[str, str]) -> str:
+    """Sayfa yolu (BreadcrumbList): (ad, adres) çiftleri, kökten bu sayfaya."""
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [{"@type": "ListItem", "position": n, "name": name, "item": url} for n, (name, url) in enumerate(crumbs, 1)],
+    }
+    return f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>'
 
 
 def guide_index_body() -> str:
@@ -3811,7 +3828,11 @@ def build() -> None:
         canonical = f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/"
         write_page(
             DIST / GUIDE_BASE / guide["slug"] / "index.html",
-            guide_document(locales, guide["title"], guide["description"], canonical, guide_article_body(guide), updated=guide.get("updated", GUIDE_UPDATED)),
+            guide_document(
+                locales, guide["title"], guide["description"], canonical, guide_article_body(guide),
+                updated=guide.get("updated", GUIDE_UPDATED), short_brand=True,
+                extra_schemas=(breadcrumb_schema(("AliKa", f"{BASE_URL}/"), ("Rehberler", guide_index_url), (guide["title"], canonical)),),
+            ),
         )
         # Kısa adres (ör. /lgs/) rehbere yönlenir; dizine girmez, site haritasında yer almaz.
         if guide.get("short_path"):
@@ -3875,6 +3896,7 @@ def build() -> None:
             schema_type="WebPage",
             updated=DERS_UPDATED,
             offer=False,
+            short_brand=True,
         ),
     )
 
@@ -3890,6 +3912,7 @@ def build() -> None:
             about_body(microsoft_store_url("tr", "site_alika_nedir_tr"), play_store_url("tr", "site_alika_nedir_tr", "alika_nedir")),
             schema_type="WebPage",
             updated=ABOUT_UPDATED,
+            short_brand=True,
             extra_schemas=tuple(about_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
         ),
     )
@@ -3926,7 +3949,7 @@ def build() -> None:
     urls = [f"{BASE_URL}/"]
     for lang in LANGS:
         urls.append(f"{BASE_URL}{href(lang)}")
-        urls.append(f"{BASE_URL}{href(lang, 'content')}")
+        urls.append(f"{BASE_URL}{content_href(lang)}")
         urls.append(f"{BASE_URL}{updates_href(lang)}")
         urls.append(f"{BASE_URL}{plan_href(lang)}")
     urls.extend((f"{BASE_URL}/privacy/", f"{BASE_URL}/eula/", guide_index_url))
@@ -3945,6 +3968,7 @@ def build() -> None:
     # lastmod yalnız gerçek güncelleme tarihi bilinen sayfalara (rehberler) yazılır; derleme günü yazılmaz.
     lastmod = {f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/": guide.get("updated", GUIDE_UPDATED)[0] for guide in PUBLISHED_GUIDES}
     lastmod.update({f"{BASE_URL}/{ja_guide['path']}/": ja_guide["updated"][0] for ja_guide in JA_GUIDES})
+    lastmod[guide_index_url] = max(guide.get("updated", GUIDE_UPDATED)[0] for guide in PUBLISHED_GUIDES)
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
