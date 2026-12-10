@@ -1045,12 +1045,12 @@ GUIDES = (
         # "short_path": alika.tr/lgs/ kısa adresi bu rehbere yönlenir.
         "slug": "evde-lgs-denemesi",
         "short_path": "lgs",
-        "updated": ("2026-11-12", "12 Kasım 2026"),
+        "updated": ("2026-12-10", "10 Aralık 2026"),
         "campaign_id": "site_rehber_lgs_tr",
         "platform": "both",
         "eyebrow": "LGS 2027 · 8. sınıf ve 7. sınıf velileri için",
-        "title": "Evde LGS Denemesi: İki Oturumlu, Süreli Prova Nasıl Yapılır?",
-        "description": "8. sınıf öğrencisi evde sınav düzeninde LGS denemesi çözebilir: sözel ve sayısal oturum, süre, ara ve net hesabı. LGS 2027 paketi, kurulum ve sonucu okuma.",
+        "title": "Evde LGS Denemesi: Süreli Prova ve Net Hesaplama",
+        "description": "LGS denemesini evde sınav düzeninde çözdürün: sözel ve sayısal oturum, süre, ara, net hesaplayıcı ve yazdırılabilir takip tablosu.",
         "video": "lgs-denemesi",
         "video_label": "Evde LGS provası · 0:45",
         "video_heading": "Denemeyi videoda görün",
@@ -1095,7 +1095,8 @@ GUIDES = (
             ("Kurulum", (
                 "AliKa’yı Windows bilgisayara ya da Android telefona kurun. LGS 2027 paketi için AliKa Windows 1.2.12 ya da Android 0.3.11 ve sonraki bir sürüm gerekir.",
                 "İçerik sayfasından LGS paketini indirin. ZIP dosyasını çıkarmayın: AliKa’da “İçerik ekle”yi açıp ZIP dosyasını doğrudan seçin ya da ZIP’i hazır klasöre koyup “Hazır klasörü tara”yı kullanın.",
-                "Paket eklenince formlar ebeveyn panelindeki “LGS denemesi” kartında görünür.",
+                "Deneme sınavı bölümü başlangıçta kapalıdır. Android’de ebeveyn panelinde “Ek özellikler”den “Sınav modu”nu açın. Windows’ta panelin “Deneme sınavı” sayfasındaki “Deneme sınavını etkinleştir” anahtarını açıp kaydedin.",
+                "Paket eklenip bölüm açılınca formlar “LGS denemesi” kartında görünür.",
             )),
             ("Bu paketin yapmadıkları", (
                 "Sorular AliKa için hazırlanmış özgün sorulardır; MEB’in çıkmış LGS soruları değildir. AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur.",
@@ -1103,9 +1104,11 @@ GUIDES = (
                 "Sonuçlar cihazınızda kalır; Türkiye geneli sıralama ya da yüzdelik dilim hesaplanmaz. Okulun ya da kursun denemelerinin yerini tutmaz; evde sınav düzenine alışmak için ek bir provadır.",
             )),
         ),
-        "links": ("Paketler", (
+        "calculator": "lgs-net",
+        "links": ("Paketler ve ders videoları", (
             ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/icerik/#lgs"),
             ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/icerik/#lgs-2028"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
         )),
         "printable": {
             "title": "LGS deneme takip tablosu",
@@ -1115,9 +1118,68 @@ GUIDES = (
             "rows": tuple((f"Form {n}", "", "", "", "", "", "") for n in range(1, 11)),
         },
         "related": (
+            ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
-            ("Ara tatilde ekran süresi planı", "ara-tatil-ekran-suresi-plani"),
+        ),
+    },
+    {
+        "slug": "evde-deneme-sinavi",
+        "updated": ("2026-12-10", "10 Aralık 2026"),
+        "campaign_id": "site_rehber_deneme_tr",
+        "platform": "both",
+        "eyebrow": "5–8. sınıf velileri için",
+        "title": "Evde Deneme Sınavı: Ders, Soru Sayısı ve Süreyi Siz Seçin",
+        "description": "Çocuğunuz için evde deneme sınavı planlayın: tarih ve saat, dersler, soru sayısı, süre; sonunda konu konu sonuç karnesi.",
+        "lede": (
+            "Evde küçük bir deneme, çocuğun hangi konuda zorlandığını görmenin en kısa yoludur. "
+            "Bu rehber, AliKa’nın “Deneme sınavı” bölümüyle böyle bir sınavın nasıl planlandığını, çocuğun ne gördüğünü ve sonucun nasıl okunduğunu anlatır."
+        ),
+        "sections": (
+            ("Kısa cevap", (
+                "Ebeveyn panelinden tarih ve saati, dersleri, soru sayısını ve süreyi siz seçersiniz. Saati gelince sınav çocuğun ekranında açılır. Bitince sonuç karnesi doğru, yanlış ve boş sayılarını konu konu gösterir.",
+                "Sorular AliKa’daki soru bankanızdan gelir: 5–8. sınıf için hazır ders paketleri ya da kendi eklediğiniz sorular.",
+            )),
+            ("Sorular nereden gelir?", (
+                "Hazır ders paketlerini İçerik sayfasından sınıf ve derse göre indirip AliKa’ya eklersiniz. Kendi sorularınızı Excel ya da CSV ile de ekleyebilirsiniz.",
+                "Sınav, seçtiğiniz derslerin bankadaki sorularından hazırlanır; çocuğun daha önce doğru çözdüğü sorular da gelebilir. Bu ekranda seçim ders düzeyindedir. Henüz işlenmemiş konuların sorulmasını istemiyorsanız yalnız işlenen dönemin paketlerini yükleyin.",
+            )),
+            ("Sınavı planlamak", (
+                "Deneme sınavı bölümü başlangıçta kapalıdır. Android’de ebeveyn panelinde “Ek özellikler”den “Sınav modu”nu açın. Windows’ta panelin “Deneme sınavı” sayfasındaki “Deneme sınavını etkinleştir” anahtarını açın.",
+                "Süreyi ve soru sayısını belirleyin, dersleri seçin (hiç seçmezseniz bütün dersler kullanılır), tarih ve saati girip “Sınav ekle”ye basın ve kaydedin. Başlangıç değeri 40 dakika ve 20 sorudur.",
+            )),
+            ("Sınav günü", (
+                "Saat yaklaşırken hatırlatma bildirimi gelir; saati gelince çocuk sınavı kendi ekranından başlatır. Android’de sınav sırasında yalnız sınav ekranı açılır.",
+                "Çocuk emin olmadığı soruyu boş bırakabilir. Süre dolunca sınav tamamlanır. Saatinden sonraki bir saat içinde başlatılmayan sınav kaçırılmış sayılır.",
+            )),
+            ("Sonucu okumak", (
+                "Karnede toplam doğru sayısı ve yüzdesi, konu konu doğru, yanlış ve boş dökümü ve soruların açıklamaları bulunur. Geçmiş sonuçlar ebeveyn panelinde durur.",
+                "Tek bir yüzdeye bakmak yerine konu satırlarına bakın: yanlışı ve boşu en çok olan bir iki konuyu seçip sonraki haftanın tekrarına koyun. Bir hafta sonra aynı dersten kısa bir sınavla yeniden ölçebilirsiniz.",
+            )),
+            ("LGS denemesinden farkı", (
+                "Buradaki deneme sınavını kendiniz kurarsınız: ders, soru sayısı ve süre sizdedir. LGS denemesi ise ayrı bir paketle gelen, sözel ve sayısal iki oturumlu, net hesaplı 90 soruluk bir provadır.",
+            )),
+            ("Neleri yapmaz?", (
+                "Sorular MEB’in sınav soruları değildir; AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur. Türkiye geneli sıralama ya da yüzdelik dilim hesaplanmaz.",
+                "Deneme sınavı bir ölçümdür; soru çözerek kazanılan ek süre kurallarını değiştirmez. Konuyu öğretmek yine çocuğun dersine, öğretmenine ve size kalır.",
+            )),
+        ),
+        "links": ("İlgili sayfalar", (
+            ("5–8. sınıf ders paketleri — İçerik sayfası", "/icerik/"),
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "/rehber/evde-lgs-denemesi/"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
+        )),
+        "printable": {
+            "title": "Deneme sınavı takip tablosu",
+            "note": "Yazdırın; her sınavdan sonra çocukla birlikte doldurun ve tekrar edilecek konuyu seçin.",
+            "button": "Tabloyu yazdırın",
+            "columns": ("Sınav", "Tarih", "Dersler", "Soru", "Doğru", "Yanlış", "Boş", "Tekrar edilecek konu"),
+            "rows": tuple((f"{n}.", "", "", "", "", "", "", "") for n in range(1, 9)),
+        },
+        "related": (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
+            ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
+            ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
         ),
     },
     {
@@ -1936,7 +1998,7 @@ HOWTO_GROUPS = (
 )
 
 DERS_PATH = "ders"
-DERS_UPDATED = ("2026-12-01", "1 Aralık 2026")
+DERS_UPDATED = ("2026-12-10", "10 Aralık 2026")
 
 # Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
 # yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
@@ -2885,6 +2947,40 @@ def guide_index_body() -> str:
     """
 
 
+# LGS oturumlarındaki dersler: (anahtar, ad, soru sayısı, ağırlık katsayısı).
+LGS_NET_SUBJECTS = (
+    ("turkce", "Türkçe", 20, 4),
+    ("matematik", "Matematik", 20, 4),
+    ("fen", "Fen Bilimleri", 20, 4),
+    ("inkilap", "İnkılap Tarihi", 10, 1),
+    ("din", "Din Kültürü", 10, 1),
+    ("ingilizce", "İngilizce", 10, 1),
+)
+
+
+def lgs_net_calculator() -> str:
+    """Tarayıcıda çalışan net hesaplayıcı (src/scripts/site.js); girilen sayılar hiçbir yere gönderilmez."""
+    def field(name: str, label: str, kind: str, count: int) -> str:
+        return (f'<input type="number" min="0" max="{count}" step="1" inputmode="numeric" data-net-{kind} '
+                f'aria-label="{esc(name)} {label} sayısı">')
+
+    rows = "".join(
+        f'<tr data-net-row data-count="{count}" data-weight="{weight}"><th scope="row">{esc(name)} <small>{count} soru</small></th>'
+        f'<td>{field(name, "doğru", "d", count)}</td><td>{field(name, "yanlış", "y", count)}</td><td><output data-net-out>–</output></td></tr>'
+        for _key, name, count, weight in LGS_NET_SUBJECTS
+    )
+    return (
+        '<section class="lgs-net" id="net-hesaplama" data-net-calculator><h2>LGS net hesaplama</h2>'
+        '<p>Her ders için doğru ve yanlış sayısını yazın. Net = doğru − yanlış ÷ 3. Ağırlıklı nette Türkçe, Matematik ve Fen Bilimleri 4 kat, '
+        'diğer dersler 1 kat sayılır. Bu bir LGS puanı tahmini değildir. Yazdığınız sayılar cihazınızdan çıkmaz.</p>'
+        '<div class="guide-table guide-table-fit"><table><thead><tr><th scope="col">Ders</th><th scope="col">Doğru</th><th scope="col">Yanlış</th>'
+        f'<th scope="col">Net</th></tr></thead><tbody>{rows}</tbody></table></div>'
+        '<p class="lgs-net-total" aria-live="polite">Toplam net: <strong data-net-total>–</strong> · Ağırlıklı net: <strong data-net-weighted>–</strong></p>'
+        '<p class="lgs-net-warning" data-net-warning role="alert" hidden>Bir derste doğru ve yanlış toplamı soru sayısını aşıyor ya da sayı geçersiz; o ders toplama katılmadı.</p>'
+        '<noscript><p>Hesaplayıcı için JavaScript gerekir; yukarıdaki formülle elle de hesaplayabilirsiniz.</p></noscript></section>'
+    )
+
+
 def guide_article_body(guide: dict) -> str:
     sections = "".join(
         f'<section><h2>{esc(heading)}</h2>{"".join(f"<p>{esc(paragraph)}</p>" for paragraph in paragraphs)}</section>'
@@ -2901,7 +2997,7 @@ def guide_article_body(guide: dict) -> str:
         if short else ""
     )
     player = (
-        f'<video controls preload="none" playsinline poster="{video}.webp" aria-label="{esc(guide["video_label"])}"><source src="{video}.mp4" type="video/mp4">'
+        f'<video controls preload="none" playsinline poster="{video}.webp" aria-label="{esc(guide.get("video_label", ""))}"><source src="{video}.mp4" type="video/mp4">'
         f'<track kind="captions" src="{video}.tr.vtt" srclang="tr" label="Türkçe"></video>'
     )
     video_aside = (
@@ -2939,6 +3035,7 @@ def guide_article_body(guide: dict) -> str:
         f'<section><h2>{esc(links[0])}</h2><ul class="guide-links">{"".join(f"<li><a href=\"{esc(href)}\">{esc(label)}</a></li>" for label, href in links[1])}</ul></section>'
         if links else ""
     )
+    calculator_section = lgs_net_calculator() if guide.get("calculator") == "lgs-net" else ""
     product = guide.get("product")
     product_section = (
         f'<section><h2>{esc(product[0])}</h2>{"".join(f"<p>{esc(paragraph)}</p>" for paragraph in product[1])}</section>'
@@ -3005,6 +3102,7 @@ def guide_article_body(guide: dict) -> str:
           <p class="guide-disclosure"><strong>Açıklık notu:</strong> Bu içerik AliKa’nın geliştiricisi ErenKa Software tarafından hazırlanmıştır. {disclosure}</p>
         </header>
         {sections}
+        {calculator_section}
         {links_section}
         {printable_section}
         {related_section}
@@ -3293,39 +3391,85 @@ def howto_body() -> str:
     """
 
 
+# Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
+DERS_UNIT_COPY = {
+    "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
+                  "Roket ve uydular, teleskop, uzay kirliliği, yıldızlar ve galaksiler."),
+    "kuvvet-ve-enerji": ("fiziksel anlamda iş, kinetik ve potansiyel enerji, enerji dönüşümü ve enerjinin korunumu",
+                         "İş, kinetik ve potansiyel enerji, enerji dönüşümü ve korunumu."),
+    "vucudumuzdaki-sistemler": ("sindirim, dolaşım, solunum ve boşaltım sistemleri, güvenilir sağlık bilgisi ve kan ve organ bağışı",
+                                "Sindirim, dolaşım, solunum ve boşaltım sistemleri."),
+    "isigin-kirilmasi-ve-mercekler": ("ışığın kırılması, normal ve açılar, mercek türleri ve kullanım alanları",
+                                      "Işığın kırılması, mercek türleri ve kullanım alanları."),
+    "maddenin-dogasina-yolculuk": ("atomun yapısı, element ve bileşik, periyodik tablo, formüller, karışımlar ve ayırma yöntemleri",
+                                   "Atom, element, bileşik, periyodik tablo ve karışımlar."),
+    "elektriklenme": ("elektrik yükleri, temaslı ve temassız elektriklenme deneyleri",
+                      "Elektrik yükleri, temaslı ve temassız elektriklenme."),
+    "surdurulebilir-yasam-ve-enerji": ("besin zinciri ve besin ağı, enerji aktarımı ve su tasarrufu",
+                                       "Besin zinciri ve ağı, enerji aktarımı, su tasarrufu."),
+}
+
+
+def ders_unit_href(section: dict, unit: dict) -> str:
+    return f"/{DERS_PATH}/{section['key']}/{unit['key']}/"
+
+
+def ders_unit_name(unit: dict) -> str:
+    """"1. Ünite: Uzay Çağı" → "Uzay Çağı"."""
+    return unit["title"].split(": ", 1)[1]
+
+
+def ders_units() -> list[tuple[dict, dict]]:
+    return [(section, unit) for section in DERS_SECTIONS for unit in section["units"]]
+
+
+def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
+    """Tek video. Özet ve VideoObject yalnız ünite sayfasında (detailed) yer alır; /ders/ listesinde yinelenmez."""
+    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]} · Öğrenme {"çıktıları" if "," in video["outcome"] else "çıktısı"} {video["outcome"]}'
+    extra = ""
+    if detailed:
+        schema = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": f"{section['title']}: {video['title']}",
+            "description": video["summary"],
+            "thumbnailUrl": f"{BASE_URL}/videos/{DERS_PATH}/{video['code']}.webp",
+            "uploadDate": f"{video['published']}T10:00:00+03:00",
+            "duration": video["duration"][1],
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{video['youtube']}",
+            "inLanguage": "tr-TR",
+            "educationalLevel": "7. sınıf",
+            "learningResourceType": "Konu anlatımı",
+        }
+        extra = (
+            f'\n            <p>{esc(video["summary"])}</p>'
+            f'\n            <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>'
+        )
+    level = "h2" if detailed else "h4"
+    return f"""
+          <article class="howto-video" id="{video['code']}">
+            <{level}>{esc(video['title'])}</{level}>
+            {howto_embed(video, DERS_PATH)}
+            <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>{extra}
+            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>
+          </article>"""
+
+
+def ders_disclosure() -> str:
+    return f"""<aside class="guide-disclosure"><strong>Not:</strong> Konu anlatımları Türkiye Yüzyılı Maarif Modeli öğretim programına göre hazırlanır. Sorular AliKa’nın kendi örnekleridir, herhangi bir sınavdan alınmamıştır; puanlamayı okul belirler. Hata bulursanız <a href="mailto:destek@alika.tr">destek@alika.tr</a> adresine yazabilirsiniz. Son güncelleme: {DERS_UPDATED[1]}.</aside>"""
+
+
 def ders_body() -> str:
     """AliKa Ders: sınıf › ders › ünite sırasıyla konu anlatımı videoları. Çocuk da açabilir; satış dili yok."""
     sections = ""
     for section in DERS_SECTIONS:
         units = ""
         for unit in section["units"]:
-            items = ""
-            for video in unit["videos"]:
-                schema = {
-                    "@context": "https://schema.org",
-                    "@type": "VideoObject",
-                    "name": f"{section['title']}: {video['title']}",
-                    "description": video["summary"],
-                    "thumbnailUrl": f"{BASE_URL}/videos/{DERS_PATH}/{video['code']}.webp",
-                    "uploadDate": f"{video['published']}T10:00:00+03:00",
-                    "duration": video["duration"][1],
-                    "embedUrl": f"https://www.youtube-nocookie.com/embed/{video['youtube']}",
-                    "inLanguage": "tr-TR",
-                    "educationalLevel": "7. sınıf",
-                    "learningResourceType": "Konu anlatımı",
-                }
-                items += f"""
-          <article class="howto-video" id="{video['code']}">
-            <h4>{esc(video['title'])}</h4>
-            {howto_embed(video, DERS_PATH)}
-            <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>
-            <p>{esc(video['summary'])}</p>
-            <p class="ders-meta">Konu anlatımı + {video['questions']} yazılı sorusu · {esc(video['duration'][0])} · Öğrenme {'çıktıları' if ',' in video['outcome'] else 'çıktısı'} {esc(video['outcome'])}</p>
-            <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>
-          </article>"""
+            items = "".join(ders_video_card(section, video, False) for video in unit["videos"])
             units += f"""
         <section class="ders-unit" id="{unit['key']}">
-          <h3>{esc(unit['title'])}</h3>{items}
+          <h3><a href="{ders_unit_href(section, unit)}">{esc(unit['title'])}</a></h3>
+          <p>{esc(DERS_UNIT_COPY[unit['key']][1])} <a href="{ders_unit_href(section, unit)}">Anlatım özetleri →</a></p>{items}
         </section>"""
         sections += f"""
       <section class="howto-group" id="{section['key']}">
@@ -3338,7 +3482,35 @@ def ders_body() -> str:
         <h1>Konu anlatımı videoları</h1>
         <p>Her videoda bir konuyu kısa bir hikâye ve görsellerle anlatıyor, ardından yazılı sorularını adım adım çözüyoruz. Videolar sınıf, ders ve ünite sırasıyla dizildi. Hepsi YouTube’daki <a href="{DERS_CHANNEL_URL}" target="_blank" rel="noopener">AliKa Ders kanalında</a>.</p>
       </header>{sections}
-      <aside class="guide-disclosure"><strong>Not:</strong> Konu anlatımları Türkiye Yüzyılı Maarif Modeli öğretim programına göre hazırlanır. Sorular AliKa’nın kendi örnekleridir, herhangi bir sınavdan alınmamıştır; puanlamayı okul belirler. Hata bulursanız <a href="mailto:destek@alika.tr">destek@alika.tr</a> adresine yazabilirsiniz. Son güncelleme: {DERS_UPDATED[1]}.</aside>
+      {ders_disclosure()}
+    </main>
+    """
+
+
+def ders_unit_body(section: dict, unit: dict) -> str:
+    """Tek ünitenin videoları ve özetleri; /ders/ kuralı burada da geçerli (satış dili, mağaza bağlantısı yok)."""
+    units = section["units"]
+    index = units.index(unit)
+    videos = "".join(ders_video_card(section, video, True) for video in unit["videos"])
+    questions = sum(video["questions"] for video in unit["videos"])
+    neighbours = []
+    if index:
+        neighbours.append(f'<li><a href="{ders_unit_href(section, units[index - 1])}">← {esc(units[index - 1]["title"])}</a></li>')
+    if index + 1 < len(units):
+        neighbours.append(f'<li><a href="{ders_unit_href(section, units[index + 1])}">{esc(units[index + 1]["title"])} →</a></li>')
+    neighbours.append(f'<li><a href="/{DERS_PATH}/">Bütün konu anlatımı videoları</a></li>')
+    return f"""
+    <main id="main" class="guide-main">
+      <nav class="guide-breadcrumb" aria-label="Sayfa yolu"><a href="/">AliKa</a><span>›</span><a href="/{DERS_PATH}/">Konu anlatımı</a></nav>
+      <header class="guide-index-hero">
+        <p class="eyebrow">{esc(section['title'])} · {index + 1}. Ünite</p>
+        <h1>{esc(ders_unit_name(unit))}: 7. sınıf Fen Bilimleri konu anlatımı</h1>
+        <p>Bu ünitede {esc(DERS_UNIT_COPY[unit['key']][0])} anlatılıyor. {len(unit['videos'])} videoda toplam {questions} yazılı sorusu adım adım çözülüyor.</p>
+      </header>
+      <section class="howto-group ders-unit">{videos}
+      </section>
+      <ul class="guide-links">{"".join(neighbours)}</ul>
+      {ders_disclosure()}
     </main>
     """
 
@@ -3819,7 +3991,7 @@ def build() -> None:
         guide_document(
             locales,
             "Türkçe Ebeveyn Rehberleri",
-            "Türkçe ebeveyn rehberleri: Windows ve Android’de ekran süresi, ailece plan, tatiller, ilk telefon, 15 yaş düzenlemesi, Family Link farkı ve evde LGS denemesi.",
+            "Türkçe ebeveyn rehberleri: Windows ve Android’de ekran süresi, ailece plan, tatiller, ilk telefon, 15 yaş düzenlemesi, Family Link, deneme sınavı ve LGS.",
             guide_index_url,
             guide_index_body(),
         ),
@@ -3900,6 +4072,26 @@ def build() -> None:
         ),
     )
 
+    # Ünite sayfaları: /ders/<sınıf-ders>/<ünite>/.
+    for section, unit in ders_units():
+        unit_url = f"{BASE_URL}{ders_unit_href(section, unit)}"
+        name = ders_unit_name(unit)
+        write_page(
+            DIST / ders_unit_href(section, unit).strip("/") / "index.html",
+            guide_document(
+                locales,
+                f"7. Sınıf Fen: {name} Konu Anlatımı",
+                f"7. sınıf Fen Bilimleri {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
+                unit_url,
+                ders_unit_body(section, unit),
+                schema_type="WebPage",
+                updated=DERS_UPDATED,
+                offer=False,
+                short_brand=True,
+                extra_schemas=(breadcrumb_schema(("AliKa", f"{BASE_URL}/"), ("Konu anlatımı", ders_url), (name, unit_url)),),
+            ),
+        )
+
     # AliKa nedir?: arama motorları ve yapay zekâ asistanları için olgusal tanıtım, kurulum adımları ve SSS.
     about_url = f"{BASE_URL}/{ABOUT_PATH}/"
     write_page(
@@ -3961,6 +4153,7 @@ def build() -> None:
     urls.append(about_url)
     urls.append(howto_url)
     urls.append(ders_url)
+    urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
     urls.append(uk_guide_url)
     urls.extend(ja_guide_urls)
     unique_urls = list(dict.fromkeys(urls))
@@ -3972,6 +4165,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
+    lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
     lastmod.update({f"{BASE_URL}{plan_href(lang)}": PLAN_DATA["updated"] for lang in LANGS})
     sitemap += "".join(
