@@ -159,6 +159,7 @@ KEY_LINKS = (
     ("/rehber/family-link-alika-farki/", "Google Family Link ile AliKa farkı", "Ücret, hesap, uzaktan yönetim, konum ve verinin yeri karşılaştırması."),
     ("/rehber/soru-cozerek-ekran-suresi-kazanma/", "Soru çözerek ekran süresi kazanma", "Ödül kuralı, günlük üst sınır ve yanlış cevap."),
     ("/ders/", "Konu anlatımı videoları", "7. sınıf Fen Bilimleri konu anlatımı videoları."),
+    ("/etkinlikler/gorsel-mantik/", "Görsel mantık etkinlikleri", "6–10 yaş için cevaplı örnek sorular ve yazdırılabilir sayfa (ön sürüm paketten)."),
     ("/gelisim/", "Gelişim", "Bilinen sorunlar, yoldaki ve yayınlanan güncellemeler."),
     ("/okullar/", "Okullar için", "Veli toplantısı notu ve yazdırılabilir aile planları."),
     ("/gizlilik/", "Gizlilik politikası", "Hangi verinin cihazda kaldığı, neyin nereye gittiği."),

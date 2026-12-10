@@ -518,6 +518,22 @@ def main() -> None:
                 errors.append(f"Privacy policy must name the lesson videos page: {name}")
         if 'href="/ders/"' not in school_text:
             errors.append("Schools page must link the lesson videos page")
+    # Görsel mantık sayfası: sekiz örnek, dörder seçenek, "ön sürüm" notu; çocuk da baktığı için mağaza bağlantısı yok.
+    activity_page = DIST / "etkinlikler" / "gorsel-mantik" / "index.html"
+    activity_text = activity_page.read_text(encoding="utf-8") if activity_page.exists() else ""
+    activity_main = activity_text.split('<main id="main"', 1)[-1].split("</main>", 1)[0]
+    if activity_main.count('<section class="tile-sample"') != 8 or activity_main.count('<span class="tile-letter">') != 32:
+        errors.append("Activity page must show eight samples with four options each")
+    if "Ön sürüm:" not in activity_main or "çocuklarla henüz denenmedi" not in activity_main:
+        errors.append("Activity page must keep the pre-release note")
+    if re.search(r"apps\.microsoft\.com|play\.google\.com|ücretsiz dene|\bIQ\b", activity_main, re.I):
+        errors.append("Activity page must not carry store links, trial language or IQ claims")
+    sitemap_urls = (DIST / "sitemap.xml").read_text(encoding="utf-8")
+    if "/etkinlikler/gorsel-mantik/</loc>" not in sitemap_urls:
+        errors.append("Sitemap must list the activity page")
+    for source in ("rehber/index.html", "icerik/index.html"):
+        if 'href="/etkinlikler/gorsel-mantik/"' not in (DIST / source).read_text(encoding="utf-8"):
+            errors.append(f"Activity page link is missing: {source}")
     kit_page = DIST / "okullar" / "veli-notu" / "index.html"
     if not kit_page.exists() or '<meta name="robots" content="noindex">' not in kit_page.read_text(encoding="utf-8"):
         errors.append("Printable parent note must exist and be noindex")

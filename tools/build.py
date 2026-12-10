@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from about_page import ABOUT_DESCRIPTION, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED, about_body, about_schemas, llms_txt, robots_txt
+from activity_page import ACTIVITY_DESCRIPTION, ACTIVITY_PATH, ACTIVITY_TITLE, ACTIVITY_UPDATED, activity_body
 from content_catalog import build_content_catalog
 
 
@@ -2941,6 +2942,7 @@ def guide_index_body() -> str:
       </header>
       <section class="article-grid" aria-label="Türkçe ebeveyn rehberleri">{cards}</section>
       <p class="guide-links-note"><strong>Okullar ve rehber öğretmenler için:</strong> veli toplantısında dağıtılabilecek tek sayfalık not ve yazdırılabilir planlar <a href="/okullar/">Okullar sayfasında</a>.</p>
+      <p class="guide-links-note"><strong>6–10 yaş için:</strong> cevaplı ve yazdırılabilir örnekler <a href="/{ACTIVITY_PATH}/">Görsel mantık ve örüntü etkinlikleri sayfasında</a>.</p>
       <p class="guide-links-note"><strong>Uygulamanın kullanımı için:</strong> kısa kullanım videoları <a href="/{HOWTO_PATH}/">Nasıl kullanılır sayfasında</a>.</p>
       <aside class="guide-disclosure"><strong>Açıklık notu:</strong> Bu rehberler AliKa’nın geliştiricisi ErenKa Software tarafından hazırlanmıştır. AliKa Windows ve Android için ücretli bir uygulamadır. Windows sürümü Microsoft Store’da 7 günlük denemeyle, Android aile aboneliği Google Play’de 14 günlük denemeyle sunulur; güncel fiyatı mağaza sayfası gösterir.</aside>
     </main>
@@ -3732,10 +3734,13 @@ def content_library(catalog: dict, lang: str) -> str:
             <p>{esc(section['primary_note'])}</p></div>
           <a class="button direct-download" href="{esc(row['download_url'])}" download="{esc(row['filename'])}">{esc(section['primary_download'])}</a>
         </article>""" for row in catalog.get("primary", []))
+    # Örnek sorular sayfası yalnız Türkçedir.
+    primary_samples = f'<p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
     primary_section = f"""
       <section class="content-extra-section" id="ilkokul" aria-labelledby="content-primary-title">
         <div class="content-extra-heading">
           <h2 id="content-primary-title">{esc(section['primary_title'])}</h2>
+          {primary_samples}
         </div>
         {primary_cards}
       </section>""" if primary_cards else ""
@@ -4092,6 +4097,24 @@ def build() -> None:
             ),
         )
 
+    # Görsel mantık etkinlikleri: içerik paketinden gözle denetlenmiş örnek sorular ve yazdırılabilir sayfa.
+    activity_url = f"{BASE_URL}/{ACTIVITY_PATH}/"
+    write_page(
+        DIST / ACTIVITY_PATH / "index.html",
+        guide_document(
+            locales,
+            ACTIVITY_TITLE,
+            ACTIVITY_DESCRIPTION,
+            activity_url,
+            activity_body(content_root),
+            schema_type="WebPage",
+            updated=ACTIVITY_UPDATED,
+            offer=False,
+            short_brand=True,
+            extra_schemas=(breadcrumb_schema(("AliKa", f"{BASE_URL}/"), ("Rehberler", guide_index_url), (ACTIVITY_TITLE, activity_url)),),
+        ),
+    )
+
     # AliKa nedir?: arama motorları ve yapay zekâ asistanları için olgusal tanıtım, kurulum adımları ve SSS.
     about_url = f"{BASE_URL}/{ABOUT_PATH}/"
     write_page(
@@ -4153,6 +4176,7 @@ def build() -> None:
     urls.append(about_url)
     urls.append(howto_url)
     urls.append(ders_url)
+    urls.append(activity_url)
     urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
     urls.append(uk_guide_url)
     urls.extend(ja_guide_urls)
@@ -4165,6 +4189,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
+    lastmod[activity_url] = ACTIVITY_UPDATED[0]
     lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
     lastmod.update({f"{BASE_URL}{plan_href(lang)}": PLAN_DATA["updated"] for lang in LANGS})
