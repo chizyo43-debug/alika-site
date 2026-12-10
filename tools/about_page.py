@@ -167,6 +167,156 @@ KEY_LINKS = (
 )
 
 
+# ---------------------------------------------------------------------------------------------
+# İngilizce sürüm (/en/what-is-alika/). Kaynak: src/home/i18n/en.ts ve yukarıdaki Türkçe olguların
+# birebir çevirisi. İngilizce asistanlar AliKa'yı tanımıyordu (GEO ölçümü, 10 Ara 2026); bu sayfa
+# özellikle "hazır içerik kimin için" sorusunu açık yazar. Yeni olgu eklenmez.
+# ---------------------------------------------------------------------------------------------
+ABOUT_EN_PATH = "en/what-is-alika"
+ABOUT_EN_UPDATED = ("2026-12-10", "10 December 2026")
+ABOUT_EN_TITLE = "What Is AliKa? Overview, Setup and FAQ"
+ABOUT_EN_DESCRIPTION = (
+    "AliKa is a parental control and learning app for Windows and Android: the family plans screen time together, "
+    "and the child can earn limited extra time by answering school questions. Platforms, pricing, content, privacy and setup."
+)
+
+SUMMARY_EN = (
+    "AliKa is a parental control and learning app for Windows and Android. "
+    "The parent sets daily screen time, app rules, bedtime and tasks; the child sees the remaining time in advance. "
+    "When time runs out, the child can earn extra time by answering school questions, within a rule and a daily cap the parent sets. "
+    "There are no ads, no AliKa account is needed and core data stays on the device. "
+    "Ready-made lessons cover middle school in Türkiye (grades 5–8, in Turkish), Japan and South Korea (grades 7–9). "
+    "AliKa is made by ErenKa Software; its slogan is “We don’t restrict, we plan.”"
+)
+
+FACTS_EN = (
+    ("What", "A parental control and learning app: a screen-time plan plus controlled extra time earned by answering questions."),
+    ("Who", "ErenKa Software (the AliKa team). Support: destek@alika.tr."),
+    ("Platforms", "Windows 10 and Windows 11 (Microsoft Store); Android phones and tablets (Google Play); Android TV and the Windows shared screen for family games. There is no iPhone, iPad or Mac version."),
+    ("Price", "Paid. Windows: not a subscription; a one-time purchase in the Microsoft Store with a 7-day free trial. Android: a family subscription in Google Play with a 14-day free trial, covering 10 paired family devices. The Windows purchase does not include Android. The current price for your country is on the store page."),
+    ("Ages", "The app is for ages 5–18; language, look and mascot change with age. Ready-made lessons are for middle school only (see below)."),
+    ("Ready-made content", "Türkiye middle school (grades 5–8, Turkish curriculum, in Turkish): topic explanations and questions, the LGS 2027 practice exam pack for grade 8 and an LGS 2028 preparation pack for grade 7 (LGS is Türkiye’s high-school entrance exam). Japan middle school (中学校 years 1–3, shown as grades 7–9, in Japanese). South Korea middle school (중학교 years 1–3, shown as grades 7–9, in Korean; grade 9 is a preview). Visual activities for ages 6–10 that need no reading (preview). Math practice questions are generated inside the app. There is no high-school (grades 9–12) content, and the curricula of other countries (for example the UK or the US) are not available yet. You can add your own questions with Excel or CSV."),
+    ("Privacy", "No ads and no third-party trackers; no AliKa account or email sign-up; usage, profile and learning data stay on the device."),
+    ("Connection", "Family devices pair on the same Wi‑Fi with a QR code or a code; no account or cloud is needed; there is no remote management from outside the home."),
+)
+
+FAQ_EN = (
+    (
+        "What is AliKa?",
+        "AliKa is a parental control and learning app for Windows and Android. The parent sets screen time and rules; "
+        "when time runs out, the child can earn extra time by answering school questions, within a limit the parent sets. "
+        "The aim is not to ban screens but to agree on a plan the whole family knows: “We don’t restrict, we plan.”",
+    ),
+    (
+        "Who makes AliKa?",
+        "AliKa is made by ErenKa Software. For bug reports, ideas and questions, write to destek@alika.tr. "
+        "Known issues and upcoming updates are published on the Updates page (alika.tr/en/changelog/).",
+    ),
+    (
+        "Which devices does it run on? Is there an iPhone version?",
+        "AliKa runs on Windows 10 and Windows 11 computers (Microsoft Store) and on Android phones and tablets (Google Play). "
+        "An Android TV or the screen of a Windows computer can be used as a shared screen for family games. "
+        "There is no iPhone, iPad or Mac version; AliKa is installed on the child’s Windows PC or Android phone or tablet.",
+    ),
+    (
+        "How does earning time by answering questions work?",
+        "The rule is “the number of correct answers needed for 1 minute of extra time”: the parent chooses this number and the daily earning cap. "
+        "The child answers questions; correct answers turn into extra time under this rule, wrong answers never earn time and extra time never goes past the daily cap. "
+        "On Android, a daily question limit and a small time penalty for repeated wrong answers can also be turned on. The result report of a practice exam is for measuring progress and does not award time.",
+    ),
+    (
+        "Is it paid, and is there a free trial?",
+        "Yes, AliKa is paid, and each platform is bought from its own store. The Windows version is not a subscription: it is a one-time purchase in the Microsoft Store and can be tried free for 7 days. "
+        "On Android, the family subscription starts with a 14-day free trial and covers 10 paired family devices; if you cancel before the trial ends, you are not charged. "
+        "The Windows purchase does not include Android. The current price for your country is on the store page.",
+    ),
+    (
+        "Which subjects and grades have ready-made content?",
+        "For the Turkish middle-school curriculum (grades 5–8, in Turkish): topic explanations and questions by subject, the LGS 2027 practice exam pack for grade 8 and an LGS 2028 preparation pack for grade 7 (practice exam forms and unit sets). "
+        "The Turkish subjects are Turkish, Mathematics, Science, Social Studies (in grade 8: History of the Turkish Revolution and Kemalism), English, Religious Culture and Ethics, and Information Technologies and Software (grades 5–6) or Technology and Design (grades 7–8). "
+        "Also available: the Japanese middle-school curriculum (中学校 years 1–3, shown as grades 7–9, in Japanese) and the South Korean middle-school curriculum (중학교 years 1–3, shown as grades 7–9, in Korean; grade 9 is a preview). "
+        "Visual activities for ages 6–10 that need no reading are available as a preview, and math practice questions are generated inside the app. "
+        "Primary and high-school subject content and the curricula of other countries are in the planning stage; today there is no high-school (grades 9–12) content. "
+        "Packs are downloaded from the Content page (alika.tr/en/content/); you can also add your own questions with the Excel template or CSV.",
+    ),
+    (
+        "Is AliKa useful outside Türkiye?",
+        "The parental control part (screen time, app rules, bedtime, web filter, tasks and reports) does not depend on a curriculum. "
+        "Ready-made lessons exist only for Türkiye, Japan and South Korea; families elsewhere can add their own questions with Excel or CSV and use the math practice questions generated inside the app. "
+        "The setup videos are in Turkish for now; the steps are the same in every language.",
+    ),
+    (
+        "Do I need an account? Where does the data go?",
+        "There is no AliKa account or email sign-up. Usage, profile and learning data stay on the device; the app has no ads, no product telemetry and no third-party trackers. "
+        "On Android, only limited license information (such as a random device ID and the subscription status) goes to the AliKa licensing service to verify the family subscription; "
+        "no child content, usage history or messages are sent. Details are in the privacy policy.",
+    ),
+    (
+        "Can my child stop or uninstall AliKa?",
+        "On Windows, with Safe Mode on, the child uses a standard account; AliKa starts automatically at startup and the child cannot stop or uninstall it. Removing it needs Windows administrator approval. "
+        "On Android, the panel and settings are protected by the parent PIN; if a permission is missing, the app shows it clearly.",
+    ),
+    (
+        "Does AliKa secretly monitor my child?",
+        "No. AliKa does not hide: setup asks for clear consent, a visible indicator shows while it runs, and the child sees the remaining time and the rule on their own screen. "
+        "The goal is not secret surveillance but transparent rules that everyone in the family knows.",
+    ),
+    (
+        "Do the computer and the phone work together?",
+        "Yes. Windows and Android devices pair on the same Wi‑Fi with a QR code or a code; tasks, messages and earned time move between family devices. "
+        "The family network runs encrypted on your home network, with no account or cloud. There is no remote management over the internet from outside the home.",
+    ),
+    (
+        "How is it different from Google Family Link or Microsoft Family Safety?",
+        "Google Family Link is free and is enough for many families; according to Google’s help pages it needs a Google Account for the parent and the child and offers features such as management from away from home and location. "
+        "Microsoft Family Safety is a built-in option that works with a Microsoft account and a family group. AliKa does not claim to replace them. "
+        "AliKa is paid, needs no account, keeps data on the device and offers no remote management or location; its difference is that the child earns extra time by answering school questions and the rule is visible on the child’s screen.",
+    ),
+    (
+        "What if a parent shares their own phone with the child?",
+        "On Android, “Hand to child” opens a restricted session: only the apps the parent allows can open, and the parent returns to parent mode with the PIN.",
+    ),
+    (
+        "What if siblings share one computer?",
+        "On one Windows PC, each child has their own profile, time, rules and reports; each parent can have a separate parent PIN.",
+    ),
+)
+
+HOWTO_WINDOWS_EN = (
+    ("Install from the Microsoft Store", "On the Windows 10 or Windows 11 computer your child uses, install AliKa from the Microsoft Store; the 7-day free trial starts here."),
+    ("Open the setup wizard", "The setup wizard starts by itself the first time you open the app. Choose the language."),
+    ("Parent PIN and recovery code", "Set the parent PIN; keep the recovery code somewhere safe, away from the computer."),
+    ("Consent and privacy", "Read and confirm the consent and privacy step."),
+    ("Child’s name and grade", "Enter your child’s name and grade; the look and content adjust to it."),
+    ("Screen time and bedtime", "Set daily screen time and bedtime."),
+    ("Earning time with questions", "Choose the number of correct answers needed for 1 minute of extra time and the daily cap."),
+    ("App and internet protection", "Set app rules, web protection and safe search."),
+    ("Safe Mode", "Turn on Safe Mode: the child’s account becomes a standard account and the child cannot stop or uninstall AliKa."),
+    ("Other devices and summary", "Connect other family devices if you like and check the summary. Later, open the parent panel by right-clicking the AliKa icon on the taskbar and choosing to open the parent panel, then entering your PIN."),
+)
+HOWTO_ANDROID_EN = (
+    ("Install from Google Play", "Install AliKa from Google Play on your child’s Android phone or tablet; the family subscription starts with a 14-day free trial."),
+    ("Language and “Whose phone is this?”", "Setup starts by itself the first time you open the app. Choose the language and say whose phone it is."),
+    ("Parent PIN and recovery code", "Set the parent PIN; keep the recovery code somewhere safe, away from the phone."),
+    ("Clear disclosure", "Read and confirm the clear disclosure of what AliKa does."),
+    ("Child’s name and grade", "Enter your child’s name and grade."),
+    ("Screen time and bedtime", "Set daily screen time and bedtime."),
+    ("Earning time with questions", "Choose the number of correct answers needed for 1 minute of extra time, the daily cap and the daily question limit."),
+    ("App and internet protection", "Set app rules and the web filter; the filter blocks the sites you choose and enforces safe search on Google, YouTube and Bing."),
+    ("Required permissions", "Grant usage access, notifications and the VPN permission the web filter asks for once; filtering happens on the device and no data is sent out."),
+    ("Other devices and summary", "If you like, pair the parent phone and other family devices on the same Wi‑Fi with a QR code or a code, and check the summary. Setup on the parent phone takes 6 steps."),
+)
+
+KEY_LINKS_EN = (
+    ("/en/", "English home page", "Features, platforms, free trial and FAQ."),
+    ("/en/content/", "Ready-made content", "Lesson, LGS, primary and game packs; downloading and adding them to the app."),
+    ("/en/guides/windows-child-screen-time/", "Windows child screen-time guide", "Agreeing screen-time rules on a Windows 10 or Windows 11 family PC."),
+    ("/en/changelog/", "Updates", "Known issues, upcoming and released updates."),
+    ("/privacy/", "Privacy policy", "Which data stays on the device and what goes where."),
+    ("/alika-nedir/", "AliKa nedir? (Turkish)", "The same overview in Turkish, with links to Turkish guides and setup videos."),
+)
+
+
 def _esc(value: object) -> str:
     return html.escape(str(value), quote=True)
 
@@ -177,7 +327,42 @@ def _ld(value: dict) -> str:
 
 def about_schemas(social_urls: list[str]) -> list[str]:
     """Organization, SoftwareApplication, FAQPage ve iki HowTo; hepsi sayfada görünen metinle aynı."""
-    page_url = f"{BASE_URL}/{ABOUT_PATH}/"
+    return _schemas(
+        social_urls,
+        page_url=f"{BASE_URL}/{ABOUT_PATH}/",
+        lang="tr",
+        app_name="AliKa Ebeveyn Kontrolü",
+        alternate_names=["AliKa", "AliKa Parental Control"],
+        summary=SUMMARY,
+        features=[
+            "Çocuk ekran süresi, uyku saati ve uygulama kuralları",
+            "Soru çözerek kontrollü ek süre kazanma",
+            "Web filtresi ve güvenli arama",
+            "Görevler ve ebeveyn onayı",
+            "Ebeveyn raporları",
+            "Şifreli yerel aile ağı",
+            "Türkiye ortaokul (5–8. sınıf) hazır içerik ve LGS 2027 deneme paketi",
+        ],
+        faq=FAQ,
+        howtos=(
+            ("AliKa Windows’a nasıl kurulur?", "kurulum-windows", HOWTO_WINDOWS, "Windows 10 ya da Windows 11 bilgisayar"),
+            ("AliKa Android’e nasıl kurulur?", "kurulum-android", HOWTO_ANDROID, "Android telefon ya da tablet"),
+        ),
+    )
+
+
+def _schemas(
+    social_urls: list[str],
+    *,
+    page_url: str,
+    lang: str,
+    app_name: str,
+    alternate_names: list[str],
+    summary: str,
+    features: list[str],
+    faq: tuple[tuple[str, str], ...],
+    howtos: tuple[tuple[str, str, tuple[tuple[str, str], ...], str], ...],
+) -> list[str]:
     org_id = f"{BASE_URL}/#organization"
     organization = {
         "@context": "https://schema.org",
@@ -193,36 +378,28 @@ def about_schemas(social_urls: list[str]) -> list[str]:
     app = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "AliKa Ebeveyn Kontrolü",
-        "alternateName": ["AliKa", "AliKa Parental Control"],
-        "description": SUMMARY,
+        "name": app_name,
+        "alternateName": alternate_names,
+        "description": summary,
         "url": page_url,
-        "inLanguage": "tr",
+        "inLanguage": lang,
         "applicationCategory": "UtilitiesApplication",
         "applicationSubCategory": "Parental control",
         "operatingSystem": "Windows 10, Windows 11, Android",
         "installUrl": [MICROSOFT_STORE_PAGE, PLAY_STORE_PAGE],
         "publisher": {"@id": org_id},
         "author": {"@id": org_id},
-        "featureList": [
-            "Çocuk ekran süresi, uyku saati ve uygulama kuralları",
-            "Soru çözerek kontrollü ek süre kazanma",
-            "Web filtresi ve güvenli arama",
-            "Görevler ve ebeveyn onayı",
-            "Ebeveyn raporları",
-            "Şifreli yerel aile ağı",
-            "Türkiye ortaokul (5–8. sınıf) hazır içerik ve LGS 2027 deneme paketi",
-        ],
+        "featureList": features,
         "audience": {"@type": "PeopleAudience", "suggestedMinAge": 5, "suggestedMaxAge": 18},
     }
-    faq = {
+    faq_schema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "url": page_url,
-        "inLanguage": "tr",
+        "inLanguage": lang,
         "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
-            for q, a in FAQ
+            for q, a in faq
         ],
     }
 
@@ -231,7 +408,7 @@ def about_schemas(social_urls: list[str]) -> list[str]:
             "@context": "https://schema.org",
             "@type": "HowTo",
             "name": name,
-            "inLanguage": "tr",
+            "inLanguage": lang,
             "url": f"{page_url}#{anchor}",
             "tool": [{"@type": "HowToTool", "name": supply}],
             "step": [
@@ -240,13 +417,7 @@ def about_schemas(social_urls: list[str]) -> list[str]:
             ],
         }
 
-    return [
-        _ld(organization),
-        _ld(app),
-        _ld(faq),
-        _ld(howto("AliKa Windows’a nasıl kurulur?", "kurulum-windows", HOWTO_WINDOWS, "Windows 10 ya da Windows 11 bilgisayar")),
-        _ld(howto("AliKa Android’e nasıl kurulur?", "kurulum-android", HOWTO_ANDROID, "Android telefon ya da tablet")),
-    ]
+    return [_ld(organization), _ld(app), _ld(faq_schema)] + [_ld(howto(*item)) for item in howtos]
 
 
 def about_body(store_url: str, play_url: str) -> str:
@@ -267,6 +438,7 @@ def about_body(store_url: str, play_url: str) -> str:
           <p class="eyebrow">Kısa tanıtım · Windows ve Android</p>
           <h1>AliKa nedir?</h1>
           <p class="guide-lede">{_esc(SUMMARY)}</p>
+          <p lang="en">English: <a href="/{ABOUT_EN_PATH}/">What is AliKa?</a></p>
         </header>
         <section aria-labelledby="ozet">
           <h2 id="ozet">Bir bakışta</h2>
@@ -317,6 +489,90 @@ def about_body(store_url: str, play_url: str) -> str:
     """
 
 
+def about_en_schemas(social_urls: list[str]) -> list[str]:
+    """İngilizce sayfanın şemaları: Türkçe sayfayla aynı yapı, aynı Organization @id."""
+    return _schemas(
+        social_urls,
+        page_url=f"{BASE_URL}/{ABOUT_EN_PATH}/",
+        lang="en",
+        app_name="AliKa Parental Control",
+        alternate_names=["AliKa", "AliKa Ebeveyn Kontrolü"],
+        summary=SUMMARY_EN,
+        features=[
+            "Child screen time, bedtime and app rules",
+            "Controlled extra time earned by answering questions",
+            "Web filter and safe search",
+            "Tasks and parent approval",
+            "Parent reports",
+            "Encrypted local family network",
+            "Ready-made middle-school content for Türkiye (grades 5–8), Japan and South Korea (grades 7–9)",
+        ],
+        faq=FAQ_EN,
+        howtos=(
+            ("How to install AliKa on Windows", "setup-windows", HOWTO_WINDOWS_EN, "A Windows 10 or Windows 11 computer"),
+            ("How to install AliKa on Android", "setup-android", HOWTO_ANDROID_EN, "An Android phone or tablet"),
+        ),
+    )
+
+
+def about_en_body(store_url: str, play_url: str) -> str:
+    facts = "".join(f"<tr><th scope=\"row\">{_esc(k)}</th><td>{_esc(v)}</td></tr>" for k, v in FACTS_EN)
+
+    def steps(anchor: str, items: tuple[tuple[str, str], ...]) -> str:
+        return "".join(
+            f'<li id="{anchor}-{i}"><strong>{_esc(title)}.</strong> {_esc(text)}</li>'
+            for i, (title, text) in enumerate(items, 1)
+        )
+
+    faq = "".join(f"<section><h3>{_esc(q)}</h3><p>{_esc(a)}</p></section>" for q, a in FAQ_EN)
+    links = "".join(f'<li><a href="{path}">{_esc(name)}</a>: {_esc(text)}</li>' for path, name, text in KEY_LINKS_EN)
+    return f"""
+    <main id="main" class="guide-main">
+      <article class="guide-article about-page">
+        <header>
+          <p class="eyebrow">Overview · Windows and Android</p>
+          <h1>What is AliKa?</h1>
+          <p class="guide-lede">{_esc(SUMMARY_EN)}</p>
+          <p lang="tr">Türkçe: <a href="/{ABOUT_PATH}/">AliKa nedir?</a></p>
+        </header>
+        <section aria-labelledby="at-a-glance">
+          <h2 id="at-a-glance">At a glance</h2>
+          <table class="about-facts"><tbody>{facts}</tbody></table>
+        </section>
+        <section aria-labelledby="how-it-works">
+          <h2 id="how-it-works">How does it work?</h2>
+          <ol>
+            <li><strong>Agree on the rule.</strong> The parent sets daily time, apps, bedtime and tasks.</li>
+            <li><strong>The plan is visible.</strong> The child sees the remaining time and when to stop in advance; no surprise cut-offs.</li>
+            <li><strong>Answer questions, earn time.</strong> The parent chooses how many correct answers 1 minute of extra time takes and the daily cap; extra time never goes past that cap.</li>
+            <li><strong>Talk about the week.</strong> Reports show usage and learning together.</li>
+          </ol>
+        </section>
+        <section aria-labelledby="setup-windows">
+          <h2 id="setup-windows">Setup on Windows</h2>
+          <ol>{steps("setup-windows", HOWTO_WINDOWS_EN)}</ol>
+          <p><a class="button" href="{_esc(store_url)}" target="_blank" rel="noopener noreferrer">AliKa in the Microsoft Store</a></p>
+        </section>
+        <section aria-labelledby="setup-android">
+          <h2 id="setup-android">Setup on Android</h2>
+          <ol>{steps("setup-android", HOWTO_ANDROID_EN)}</ol>
+          <p><a class="button" href="{_esc(play_url)}" target="_blank" rel="noopener noreferrer">AliKa on Google Play</a></p>
+          <p>Ready-made lesson packs are downloaded from the <a href="/en/content/">Content</a> page and added from the Windows parent panel.</p>
+        </section>
+        <section aria-labelledby="faq">
+          <h2 id="faq">Frequently asked questions</h2>
+          {faq}
+        </section>
+        <section aria-labelledby="key-pages">
+          <h2 id="key-pages">Key pages</h2>
+          <ul>{links}</ul>
+        </section>
+        <aside class="guide-disclosure"><strong>Disclosure:</strong> This page is written by ErenKa Software, the maker of AliKa, and only describes the product as it is today. Prices are shown on the store pages. Questions: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>. Last updated: {ABOUT_EN_UPDATED[1]}.</aside>
+      </article>
+    </main>
+    """
+
+
 def llms_txt() -> str:
     """https://llmstxt.org biçimi: başlık, kısa özet, ayrıntı ve bağlantı listeleri. Yalnız olgusal bilgi."""
     facts = "\n".join(f"- {k}: {v}" for k, v in FACTS)
@@ -334,6 +590,8 @@ Key facts that are often confused:
 - Ages vs. grades: the app is designed for ages 5–18, but ready-made school content covers middle school only: Türkiye grades 5–8 (Turkish curriculum, LGS exam practice), Japan and South Korea grades 7–9. There is no high-school (grades 9–12) content for Türkiye.
 - No remote management from outside the home and no location tracking; family devices pair on the same Wi‑Fi.
 
+Full English overview, setup steps and FAQ: [What is AliKa?]({BASE_URL}/{ABOUT_EN_PATH}/)
+
 ## Bir bakışta
 
 {facts}
@@ -341,6 +599,7 @@ Key facts that are often confused:
 ## Ayrıntılı tanıtım
 
 - [AliKa nedir? Kısa tanıtım, kurulum ve sık sorulanlar]({BASE_URL}/{ABOUT_PATH}/): Olgusal özet, Windows ve Android kurulum adımları, sık sorulanlar.
+- [What is AliKa? Overview, setup and FAQ (English)]({BASE_URL}/{ABOUT_EN_PATH}/): The same overview in English.
 
 ## Önemli sayfalar
 
