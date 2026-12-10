@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from about_page import ABOUT_DESCRIPTION, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED, about_body, about_schemas, llms_txt, robots_txt
+from activity_page import ACTIVITY_DESCRIPTION, ACTIVITY_PATH, ACTIVITY_TITLE, ACTIVITY_UPDATED, activity_body
 from content_catalog import build_content_catalog
 
 
@@ -1118,6 +1119,7 @@ GUIDES = (
             "rows": tuple((f"Form {n}", "", "", "", "", "", "") for n in range(1, 11)),
         },
         "related": (
+            ("LGS’ye hazırlık: evde haftalık çalışma düzeni", "lgs-hazirlik-evde-calisma-duzeni"),
             ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
@@ -1179,6 +1181,71 @@ GUIDES = (
         "related": (
             ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
             ("Soru çözerek ekran süresi kazanma: AliKa nasıl çalışır?", "soru-cozerek-ekran-suresi-kazanma"),
+            ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
+        ),
+    },
+    {
+        "slug": "lgs-hazirlik-evde-calisma-duzeni",
+        "updated": ("2026-12-10", "10 Aralık 2026"),
+        "campaign_id": "site_rehber_lgs_hazirlik_tr",
+        "platform": "both",
+        "eyebrow": "LGS’ye hazırlanan çocukların velileri için",
+        "title": "LGS’ye Hazırlık: Evde Haftalık Çalışma Düzeni",
+        "description": "Veliler için LGS hazırlık düzeni: haftalık plan, kısa tekrar, deneme günü ve sonuçtan konu seçme.",
+        "lede": (
+            "LGS hazırlığında velinin işi konuyu yeniden anlatmak değil, düzenin yürümesine yardım etmektir. "
+            "Aşağıdaki haftalık düzen bir öneridir ve uygulama gerektirmez; çocuğun okuluna, kursuna ve uyku saatine göre kısaltın."
+        ),
+        "sections": (
+            ("Kısa cevap", (
+                "Haftayı üçe bölün: hafta içi kısa ve düzenli çalışma, haftada bir yanlışlara dönüş, belirli aralıklarla süre tutulan bir deneme. Denemeden sonra bir iki konu seçip sonraki haftaya koyun.",
+            )),
+            ("Haftalık plan nasıl kurulur?", (
+                "Haftanın başında çocukla birlikte hangi gün hangi dersin çalışılacağını yazın. Sayısal (Matematik, Fen Bilimleri) ve sözel (Türkçe, T.C. İnkılap Tarihi ve Atatürkçülük, Din Kültürü, İngilizce) dersleri haftaya yayın.",
+                "Hedefi saatle değil işle koyun: “Matematikten 20 soru ve yanlışlarına bakmak” gibi. Küçük bir hedefi tutturmak, büyük bir hedefi ertelemekten iyidir.",
+                "En az bir günü ya da bir akşamı boş bırakın. Uyku saati plana dahil değildir; ondan kısılmaz.",
+            )),
+            ("Kısa tekrar ve yanlış defteri", (
+                "Yanlış ya da boş kalan soruyu işaretleyin ve birkaç gün sonra çözüme bakmadan yeniden çözdürün. İkinci denemede de takılıyorsa konu anlatımına dönülür.",
+                "“Neden yanlış?” sorusunun cevabını çocuğa söyletin: bilgi eksiği mi, soruyu yanlış okuma mı, süre mi? Her birinin çözümü farklıdır.",
+            )),
+            ("Deneme günü", (
+                "Denemeyi hep aynı koşulda yapın: sessiz bir yer, süre tutulur, telefon başka odada, bitince net hesaplanır. Net = doğru − yanlış ÷ 3.",
+                "Tam deneme uzun sürer; her hafta yapmak şart değildir. Arada tek dersten kısa bir deneme de eksik konuyu gösterir. Okul ve kurs denemelerini de aynı tabloya yazın.",
+            )),
+            ("Sonuçtan konu seçmek", (
+                "Toplam nete değil ünitelere bakın. Yanlış ve boşun en çok biriktiği bir iki üniteyi seçip sonraki haftanın planına yazın; hepsini birden kapatmaya çalışmayın.",
+                "Bir iki hafta sonra aynı üniteden kısa bir ölçüm yapın. Netleri çocuğu başkasıyla kıyaslamak için değil, kendi önceki sonucuyla karşılaştırmak için kullanın.",
+            )),
+            ("AliKa ile (isteğe bağlı): Çalışma planı", (
+                "AliKa’da “Çalışma planı” ders başına haftalık soru hedefini ve hangi gün hangi konunun çalışılacağını tutar; günün tekrar sorularını ve haftalık sınavı bu plana göre hazırlar. Plan her hafta yeniden kaydedilmelidir: kaydedilmeyen haftada günün tekrarı ve haftalık sınav durur, pazar akşamı hatırlatma gelir.",
+                "Windows’ta ebeveyn panelinde “Çalışma planı” sayfasından, Android’de “Ek özellikler”den “Çalışma planı”nı açtıktan sonra Sorular bölümünden kurulur. Zayıf konuları Windows’ta yazdırabilir, Android’de PDF çalışma kâğıdı olarak paylaşabilirsiniz.",
+            )),
+            ("AliKa ile: LGS deneme paketleri", (
+                "8. sınıflar için LGS 2027 deneme paketinde on form vardır (900 soru); sonuçta ünite ve seviye dökümü görünür. AliKa Windows 1.2.12 ya da Android 0.3.11 ve sonrası gerekir.",
+                "7. sınıflar için LGS 2028 hazırlık paketi (beş form ve ünite setleri) ayrıdır; şimdilik yalnız Windows’ta çalışır ve AliKa Windows 1.2.15 ve sonrasını gerektirir.",
+            )),
+            ("Bu düzen neyi vaat etmez?", (
+                "Hiçbir plan belirli bir puanı ya da okulu garanti etmez. AliKa’nın soruları MEB’in sınav soruları değildir ve AliKa’nın Millî Eğitim Bakanlığı ile bir bağı yoktur. Sınav tarihi, kapsam ve kurallar için MEB’in güncel duyurularına bakın.",
+            )),
+        ),
+        "links": ("İlgili sayfalar", (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "/rehber/evde-lgs-denemesi/"),
+            ("LGS 2027 deneme paketi (8. sınıf) — İçerik sayfası", "/icerik/#lgs"),
+            ("LGS 2028 hazırlık paketi (7. sınıf) — İçerik sayfası", "/icerik/#lgs-2028"),
+            ("Çalışma planı ve diğer bölümlerin kullanım videoları", "/nasil-kullanilir/"),
+            ("7. sınıf Fen Bilimleri konu anlatımı videoları", "/ders/"),
+        )),
+        "printable": {
+            "title": "Haftalık çalışma tablosu",
+            "note": "Yazdırın; haftanın başında birlikte doldurun, sonunda neyin yapıldığını işaretleyin.",
+            "button": "Tabloyu yazdırın",
+            "columns": ("Gün", "Ders", "Konu", "Hedef soru", "Yapıldı", "Tekrar edilecek"),
+            "rows": tuple((day, "", "", "", "", "") for day in ("Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar")),
+        },
+        "related": (
+            ("Evde LGS denemesi: süreli prova ve net hesaplama", "evde-lgs-denemesi"),
+            ("Evde deneme sınavı (5–8. sınıf): ders, soru sayısı ve süre", "evde-deneme-sinavi"),
             ("Ailece ekran süresi planı nasıl yapılır?", "ailece-ekran-suresi-plani"),
         ),
     },
@@ -2941,6 +3008,7 @@ def guide_index_body() -> str:
       </header>
       <section class="article-grid" aria-label="Türkçe ebeveyn rehberleri">{cards}</section>
       <p class="guide-links-note"><strong>Okullar ve rehber öğretmenler için:</strong> veli toplantısında dağıtılabilecek tek sayfalık not ve yazdırılabilir planlar <a href="/okullar/">Okullar sayfasında</a>.</p>
+      <p class="guide-links-note"><strong>6–10 yaş için:</strong> cevaplı ve yazdırılabilir örnekler <a href="/{ACTIVITY_PATH}/">Görsel mantık ve örüntü etkinlikleri sayfasında</a>.</p>
       <p class="guide-links-note"><strong>Uygulamanın kullanımı için:</strong> kısa kullanım videoları <a href="/{HOWTO_PATH}/">Nasıl kullanılır sayfasında</a>.</p>
       <aside class="guide-disclosure"><strong>Açıklık notu:</strong> Bu rehberler AliKa’nın geliştiricisi ErenKa Software tarafından hazırlanmıştır. AliKa Windows ve Android için ücretli bir uygulamadır. Windows sürümü Microsoft Store’da 7 günlük denemeyle, Android aile aboneliği Google Play’de 14 günlük denemeyle sunulur; güncel fiyatı mağaza sayfası gösterir.</aside>
     </main>
@@ -3732,10 +3800,13 @@ def content_library(catalog: dict, lang: str) -> str:
             <p>{esc(section['primary_note'])}</p></div>
           <a class="button direct-download" href="{esc(row['download_url'])}" download="{esc(row['filename'])}">{esc(section['primary_download'])}</a>
         </article>""" for row in catalog.get("primary", []))
+    # Örnek sorular sayfası yalnız Türkçedir.
+    primary_samples = f'<p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
     primary_section = f"""
       <section class="content-extra-section" id="ilkokul" aria-labelledby="content-primary-title">
         <div class="content-extra-heading">
           <h2 id="content-primary-title">{esc(section['primary_title'])}</h2>
+          {primary_samples}
         </div>
         {primary_cards}
       </section>""" if primary_cards else ""
@@ -4092,6 +4163,24 @@ def build() -> None:
             ),
         )
 
+    # Görsel mantık etkinlikleri: içerik paketinden gözle denetlenmiş örnek sorular ve yazdırılabilir sayfa.
+    activity_url = f"{BASE_URL}/{ACTIVITY_PATH}/"
+    write_page(
+        DIST / ACTIVITY_PATH / "index.html",
+        guide_document(
+            locales,
+            ACTIVITY_TITLE,
+            ACTIVITY_DESCRIPTION,
+            activity_url,
+            activity_body(content_root),
+            schema_type="WebPage",
+            updated=ACTIVITY_UPDATED,
+            offer=False,
+            short_brand=True,
+            extra_schemas=(breadcrumb_schema(("AliKa", f"{BASE_URL}/"), ("Rehberler", guide_index_url), (ACTIVITY_TITLE, activity_url)),),
+        ),
+    )
+
     # AliKa nedir?: arama motorları ve yapay zekâ asistanları için olgusal tanıtım, kurulum adımları ve SSS.
     about_url = f"{BASE_URL}/{ABOUT_PATH}/"
     write_page(
@@ -4153,6 +4242,7 @@ def build() -> None:
     urls.append(about_url)
     urls.append(howto_url)
     urls.append(ders_url)
+    urls.append(activity_url)
     urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
     urls.append(uk_guide_url)
     urls.extend(ja_guide_urls)
@@ -4165,6 +4255,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
+    lastmod[activity_url] = ACTIVITY_UPDATED[0]
     lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})
     lastmod.update({f"{BASE_URL}{updates_href(lang)}": UPDATES_DATA["updated"] for lang in LANGS})
     lastmod.update({f"{BASE_URL}{plan_href(lang)}": PLAN_DATA["updated"] for lang in LANGS})

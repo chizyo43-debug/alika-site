@@ -3482,10 +3482,196 @@ h3 {
   }
 }
 
+/* Metin içindeki bağlantılar fark edilsin. */
+.inline-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+
 .guide-print-button {
   margin-top: 18px;
   border: 0;
   cursor: pointer;
+}
+
+/* /etkinlikler/gorsel-mantik/: etkinlik kartları. */
+.tile-sample {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(21, 32, 43, 0.16);
+}
+
+.tile-row,
+.tile-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.tile-slot {
+  display: inline-block;
+  width: 92px;
+  height: 92px;
+  line-height: 0;
+}
+
+.tile-card {
+  width: 100%;
+  height: 100%;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.tile-op {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tile-unknown {
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  border: 2px dashed #3e4c66;
+  background: #fff;
+  color: #15202b;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.tile-odd {
+  outline: 4px solid #009e73;
+  outline-offset: 1px;
+}
+
+.tile-matrix {
+  display: grid;
+  gap: 6px;
+  width: max-content;
+}
+
+.tile-matrix-2 {
+  grid-template-columns: repeat(2, 92px);
+}
+
+.tile-matrix-3 {
+  grid-template-columns: repeat(3, 92px);
+}
+
+.guide-article .tile-options {
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+  gap: 12px 22px;
+}
+
+.tile-options li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.tile-letter {
+  font-weight: 800;
+}
+
+.tile-sample summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.tile-sheet-note {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .tile-slot {
+    width: 72px;
+    height: 72px;
+  }
+
+  .tile-matrix-2 {
+    grid-template-columns: repeat(2, 72px);
+  }
+
+  .tile-matrix-3 {
+    grid-template-columns: repeat(3, 72px);
+  }
+
+  .guide-article .tile-options {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+  }
+}
+
+@media print {
+  .tile-samples details,
+  .tile-samples .guide-print-button {
+    display: none !important;
+  }
+
+  /* Sekiz soru iki sütunda iki sayfaya sığar. */
+  .tile-samples {
+    columns: 2;
+    column-gap: 8mm;
+  }
+
+  .tile-samples > h2,
+  .tile-sheet-note {
+    display: block;
+    column-span: all;
+  }
+
+  .tile-sample {
+    break-inside: avoid;
+    margin-top: 8px;
+    padding-top: 6px;
+  }
+
+  .tile-sample h3 {
+    margin: 2px 0;
+    font-size: 11pt;
+  }
+
+  .tile-sample p {
+    margin: 2px 0;
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+
+  .tile-slot {
+    width: 14mm;
+    height: 14mm;
+  }
+
+  .tile-matrix {
+    gap: 3px;
+  }
+
+  .tile-matrix-2 {
+    grid-template-columns: repeat(2, 14mm);
+  }
+
+  .tile-matrix-3 {
+    grid-template-columns: repeat(3, 14mm);
+  }
+
+  .tile-row,
+  .guide-article .tile-options {
+    margin: 4px 0;
+    gap: 3px 12px;
+  }
+
+  .tile-options li {
+    gap: 3px;
+  }
+
+  .tile-unknown {
+    font-size: 18pt;
+  }
 }
 
 @media print {
