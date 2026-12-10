@@ -893,12 +893,26 @@ def main() -> None:
         json.loads(match)
     if "/alika-nedir/</loc>" not in sitemap_text:
         errors.append("Sitemap must list /alika-nedir/")
+    # İngilizce sürüm: aynı şemalar, İngilizce dil etiketi ve Türkçe sayfaya karşılıklı bağlantı.
+    about_en_page = DIST / "en" / "what-is-alika" / "index.html"
+    about_en_text = about_en_page.read_text(encoding="utf-8") if about_en_page.exists() else ""
+    for marker in ('<html lang="en">', '"@type":"Organization"', '"@type":"SoftwareApplication"', '"@type":"FAQPage"', '<link rel="canonical" href="https://www.alika.tr/en/what-is-alika/"', 'href="/alika-nedir/"'):
+        if marker not in about_en_text:
+            errors.append(f"What is AliKa? page is missing {marker}")
+    if about_en_text.count('"@type":"HowTo"') != 2:
+        errors.append("What is AliKa? page must carry the Windows and Android HowTo schemas")
+    for match in re.findall(r'<script type="application/ld\+json">(.*?)</script>', about_en_text, re.S):
+        json.loads(match)
+    if 'href="/en/what-is-alika/"' not in about_text:
+        errors.append("AliKa nedir? page must link to the English version")
+    if "/en/what-is-alika/</loc>" not in sitemap_text:
+        errors.append("Sitemap must list /en/what-is-alika/")
     # Sahte puan ya da yorum şeması yayımlanmaz; övgü bağımsız kaynaklardan gelir.
     for page in DIST.rglob("*.html"):
         if re.search(r'"@type":"(AggregateRating|Review)"', page.read_text(encoding="utf-8")):
             errors.append(f"Rating or review schema must not be published: {page}")
     llms = (DIST / "llms.txt").read_text(encoding="utf-8") if (DIST / "llms.txt").exists() else ""
-    if not llms.startswith("# AliKa\n\n> ") or "https://www.alika.tr/alika-nedir/" not in llms:
+    if not llms.startswith("# AliKa\n\n> ") or "https://www.alika.tr/alika-nedir/" not in llms or "https://www.alika.tr/en/what-is-alika/" not in llms:
         errors.append("llms.txt is missing or malformed")
     robots = (DIST / "robots.txt").read_text(encoding="utf-8")
     for bot in ("Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "*"):

@@ -9,7 +9,10 @@ import stat
 from pathlib import Path
 from urllib.parse import quote
 
-from about_page import ABOUT_DESCRIPTION, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED, about_body, about_schemas, llms_txt, robots_txt
+from about_page import (
+    ABOUT_DESCRIPTION, ABOUT_EN_DESCRIPTION, ABOUT_EN_PATH, ABOUT_EN_TITLE, ABOUT_EN_UPDATED, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED,
+    about_body, about_en_body, about_en_schemas, about_schemas, llms_txt, robots_txt,
+)
 from activity_page import ACTIVITY_DESCRIPTION, ACTIVITY_PATH, ACTIVITY_TITLE, ACTIVITY_UPDATED, activity_body
 from content_catalog import build_content_catalog
 
@@ -2593,7 +2596,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
     howto_link = f'<a href="/{HOWTO_PATH}/">{esc(words["howto"])}</a>' if words.get("howto") else ""
     lessons_link = f'<a href="/{DERS_PATH}/">{esc(words["lessons"])}</a>' if words.get("lessons") else ""
     tokushoho_link = '<a href="/ja/tokushoho/">特定商取引法に基づく表記</a>' if lang == "ja" else ""
-    about_link = f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>' if lang == "tr" else ""
+    about_link = {"tr": f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>', "en": f'<a href="/{ABOUT_EN_PATH}/">What is AliKa?</a>'}.get(lang, "")
     # WhatsApp Business destek hattı: yalnız tr dil dosyasında footer.whatsapp tanımlıysa (src/home/Home.tsx ile aynı adres).
     whatsapp_link = (
         f' · <a href="{WHATSAPP_URL}" target="_blank" rel="noopener">{esc(words["whatsapp"])}</a>'
@@ -4197,6 +4200,22 @@ def build() -> None:
             extra_schemas=tuple(about_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
         ),
     )
+    # İngilizce "What is AliKa?": aynı olgular, İngilizce asistanlar ve aramalar için.
+    about_en_url = f"{BASE_URL}/{ABOUT_EN_PATH}/"
+    write_page(
+        DIST / ABOUT_EN_PATH / "index.html",
+        guide_document(
+            locales,
+            ABOUT_EN_TITLE,
+            ABOUT_EN_DESCRIPTION,
+            about_en_url,
+            about_en_body(microsoft_store_url("en", "site_what_is_alika_en"), play_store_url("en", "site_what_is_alika_en", "what_is_alika")),
+            "en",
+            schema_type="WebPage",
+            updated=ABOUT_EN_UPDATED,
+            extra_schemas=tuple(about_en_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
+        ),
+    )
     # llms.txt (https://llmstxt.org): kısa ürün özeti ve önemli sayfalar, kök dizinde.
     write_page(DIST / "llms.txt", llms_txt())
     # IndexNow anahtar dosyası (/<key>.txt): Bing ve Yandex bildirimin siteden geldiğini bununla doğrular.
@@ -4240,6 +4259,7 @@ def build() -> None:
     urls.extend(f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/" for guide in PUBLISHED_GUIDES)
     urls.append(school_url)
     urls.append(about_url)
+    urls.append(about_en_url)
     urls.append(howto_url)
     urls.append(ders_url)
     urls.append(activity_url)
@@ -4253,6 +4273,7 @@ def build() -> None:
     lastmod.update({f"{BASE_URL}/{ja_guide['path']}/": ja_guide["updated"][0] for ja_guide in JA_GUIDES})
     lastmod[guide_index_url] = max(guide.get("updated", GUIDE_UPDATED)[0] for guide in PUBLISHED_GUIDES)
     lastmod[about_url] = ABOUT_UPDATED[0]
+    lastmod[about_en_url] = ABOUT_EN_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod[activity_url] = ACTIVITY_UPDATED[0]
