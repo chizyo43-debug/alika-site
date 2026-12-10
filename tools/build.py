@@ -1979,7 +1979,7 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler, AliKa TV ve ikinci ebeveyn telefonu.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler, AliKa TV, ikinci ebeveyn telefonu, aile anlaşması ve aile ligi.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
@@ -2063,8 +2063,43 @@ HOWTO_GROUPS = (
                 ("Android", "İkinci telefonda: Google Play → AliKa → abonelik ekranında “Aile aboneliğine katıl” → “Ebeveynin telefonu”. Abonelik telefonunda: Cihazlar → Cihaz Ekle ile QR kodu okutun; ikinci telefonda “Onayla ve Katıl”, abonelik telefonunda “Adı kaydet ve bitir”. Yönetim: Cihazlar → Uzaktan Yönetim."),
             ),
         },
+        {
+            "code": "e9",
+            "title": "Aile anlaşması ve Aile ligi: kuralların nedenleri ve ortak ekran hedefi",
+            "youtube": "2HnGMGeHB-g",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-10",
+            "summary": "İki isteğe bağlı aile özelliği; ikisi de başta kapalıdır. Aile anlaşmasında her kuralın nedenini, birlikte gözden geçirme zamanını ve kendi sözünüzü yazarsınız; kaydetmek için en az bir madde ve bir ebeveyn sözü gerekir. Anlaşma kuralları değiştirmez, süre ve engeller yine kurallardan gelir. Çocuk anlaşmayı ana ekranındaki düğmeden açar, isterse kendi sözünü ekleyip kabul eder; kabul etmemesi ceza doğurmaz. Aile liginde herkes kendine bir günlük ekran hedefi seçer, hedefte geçen her gün ortak aile halkasını doldurur; sıralama, kazanan ya da kaybeden yoktur. Tabloya dakikalar değil, yalnız hedefte geçen gün sayısı girer.",
+            "where": (
+                ("Android", "Açma: ebeveyn paneli → Profil → Ebeveyn araçları → “Ek özellikler” → “Aile” başlığındaki anahtarlar. Aile anlaşması: çocuğun telefonunda ebeveyn paneli → Profil → “Aile anlaşması”. Aile ligi: çocuk hedefini ana ekrandaki “Aile ligi” düğmesinden seçer; ebeveyn telefonunda Profil → “Aile ligi” ile kendi hedefinizi ve ligde görünen adınızı belirler, tabloyu “Ligi güncelle” ile yenilersiniz (cihazlar aynı Wi-Fi ağında olmalı)."),
+            ),
+        },
     )},
-    {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
+    {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Yedekleme ve geri yükleme, koruma ve Güvenli Mod, AliKa’yı kaldırma.", "videos": (
+        {
+            "code": "f2",
+            "title": "Yedekleme ve geri yükleme: kuralları ve aile profillerini şifreli yedekleme",
+            "youtube": "KxZlKX8LBzo",
+            "duration": ("1:08", "PT1M8S"),
+            "published": "2026-12-10",
+            "summary": "Kurallarınızı, aile profillerini ve çocuklarınızın verilerini tek bir dosyaya, belirlediğiniz bir parolayla şifreleyerek yedeklersiniz. Yedek parolası en az 8 karakter olmalıdır; parolayı unutursanız yedek açılamaz, bir yere not edin ve yedeğin bir kopyasını ayrı bir yerde saklayın. Geri yükleme iki adımdır: önce yedeğin özeti gösterilir ve bu adımda hiçbir şey değişmez; onaylayınca bu bilgisayardaki kurallar ve aile profilleri yedektekiyle değişir. Geri yükleme PIN’inizi değiştirmez.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → “Şifreli aile yedeği”: ebeveyn PIN’i, yedek parolası ve tekrarı → “Şifreli yedek oluştur”. Geri yükleme: aynı kartta “Yedekten geri yükle” → dosyayı seçin → özet → “Evet, devam et”. Yalnız kütüphane yedeği: Kütüphane → Araçlar → Yedekleme."),
+            ),
+        },
+        {
+            "code": "f3",
+            "title": "Koruma ve Güvenli Mod: çocuk hesabını standart yapma, AliKa’yı kaldırma",
+            "youtube": "zyeRbDDH4zc",
+            "duration": ("1:45", "PT1M45S"),
+            "published": "2026-12-10",
+            "summary": "Windows’ta koruma servisi AliKa ile birlikte kendiliğinden kurulur. Güvenli Mod çocuğun Windows hesabını standart hesaba çevirir ve size ayrı bir yönetici hesabı açar; böylece AliKa’yı kapatmak ya da kaldırmak yönetici onayı ister. Yönetici parolasını not edin; değişiklik oturum kapanıp açılınca geçerli olur. Windows’ta kaldırma ebeveyn PIN’i ve yönetici onayıyla yapılır ve AliKa bilgisayardaki tüm hesaplardan kaldırılır. Android’de kaldırma korumasını açarsınız; isteğe bağlı Ayar bekçisi açıkken AliKa’nın uygulama bilgisi ekranında PIN sorulur. Android’de kaldırmak için önce kaldırma korumasını kapatır, sonra Android Ayarları’ndan kaldırırsınız.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → Güvenli Mod kartı → “Güvenli Modu etkinleştir” → Windows yönetici onayı → yönetici kullanıcı adı ve parolası → “Etkinleştir”. Kaldırma: aynı kartta ebeveyn PIN’i → “Yönetici onayıyla kaldır”; “AliKa’nın tüm yerel kullanıcı verilerini de sil” kutusu isteğe bağlıdır."),
+                ("Android", "Çocuğun telefonunda ebeveyn paneli → Profil → Ebeveyn araçları → Ayarlar → Koruma modülleri → “Kaldırma korumasını aç”. Kaldırmak için önce “Kaldırma korumasını kapat”, sonra Android Ayarları → Uygulamalar → AliKa."),
+            ),
+        },
+    )},
 )
 
 DERS_PATH = "ders"
