@@ -2250,12 +2250,12 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t11",
                 "title": "Dolaşım sistemi: kalp, kan ve damarlar",
-                "youtube": "t77jCJ5E4sM",
-                "duration": ("12:01", "PT12M1S"),
-                "published": "2026-12-01",
+                "youtube": "YPep0G5MY38",
+                "duration": ("6:59", "PT6M59S"),
+                "published": "2026-12-12",
                 "outcome": "FB.7.3.3",
-                "questions": 5,
-                "summary": "Bileğimizdeki düzenli vuruş bize ne anlatır? Atölye rehberiyle kalbin, kanın ve damarların görevlerini, küçük ve büyük dolaşımı, kandaki oksijen oranının nerede artıp nerede azaldığını ve kanın bileşenlerinin görevlerini öğreniyoruz. Şemalardaki renkler kanın gerçek rengini göstermez.",
+                "questions": 3,
+                "summary": "Kan hiç mavi olur mu? Kalbin pompa görevini ve nabzı, atardamar, toplardamar ve kılcal damarları, küçük ve büyük kan dolaşımını, oksijen oranının akciğerlerde artıp dokularda azaldığını ve kanın dört bileşeninin görevlerini tek şema üzerinde görüyoruz. Şemadaki mavi ve kırmızı, kanın oksijen düzeyini gösterir.",
             },
             {
                 "code": "f7-t12",
