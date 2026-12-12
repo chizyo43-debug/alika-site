@@ -612,8 +612,11 @@ def main() -> None:
             "lgsPackages": 6,
             "lgsPrepPackages": 12,
             "lgsPrepQuestions": 777,
-            "primaryPackages": 1,
-            "primaryQuestions": 600,
+            # İlkokul: 1 görsel etkinlik paketi + 28 yaş paketi (6+ 10, 7+–9+ 6'şar) + BİLSEM (600 + 1.399 + 200 soru);
+            # 6+ yaş paketlerinin 10 anlatım sesi ZIP'i ayrı sayılır.
+            "primaryPackages": 30,
+            "primaryQuestions": 2199,
+            "primaryNarrationPackages": 10,
             "games": 2,
             "gamePackages": 72,
         }
@@ -700,6 +703,19 @@ def main() -> None:
                 bundles.append((f"LGS 2028 {key}", prep[key]))
             else:
                 errors.append(f"LGS 2028 {key} bundle is missing")
+        # İlkokul elle indirme demetleri: yaş başına (6, 7, 8, 9) + BİLSEM.
+        primary_bundles = catalog.get("primary_bundles") or []
+        if sorted((row.get("kind"), row.get("age_min")) for row in primary_bundles) != [
+            ("bilsem", 6), ("yas", 6), ("yas", 7), ("yas", 8), ("yas", 9)
+        ]:
+            errors.append(f"Primary bundles must be ages 6–9 and BİLSEM: {[(r.get('kind'), r.get('age_min')) for r in primary_bundles]}")
+        bundles += [("Primary", row) for row in primary_bundles]
+        # Anlatım sesi girdileri yalnız 6 yaşa ve bir yaş paketine bağlı olmalı (uygulama narration_plan).
+        primary_ids = {row.get("package_id") for row in catalog.get("primary", []) if row.get("kind") == "yas"}
+        for row in catalog.get("primary", []):
+            if row.get("kind") == "narration" and (row.get("package_id") not in primary_ids
+                                                   or (row.get("age_min"), row.get("age_max")) != (6, 6)):
+                errors.append(f"Narration entry must belong to a 6-year package: {row.get('filename')}")
         for label, row in bundles:
             target = served_file(row, f"{label} bundle")
             if target is None:
