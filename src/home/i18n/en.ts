@@ -193,7 +193,6 @@ const en: HomeCopy = {
       { title: 'Talk about the week', body: 'Reports show use and learning side by side. A conversation instead of bargaining.' },
     ],
     videos: 'Videos',
-    channel: 'YouTube channel ↗',
     firstSetup: 'First setup',
     usage: 'Everyday use',
     videoNote: 'The videos are in Turkish for now; the steps are the same in every language.',

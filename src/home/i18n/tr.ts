@@ -189,7 +189,6 @@ const tr: HomeCopy = {
       { title: 'Haftayı konuşun', body: 'Raporlar kullanımı ve öğrenmeyi birlikte gösterir. Pazarlık yerine konuşma.' },
     ],
     videos: 'Videolar',
-    channel: 'YouTube kanalı ↗',
     howto: 'Bütün kullanım videoları: Nasıl kullanılır sayfası →',
     firstSetup: 'İlk kurulum',
     usage: 'Kullanım',
@@ -350,9 +349,9 @@ const tr: HomeCopy = {
     whatsappChannel: 'Yenilikler için WhatsApp kanalımızı takip edin →',
   },
   spotlight: {
-    dockLabel: 'WhatsApp ve Instagram',
+    dockLabel: 'WhatsApp, Instagram ve YouTube',
     eyebrow: 'Sosyal medya',
-    title: 'WhatsApp ve Instagram’da buluşalım.',
+    title: 'WhatsApp, Instagram ve YouTube’da buluşalım.',
     whatsapp: {
       title: 'WhatsApp',
       body: 'Sorunuzu doğrudan yazın; kurulumda takıldığınız yerde birlikte tamamlayalım. Yeni sürüm ve videolar da kanalımızda.',
@@ -364,6 +363,12 @@ const tr: HomeCopy = {
       title: 'Instagram',
       body: '@alikaebeveyn: ailelere ekran süresi ipuçları, kısa videolar ve AliKa’daki yenilikler.',
       cta: 'Instagram’da takip edin',
+    },
+    youtube: {
+      title: 'AliKa Ders',
+      body: 'YouTube ders kanalımız: konuyu kısa bir hikâye ve görsellerle anlatıyor, ardından soruları adım adım çözüyoruz.',
+      cta: 'Ders videolarını izleyin',
+      dock: 'AliKa Ders YouTube kanalı',
     },
     others: 'Diğer hesaplarımız',
   },

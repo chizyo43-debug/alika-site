@@ -193,7 +193,6 @@ const pt: HomeCopy = {
       { title: 'Conversem sobre a semana', body: 'Os relatórios mostram uso e aprendizado lado a lado. Conversa em vez de negociação.' },
     ],
     videos: 'Vídeos',
-    channel: 'Canal no YouTube ↗',
     firstSetup: 'Primeira configuração',
     usage: 'Uso',
     videoNote: 'Por enquanto os vídeos estão em turco; os passos são os mesmos em todos os idiomas.',

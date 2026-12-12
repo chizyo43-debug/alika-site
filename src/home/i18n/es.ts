@@ -193,7 +193,6 @@ const es: HomeCopy = {
       { title: 'Hablad de la semana', body: 'Los informes muestran uso y aprendizaje juntos. Conversación en lugar de negociación.' },
     ],
     videos: 'Vídeos',
-    channel: 'Canal de YouTube ↗',
     firstSetup: 'Primera configuración',
     usage: 'Uso',
     videoNote: 'Por ahora los vídeos están en turco; los pasos son los mismos en todos los idiomas.',
