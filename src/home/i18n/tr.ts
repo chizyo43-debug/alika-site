@@ -349,6 +349,24 @@ const tr: HomeCopy = {
     whatsapp: 'WhatsApp: +90 540 104 12 83',
     whatsappChannel: 'Yenilikler için WhatsApp kanalımızı takip edin →',
   },
+  spotlight: {
+    dockLabel: 'WhatsApp ve Instagram',
+    eyebrow: 'Sosyal medya',
+    title: 'WhatsApp ve Instagram’da buluşalım.',
+    whatsapp: {
+      title: 'WhatsApp',
+      body: 'Sorunuzu doğrudan yazın; kurulumda takıldığınız yerde birlikte tamamlayalım. Yeni sürüm ve videolar da kanalımızda.',
+      chat: 'Mesaj yazın',
+      channel: 'Kanala katılın',
+      dock: 'WhatsApp’tan yazın',
+    },
+    instagram: {
+      title: 'Instagram',
+      body: '@alikaebeveyn: ailelere ekran süresi ipuçları, kısa videolar ve AliKa’daki yenilikler.',
+      cta: 'Instagram’da takip edin',
+    },
+    others: 'Diğer hesaplarımız',
+  },
   footer: {
     tagline: 'Kısıtlamıyoruz, planlıyoruz. Windows ve Android için ebeveyn kontrolü ve öğrenme; reklamsız, AliKa hesabı gerekmez.',
     product: 'Ürün',
