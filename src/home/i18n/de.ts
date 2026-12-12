@@ -193,7 +193,6 @@ const de: HomeCopy = {
       { title: 'Über die Woche sprechen', body: 'Berichte zeigen Nutzung und Lernen nebeneinander. Reden statt verhandeln.' },
     ],
     videos: 'Videos',
-    channel: 'YouTube-Kanal ↗',
     firstSetup: 'Ersteinrichtung',
     usage: 'Nutzung',
     videoNote: 'Die Videos sind derzeit auf Türkisch; die Schritte sind in jeder Sprache gleich.',

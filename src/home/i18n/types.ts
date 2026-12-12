@@ -124,7 +124,6 @@ export interface HomeCopy {
     lead: string;
     steps: TitleBody[];
     videos: string;
-    channel: string;
     firstSetup: string;
     usage: string;
     /* Videolar Türkçe; diğer dillerde bunu söyleyen kısa not. */
@@ -159,6 +158,7 @@ export interface HomeCopy {
     title: string;
     whatsapp: { title: string; body: string; chat: string; channel: string; dock: string };
     instagram: { title: string; body: string; cta: string };
+    youtube: { title: string; body: string; cta: string; dock: string };
     others: string;
   };
   footer: {

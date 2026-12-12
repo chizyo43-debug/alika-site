@@ -193,7 +193,6 @@ const fr: HomeCopy = {
       { title: 'Parlez de la semaine', body: 'Les rapports montrent utilisation et apprentissage côte à côte. Discuter plutôt que négocier.' },
     ],
     videos: 'Vidéos',
-    channel: 'Chaîne YouTube ↗',
     firstSetup: 'Première installation',
     usage: 'Utilisation',
     videoNote: 'Les vidéos sont pour l’instant en turc ; les étapes sont identiques dans toutes les langues.',
