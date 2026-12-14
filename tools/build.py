@@ -2290,11 +2290,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t15",
                 "title": "Solunum sağlığı ve bağımlılık farkındalığı",
-                "youtube": "1W2Tpm4RVPU",
-                "duration": ("12:49", "PT12M49S"),
-                "published": "2026-12-10",
+                "youtube": "l-1Uo1pm_Z4",
+                "duration": ("7:47", "PT7M47S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.7",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Solunum sağlığımız için neye dikkat etmeliyiz? Temiz ve dumansız ortamın önemini, güvenilir bilgi aracını seçmeyi, bir iddiayı doğrulamayı ve bağımlılık konusunda suçlamayan, saygılı bir farkındalık mesajı hazırlamayı öğreniyoruz.",
             },
             {
