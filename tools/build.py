@@ -2300,11 +2300,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t16",
                 "title": "Boşaltım sistemi: organlar ve görevleri",
-                "youtube": "XgoDjM8Chlo",
-                "duration": ("12:33", "PT12M33S"),
-                "published": "2026-12-10",
+                "youtube": "KuzmYQUCLC4",
+                "duration": ("8:05", "PT8M5S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.8",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Vücudumuzda oluşan atıklar nasıl uzaklaştırılır? Böbrek, üreter, mesane ve üretranın görevlerini, idrarın izlediği yolu, akciğer, deri, karaciğer ve kalın bağırsağın katkılarını ve dışkı ile idrarın farkını öğreniyoruz.",
             },
             {
