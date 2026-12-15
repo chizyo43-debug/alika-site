@@ -2384,11 +2384,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t24",
                 "title": "Homojen ve heterojen karışımlar",
-                "youtube": "g87oe5RBGgY",
-                "duration": ("12:24", "PT12M24S"),
-                "published": "2026-12-02",
+                "youtube": "Ryvu4RRG47g",
+                "duration": ("8:47", "PT8M47S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.8",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bir bardaktaki madde saf mı, karışım mı? Mutfak gözlemcisiyle saf madde ile karışımı, bölgelere bakarak homojen ve heterojen karışımı, çözelti, çözücü ve çözünen kavramlarını ve çözünen maddenin yok olmadığını öğreniyoruz.",
             },
             {
