@@ -2394,11 +2394,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t25",
                 "title": "Çözünme hızı: etkenler ve hipotez",
-                "youtube": "utiFMkJYdaY",
-                "duration": ("12:08", "PT12M8S"),
-                "published": "2026-12-02",
+                "youtube": "CnBVITWsONc",
+                "duration": ("8:33", "PT8M33S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.9",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bir kaşık şeker suda ne kadar sürede çözünür? Deney günlükçüsüyle temas yüzeyinin, karıştırmanın ve su sıcaklığının çözünme süresine etkisini, sınanabilir hipotez kurmayı, değişkenleri belirlemeyi ve süre ölçerek tabloyu yorumlamayı öğreniyoruz. Çözünme hızı ile çözünürlük aynı şey değildir.",
             },
             {
