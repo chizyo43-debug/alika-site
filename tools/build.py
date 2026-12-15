@@ -2146,11 +2146,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t01",
                 "title": "Uzay teknolojileri: roket, uydu, sonda ve istasyon",
-                "youtube": "iWRzSiN_C_o",
-                "duration": ("11:37", "PT11M37S"),
-                "published": "2026-11-11",
+                "youtube": "Lw_UtOMhPZ8",
+                "duration": ("5:24", "PT5M24S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.1.1",
-                "questions": 4,
+                "questions": 3,
                 "summary": "Bir astronot yörüngede uzun süre deney yapmak istiyor; kurye ona uygun aracı arıyor. Roket, uydu, uzay sondası, uzay istasyonu, uzay mekiği ve teleskobu ne işe yaradığına, nerede çalıştığına ve insan taşıyıp taşımadığına göre ayırıyoruz.",
             },
             {
