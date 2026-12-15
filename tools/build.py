@@ -2416,11 +2416,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t27",
                 "title": "Elektriklenme ve yükler: kanıt ve yük durumu",
-                "youtube": "Kbz0LNvjHwI",
-                "duration": ("12:07", "PT12M7S"),
-                "published": "2026-12-02",
+                "youtube": "q4eZEU3AQUI",
+                "duration": ("8:53", "PT8M53S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.6.1, FB.7.6.3",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Beresini çıkaran birinin saç telleri neden birbirinden uzaklaşır? Sergi sorumlusuyla olayı araştırmayı, uygun kaynak seçip bilgiyi doğrulamayı, proton, elektron ve nötronun yükünü, nötr, pozitif ve negatif cisimleri, itme ve çekmeyi ve elektroskobu öğreniyoruz. Tek bir belirti yük türünü her zaman göstermez.",
             },
             {
