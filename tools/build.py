@@ -2364,11 +2364,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t22",
                 "title": "Periyodik tablo: semboller, gruplar ve periyotlar",
-                "youtube": "IQTx2da5tS4",
-                "duration": ("12:48", "PT12M48S"),
-                "published": "2026-12-10",
+                "youtube": "84Tqk94uxlY",
+                "duration": ("8:44", "PT8M44S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.5, FB.7.5.6",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Aynı elementin farklı dillerdeki adlarını ortak bir işaretle nasıl anlatırız? Element sembollerini, proton sayısını, katman dağılımını, elektron alışverişiyle oluşan iyonları, periyot ve grubu ve helyumun özel konumunu öğreniyoruz.",
             },
             {
