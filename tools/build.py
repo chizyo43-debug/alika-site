@@ -2374,11 +2374,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t23",
                 "title": "Bileşik formülleri: adlar ve gösterimler",
-                "youtube": "qM6XBwAjNZY",
-                "duration": ("13:14", "PT13M14S"),
-                "published": "2026-12-11",
+                "youtube": "0R-Re-cr30s",
+                "duration": ("8:45", "PT8M45S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.7",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Karışmış formül kartlarını adlarıyla nasıl eşleştiririz? Element sembollerini ve alt indisi okumayı, yaygın on bileşiğin adını ve formülünü, element moleküllerinin de formülle gösterildiğini ve sodyum klorürün bir oranı anlattığını öğreniyoruz.",
             },
             {
