@@ -2354,11 +2354,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t21",
                 "title": "Element ve bileşik: molekül modelleri",
-                "youtube": "jHcIXxxamzw",
-                "duration": ("13:27", "PT13M27S"),
-                "published": "2026-12-10",
+                "youtube": "lWeUk5kSrXg",
+                "duration": ("9:07", "PT9M7S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.3, FB.7.5.4",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bir madde modeli neyi anlatır? Atom türünü ve sayısını okumayı, element ile bileşiği ayırmayı, tek atomlu helyum ve sofra tuzu gibi örnekleri ve her saf maddenin moleküllerden oluşmadığını öğreniyoruz; su modellerini kâğıt dairelerle kuruyoruz.",
             },
             {
