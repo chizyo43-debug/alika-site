@@ -2156,11 +2156,11 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t02",
                 "title": "Gözlem aracını modelleme: teleskop ve bilimsel model",
-                "youtube": "vi4nL7MntmU",
-                "duration": ("11:22", "PT11M22S"),
-                "published": "2026-11-12",
+                "youtube": "S0fpuJbWCu8",
+                "duration": ("7:10", "PT7M10S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.1.2",
-                "questions": 4,
+                "questions": 3,
                 "summary": "Maketçi kâğıttan bir teleskop yapıyor ama kâğıt boru ışık toplamıyor. Bu yine de bilimsel bir model mi? Model nedir, parçalar neyi gösterir, kanıt modeli nasıl değiştirir sorularıyla iyi bir modeli kuruyoruz.",
             },
             {
