@@ -814,8 +814,9 @@ const pictureGuide = (() => {
   A('cocuktan:3,4','android-cocuk-ana','Çocuğun çalışma alanı',[
     [75,1290,940,255,'Bugünkü çalışmalarım','Atanmış bir ödev olduğunda çocuğun çalışmaları bu bölümde görünür.']
   ],true);
-  A('aile:4','a-119','Davet seçeneğini bulun',[
-    [118,884,187,29,'Arkadaş ailesine öner','Aile bölümünde bu satırı yukarı kaydırın. Sağdaki anahtar tamamen görününce açın. Paylaşmak için Profil’e dönün.']
+  source('android-arkadas-oner','ekranlar/android-arkadas-oner.png',1236,2550,[0,0,1236,1190],'Ek özellikler · Aile');
+  A('aile:4','android-arkadas-oner','Arkadaş ailesine öner seçeneğini açın',[
+    [987,954,174,114,'Arkadaş ailesine öner','Ek özellikler → Aile bölümünde “Arkadaş ailesine öner” satırının sağındaki anahtarı açın. Paylaşmak için Profil’e dönüp aynı adlı seçeneğe dokunun.']
   ]);
   return {sources,maps};
 })();
