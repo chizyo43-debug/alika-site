@@ -2240,9 +2240,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t10",
                 "title": "Sindirim sağlığı: bilgiyi araştırmak ve doğrulamak",
-                "youtube": "qESEznro4po",
-                "duration": ("12:28", "PT12M28S"),
-                "published": "2026-12-10",
+                "youtube": "cNo73U-Jupo",
+                "duration": ("8:11", "PT8M11S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.2",
                 "questions": 5,
                 "summary": "Çok beğenilen bir sağlık paylaşımına hemen inanmalı mıyız? Sindirim sağlığı için tek bir merak sorusu seçmeyi, uygun kaynağı bulmayı, bilgiyi bağımsız bir kaynaktan doğrulamayı ve kaynağıyla kaydetmeyi öğreniyoruz; kopyalanmış sayfaların ve beğeni sayısının kanıt olmadığını görüyoruz.",
