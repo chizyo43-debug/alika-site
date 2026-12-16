@@ -2218,9 +2218,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t08",
                 "title": "Enerji dönüşümü ve enerjinin korunumu",
-                "youtube": "0Q4KK3QJJDA",
-                "duration": ("13:33", "PT13M33S"),
-                "published": "2026-11-20",
+                "youtube": "PfrG45kGktc",
+                "duration": ("9:28", "PT9M28S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.2.3",
                 "questions": 5,
                 "summary": "Hız treni vagonu aynı yükseklikteki ikinci tepeye neden çıkamıyor? Konum ve hızın birlikte nasıl değiştiğini, kinetik ve potansiyel enerjinin birbirine dönüşmesini, mekanik enerjiyi ve sürtünmede enerjinin ısı yoluyla çevreye aktarılmasını öğreniyoruz. Çubuklar nitel, hesap yok.",
