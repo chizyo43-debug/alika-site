@@ -280,7 +280,7 @@
     ['Cihaz çevrimdışıysa','Kilit ve geçici açma komutları için cihazın çevrimiçi olması gerekir. Bu komutlar kuyrukta beklemez. Hedef tekrar bağlandığında önce durumunu okuyun, gerekiyorsa komutu yeniden verin.','win']
   ]);
   add('tvayar',[
-    ['Kumandadan saat düzeltme','Ebeveyn kurtarma ekranında kilit başlangıcı ve eve dönüş saatini yarım saatlik adımlarla değiştirin. İki saat aynı olamaz. Hafta içi dönüş kilidini ve hafta sonu seçimini kontrol edip düzeni kaydedin. Otomatik kilidi kapatırsanız yeniden açmayı unutmayın.']
+    ['Kumandadan saat düzeltme','Ebeveyn kurtarma’da kayıtlı saati seçin veya −30 ve +30 ile yarım saat değiştirin. Değişiklik doğrudan uygulanır. İlk kez saat belirliyorsanız iki farklı saat seçin ve Kaydet’e basın.']
   ]);
   add('kumanda',[
     ['Uzay İstasyonu’nda kalkan','Kumandanızdaki komutu takip edin. Sizden kalkan istenirse kendi telefonunuzdaki kalkan düğmesine dokunun. Ortak ekrandan kaç kalkanın açık olduğunu kontrol edin. Oyuncu sayısı düşerse yeniden katılımı bekleyin.','and']
@@ -336,4 +336,65 @@
     ['Telefonda kaydı bitirme', 'Model sesi dinledikten sonra Kendi sesimi kaydet’i seç. Konuşman bitince Kaydı tamamla’ya dokun.', 'and'],
     ['Telefonda kaydı karşılaştırma', 'Kaydımı dinle ve karşılaştır ile kendi sesini dinle. İstersen tekrar kaydet. Ardından cevabını seç.', 'and']
   ]);
+
+  // Mevcut adım bağlantılarının sırasını koru.
+  add("ders",[["Takvim dilimine konu bağlama","Dilimdeki ders kutusuna basın. Sınıfı, dersi ve isterseniz tek bir konuyu seçin. Tüm konular dersi korur. Dersi kaldır ders bağlantısını kaldırır. Onayladıktan sonra planı kaydedin.","win"]]);
+  add("ders",[["Haftalık sınav gününü seçme","Çalışma planı → Sınavlar ve zayıf konular’da haftanın gününü seçin. Zayıf konu eşiğini ayarlayın. Listede bir konunun görünmesi için o konudan en az beş soru çözülmüş olmalı. Planı kaydedin.","win"]]);
+  add("profil",[["Çocuk profilleri arasında geçiş","Aile ve Profiller’de diğer çocuğun yanındaki Geç’e basın. Düzenlemeden önce etkin adı kontrol edin. Arşivdeki çocuğu Geri Al ile tekrar görünür yapabilirsiniz.","win"]]);
+  add("profil",[["Çocuğun adını ve yaşını düzeltme","Çocuklar’da Düzenle’ye basın. Adı ve yaşı değiştirip Kaydet’i seçin. Değişiklik istemiyorsanız Vazgeç’i kullanın.","win"]]);
+  add("profil",[["Arşivden kalıcı silme onayı","Arşivde Kalıcı Sil’e bastığınızda açılır. Çocuğun adını kontrol edin. PIN ile onay tüm profil verilerini geri alınamaz biçimde siler. Profil kalsın istiyorsanız Vazgeç’e basın.","win"]]);
+  add("profil",[["Ebeveyn seçme ve arşivleme","Ebeveynler listesinde diğer hesabın yanındaki Geç’i seçin. PIN Değiştir ilgili hesaba aittir. Oturum açtığınız ebeveynin satırında Arşivle görünmez.","win"]]);
+  add("profil",[["Diğer ebeveynin PIN’iyle giriş","Ebeveynler’de Geç’e basınca üstte yazan kişinin PIN’ini girin ve geçişi onaylayın. Yanlış hesap açıldıysa Vazgeç’i seçin.","win"]]);
+  add("profil",[["Ebeveyn hesabının PIN’ini değiştirme","Ebeveynler’de ilgili satırdan PIN Değiştir’i seçin. Yeni PIN’i iki kez yazın. Son kutuya kendi PIN’inizi girip onaylayın.","win"]]);
+  add("esle",[["Bilgisayarda yerel ağ eşleşmesini kaldırma","Cihaz ve mesajlar’da Ekosistem anahtarını kontrol edin. Bağlantıyı kesmek için listedeki cihaz adını doğrulayıp yalnızca o satırdaki Kaldır’a basın.","win"]]);
+  add("ortak",[["Açık ortak ekranı kapatma","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder.","win"]]);
+  add("gorev",[["Kitap görevine kontrol sorusu ekleme","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin.","win"]]);
+  add("kutuphane",[["Reddedilen içeriği yeniden inceleme","Kütüphane → Onay Bekleyenler’de içeriği inceleyip Kullanıma aç veya Reddet’i seçin. Reddedilenlerde Geri al reddi kaldırır. Silinmiş paket içeriğini gerekirse yeniden içe aktarın.","win"]]);
+  add("banka",[["Yarım kalan bankaya devam etme","Kütüphane → Soru Bankam’da dosya bekleyen oturumun yanındaki Devam et’i seçin. Sil yalnızca hazırlık oturumu içindir. Kaldır seçili dersteki kişisel soruları etkiler.","win"]]);
+  add("aktar",[["Hızlı CSV ile soru üretme","Kütüphane → İçerik Ekle → Hızlı soru CSV yolunu açın. Ülke, sınıf, ders, konu ve adedi seçin. İstemi kopyalayın. Dosyayı indirdikten sonra CSV’yi bulup doğrulayın. Bu yöntem görsel üretmez.","win"]]);
+  add("pin",[["Kilitli paneli açma","Ebeveyn PIN’inizi kutuya girin ve Aç’a basın. Bu ekran mevcut PIN’i ister. Yeni PIN belirlemek için panelde Güvenlik’e geçin.","win"]]);
+  add("kurulum",[["İlk kurulumda ad ve sınıf","Çocuğun adını yazın, sınıf düğmelerinden birini seçin ve Devam’a basın. Geri ile önceki adıma dönebilirsiniz.","win"]]);
+  add("kurulum",[["Kurulum sonunda atlanan adımlar","Özette süreyi ve ödül kuralını kontrol edin. Eksik adımları Bugün’den tamamlayabilirsiniz. Değişiklik için Geri’ye, hazır olduğunuzda Kurulumu bitir’e basın.","win"]]);
+  add("koruma",[["Otomatik başlatma açıkken","Otomatik Başlatma açıkken aynı yerde Kapat görünür. Devre dışı bırakırsanız bilgisayar açıldığında AliKa kendiliğinden başlamayabilir.","win"]]);
+  add("koruma",[["Motor etkin olduğunda görünen seçenek","Durum açıksa bu düğme korumayı durdurur. Süre ve engelleme kurallarının uygulanmasını istiyorsanız motoru açık bırakın.","win"]]);
+  add("koruma",[["Güvenli Mod için yönetici hesabı","Güvenlik → Güvenli Mod’u yönetici olarak açın. Hesap adını ve parolayı doğrulayın. PIN’den farklı bir parola kullanacaksanız PIN ile aynı olsun seçimini kaldırın. Oturum kapanmadan önce çalışmalarınızı kaydedin.","win"]]);
+  add("koruma",[["Güvenli Mod’da yönetici yetkisini geri verme","Güvenli Mod’un yönetici görünümünde geri yükleme alanına ebeveyn PIN’ini girin. Hesap ve işlemi kontrol edip onaylayın. Alttaki kaldırma bölümü ayrı bir işlemdir.","win"]]);
+  add("gonder",[["Seçilen cihaza kazanılmış dakika gönderme","Cihaz ve mesajlar’da hedefi seçin. Ekran süresi gönder’e basın. Eksi ve artıyla gönderilecek kazanılmış dakikayı belirleyin. Cihazı ve miktarı kontrol edip Gönder’e basın.","win"]]);
+  add("gonder",[["Diğer cihaz için görev ve ödül","Hedef cihazda Görev gönder’i seçin. Görevi yazıp onay ödülünü dakika olarak belirleyin. Gönder’e bastıktan sonra işlem sonucunu kontrol edin.","win"]]);
+  add("gonder",[["Gönderilecek sorunun doğru şıkkını seçme","Soru gönder’i açın. Soruyu ve en az iki seçeneği yazın. Doğru şıkkın solundaki daireyi seçin. Boş şıklar gönderilmez. Gönder ile hedef cihazın soru koleksiyonuna ekleyin.","win"]]);
+  add("gonder",[["Başka cihazda sınav planlama","Sınav planla’yı seçip ileri bir tarih ve saat girin. Üstteki eksi ve artı süreyi, alttakiler soru sayısını değiştirir. Gönder ile planı iletin.","win"]]);
+  add("gonder",[["Ödev kilidini uzaktan açma ve kapatma","Ödev kilidi’nde hedef cihazın mevcut durumu gösterilmez. Uygulanmasını istediğiniz durumu seçin. Ödev kilidini kapat düğmesi bekletmeyi kaldırır.","win"]]);
+  add("mesaj",[["Sohbet yerine duyuru gösteren cihazlar","Cihaz ve mesajlar’da Duyuru gönder görünen cihazı seçin. Mesajınızı kutuya yazın ve Gönder’e basın. Sohbeti destekleyen cihazda aynı yerde Sohbeti aç bulunur.","win"]]);
+  add("rapor",[["Diğer cihazın son yedi gününü isteme","Cihaz ve mesajlar’da cihazı seçin. Son 7 Gün Ekran Süresi’ni ve ardından Raporu getir’i seçin. Sonucu seçtiğiniz cihazın adıyla eşleştirin.","win"]]);
+  add("mesaj",[["Eski mesajlar neden ayrı açılıyor?","Aile sohbetinde Eski mesajlar’ı açın. Alıcısı veya göndereni belirlenemeyen kayıtlar burada salt okunur gösterilir. Sohbete dönmek için Kapat’a basın.","win"]]);
+  add("koruma",[["Güvenli Mod sonrasında oturum geri sayımı","Güvenli Mod kurulduktan sonra Windows oturumunun kapanması için geri sayım başlar. Kaydedilmemiş işiniz varsa İptal’e basın. Hazır olduğunuzda oturumu kapatın. Yetki değişikliği oturum kapanınca uygulanır.","win"]]);
+  add("pin",[["Yeni kurtarma kodunu dosyaya kaydetme","Güvenlik’te kodu oluşturduktan sonra Dosyaya kaydet’e basın. Dosyanın güvenli bir yerde olduğunu doğruladıktan sonra kaydettiğinizi onaylayın. Kod yalnızca bir kez gösterilir. Resimdeki kod örnektir.","win"]]);
+  add("yedek",[["Aile yedeğini geri yüklemeden önce","Güvenlik → Şifreli aile yedeği’nde PIN ve yedek parolasını girin. Geri yükle ile dosyayı seçin. Çocuk ve ayar sayılarını kontrol edin. Evet, devam et mevcut kuralları ve aile profillerini değiştirir.","win"]]);
+  add("yedek",[["Kütüphane yedeğini geri yüklemeden önce","Kütüphane → Araçlar’da PIN ve yedek parolasıyla Geri Yükle’yi seçin. Doğrulama sonrasında içerik sayılarını okuyun. Evet, devam et mevcut kütüphanenin üzerine yazar. Önce güncel bir yedek alın.","win"]]);
+  add("kurulum",[["Kodu oluşturdum ama Devam açılmıyor","Kodunuzu Dosyaya kaydet ile saklayın. Dosyayı kontrol edip Kodu güvenli bir yere kaydettim kutusunu işaretleyin. Ardından Devam’a basın. Resimdeki kod örnektir.","win"]]);
+  add("koruma",[["Ayarlar’dan Güvenlik sayfasına geçme","Ayarlar’da Güvenlik ve aile profilleri kartına inin. Güvenlik sayfasını aç ile PIN, kurtarma kodu, yedek ve koruma seçeneklerine geçin.","win"]]);
+  add("banka",[["Sorular’dan Soru Bankam’a geçme","Sorular’da ChatGPT ile soru bankası ve hızlı CSV açıklamasının altındaki Kütüphane’yi aç düğmesine basın. Soru Bankam sekmesi açılır.","win"]]);
+  add("mesaj",[["Arşivi sohbet listesinden açma","Aile sohbeti → Sohbetler altında Eski mesajlar’a basın. Bu düğme yalnızca arşiv varsa görünür. Normal konuşma için üstteki cihaz satırını seçin.","win"]]);
+  add("mesaj",[["Bir mesaja yanıt vermekten vazgeçme","Yanıtla’ya bastıktan sonra yazı alanının üstünde alıntı belirir. Alıntının yanındaki Vazgeç’i seçerseniz yanıt bağlantısı kalkar. Yeni mesajı göndermek için Gönder’e basın.","win"]]);
+  add("gorunum",[["Bilgisayarda açık ve koyu görünüm","Ayarlar → Genel’de üstte dili, altında Açık veya Koyu görünümü seçin. Kalan süre sayacını ayrı anahtardan ayarlayın ve kaydedin.","win"]]);
+  add("esle",[["Bağlantı beklenirken eşleştirmeyi durdurma","Bilgisayarda Telefonu bağla’ya bastıktan sonra kendi ekranınızdaki QR’ı veya kısa kodu kullanın. Kılavuzdaki örnek kod eşleştirme yapmaz. Beklemeyi durdurmak için Vazgeç’e basın.","win"]]);
+  add("paylasim",[["Ortak telefonda süre ve gece modu","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın.","and"]]);
+  add("gorunum",[["Telefonda uygulama dilini değiştirme","Profil → Ayarlar → Dil’de istediğiniz dilin yanındaki daireye dokunun. Türkçe’ye geri dönmek için en üstteki seçeneği kullanın.","and"]]);
+  add("gorunum",[["Erişilebilirlik seçeneklerini kaydetme","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun.","and"]]);
+  add("profil",[["Telefonda çocuk profili ve yaş seçimi","Profil → Ayarlar → Çocuk profili’nde adı ve yaşı girin. Önerilen modu kullan seçimini kontrol edin. Yaş grubu ve ergen kilidi seçenekleri için alttaki alanları kullanın. Kaydet’e dokunun.","and"]]);
+  add("profil",[["İlk kurulumdan sonra telefonun rolü","Profil → Ayarlar’da Bu telefon kimin? bölümünü açın. Rolü seçmeden önce açıklamayı okuyun. Alttaki Aileye Katıl ve Cihaz Ekle düğmeleri farklı bağlantı işlemleri içindir.","and"]]);
+  add("gorunum",[["Göz molası aralığını değiştirme","Profil → Ayarlar → İyi oluş’ta Göz molası hatırlatması’nı açın. Altında beliren aralığı dakika olarak girin. Kararma eşiğinin kendi Kaydet düğmesi vardır. Mola için en alttaki Kaydet’e dokunun.","and"]]);
+  add("koruma",[["Ayarlar’dan ebeveyn panelini kapatma","Profil → Ayarlar’ın en altında Paneli kapat’a dokunun. Koruma durumunu değiştirmek için ayrı Koruma bölümüne gidin.","and"]]);
+  add("koruma",[["Eksik izin için doğru Düzelt düğmesi","Ayarlar → İzin durumu’nda eksik iznin kendi satırındaki Düzelt’e dokunun. Android ayarından döndüğünüzde Verildi yazısını kontrol edin. Verilmiş izinlerde Düzelt görünmez.","and"]]);
+  add("yanlis",[["Soru süresini saniye olarak girme","Profil → Sorular’da Soru başına süre sınırı’nı açın. Altında çıkan saniye alanına süreyi yazıp hemen altındaki Kaydet’e dokunun. Yanlış sayısı ve düşülecek dakika bu bölümde ayrı kutulardır.","and"]]);
+  add("yanlis",[["Dünkü ortalama için sınırları kaydetme","Profil → Sorular → Dünkü ortalamaya göre ödül ve ceza bölümünde anahtarı açın. En az soru sayısı ile başarı ve başarısızlık eşiklerini yazın. Ödül ve ceza dakika cinsindendir. Alttaki Kaydet’i kullanın.","and"]]);
+  add("odul",[["Otomatik matematik için zorluk","Profil → Sorular’da Otomatik üret’i açın. Kolay, Orta ve Zor seçeneklerinden istediğinize dokunun.","and"]]);
+  add("banka",[["Telefondan konu anlatımı ekleme","Profil → Sorular’da Kütüphane ve içerik bölümüne inin. Cihazdan ekle altında Konu anlatımı ekle’yi seçin. Tek soru girmek için yanındaki Soru ekle düğmesini kullanın.","and"]]);
+  add("aktar",[["Telefonda şablon ve CSV seçeneklerini açma","Profil → Sorular’da Diğer yöntemler ve araçlar’a dokunun. Konu ve sorular için birlikte CSV seçebilir veya boş XLSX şablonunu indirebilirsiniz. Alt sıradaki kaldırma seçenekleri mevcut içeriği etkiler.","and"]]);
+  add("rapor",[["Öğrenme raporunda tarih aralığı","Panel → Öğrenme’de Son 7 gün veya Son 30 gün’e dokunun. Seçilen tarih aralığı hemen altında görünür. Veri oluşması için çocuk soru çözmüş olmalıdır.","and"]]);
+  add("rapor",[["Öğrenme ekranından ayrıntılı rapora geçme","Öğrenme ekranının en altına kaydırın. Ayrıntılı ekranlar altında Raporlar’a dokunun. Aynı bölümden Sorular ve Sınav Modu’na da geçebilirsiniz.","and"]]);
+  add("tvayar",[["Kumandadan ebeveyn PIN’i girme","TV Ayarları’nda Ebeveyn kurtarma’yı seçin. Kumandayla mevcut TV PIN’inizin rakamlarını sırayla girin. Son rakamı silmek için geri silme tuşunu kullanın. Aç ile doğrulayın.","and"]]);
+  add("tvayar",[["TV’de ilk kez kilit ve dönüş saati belirleme","Ebeveyn kurtarma’da iki boş saat kutusunu ayrı ayrı açın. Kilit ve eve dönüş saatleri farklı olmalı. Hafta içi ve hafta sonu tercihlerini kontrol edip Kaydet’i seçin. Önceden plan varsa saatler doğrudan değişir.","and"]]);
+  add("tvayar",[["TV’yi yalnızca geçici olarak açma","Ebeveyn kurtarma’da 15, 30 veya 60 dakika seçin. Bir sonraki kilit saatine kadar açma seçeneği de vardır. Bu işlemler için otomatik kilidi tamamen kapatmanız gerekmez.","and"]]);
+  add("tvayar",[["TV’de otomatik kilidi yeniden açma","Ebeveyn kurtarma ekranında Otomatik kilit bölümüne inin. Otomatik kilidi yeniden etkinleştiren düğmeyi seçin. Saatleri kontrol edip Kurtarmayı kapat ile çıkın.","and"]]);
 })();
