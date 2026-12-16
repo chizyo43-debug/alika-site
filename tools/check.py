@@ -612,10 +612,10 @@ def main() -> None:
             "lgsPackages": 6,
             "lgsPrepPackages": 12,
             "lgsPrepQuestions": 777,
-            # İlkokul: 1 görsel etkinlik paketi + 28 yaş paketi (6+ 10, 7+–9+ 6'şar) + BİLSEM (600 + 1.399 + 200 soru);
-            # 6+ yaş paketlerinin 10 anlatım sesi ZIP'i ayrı sayılır.
-            "primaryPackages": 30,
-            "primaryQuestions": 2199,
+            # İlkokul: 1 görsel etkinlik paketi + 46 yaş paketi (6+ 10; 7+–9+ 12'şer: alan başına iki paket) + BİLSEM
+            # (600 + 2.299 + 200 soru); 6+ yaş paketlerinin 10 anlatım sesi ZIP'i ayrı sayılır.
+            "primaryPackages": 48,
+            "primaryQuestions": 3099,
             "primaryNarrationPackages": 10,
             "games": 2,
             "gamePackages": 72,

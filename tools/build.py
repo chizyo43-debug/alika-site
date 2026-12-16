@@ -403,10 +403,12 @@ CONTENT_SECTION_LABELS = {
 PRIMARY_TOP_AGE = 9
 PRIMARY_TR_LABELS = {
     "intro": ("6–9 yaş için her yaşta altı beceri alanı: Sayı ve İşlem, Şekil ve Uzay, Dikkat ve Veri, Mantık ve "
-              "Örüntü, Dil ve Okuma, Hayat ve Doğa; alan başına kısa konu anlatımı ve 50 soru. Kurulumda «İlkokul» ve "
+              "Örüntü, Dil ve Okuma, Hayat ve Doğa; alan başına kısa konu anlatımı ve 50 soruluk paketler (7, 8 ve 9 yaşta "
+              "alan başına iki paket). Kurulumda «İlkokul» ve "
               "çocuğun yaşı seçilince AliKa bu yaşın paketlerini kendisi indirir; aşağıdaki demetler elle eklemek içindir."),
-    "note": ("Sorular MEB ilkokul öğretim programına (Türkiye Yüzyılı Maarif Modeli) dayanır. Yapay zekâyla üretildi, "
-             "bağımsız yapay zekâ incelemesinden geçti; öğretmen incelemesi yapılmadı. Yaş yerleşimi çocuklarla "
+    "note": ("Sorular MEB ilkokul öğretim programına (Türkiye Yüzyılı Maarif Modeli) dayanır. Yapay zekâyla üretildi "
+             "ve yapay zekâ incelemesinden geçti (ilk paketler bağımsız bir incelemeden, ikinci paketler ayrı bir "
+             "denetim oturumundan); öğretmen incelemesi yapılmadı. Yaş yerleşimi çocuklarla "
              "denenmedi. AliKa Windows {windows} ya da Android {android} ve sonrası gerekir."),
     "age_one": "{} yaş",
     "age_top": "{} yaş ve üstü",
