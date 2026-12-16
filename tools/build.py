@@ -2230,9 +2230,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t09",
                 "title": "Sindirim sistemi: organlar ve görevleri",
-                "youtube": "GKfTbUKZNjI",
-                "duration": ("14:38", "PT14M38S"),
-                "published": "2026-12-10",
+                "youtube": "Laci9Pu48mk",
+                "duration": ("9:15", "PT9M15S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.1",
                 "questions": 5,
                 "summary": "Yuttuğumuz bir lokma hemen mideye mi düşer? Sindirim hattının gözlem haritasını çıkarırken yedi duraklı sindirim kanalını ve organların görevlerini, fiziksel ve kimyasal sindirimin farkını, karaciğer ve pankreasın nasıl yardım ettiğini (safra enzim değildir) ve emilimin sindirimden farkını öğreniyoruz. Şemadaki kutular organların gerçek biçimini ya da uzunluğunu göstermez.",
