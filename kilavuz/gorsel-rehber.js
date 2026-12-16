@@ -678,8 +678,8 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
         (routes.length>1?'<select class="pv-select" data-action="gallery" aria-label="Diğer uygulama ekranları">'+options+'</select>':'')+
         '<div class="pv-body"><div class="pv-display">'+
           '<button class="pv-picture" data-action="picture" aria-label="'+src.title+' · '+pin.label+' · '+tool+'" style="--ratio:'+(w/h).toFixed(6)+'">'+
-          '<span class="pv-crop"><img draggable="false" alt="'+src.title+' ekranı" src="'+src.file+'" style="width:'+pct(src.width/w)+';height:'+pct(src.height/h)+';left:'+pct(-x/w)+';top:'+pct(-y/h)+'">'+
-          '<span aria-hidden="true" class="pv-box" style="left:'+pct((pin.x-x)/w)+';top:'+pct((pin.y-y)/h)+';width:'+pct(pin.w/w)+';height:'+pct(pin.h/h)+'"></span></span>'+
+          '<span class="pv-crop"><img draggable="false" alt="'+src.title+' ekranı" src="'+src.file+'" style="width:'+pct(src.width/w)+';height:'+pct(src.height/h)+';left:'+pct(-x/w)+';top:'+pct(-y/h)+'"></span>'+
+          '<span aria-hidden="true" class="pv-overlay"><span class="pv-box" style="left:'+pct((pin.x-x)/w)+';top:'+pct((pin.y-y)/h)+';width:'+pct(pin.w/w)+';height:'+pct(pin.h/h)+'"></span></span>'+
           '<b aria-hidden="true" class="pv-pin" style="--at:'+middle+'">'+(point+1)+'</b></button>'+
           '<button class="pv-zoom" data-action="zoom">'+icon('expand')+tool+'</button></div>'+
           '<div class="pv-read"><div class="pv-help" aria-live="polite" aria-atomic="true"><div class="pv-action"><strong>'+(point+1)+'. '+pin.label+'</strong>'+controls+'</div><p>'+(note||pin.action)+'</p></div>'+

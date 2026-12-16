@@ -1569,11 +1569,11 @@ const pictureGuide = (() => {
     [1125,95,151,72,'Kalıcı Sil','Yalnız kaydı kalıcı olarak kaldırmak istiyorsanız seçin. Bu işlem geri alınamaz.']
   ]);
 
-  source('ayar-win-fazla', 'ekranlar/ayar-win-fazla.png', 1314, 444, [0,0,1314,444], 'Kurallar · Daha fazla seçenek');
+  source('ayar-win-fazla', 'ekranlar/ayar-win-fazla.png?v=20261216h', 1314, 444, [0,0,1314,444], 'Kurallar · Daha fazla seçenek');
   W('bugun:10', 'ayar-win-fazla', 'Kurallar · Daha fazla seçenek', [
-    [1128,95,148,72,'Uygulama ve site sınırları','Uygulama ve internet sayfasını açın.'],
-    [1128,204,148,72,'Yanlış cevap kuralı','Sorular sayfasındaki yanlış cevap ayarlarına gidin.'],
-    [1128,314,148,72,'Yeni uygulamalar','Yeni kurulan uygulamalar için onay kuralını inceleyin.']
+    [1128,95,148,72,'Uygulama ve site sınırları','“Uygulama ve site sınırları” satırındaki Düzenle’ye basın. Uygulama ve internet ayarları açılır.'],
+    [1128,204,148,72,'Yanlış cevap kuralı','“Yanlış cevap kuralı” satırındaki Düzenle’ye basın. Sorular sayfası açılır.'],
+    [1128,314,148,72,'Yeni uygulamalar','En alttaki Düzenle’ye basın. Yeni kurulan uygulamalar için onay kuralını inceleyin.']
   ]);
 
   source('ayar-win-misafir', 'ekranlar/ayar-win-misafir.png', 1314, 468, [0,0,1314,468], 'Misafir modu · Başlatma');
@@ -1624,15 +1624,15 @@ const pictureGuide = (() => {
     [663,253,301,72,'Chrome','Chrome kullanımına izin vermek için seçin.']
   ]);
 
-  source('ayar-win-iyi', 'ekranlar/ayar-win-iyi.png', 1314, 659, [0,0,1314,659], 'İyi Oluş ve Öğrenme');
+  source('ayar-win-iyi', 'ekranlar/ayar-win-iyi.png?v=20261216h', 1314, 659, [0,0,1314,659], 'İyi Oluş ve Öğrenme');
   W('gorunum:3,4,8,9', 'ayar-win-iyi', 'İyi Oluş ve Öğrenme', [
     [1193,123,84,72,'Öğrenme kaydını aç','Çözülen soruları ve çalışmaları raporlarda kullanmak için açın.'],
     [1193,249,84,72,'Yumuşak iniş','Ekranın süre sonuna doğru kararmasını etkinleştirin.'],
     [965,348,72,72,'Eşiği azalt','Kararmayı süre sonuna yaklaştırın.'],
     [1205,348,72,72,'Eşiği artır','Kararmanın daha erken başlamasını sağlayın.'],
     [1193,457,84,72,'Göz molası hatırlatması','Düzenli göz molası hatırlatmalarını açın.'],
-    [965,547,72,72,'Aralığı azalt','Daha sık hatırlatma alın.'],
-    [1205,547,72,72,'Aralığı artır','İki hatırlatma arasındaki süreyi uzatın.']
+    [965,547,72,72,'Aralığı azalt','Hatırlatma aralığının solundaki eksi (−) düğmesiyle dakikayı azaltın.'],
+    [1205,547,72,72,'Aralığı artır','Hatırlatma aralığının sağındaki artı (+) düğmesiyle dakikayı artırın.']
   ]);
 
   source('ayar-win-erisim', 'ekranlar/ayar-win-erisim.png', 1314, 920, [0,0,1314,920], 'Cihaz ve mesajlar · Erişilebilirlik');
@@ -1653,7 +1653,7 @@ const pictureGuide = (() => {
   W('yedek:3', 'ayar-win-lisans', 'Ayarlar · Lisans ve sürüm', [
     [38,175,138,72,'Satın al','Microsoft Store’daki satın alma sayfasını açın.'],
     [188,175,257,72,'Yeniden kontrol et','Daha önce satın aldıysanız aynı mağaza hesabıyla lisansı yeniden sorgulayın.'],
-    [38,283,1239,72,'Erişim kodum var','Kod girişini açın.'],
+    [31,285,204,68,'Erişim kodum var','Kod girişini açın.'],
     [38,400,1239,72,'Erişim kodu','Size verilen AKY1 kodunun tamamını girin. Kodu başkalarıyla paylaşmayın.'],
     [38,484,231,72,'Kodu etkinleştir','Kodu doğrulatın ve sonucu kontrol edin.']
   ]);
@@ -1661,8 +1661,8 @@ const pictureGuide = (() => {
   source('ayar-win-satin', 'ekranlar/ayar-win-satin.png', 540, 929, [0,0,540,929], 'İlk açılış · Deneme süresi doldu');
   W('yedek:5', 'ayar-win-satin', 'İlk açılış · Deneme süresi doldu', [
     [38,374,465,72,'Satın al','Microsoft Store’daki satın alma sayfasını açın.'],
-    [38,464,465,72,'Yeniden kontrol et','Daha önce satın aldıysanız aynı mağaza hesabıyla lisansı yeniden sorgulayın.'],
-    [38,572,465,72,'Erişim kodum var','Kod girişini açın.'],
+    [38,464,465,72,'Satın aldım — yeniden kontrol et','Daha önce satın aldıysanız aynı mağaza hesabıyla lisansı yeniden sorgulayın.'],
+    [31,574,204,68,'Erişim kodum var','Kod girişini açın.'],
     [38,689,465,72,'Erişim kodu','Size verilen AKY1 kodunun tamamını girin. Kodu başkalarıyla paylaşmayın.'],
     [38,773,231,72,'Kodu etkinleştir','Kodu doğrulatın ve sonucu kontrol edin.']
   ]);
@@ -1702,7 +1702,7 @@ const pictureGuide = (() => {
     [172,1044,136,72,'Vazgeç','Düzenleyiciyi kaydetmeden kapatın.']
   ]);
 
-  source('ayar-win-toplu', 'ekranlar/ayar-win-toplu.png', 1314, 1680, [0,0,1314,1680], 'Toplu soru ekle');
+  source('ayar-win-toplu', 'ekranlar/ayar-win-toplu.png?v=20261216h', 1314, 1680, [0,0,1314,1680], 'Toplu soru ekle');
   W('banka:8 aktar', 'ayar-win-toplu', 'Toplu soru ekle', [
     [56,354,1203,203,'Sabit bölüm','Çıktı biçimi için verilen kuralları koruyun.'],
     [56,568,1203,164,'İstem metni','Ülke, sınıf ve ders bilgilerini kendi çalışmanıza göre düzenleyin.'],
@@ -1711,7 +1711,7 @@ const pictureGuide = (() => {
     [38,1058,251,72,'Dosyadan yükle','Hazır dosyayı seçin.'],
     [38,1148,1239,359,'Soruları yapıştır','Soru, şıklar ve doğru cevap bilgisini buraya yapıştırın.'],
     [38,1570,129,72,'Önizle','Atlanan satırları inceleyin. Düzeltirseniz tekrar önizleyin.'],
-    [179,1570,211,72,'İçe aktar','Soru sayısı ve cevaplar doğruysa içe aktarın.'],
+    [179,1570,211,72,'Ekle ve kaydet','Önizlemede soru sayısı ve cevaplar doğruysa Ekle ve kaydet’e basın.'],
     [402,1570,136,72,'Vazgeç','Toplu eklemeyi kapatın.']
   ]);
 
@@ -1778,12 +1778,12 @@ const pictureGuide = (() => {
 
   source('ayar-win-ekle', 'ekranlar/ayar-win-ekle.png', 1314, 1382, [0,0,1314,1382], 'Kütüphane · İçerik Ekle');
   W('aktar:1,2,3 banka', 'ayar-win-ekle', 'Kütüphane · İçerik Ekle', [
-    [1187,251,90,72,'Doğrulanmış içerik indir','Katalogdan ülke, sınıf ve ders seçin.'],
+    [1187,251,90,72,'Doğrulanmış içerik indir','Doğrulanmış içerik satırında Aç’a basın. Katalogdan ülke, sınıf ve ders seçin.'],
     [1159,360,118,72,'Soru bankası hazırla','Kapsam ve soru sayısını belirlemek için Başla’ya basın.'],
     [1119,533,157,72,'XLSX içe aktar','AliKa XLSX dosyasını seçin ve önizleyin.'],
     [1119,642,157,72,'AliKa paketi','Doğrulanmış .alika dosyasını seçin.'],
     [1119,752,157,72,'Belge veya kitap','PDF, EPUB veya metin dosyasını seçin.'],
-    [1094,925,182,72,'Şablon','Boş şablonu indirin.'],
+    [1094,925,182,72,'TXT kaydet','“Boş AliKa XLSX şablonunu indir” satırındaki TXT kaydet düğmesine basın. Şablonun kaydedileceği yeri seçin.'],
     [1119,1034,157,72,'Konu ve soru CSV','Birlikte hazırlanmış iki dosyayı seçin.'],
     [1119,1144,157,72,'Hızlı soru CSV','Tek soru dosyasını doğrulayın.'],
     [1084,1253,193,72,'Klasörü tara','Desteklenen içeriklerin bulunduğu klasörü seçin.']
@@ -1850,7 +1850,7 @@ const pictureGuide = (() => {
   source('ayar-win-sinav', 'ekranlar/ayar-win-sinav.png', 1314, 566, [0,0,1314,566], 'Planlı sınav · Başlama zamanı');
   W('sinav:5', 'ayar-win-sinav', 'Planlı sınav · Başlama zamanı', [
     [38,410,193,72,'Sınavı başlat','Tarihi, süreyi ve soru sayısını kontrol edip sınavı başlatın.'],
-    [242,410,207,72,'İptal','Yalnız bu sınavı iptal etmek için kullanın.']
+    [242,410,207,72,'Sınavı iptal et','Yalnız bu sınavı iptal etmek için kullanın.']
   ]);
 
   source('ayar-win-gecmis', 'ekranlar/ayar-win-gecmis.png', 1314, 495, [0,0,1314,495], 'Tarama geçmişi');
@@ -1874,14 +1874,14 @@ const pictureGuide = (() => {
     [538,355,238,72,'Sınavlar','Sınav sonuçlarını dahil edin.'],
     [965,445,72,72,'Ayı azalt','Kapsülün süresini bir ay kısaltın.'],
     [1205,445,72,72,'Ayı artır','En çok 12 ay seçebilirsiniz.'],
-    [38,582,338,72,'Karneyi dışa aktar','Önce ayarları kaydedin. Sonra HTML dosyasını oluşturun.']
+    [38,582,338,72,'Karneyi dışa aktar (HTML)','Önce ayarları kaydedin. Sonra HTML dosyasını oluşturun.']
   ]);
 
   source('ayar-win-cikti', 'ekranlar/ayar-win-cikti.png', 1770, 1295, [190,0,1390,1240], 'Dışa aktarılan haftalık karne');
   W('rapor:10', 'ayar-win-cikti', 'Dışa aktarılan haftalık karne', [
-    [260,35,1250,66,'Karne dönemi','Başlıkta haftalık, aylık veya yıllık dönemi okuyun.'],
-    [260,101,1250,39,'Ad bilgisi','Örnekte tam ad kapalı olduğu için yalnız baş harf görünür.'],
-    [260,148,1250,38,'Tarih','Karnenin oluşturulduğu tarihi kontrol edin.'],
+    [260,40,495,59,'Karne dönemi','Başlıkta haftalık, aylık veya yıllık dönemi okuyun.'],
+    [260,104,48,39,'Ad bilgisi','Örnekte tam ad kapalı olduğu için yalnız baş harf görünür.'],
+    [330,147,108,36,'Tarih','Karnenin oluşturulduğu tarihi kontrol edin.'],
     [894,270,300,125,'Çalışılan gün','Dönemde kaç gün çalışıldığını okuyun.'],
     [250,465,1270,340,'Günlük süreler','Grafikte tarih ve kullanım dakikalarını karşılaştırın.']
   ]);
@@ -1889,7 +1889,7 @@ const pictureGuide = (() => {
   source('ayar-win-olay', 'ekranlar/ayar-win-olay.png', 1314, 305, [0,0,1314,305], 'Bildirimler · Olay saati ve ayrıntılar');
   W('bildirim:1,2', 'ayar-win-olay', 'Bildirimler · Olay saati ve ayrıntılar', [
     [38,38,125,72,'Yenile','Son kayıtları yükleyin. Kilit saatiyle olay saatini karşılaştırın.'],
-    [38,194,1239,72,'Teknik ayrıntılar','Seçilen olayın ayrıntısını açın.']
+    [30,200,176,58,'Teknik ayrıntılar','Seçilen olayın ayrıntısını açın.']
   ]);
 
   source('ayar-win-uyari', 'ekranlar/ayar-win-uyari.png', 1314, 258, [0,0,1314,258], 'Sistem uyarıları');
@@ -2058,7 +2058,7 @@ const pictureGuide = (() => {
   source('ayar-and-ozet', 'ekranlar/ayar-and-ozet.png', 824, 2540, [0,1240,824,425], 'Bugünün özeti · Bonus süre');
   A('bugun:9', 'ayar-and-ozet', 'Bugünün özeti · Bonus süre', [
     [56,1422,712,80,'Süre ekle','Bu güne ek süre tanımlayın.'],
-    [56,1534,712,80,'Bonusu sıfırla','Bugünkü ek dakikalar için onay penceresini açar.']
+    [56,1534,712,80,'Bonusu sıfırla','Örnekte bonus 0 dakika olduğu için düğme soluk görünüyor. Bonus varsa silmek için düğmeye dokunup onaylayın.']
   ]);
 
   source('ayar-and-sifir', 'ekranlar/ayar-and-sifir.png', 824, 432, [0,0,824,432], 'Bonus sıfırlama onayı');
@@ -2200,7 +2200,7 @@ const pictureGuide = (() => {
 
   source('ayar-and-sektor', 'ekranlar/ayar-and-sektor.png', 824, 2540, [0,0,824,905], 'Uzay İstasyonu · Senin panelin');
   A('kumanda', 'ayar-and-sektor', 'Uzay İstasyonu · Senin panelin', [
-    [64,548,338,280,'BAS','Komuttaki aygıt sizin panelinizdeyse ilgili düğmeye basın.'],
+    [85,720,296,88,'BAS','Örnekte Pırıl Yıldız komutu veriliyor. Pırıl Yıldız’ın altındaki BAS düğmesine dokunun.'],
     [442,720,145,88,'KAPA','Komut bu aygıtı kapatmanızı istiyorsa seçin.'],
     [595,720,145,88,'AÇ','Komut bu aygıtı açmanızı istiyorsa seçin.']
   ]);
@@ -2274,8 +2274,8 @@ const pictureGuide = (() => {
     [24,304,776,116,'Dakika','Günlük toplam süreyi düzenleyin.'],
     [24,452,776,80,'Kaydet','Bu bölümdeki değişikliği kaydedin.'],
     [594,620,206,80,'Ayrıntıyı aç','Haftalık tavanın ayarlarını gösterin.'],
-    [594,788,206,80,'Profil takvimi','Takvim ayarlarını açın.'],
-    [594,956,206,80,'Misafir modu','Misafir modu seçeneklerini gösterin.']
+    [594,788,206,80,'Profil takvimi','Profil takvimi satırındaki Ayrıntıyı aç’a dokunun.'],
+    [594,956,206,80,'Misafir modu','Misafir modu satırındaki Ayrıntıyı aç’a dokunun.']
   ]);
 
   source('ayar-win-kilitpin', 'ekranlar/ayar-win-kilitpin.png', 925, 940, [0,698,925,242], 'Kilit ekranı · Ebeveyn PIN’i');

@@ -76,7 +76,7 @@
   add('banka',[
     ['Doğru şık ve bağlı anlatım','Şıkları birbirinden ayırın ve doğru cevabı işaretleyin. Android’de konu anlatımını seçin ve doğru şıkkın yanındaki Doğru yap’a dokunun. Açıklama yanlış cevapta görünür. Kaydın ardından Soru ara alanından birkaç kelimeyle bulun. Önceki ve Sonraki ile sayfa değiştirin.'],
     ['Toplu ekle için metin biçimi','İlk satıra soruyu, altına her satırda bir seçenek yazın. Örneğin “2 + 3 kaçtır?” sorusunun altına “A) 4” ve “B) 5*” yazın. Yıldızı doğru şıkkın sonuna koyun. En fazla beş şık kullanın. Çok sayıda soruda en altta 1-B 2-C şeklinde cevap anahtarı da kullanabilirsiniz.','win'],
-    ['Önizlemede eksik soru var','Tablo yapıştırırken soru, dört veya beş seçenek ve doğru cevap sütunları kullanın. Doğru cevap harf, sıra numarası veya şık metni olabilir. Atlandı satırlarında boş soru, eksik şık veya yanlış cevap numarasını düzeltin. Önizle’yi tekrarlayın, bulunan sayıyı kontrol edip içe aktarın.','win'],
+    ['Önizlemede eksik soru var','Tablo yapıştırırken soru, dört veya beş seçenek ve doğru cevap sütunları kullanın. Doğru cevap harf, sıra numarası veya şık metni olabilir. Atlandı satırlarında boş soru, eksik şık veya yanlış cevap numarasını düzeltin. Önizle’ye tekrar basın. Soru sayısını kontrol edip Ekle ve kaydet’e basın.','win'],
     ['Bir soruyu kaldırma ve toplu silme','Soru ara ile kaydı bulun. Tek kayıt için satırındaki Kaldır’ı kullanın. Ders içeriğini toplu kaldır menüsünde dersin etkilerini inceleyin. Devam eden ödeve bağlı içeriği kaldırmadan önce ödevi bitirin. Büyük paket kaydedilirken ekranı kapatmayın.','and']
   ]);
   after('banka','aktar','Dosya, paket ve soru hazırlama','Kütüphane → İçerik Ekle',quiz+' → Kütüphane ve içerik',[
