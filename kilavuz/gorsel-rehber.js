@@ -13,7 +13,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
       profil8:['w-122',1],profil9:['w-122',4], bugun6:['w-146',4],
       odul2:['w-13',2],oyun4:['w-28',2],oyun5:['w-28',3],oyun2:['w-28',1],
       web1:['w-28',3],web2:['wk-61',2],web4:['w-28',3],web6:['w-28',1],
-      hediye6:['w-66',4],takvim2:['w-20',3],takvim5:['w-20',4],
+      hediye2:['w-66',4],hediye6:['w-66',5],takvim2:['w-20',3],takvim5:['w-20',4],
       gorev2:['windows-gorevler',3],gorev9:['windows-gorevler',2],
       ders2:['w-43',3],ders3:['w-43',4],ders4:['w-43',5],ders6:['w-43',3],ders7:['w-43',4],
       banka2:['w-50',2],banka4:['w-50',4],banka7:['w-50',2],banka8:['w-50',2],
@@ -96,7 +96,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     const [x,y,w,h] = src.area;
     if (!closeup) return src.area;
     // Çerçeve ile ekranı aynı koordinat sisteminde tut.
-    const cw = Math.min(w,Math.max(w*.45,p.w*1.65,Math.min(w,h)*.70));
+    const cw = Math.min(w,Math.max(w*.30,p.w*1.42,Math.min(w,h)*.48));
     const ch = Math.min(h,Math.max(p.h*1.7,cw*.61));
     return [clamp(p.x+(p.w-cw)/2,x,x+w-cw),clamp(p.y+(p.h-ch)/2,y,y+h-ch),cw,ch];
   }
@@ -108,9 +108,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     const [x,y,w,h] = bounds(src,pin,large && zoom);
     const tall = w/h < .82;
     const pct = n=>(100*n).toFixed(4)+'%';
-    const nearTop = (pin.y-y)/h<.17 && pin.y-y < y+h-pin.y-pin.h;
-    const rightEdge = (pin.x-x)/w>.72;
-    const side = pin.h/h > .72 && (pin.x-x)/w > .2;
+    const middle = pct((pin.y-y+pin.h/2)/h);
     const active = document.activeElement;
     const focus = active && container.contains(active) ? active.dataset?.action : null;
     const options = routes.map((r,i)=>'<option value="'+i+'"'+(i===index?' selected':'')+'>'+(i+1)+' · '+r.title+'</option>').join('');
@@ -127,8 +125,9 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
         (routes.length>1?'<select class="pv-select" data-action="gallery" aria-label="Diğer uygulama ekranları">'+options+'</select>':'')+
         '<div class="pv-body"><div class="pv-display">'+
           '<button class="pv-picture" data-action="picture" aria-label="'+src.title+' · '+pin.label+' · '+tool+'" style="--ratio:'+(w/h).toFixed(6)+'">'+
-          '<img draggable="false" alt="'+src.title+' ekranı" src="'+src.file+'" style="width:'+pct(src.width/w)+';height:'+pct(src.height/h)+';left:'+pct(-x/w)+';top:'+pct(-y/h)+'">'+
-          '<span aria-hidden="true" class="pv-box'+(side?' pv-side':nearTop?' pv-below':'')+(rightEdge?' pv-right':'')+'" style="left:'+pct((pin.x-x)/w)+';top:'+pct((pin.y-y)/h)+';width:'+pct(pin.w/w)+';height:'+pct(pin.h/h)+'"><b>'+(point+1)+'</b></span></button>'+
+          '<span class="pv-crop"><img draggable="false" alt="'+src.title+' ekranı" src="'+src.file+'" style="width:'+pct(src.width/w)+';height:'+pct(src.height/h)+';left:'+pct(-x/w)+';top:'+pct(-y/h)+'">'+
+          '<span aria-hidden="true" class="pv-box" style="left:'+pct((pin.x-x)/w)+';top:'+pct((pin.y-y)/h)+';width:'+pct(pin.w/w)+';height:'+pct(pin.h/h)+'"></span></span>'+
+          '<b aria-hidden="true" class="pv-pin" style="--at:'+middle+'">'+(point+1)+'</b></button>'+
           '<button class="pv-zoom" data-action="zoom">'+icon('expand')+tool+'</button></div>'+
           '<div class="pv-read"><div class="pv-help" aria-live="polite" aria-atomic="true"><div class="pv-action"><strong>'+(point+1)+'. '+pin.label+'</strong>'+controls+'</div><p>'+pin.action+'</p></div>'+
           '<div class="pv-index" role="group" aria-label="Görseldeki işaretler">'+actions+'</div></div></div>'+
@@ -143,8 +142,14 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     }
   }
   function paint() {
-    if (dialog.open) draw(dialog,true);
-    else draw(host,false);
+    const target=dialog.open ? dialog : host;
+    draw(target,dialog.open);
+    const picture=target.querySelector('.pv-picture');
+    const rect=picture.getBoundingClientRect();
+    const top=dialog.open ? dialog.getBoundingClientRect().top : 0;
+    if(rect.top<top || rect.bottom>innerHeight){
+      picture.scrollIntoView({block:'nearest',behavior:'instant'});
+    }
   }
   function openViewer() {
     zoom=false;
@@ -206,5 +211,5 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     btn.onclick=()=>{locate(step, step===chosen.number ? query : '');openViewer();};
     row.append(btn);
   });
-  paint();
+  draw(host,false);
 }
