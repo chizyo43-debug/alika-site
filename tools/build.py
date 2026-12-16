@@ -2260,9 +2260,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t12",
                 "title": "Kan ve organ bağışının önemi",
-                "youtube": "97J5xR_2CXM",
-                "duration": ("7:36", "PT7M36S"),
-                "published": "2026-12-12",
+                "youtube": "EJ_gjYrlV_k",
+                "duration": ("7:21", "PT7M21S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.4",
                 "questions": 3,
                 "summary": "Kan bağışı neden toplumsal bir dayanışmadır? Gönüllülüğü, bir düşünceyi gerekçe ve güvenilir bilgiyle sınamayı, kan bağışı ile organ bağışı için hangi kaynağa bakacağımızı ve baskısız, saygılı bir mesaj yazmayı öğreniyoruz.",
