@@ -363,7 +363,7 @@ const guideTargets = {
       3: ['ornek-and-odev', 'Okudum, 10 soruluk mini quize başla'],
       4: ['ornek-and-soz', 'Kabul ediyorum'],
       5: ['vitrin', 'Vitrin'],
-      7: ['vitrin', 'Satın al'],
+      7: ['vitrin', 'Satın al · Ayı'],
       8: ['ornek-and-odevsoru', 'C seçeneği']
     },
     calisma: {
@@ -455,7 +455,7 @@ const guideTargets = {
       3: ['guncel-and-ekle', 'XLSX ile konu ve soru ekle'],
       4: ['ornek-and-quiz', 'İsteği temizle'],
       5: ['guncel-and-ekle', 'ChatGPT ile soru bankası hazırla'],
-      6: ['soru-form', 'Doğru yap'],
+      6: ['soru-form', 'Doğru yap · 2. şık'],
       9: ['ornek-and-kaldir', 'Kaldır · birinci soru'],
       11: ['soru-form', 'Bağlı konu anlatımını seç'],
       14: ['guncel-and-ekle', 'Konu anlatımı ekle']
@@ -635,7 +635,7 @@ const guideTargets = {
       3: ['hata-raporu', 'Hata raporu gönder'],
       5: ['hata-raporu', 'Hata raporu gönder'],
       6: ['android-hafta', 'Pazartesi'],
-      7: ['ayar-and-dar', 'Ayrıntıyı aç']
+      7: ['ayar-and-dar', 'Haftalık tavan · Ayrıntıyı aç']
     }
   }
 };
