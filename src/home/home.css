@@ -427,6 +427,35 @@ a {
   background-size: 100% 3px;
 }
 
+.pill.guideCta {
+  position: absolute;
+  top: 14px;
+  z-index: 4;
+  min-height: 44px;
+  padding-inline: 19px;
+  background: var(--sun);
+  color: #0f1a2b;
+  box-shadow: 0 3px 0 #cb8b05;
+  font-weight: 900;
+}
+
+.pill.guideCta:hover {
+  background: #ffd360;
+  box-shadow: 0 4px 0 #cb8b05;
+}
+
+@media (min-width: 781px) and (max-height: 760px) {
+  .hero:has(.guideCta) { padding-top: 68px; }
+}
+
+@media (max-width: 780px) {
+  .pill.guideCta {
+    position: relative;
+    top: auto;
+    margin: 12px 0 24px;
+  }
+}
+
 .c-tl { top: 28px; left: max(16px, (100% - 1200px) / 2); }
 .c-tr { top: 28px; right: max(16px, (100% - 1200px) / 2); background-position: right bottom; }
 .c-bl { bottom: 28px; left: max(16px, (100% - 1200px) / 2); }
