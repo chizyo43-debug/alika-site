@@ -3489,6 +3489,7 @@ def howto_body() -> str:
       <header class="guide-index-hero">
         <p class="eyebrow">Windows ve Android · Kullanım</p>
         <h1>AliKa nasıl kullanılır?</h1>
+        <p><a href="/kilavuz/">Görsel kullanım kılavuzunu açın</a> ve aradığınız düğmeyi AliKa ekranında bulun.</p>
         <p>Her konuyu ayrı, kısa bir videoda anlatıyoruz: ne işe yarar, nasıl kullanılır, hangi iş nereden yapılır. Videolar Türkçedir.</p>
       </header>{groups}
       <p class="guide-links-note"><strong>Kurulum videoları:</strong> Windows ve Android ilk kurulum videoları <a href="/#videolar">ana sayfadaki Videolar bölümünde</a>. Ekran süresi planı için <a href="/{GUIDE_BASE}/">ebeveyn rehberlerine</a> bakabilirsiniz.</p>
@@ -4065,6 +4066,7 @@ def build() -> None:
     DIST.mkdir(parents=True)
 
     shutil.copytree(PUBLIC, DIST / "assets")
+    shutil.copytree(ROOT / "kilavuz", DIST / "kilavuz")
     shutil.copy2(SRC / "styles" / "site.css", DIST / "assets" / "site.css")
     shutil.copy2(SRC / "scripts" / "site.js", DIST / "assets" / "site.js")
     shutil.copy2(ROOT / "CNAME", DIST / "CNAME")
@@ -4296,6 +4298,7 @@ def build() -> None:
     urls.append(about_url)
     urls.append(about_en_url)
     urls.append(howto_url)
+    urls.append(f"{BASE_URL}/kilavuz/")
     urls.append(ders_url)
     urls.append(activity_url)
     urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
@@ -4310,6 +4313,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[about_en_url] = ABOUT_EN_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
+    lastmod[f"{BASE_URL}/kilavuz/"] = "2026-12-16"
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod[activity_url] = ACTIVITY_UPDATED[0]
     lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})

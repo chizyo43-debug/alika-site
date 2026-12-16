@@ -797,6 +797,7 @@ function MobileMenu({ lang, t }: { lang: Lang; t: HomeCopy }) {
     [updatesPath(lang), UPDATES_LABEL[lang]],
     [legalPath(lang, 'privacy'), t.nav.privacy],
   ];
+  if (lang === 'tr') items.unshift(['/kilavuz/', 'Kullanım kılavuzu']);
 
   return (
     <details className="mobMenu" ref={ref}>
@@ -892,6 +893,14 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
 
       <main id="icerik">
         <section className="hero">
+          {lang === 'tr' && (
+            <a className="pill guideCta" href="/kilavuz/">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round" aria-hidden="true">
+                <path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1ZM12 6v14" />
+              </svg>
+              Kullanım kılavuzu
+            </a>
+          )}
           <a className="corner c-tl" href="#nasil">{t.hero.how}</a>
           <a className="corner c-tr" href="#platformlar">{t.hero.platforms}</a>
           <a className="corner c-bl" href="#guven">{t.hero.trust}</a>
@@ -1295,6 +1304,7 @@ export default function Home({ lang, t }: { lang: Lang; t: HomeCopy }) {
               <a href="#sss">{t.footer.faq}</a>
               {guides && <a href={guides}>{t.footer.guides}</a>}
               {t.footer.schools && <a href="/okullar/">{t.footer.schools}</a>}
+              {lang === 'tr' && <a href="/kilavuz/">Görsel kullanım kılavuzu</a>}
               {t.footer.howto && <a href="/nasil-kullanilir/">{t.footer.howto}</a>}
               {t.footer.lessons && <a href="/ders/">{t.footer.lessons}</a>}
               <a href={contentPath(lang)}>{t.footer.content}</a>
