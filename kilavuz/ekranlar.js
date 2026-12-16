@@ -1064,10 +1064,10 @@ const pictureGuide = (() => {
     guide(system,'kumanda','ev-201','TV ve telefon kumandası',[
       [101,276,492,390,'TV’de soruyu okuyun','Ortak ekranda soruyu ve tur bilgisini okuyun.'],
       [1509,507,362,271,'Telefondan cevaplayın','Telefon kumandasında cevabınızı seçin. Bu örnek Işık Hızı Rallisi’nden.'],
-      [1512,513,355,59,"A · 4","Telefon kumandasında cevabınızı seçin. A seçeneğini işaretlemek için bu düğmeyi kullanın."],
-      [1512,581,355,59,"B · 5","Telefon kumandasında cevabınızı seçin. B seçeneğini işaretlemek için bu düğmeyi kullanın."],
-      [1512,650,355,59,"C · 6","Telefon kumandasında cevabınızı seçin. C seçeneğini işaretlemek için bu düğmeyi kullanın."],
-      [1512,719,355,59,"D · 7","Telefon kumandasında cevabınızı seçin. D seçeneğini işaretlemek için bu düğmeyi kullanın."]
+      [1512,513,355,59,"A · 4","Telefon kumandasında en üstteki A düğmesine dokunun."],
+      [1512,581,355,59,"B · 5","Telefon kumandasında üstten ikinci sıradaki B düğmesine dokunun."],
+      [1512,650,355,59,"C · 6","Telefon kumandasında üstten üçüncü sıradaki C düğmesine dokunun."],
+      [1512,719,355,59,"D · 7","Telefon kumandasında en alttaki D düğmesine dokunun."]
     ]);
   }
   W('yanlis odul:3,4,7','windows-kurallar','Yanlış ve süre ayarlarına giriş',[

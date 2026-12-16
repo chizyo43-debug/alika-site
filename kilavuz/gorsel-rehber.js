@@ -764,7 +764,9 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     }
   }
   function openViewer() {
-    zoom=false;
+    // Küçük düğmeler ilk dokunuşta okunabilecek kadar büyüsün.
+    const box=host.querySelector('.pv-box').getBoundingClientRect();
+    zoom=Math.min(box.width,box.height)<16;
     dialog.showModal();
     draw(dialog,true);
     dialog.querySelector('[data-action=close]').focus({preventScroll:true});
