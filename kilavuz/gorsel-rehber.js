@@ -4,9 +4,11 @@
 const guideTargets = {
   win: {
     kurulum: {
+      1: ['ayar-win-dil', 'Türkçe'],
       3: ['wk-46', 'Günlük süre'],
       4: ['wk-69', 'Güvenli Mod'],
-      7: ['w-146', 'Kurulum sihirbazı'],
+      6: ['windows-panel-bugun', 'Kullanılan süre'],
+      7: ['ayar-win-bilgi', 'Onay kutusu'],
       8: ['wk-46', 'Günlük süre']
     },
     bugun: {
@@ -14,7 +16,9 @@ const guideTargets = {
       2: ['windows-panel-bugun', 'Bugünkü hak'],
       4: ['windows-panel-bugun', 'En çok açılanlar'],
       5: ['windows-panel-bugun', 'Bugünkü hak'],
-      6: ['w-146', 'Gelişmiş']
+      6: ['ayar-win-ileri', 'Zaman Yönetimi'],
+      7: ['ayar-win-kisa', 'Paneli Aç'],
+      10: ['ayar-win-fazla', 'Uygulama ve site sınırları']
     },
     profil: {
       1: ['w-122', 'Yeni çocuk bilgileri'],
@@ -23,19 +27,28 @@ const guideTargets = {
       7: ['w-122', 'Düzenle'],
       8: ['w-122', 'Arşivle'],
       9: ['ornek-win-ebeveyn', 'Rol'],
-      10: ['w-130', 'Yaş grubu']
+      10: ['w-130', 'Yaş grubu'],
+      12: ['ayar-win-arsiv', 'Geri Al']
     },
     cocuk: {
+      1: ['ayar-win-kilit', 'Kilit nedeni'],
       2: ['windows-soru-coz', 'Cevap seçenekleri'],
-      3: ['windows-soru-coz', 'Günlük ödül']
+      3: ['ayar-win-kilit', 'Havuzdan 15 dk kullan'],
+      4: ['ornek-win-cocuk-gorev', 'Tamamladım · kitap'],
+      7: ['ayar-win-kilit', 'Ebeveyn girişi']
     },
     cocuktan: {
       1: ['ornek-win-cocuk-gorev', 'Tamamladım · kitap'],
-      2: ['ornek-win-cocuk-gorev', 'Tamamladım · ekran dışı']
+      2: ['ornek-win-cocuk-gorev', 'Tamamladım · ekran dışı'],
+      6: ['ayar-win-gorus', 'Aileme mesaj']
     },
     calisma: {
+      1: ['ayar-win-konu', 'Kesirler'],
       3: ['ornek-win-pratik', 'Ödülsüz pratik başlat'],
       4: ['ornek-win-ses', 'Çözüm Kâğıdı'],
+      5: ['ayar-win-plan', 'Plan oluştur'],
+      6: ['ayar-win-studio', 'Cevabı kontrol et'],
+      7: ['ayar-win-odak', 'Odağı Bitir'],
       9: ['ornek-win-ses', 'Model sesi dinle'],
       12: ['ornek-win-kayit', 'Kaydı tamamla'],
       13: ['ornek-win-dinle', 'Kaydımı dinle'],
@@ -59,11 +72,16 @@ const guideTargets = {
     takvim: {
       1: ['w-20', 'Profil takvimi'],
       2: ['w-20', 'Takvim dışında'],
+      3: ['ayar-win-misafir', 'Misafir modunu başlat'],
       5: ['w-20', 'Tarih aralığı'],
-      6: ['w-20', 'Tarih aralığı ekle']
+      6: ['w-20', 'Tarih aralığı ekle'],
+      7: ['ayar-win-sayac', 'Bitiş saati ve kalan süre'],
+      8: ['w-20', 'Dönem limitleri']
     },
     havuz: {
-      2: ['windows-panel-bugun', 'Süre havuzu']
+      1: ['ayar-win-havuz', 'Süre havuzu'],
+      2: ['windows-panel-bugun', 'Süre havuzu'],
+      6: ['ayar-win-detay', 'Süre Havuzu']
     },
     hediye: {
       1: ['w-66', 'Ek süre nereye'],
@@ -77,20 +95,23 @@ const guideTargets = {
       2: ['w-28', 'Uygulama ekle'],
       4: ['w-28', 'Uygulama engelle'],
       5: ['w-28', 'Yeni uygulamalar'],
-      7: ['w-28', 'Uygulama ekle']
+      7: ['ayar-win-program', 'Uygulama ara']
     },
     web: {
       1: ['w-28', 'Site adresi'],
       2: ['wk-61', 'Güvenli arama'],
-      4: ['w-28', 'Web filtresi'],
+      3: ['ayar-win-site', 'Site ekle'],
+      4: ['ayar-win-tarayici', 'Beyaz liste'],
       6: ['w-28', 'Site adresi']
     },
     odul: {
       1: ['w-13', 'Bir dakika için doğru sayısı'],
       2: ['w-13', 'Günlük kazanç'],
-      3: ['windows-kurallar', 'Sorular'],
+      3: ['ornek-win-matematik', 'Otomatik üret'],
       4: ['ornek-win-matematik', 'Orta'],
-      7: ['ornek-win-matematik', 'Otomatik üret']
+      6: ['ayar-win-sorular', 'Soru sistemi açık'],
+      7: ['ornek-win-matematik', 'Otomatik üret'],
+      8: ['ayar-win-carkayar', 'Şans Çarkı’nı etkinleştir']
     },
     yanlis: {
       1: ['masaustu-yanlis', 'Soru başına süre sınırı'],
@@ -103,22 +124,27 @@ const guideTargets = {
       1: ['ornek-win-soru', '+ Soru ekle'],
       2: ['w-50', 'Toplu ekle'],
       4: ['ornek-win-istek', 'İsteği kapat'],
+      5: ['ayar-win-sihir', 'İstemi kopyala ve ChatGPT’yi aç'],
+      6: ['ayar-win-duzen', 'B doğru'],
       7: ['w-50', 'Toplu ekle'],
-      8: ['w-50', 'Toplu ekle'],
+      8: ['ayar-win-toplu', 'Önizle'],
       10: ['ornek-win-soru', 'Düzenle']
     },
     aktar: {
-      1: ['w-73', 'Ders Arşivi'],
-      2: ['w-73', 'İçerik Ekle'],
-      3: ['w-73', 'İçerik Ekle'],
-      4: ['w-50', 'Toplu ekle']
+      1: ['ayar-win-ekle', 'Doğrulanmış içerik indir'],
+      2: ['ayar-win-ekle', 'XLSX içe aktar'],
+      3: ['ayar-win-ekle', 'Konu ve soru CSV'],
+      4: ['w-50', 'Toplu ekle'],
+      7: ['ayar-win-bul', 'İndirilen dosyayı bul ve denetle']
     },
     kutuphane: {
       1: ['w-73', 'Ders Arşivi'],
-      2: ['w-73', 'Araçlar'],
+      2: ['ayar-win-arsivyedek', 'Yedek oluştur'],
       5: ['w-50', 'Öğrenilen konular ve soru kapsamı'],
+      6: ['ayar-win-zorluk', 'Ara'],
       7: ['w-73', 'Onay Bekleyenler'],
-      9: ['w-73', 'Diğer İçerikler']
+      8: ['ayar-win-sinif', 'Kaydet'],
+      9: ['ayar-win-kitap', 'Oyun ekle']
     },
     gorev: {
       1: ['ornek-win-ekle', 'Görev adı'],
@@ -135,7 +161,8 @@ const guideTargets = {
       3: ['w-43', 'Zayıf konu eşiği'],
       4: ['w-43', 'Zayıf konu seti yazdır'],
       6: ['w-43', 'Takvim dilimi ekle'],
-      7: ['w-43', 'Zayıf konu eşiği']
+      7: ['w-43', 'Zayıf konu eşiği'],
+      9: ['ayar-win-yonet', 'İncele']
     },
     odak: {
       1: ['masaustu-odak', 'Odak Modu'],
@@ -146,7 +173,7 @@ const guideTargets = {
       1: ['w-59', 'Deneme sınavını etkinleştir'],
       2: ['w-59', 'Tarih ve saat'],
       4: ['ornek-win-lgs', 'Form 1'],
-      5: ['ornek-win-takvim', 'Sil'],
+      5: ['ayar-win-sinav', 'Sınavı başlat'],
       6: ['ornek-win-oturum', 'Sınavı durdur'],
       8: ['ornek-win-lgs', 'İşlenen konular']
     },
@@ -160,8 +187,10 @@ const guideTargets = {
     esle: {
       1: ['wk-76', 'Telefonu bağla'],
       2: ['wk-76', 'Telefonu bağla'],
+      3: ['ak-82', 'Aileye Katıl'],
       4: ['ornek-win-baglanti', 'Bağlantı durumu'],
-      6: ['ornek-win-esleme', 'Kodlar aynı, onayla']
+      6: ['ornek-win-esleme', 'Kodlar aynı, onayla'],
+      9: ['ayar-win-cihaz', 'Cihaz adını düzenle']
     },
     gonder: {
       1: ['ornek-win-odev', 'Ders tableti'],
@@ -190,40 +219,61 @@ const guideTargets = {
       4: ['masaustu-ortak', 'En fazla oyuncu']
     },
     kumanda: {
-      1: ['ev-201', 'Telefondan cevaplayın']
+      1: ['ev-201', 'Telefondan cevaplayın'],
+      2: ['ayar-and-sec', '60'],
+      3: ['ayar-and-cevir', 'Çarkı çevir']
     },
     rapor: {
       1: ['w-91', 'Saatlik kullanım'],
+      2: ['ayar-win-gecmis', 'Tümü'],
+      6: ['ayar-win-karne', 'Karne modülü aktif'],
       7: ['w-82', 'Konu karşılaştırması'],
+      8: ['ayar-win-istatistik', 'İstatistiği sıfırla'],
+      9: ['ayar-win-karne', 'Ekran süresi'],
+      10: ['ayar-win-cikti', 'Karne dönemi'],
       11: ['w-82', 'Çalışma önceliği']
     },
     bildirim: {
-      1: ['w-98', 'Yenile'],
-      2: ['w-114', 'Yenile'],
+      1: ['ayar-win-olay', 'Yenile'],
+      2: ['ayar-win-olay', 'Teknik ayrıntılar'],
       3: ['ornek-win-bildirim', 'Yanıtla']
     },
     pin: {
       1: ['w-138', 'Yeni PIN'],
-      3: ['w-138', 'Kurtarma kodu oluştur']
+      3: ['w-138', 'Kurtarma kodu oluştur'],
+      6: ['ayar-win-pin', 'Kurtarma kodu'],
+      7: ['ayar-win-pin', 'Kurtarma kodu']
     },
     koruma: {
       1: ['windows-guvenli-mod', 'Koruma Motoru'],
       2: ['windows-guvenli-mod', 'Yönetici olarak aç'],
       3: ['windows-guvenli-mod', 'Yönetici olarak aç'],
+      4: ['ayar-win-kaldir', 'Yerel verileri de sil'],
       9: ['windows-guvenli-mod', 'Otomatik Başlatma'],
-      10: ['wk-69', 'Güvenli Mod']
+      10: ['wk-69', 'Güvenli Mod'],
+      11: ['ayar-win-kapat', 'AliKa’yı Kapat']
     },
     gorunum: {
-      1: ['w-130', 'Görünüm']
+      1: ['w-130', 'Görünüm'],
+      3: ['ayar-win-iyi', 'Yumuşak iniş'],
+      4: ['ayar-win-iyi', 'Göz molası hatırlatması'],
+      5: ['ayar-win-erisim', 'Erişilebilirlik'],
+      7: ['ayar-win-erisim', '%100'],
+      8: ['ayar-win-iyi', 'Öğrenme kaydını aç'],
+      9: ['ayar-win-iyi', 'Aralığı azalt']
     },
     yedek: {
       1: ['ornek-win-yedek', 'Şifreli yedek oluştur'],
       2: ['ornek-win-yedek', 'Yedekten geri yükle'],
-      4: ['w-73', 'Araçlar']
+      3: ['ayar-win-lisans', 'Satın al'],
+      4: ['ayar-win-arsivyedek', 'Geri yükle'],
+      5: ['ayar-win-satin', 'Satın al']
     },
     destek: {
+      1: ['w-114', 'Yenile'],
       3: ['w-114', 'Ne oldu?'],
-      4: ['w-114', 'Raporu hazırla']
+      4: ['w-114', 'Raporu hazırla'],
+      6: ['windows-kurallar', 'Haftalık tablo']
     }
   },
   and: {
@@ -233,18 +283,22 @@ const guideTargets = {
       5: ['izin', 'Kullanım erişimi'],
       6: ['android-panel', 'Bugünkü kullanım'],
       9: ['izin', 'Kullanım erişimi'],
-      10: ['a-92', 'Ek özellikler'],
+      10: ['ayar-and-eka', 'Odak modu'],
       11: ['ak-51', 'Günlük süre'],
       12: ['ak-58', 'Gereken doğru sayısı']
     },
     abonelik: {
+      1: ['ayar-and-plan', 'Aylık'],
       2: ['ev-20', 'Satın almayı geri yükle'],
-      3: ['ev-20', 'Aile aboneliğine katıl']
+      3: ['ev-20', 'Aile aboneliğine katıl'],
+      4: ['ayar-and-kod', 'Erişim kodu']
     },
     bugun: {
       1: ['android-panel', 'Bugünkü kullanım'],
-      3: ['hizli', 'Zaman Yönetimi'],
+      3: ['ayar-and-hiz', 'Zaman Yönetimi'],
+      4: ['ayar-and-uygsure', 'Kelime oyunu · 20 dk'],
       8: ['a-19', 'Günlük, haftalık veya aylık'],
+      9: ['ayar-and-ozet', 'Bonusu sıfırla'],
       11: ['android-kurallar', 'Kurallar']
     },
     profil: {
@@ -256,7 +310,10 @@ const guideTargets = {
     cocuk: {
       1: ['android-cocuk-ana', 'Kalan süre'],
       2: ['android-cocuk-ana', 'Soru çöz, süre kazan'],
-      3: ['android-soru-coz', 'Bugünkü kazanç']
+      3: ['android-soru-coz', 'Bugünkü kazanç'],
+      4: ['ornek-and-kitap', 'Bitirdim · ebeveyne gönder'],
+      5: ['ayar-and-yardim', 'Aileme mesajım'],
+      6: ['ayar-and-izinpin', 'PIN']
     },
     cocuktan: {
       1: ['ornek-and-kitap', 'Bitirdim · ebeveyne gönder'],
@@ -270,9 +327,11 @@ const guideTargets = {
     calisma: {
       1: ['android-cocuk-ana', 'Okulda işlediklerim'],
       2: ['android-cocuk-ana', 'Kütüphanemi aç'],
+      7: ['ayar-and-odak', 'Odağı bitir'],
       8: ['android-soru-coz', 'Bugünkü kazanç'],
       9: ['ornek-and-ses', 'Model sesi dinle'],
       10: ['yanit', 'Çözüm kâğıdını aç'],
+      11: ['ayar-and-konular', 'Kesirler'],
       15: ['ornek-and-kayit', 'Kaydı tamamla'],
       16: ['ornek-and-dinle', 'Kaydımı dinle ve karşılaştır']
     },
@@ -327,7 +386,7 @@ const guideTargets = {
       1: ['a-100', 'Paylaşım modu'],
       2: ['a-100', 'Çocuğa açık uygulamalar'],
       3: ['a-100', 'Günlük temel süre'],
-      4: ['a-92', 'Paylaşım'],
+      4: ['ayar-and-ortak', 'Biyometrik ile kilit aç'],
       5: ['ak-22', 'Ortak kullanılan telefon'],
       6: ['a-100', 'Ödüller dahil tavan']
     },
@@ -335,6 +394,7 @@ const guideTargets = {
       1: ['android-kazanc', 'Gereken doğru sayısı'],
       2: ['android-kazanc', 'Günlük kazanılabilir üst sınır'],
       3: ['android-kazanc', 'Soru çözerek süre kazanma açık'],
+      5: ['ayar-and-carkayar', 'Şans çarkını aç'],
       7: ['android-matematik', 'Otomatik üret'],
       9: ['ornek-and-quiz', 'İsteği temizle']
     },
@@ -404,12 +464,15 @@ const guideTargets = {
       4: ['sonuc', 'Açıklamalar']
     },
     esle: {
+      1: ['ayar-and-ag', 'Yerel ağ erişimine izin ver'],
       2: ['ev-43', '6 haneli kısa kod'],
       3: ['ak-82', 'Aileye Katıl'],
       4: ['ornek-and-cihaz', 'Eşleşmiş cihaz'],
       5: ['a-80', 'Manuel adres'],
+      6: ['ayar-and-onay', 'Onayla ve Katıl'],
       7: ['ev-43', '6 haneli kısa kod'],
-      8: ['ak-82', 'Aileye Katıl']
+      8: ['ak-82', 'Aileye Katıl'],
+      10: ['ayar-and-ag', 'Yerel ağ erişimine izin ver']
     },
     gonder: {
       1: ['ornek-and-family', 'Bu cihazı seç'],
@@ -450,14 +513,19 @@ const guideTargets = {
       2: ['tv-kur', 'Gerçek TV kilidini etkinleştir'],
       3: ['tv-kur', 'Gerçek TV kilidini etkinleştir'],
       4: ['tv-kur', 'Ebeveyn kurtarma'],
+      5: ['ayar-and-tv', 'TV süre bakiyesi'],
       6: ['tv-kur', 'Ebeveyn kurtarma']
     },
     kumanda: {
       1: ['ev-201', 'Telefondan cevaplayın'],
-      4: ['ev-201', 'Telefondan cevaplayın']
+      2: ['ayar-and-sec', '60'],
+      3: ['ayar-and-cevir', 'Çarkı çevir'],
+      4: ['ev-201', 'Telefondan cevaplayın'],
+      5: ['ayar-and-meteor', 'KALKAN'],
+      6: ['ayar-and-bekleme', 'Kalkış']
     },
     aile: {
-      1: ['a-92', 'Ek özellikler'],
+      1: ['ayar-and-eka', 'Odak modu'],
       2: ['android-anlasma', 'Madde'],
       3: ['android-lig', 'Ligde görünen adın'],
       4: ['android-arkadas-oner', 'Arkadaş ailesine öner'],
@@ -467,6 +535,7 @@ const guideTargets = {
     rapor: {
       3: ['karne', 'Haftalık Karne'],
       4: ['karne', 'Web / Video'],
+      5: ['ayar-and-hafta', 'Haftayı paylaş'],
       7: ['a-64', 'Soru ve doğru oranı'],
       10: ['a-64', 'Dönem'],
       11: ['a-64', 'Soru ve doğru oranı']
@@ -490,6 +559,7 @@ const guideTargets = {
       12: ['android-durum', 'Uygulamadan çık'],
       13: ['android-koruma', 'Kaldırma korumasını aç'],
       14: ['android-koruma', 'Erişilebilirliği aç'],
+      15: ['ayar-and-kalici', 'Otomatik başlatma · Ayarı aç'],
       16: ['android-koruma', 'Ayar bekçisi'],
       17: ['android-izin', 'Geliştirici seçenekleri ve USB']
     },
@@ -502,10 +572,11 @@ const guideTargets = {
       10: ['android-mola', 'Göz molası hatırlatması']
     },
     destek: {
-      2: ['a-92', 'Ek özellikler'],
+      2: ['ayar-and-eka', 'Odak modu'],
       3: ['hata-raporu', 'Hata raporu gönder'],
       5: ['hata-raporu', 'Hata raporu gönder'],
-      7: ['a-92', 'Ek özellikler']
+      6: ['android-hafta', 'Pazartesi'],
+      7: ['ayar-and-dar', 'Ayrıntıyı aç']
     }
   }
 };
@@ -514,9 +585,16 @@ const guideTargets = {
 // Bu adımlarda başlangıç noktası ile sonraki işlemi ayır.
 const guideNotes = {
   win: {
+    pin7:'Kodunuz yoksa Cancel ile çıkın. Dosyanızı veya basılı kopyayı kontrol edin. Eşleştirme ve lisans kodları burada geçmez.',
+    esle3:'Bu işlem aileye katılacak Android cihazda yapılır. Bilgisayarda Cihaz ekle’yi açın ve iki ekrandaki kodları karşılaştırın.',
+    destek6:'Seçili çocuk ve gün doğruysa haftalık tabloyu kontrol edin. Kaydedilen süre farklıysa takvim istisnalarına ve uygulama sınırlarına bakın.',
+    takvim8:'Aynı güne birden çok dönem denk gelirse önce Sınav haftası, sonra Tatil, ardından Okul süresi geçerlidir.',
     kurulum7:'Kuruluma dönmek için Kurulum sihirbazı’nı açın. İlk kurulumda dil ve bilgilendirme adımlarıyla başlayın.',
   },
   and: {
+    destek6:'Örnekte pazartesi işaretli. Kendi gününüzdeki dakikayı kontrol edin. Kaydet sonrasında aynı günün değerini doğrulayın.',
+    esle1:'İki cihaz aynı yerel ağda olmalı. Sistem bu uyarıyı gösteriyorsa AliKa için yerel ağ erişimine de izin verin.',
+    cocuk6:'Ana ekranda Ebeveyn girişi’ne dokunun. Ardından ebeveyn PIN’ini bu alana girip Onayla’yı seçin.',
     kurulum2:'Telefonun kullanımına uygun rolü seçin. Örnekte çocuğun telefonu işaretli. Ortak telefon ve ebeveyn telefonu diğer iki seçenektir.',
     gunluk10:'Örnekte cumartesi işaretli. Yalnız değiştireceğiniz günün dakikasını düzenleyin ve haftalık bölümün altındaki Kaydet’e dokunun.',
     sinav9:'Tarih ve saati kontrol edin. Sınav zaten listeleniyorsa tekrar eklemeyin. Hedef cihazda sınav modunun ve programın etkin olduğunu doğrulayın.',

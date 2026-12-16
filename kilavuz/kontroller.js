@@ -65,7 +65,7 @@
   add('odul',[
     ['Soru sistemi açık ve ödül sınırı','Sorular’da sistemi açın. Bir dakika için 1–20 doğru, günlük soru ödülü için 0–600 dakika, günlük soru sayısı için 0–5000 girebilirsiniz. İki günlük sınır alanında 0 sınırı kaldırır. Ödüle ara vermek için Soru sistemi açık anahtarını kapatın.','win'],
     ['Otomatik üret ve matematik zorluğu','Otomatik matematik sorularını açın. Kolay, orta veya zor seviyeyi seçin. Bir sonraki soruda seviyeyi kontrol edin. Yalnız kendi soru bankanızdan soru gelmesini istiyorsanız otomatik üretimi kapatın.'],
-    ['Şans Çarkı ve ALTIN','Klasik Windows panelinde Ödüller → Şans Çarkı’nı etkinleştir seçeneğini işaretleyin ve kaydedin. Çocuk çevirme ücretini ve kalan hakkı görür. ÇEVİR düğmesi için hem yeterli ALTIN hem de günlük hak gerekir.','win'],
+    ['Şans Çarkı ve ALTIN','ALTIN özelliği olan klasik sürümlerde Ödüller → Şans Çarkı’nı etkinleştir seçeneğini işaretleyip kaydedin. ÇEVİR düğmesi için yeterli ALTIN ve günlük hak gerekir. Bu özellik mevcut sürümde gizli. Görsel, test ortamında açılan özelliği gösterir.','win'],
     ['Son sonuçlar ve yeni soru isteği','Çocuğunuz soru istediğinde bankaya yeni içerik ekleyin ve İsteği temizle’ye dokunun. Ustalıkları sıfırla ile bilinen soruları tekrar sorabilirsiniz. Son sonuçlar altında tamamlanan soru görevlerini kontrol edin.','and']
   ]);
   add('yanlis',[
@@ -131,7 +131,7 @@
     ['Kısa quiz ve ödülsüz pratik','Ödülsüz pratik başlat ile tekrar yapabilirsiniz. Bu modda süre, ALTIN, ceza, kota ve ustalık değişmez. Süre kazanmak için normal Soru çöz ekranına dönün. Soru kalmadıysa Ebeveynden yeni soru iste seçeneğini kullanın.','win'],
     ['Çözüm Kâğıdı ve hata bildirimi','Soru üzerinde Çözüm Kâğıdı’nı açın. Araç çubuğundan renk seçip fare veya kalemle yazın. Temizle çizimleri kaldırır. Kapat ile soruya dönün, doğru şıkkı ayrıca seçin. Hatalı bir soru için Hata bildir’i kullanın.','win'],
     ['Sınav için kendi planınızı oluşturma','Plan oluştur bölümünde sınav adını, tarihini ve her dersin konularını yazın. Eksik içerik uyarısı varsa hangi konunun anlatım veya sorusunun bulunmadığına bakın. Kendi notumu ekle görünmüyorsa ebeveynin Öğrenme Merkezi ayarını kontrol etmesi gerekir.','win'],
-    ['Çalışma Defterim ve ders stüdyosu','Stüdyoda devam et seçeneği varsa Konudan hatırlat ile ipucunu okuyun. Cevabı kontrol et ile ilerleyin. Yer imi ile örneği kaydedin. Notlarım → Notu kaydet ile açıklamanızı saklayın. Defterden çıkar kayıtlı örneği listeden kaldırır.','win'],
+    ['Çalışma Defterim ve ders stüdyosu','Stüdyoda çözümlü örneği açın. Deftere ekle ile örneği kaydedin. Düğme listesini aşağı kaydırıp Not ekle veya Bu adıma yer imi ekle’yi seçin. Notunuzu yazıp Notu kaydet’e basın. Sorulara geç ile deneme sorusunu açın. Konudan hatırlat ipucu verir. Şıkkı işaretleyip Cevabı kontrol et’e basın. Çalışma Defterimi aç ile kayıtlarınıza dönün.','win'],
     ['Odak oturumu','Odak özelliğini açın. Başlamadan önce gerekli süreyi okuyun. Telefonu veya bilgisayarı kullanmadan bekleyin. Odağı bitir ile erken çıkarsanız ödül koşulu karşılanmayabilir. Kayıt hatası, günlük sınır veya bekleme süresi uyarısı varsa yeni oturumdan önce uyarıyı okuyun.'],
     ['Soru isteği ve kalan hak','Konularımı seç ile soru kapsamını inceleyin. Bir sonraki dakika için kaç doğru gerektiği ekranda yazar. Bütün soruları bildiyseniz Yeni soru iste’ye dokunun. Günlük ödül sınırı dolduysa yeni soru eklenmesi o günün sınırını yükseltmez.','and']
   ]);
@@ -145,7 +145,7 @@
     ['QR sonrasında iki ekranı kontrol edin','İki cihazda da görünen doğrulama kodlarını karşılaştırın. Aynıysa onaylayın. Farklıysa Reddet veya İptal’i seçin ve yeniden başlatın. İşlem sonunda hedef adı eşleşenler listesine eklenmelidir. Yeni cihaz için Başka cihaz bağla’yı seçin.'],
     ['Kameram kodu okumuyor','Kamera İzni Ver’e veya AliKa izin ayarını aç’a dokunun. Kameraya izin verip eşleştirmeye dönün. Windows ile bağlantıda 6 haneli kısa kodla eşleştir’i de kullanabilirsiniz. Ev ağında arama bittiğinde bilgisayar adını doğrulayın.','and'],
     ['Katılım ve yanıt kodları','Güvenli katılım kodunu diğer aile cihazına gösterin. Karşı cihaz yanıt verince Yanıtı Tara veya Yanıt kodunu elle gir ile güvenli yanıtı alın. Onayla ve Katıl’dan sonra cihaz adını yazıp Adı kaydet ve bitir’e dokunun. Kodu kopyala ve Kodu paylaş seçeneklerini yalnız kendi aile cihazlarınız arasında kullanın.','and'],
-    ['Bağlantı anahtarı ve bilgisayar adı','Ekosistem (telefon bağlantısı) alanında LAN bağlantısını açın. Eşleşmiş cihazlar listesinden doğru hedefi seçin. Cihaz adını düzenle ile anlaşılır bir ad verin. Cihaz bağlı olduğu hâlde bir komut görünmüyorsa o cihazın rolü veya sürümü komutu desteklemeyebilir.','win']
+    ['Bağlantı anahtarı ve bilgisayar adı','Aile bağlantısı açıkken Cihazlara işlem gönder bölümünden eşleşmiş cihazı seçin. Adını değiştir’e basın. Cihaz adını düzenle kutusuna yeni adı yazıp Kaydet’e basın. İşlem listesi hedef cihazın rolüne ve sürümüne göre değişir.','win']
   ]);
   after('esle','gonder','Eşleşmiş cihaza süre, görev veya sınav gönderme','Cihaz ekle → Cihazlara işlem gönder → Hedef cihaz','Aile cihazları ve ağ işlemleri → Bu cihazı seç',[
     ['Hedefi seçme','Çocuk adını ve hedef cihazı kontrol edin. İşlem listesinde yalnız cihazın desteklediği seçenekler görünür. Ebeveyn olarak kullan istenirse kendi PIN’inizle doğrulayın. Aynı cihazda süre vermek için doğrudan Süre hediye et’i kullanın.'],
@@ -208,7 +208,7 @@
     ['Uygulamadan çıkınca ne olur?','Koruma çalışıyorken Uygulamadan çık yalnız ekranları kapatır. Korumayı durdur onaylandığında takip ve kısıtlamalar durur. Yeniden başlatmak için Koruma → Korumayı başlat’a dokunun. Çalışıyor durumunu ve kullanım sayacını kontrol edin.','and'],
     ['Kaldırma koruması','Kaldırma korumasını aç, sistemin cihaz yöneticisi onayını ister. Kaldırmak isteyen ebeveyn önce AliKa’daki Kaldırma korumasını kapat işlemini onaylamalıdır. Uygulamayı kaldırmadan önce cihazda tutulan kayıtlarınızı gözden geçirin.','and'],
     ['Ayar bekçisi ve izin denetimi','Ayar bekçisi isteğe bağlıdır. Uygulama bilgileri veya cihaz yöneticisi kapatma ekranı açıldığında ebeveyn PIN’i isteyebilir. 1. Uygulama bilgilerini aç ve 2. Erişilebilirliği aç yönlendirmelerini cihazdaki sırayla izleyin. İzin durumu’na geri dönüp sonucu okuyun.','and'],
-    ['Otomatik yeniden başlatma','Korumayı kalıcı yap bölümünde Otomatik başlatmayı aç, pil tasarrufu ve son uygulama ayarlarını tek tek kontrol edin. Sistem ekranındaki değişikliği yaptıktan sonra AliKa’ya dönüp Yaptım’a dokunun. Cihaz yeniden açıldığında Çalışıyor durumunu kontrol edin.','and']
+    ['Otomatik yeniden başlatma','Korumayı kalıcı yap bölümünden pil optimizasyonu için Düzelt’i, otomatik başlatma ve pil tasarrufu için Ayarı aç’ı seçin. Telefonun sistem ayarını değiştirip AliKa’ya dönün ve Yaptım’ı işaretleyin. Son uygulamalar için ekrandaki üretici yönergesini izleyin. Yaptım kutusu yalnızca bir hatırlatmadır.','and']
   ]);
   add('gorunum',[
     ['Ölçek ve renk seçimi','Erişilebilirlik anahtarını açın. Yazı seçimi okumayı, azaltılmış hareket geçişleri, yüksek kontrast yazı ile zemin farkını, renk paleti göstergelerin ayırt edilmesini etkiler. Yazı boyutunu değiştirince uzun bir menüyü açıp okunabilirliği kontrol edin.'],
@@ -265,7 +265,7 @@
     ['Ayar ekranında ebeveyn PIN’i isteniyor','Ayar bekçisi açıksa korumayı etkileyen sistem ekranlarına girmek için ebeveyn PIN’i gerekir. Doğru PIN onayından sonra işlemi bir dakika içinde tamamlayın. Fazla yanlış denemede ekrandaki süreyi bekleyin. Vazgeç doğrulamayı kapatır.','and']
   ]);
   add('bugun',[
-    ['Eski Bugünün özeti ekranı','Bu ekranı kullanan sürümlerde Bütçeye sayılan süre ile Muaf uygulamalar ayrı gösterilir. Bonusu sıfırla o gün verilen ve kazanılan bonusu birlikte etkiler. Tümünü sıfırlamak istemiyorsanız Vazgeç’i seçin. ALTIN ver kartı varsa pozitif miktar ve isteğe bağlı not girin. Güncel bakiye ile toplam kazanılanı ayrı okuyun.','and']
+    ['Eski Bugünün özeti ekranı','Bütçeye sayılan süre ile muaf uygulamaların süresini ayrı okuyun. Süre ekle yalnız bugünü etkiler. Bonusu sıfırla hem verilen hem kazanılan bonusu kaldırır. Onay kutusunda Vazgeç’i seçerseniz süre değişmez.','and']
   ]);
   add('destek',[
     ['Bölümleri açma ve kaydetme','Ayrıntıyı aç ile gizli alanları gösterin. Daralt yalnız görünümü toplar. Değişikliği bölümün Kaydet düğmesiyle onaylayın veya otomatik kaydın sonucunu bekleyin. Kaydedilemedi yazıyorsa alan değerlerini kontrol edin ve sayfayı yeniden açarak son kaydı doğrulayın.','and']
