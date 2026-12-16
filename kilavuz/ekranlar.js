@@ -1008,5 +1008,469 @@ const pictureGuide = (() => {
   A('pin','android-pin-giris','PIN kurtarma ekranını açın',[
     [45,1150,734,102,'PIN’imi unuttum','Panel girişinde PIN’imi unuttum’a dokunun. Bu cihazın en son kurtarma kodunu ve eşleşen iki yeni PIN’i girin.']
   ]);
+  // Koşula bağlı ekranlar, AliKa test ortamındaki örnek cihaz ve içeriklerle açıldı.
+  source('ornek-win-ekle','ekranlar/ornek-win-ekle.png',1314,621,[0,0,1314,621],'Yeni görev ve ödül süresi');
+  W('gorev','ornek-win-ekle','Yeni görev ve ödül süresi',[
+    [38,145,1239,72,'Görev adı','Çocuğun ne yapacağını yazın.'],
+    [38,286,405,72,'Genel görev','Günlük bir sorumluluk için seçin.'],
+    [455,286,405,72,'Kitap bitirme','Kitabı belirtin ve isterseniz bitiş sorusu ekleyin.'],
+    [872,286,405,72,'Ekran dışı görev · 2×','Ekran kullanılmadan tamamlanan görev için iki kat ödülü seçin.'],
+    [965,376,72,72,'Ödülü azalt','Dakika sayısını düşürün.'],
+    [1205,376,72,72,'Ödülü artır','Dakika sayısını yükseltin.'],
+    [38,511,179,72,'Görevi ekle','Adı, türü ve ödülü kontrol edip görevi ekleyin.']
+  ]);
+  source('ornek-win-gorev-ayar','ekranlar/ornek-win-gorev-ayar.png',1314,656,[0,0,1314,656],'Günlük sınırlar ve serbest ekran süresi');
+  W('gorev','ornek-win-gorev-ayar','Günlük sınırlar ve serbest ekran süresi',[
+    [1193,114,84,72,'Görevler açık','Görev sistemini etkinleştirin.'],
+    [965,204,72,72,'Görev sayısını azalt','Günlük görev sınırını düşürün.'],
+    [1205,204,72,72,'Görev sayısını artır','Günlük görev sınırını yükseltin.'],
+    [965,294,72,72,'Ödül tavanını azalt','Günde kazanılabilecek toplam süreyi düşürün.'],
+    [1205,294,72,72,'Ödül tavanını artır','Ödül tavanını artırıp süreyi kontrol edin.'],
+    [1193,404,84,72,'Serbest süreyi beklet','Açıkken ödevler ve görevler bitene kadar yalnız çalışma yolları kullanılabilir.'],
+    [38,544,133,72,'Kaydet','Yeni sınırları ve bekletme ayarını uygulayın.']
+  ]);
+  source('ornek-win-gorevler','ekranlar/ornek-win-gorevler.png',1314,647,[0,0,1314,647],'Onay bekleyen, aktif ve ödülü verilemeyen görevler');
+  W('gorev cocuktan','ornek-win-gorevler','Onay bekleyen, aktif ve ödülü verilemeyen görevler',[
+    [893,182,133,72,'Onayla','Kitap sorusunun yanıtını okuyun. Uygunsa teslimi onaylayın.'],
+    [1038,182,138,72,'Reddet','Yanıt yeterli değilse teslimi reddedin.'],
+    [1188,182,88,72,'Sil · kitap','Yalnız bu kitap görevinin kaydını kaldırır.'],
+    [984,337,192,72,'Tamamlandı','Ekran dışı görevin yapıldığını kontrol edip tamamlayın.'],
+    [1188,337,88,72,'Sil · ekran dışı','Bu satırdaki görevi kaldırır.'],
+    [1094,464,183,72,'Ödülü dene','Onay kaydedilmiş ancak süre eklenememişse bu satırdan yeniden deneyin.']
+  ]);
+  source('ornek-win-cocuk-gorev','ekranlar/ornek-win-cocuk-gorev.png',745,405,[0,0,745,405],'Çocuk ekranında bekleyen görevler');
+  W('cocuktan','ornek-win-cocuk-gorev','Çocuk ekranında bekleyen görevler',[
+    [30,95,151,52,'Tamamladım · kitap','Kitabı bitirdiğinde kendi kitabının altındaki düğmeye bas.'],
+    [30,264,151,52,'Tamamladım · ekran dışı','Görevi bitirince buraya bas. Ekran kullanımıyla ilgili soruyu yanıtla ve onayı bekle.']
+  ]);
+  source('ornek-win-pratik','ekranlar/ornek-win-pratik.png',745,172,[0,0,745,172],'Ödülsüz çalışma');
+  W('calisma','ornek-win-pratik','Ödülsüz çalışma',[
+    [16,59,257,67,'Ödülsüz pratik başlat','Süre kazanmadan soru çözmek için buradan başla.']
+  ]);
+  source('ornek-win-ses','ekranlar/ornek-win-ses.png',850,918,[0,205,850,713],'Sesli soru');
+  W('calisma','ornek-win-ses','Sesli soru',[
+    [154,854,120,48,'Kapat','Soru ekranından çık.'],
+    [546,854,150,48,'Çözüm Kâğıdı','Not almak için çizim panelini aç.'],
+    [45,342,368,48,'Model sesi dinle','Sözcüğün okunuşunu dinle.'],
+    [419,342,369,48,'Sesimi kaydet','Mikrofon hazır olduğunda kaydı başlat.'],
+    [34,411,765,58,'Kalem','Duyduğun sözcüğün karşılığı “Kalem” ise bu şıkkı seç.'],
+    [34,479,765,58,'Kitap','Duyduğun sözcüğün karşılığı “Kitap” ise bu şıkkı seç.'],
+    [34,547,765,58,'Çanta','Duyduğun sözcüğün karşılığı “Çanta” ise bu şıkkı seç.'],
+    [34,615,765,58,'Defter','Duyduğun sözcüğün karşılığı “Defter” ise bu şıkkı seç.'],
+    [659,790,140,48,'Hata bildir','Sorudaki bir hatayı bildirmek için buraya bas.']
+  ]);
+  source('ornek-win-kayit','ekranlar/ornek-win-kayit.png',850,918,[0,205,850,713],'Kayıt sırasında');
+  W('calisma','ornek-win-kayit','Kayıt sırasında',[
+    [154,854,120,48,'Kapat','Soru ekranından çık.'],
+    [546,854,150,48,'Çözüm Kâğıdı','Not almak için çizim panelini aç.'],
+    [45,342,375,48,'Model sesi yeniden dinle','Örnek okunuşu tekrar dinle.'],
+    [426,342,362,48,'Kaydı tamamla','Konuşman bitince kaydı durdur.'],
+    [34,411,765,58,'Kalem','Duyduğun sözcüğün karşılığı “Kalem” ise bu şıkkı seç.'],
+    [34,479,765,58,'Kitap','Duyduğun sözcüğün karşılığı “Kitap” ise bu şıkkı seç.'],
+    [34,547,765,58,'Çanta','Duyduğun sözcüğün karşılığı “Çanta” ise bu şıkkı seç.'],
+    [34,615,765,58,'Defter','Duyduğun sözcüğün karşılığı “Defter” ise bu şıkkı seç.'],
+    [659,790,140,48,'Hata bildir','Sorudaki bir hatayı bildirmek için buraya bas.']
+  ]);
+  source('ornek-win-dinle','ekranlar/ornek-win-dinle.png',850,918,[0,205,850,713],'Kayıt sonrası');
+  W('calisma','ornek-win-dinle','Kayıt sonrası',[
+    [154,854,120,48,'Kapat','Soru ekranından çık.'],
+    [546,854,150,48,'Çözüm Kâğıdı','Not almak için çizim panelini aç.'],
+    [45,342,252,48,'Model sesi yeniden dinle','Örnek okunuşu dinle.'],
+    [303,342,239,48,'Yeniden kaydet','Tekrar söylemek için yeni bir kayıt başlat.'],
+    [548,342,240,48,'Kaydımı dinle','Kendi sesini model sesle karşılaştır.'],
+    [34,411,765,58,'Kalem','Duyduğun sözcüğün karşılığı “Kalem” ise bu şıkkı seç.'],
+    [34,479,765,58,'Kitap','Duyduğun sözcüğün karşılığı “Kitap” ise bu şıkkı seç.'],
+    [34,547,765,58,'Çanta','Duyduğun sözcüğün karşılığı “Çanta” ise bu şıkkı seç.'],
+    [34,615,765,58,'Defter','Duyduğun sözcüğün karşılığı “Defter” ise bu şıkkı seç.'],
+    [659,790,140,48,'Hata bildir','Sorudaki bir hatayı bildirmek için buraya bas.']
+  ]);
+  source('ornek-win-kagit','ekranlar/ornek-win-kagit.png',785,642,[0,0,785,642],'Çözüm Kâğıdı araçları');
+  W('calisma','ornek-win-kagit','Çözüm Kâğıdı araçları',[
+    [8,4,48,48,'Kalem 1','Çizim için soldan 1. rengi seç.'],
+    [60,4,48,48,'Kalem 2','Çizim için soldan 2. rengi seç.'],
+    [112,4,48,48,'Kalem 3','Çizim için soldan 3. rengi seç.'],
+    [164,4,48,48,'Kalem 4','Çizim için soldan 4. rengi seç.'],
+    [695,4,80,48,'Temizle','Kâğıttaki tüm çizimleri siler.'],
+    [607,4,80,48,'Kapat','Soruya geri dönüp cevabı ayrıca işaretle.']
+  ]);
+  source('ornek-win-lgs','ekranlar/ornek-win-lgs.png',1314,1182,[0,0,1314,1035],'LGS formu, oturumlar ve takvim');
+  W('sinav oturum','ornek-win-lgs','LGS formu, oturumlar ve takvim',[
+    [38,174,238,72,'Form 1','İlk kitapçığı seçin.'],
+    [288,174,238,72,'Form 2','İkinci kitapçığı seçin.'],
+    [538,174,238,72,'Form 3','Üçüncü kitapçığı seçin.'],
+    [38,278,238,72,'İşlenen konular','Kapsamı çalışılan konularla sınırlayın.'],
+    [288,278,238,72,'Tam LGS','Paketin tamamından deneme hazırlayın.'],
+    [38,429,1239,72,'Oturumlar arası ara','Sözel ve sayısal oturum arasındaki süreyi seçin.'],
+    [38,926,1027,72,'Tarih ve saat','Başlangıç gününü ve saatini girin.'],
+    [1077,926,200,72,'Takvime ekle','Programı kontrol edip denemeyi bir kez ekleyin.'],
+    [35,530,1240,351,'Oturum önizlemesi','Sözel ve sayısal soru sayılarını, süreleri ve arayı burada kontrol edin.']
+  ]);
+  source('ornek-win-oturum','ekranlar/ornek-win-oturum.png',1314,566,[0,0,1314,566],'Devam eden sınav');
+  W('sinav oturum','ornek-win-oturum','Devam eden sınav',[
+    [38,410,193,72,'Sınavı başlat','Yeni bir sınav başlatmadan önce çalışan oturumu kontrol edin.'],
+    [242,410,205,72,'Sınavı durdur','Üstteki saati ve kalan süreyi kontrol edin. Yalnız bu oturumu sonlandırmak istiyorsanız kullanın.']
+  ]);
+  source('ornek-win-esleme','ekranlar/ornek-win-esleme.png',1314,374,[0,0,1314,374],'Eşleştirme kodunu karşılaştırma');
+  W('esle','ornek-win-esleme','Eşleştirme kodunu karşılaştırma',[
+    [38,218,262,72,'Kodlar aynı, onayla','İki cihazınızdaki altı hane aynıysa onaylayın. Görseldeki sayı örnektir.'],
+    [312,218,138,72,'Reddet','Kodlar farklıysa veya isteği tanımıyorsanız reddedin.']
+  ]);
+  source('ornek-win-ebeveyn','ekranlar/ornek-win-ebeveyn.png',1314,1001,[0,0,1314,1001],'İkinci ebeveyni ekleme');
+  W('profil','ornek-win-ebeveyn','İkinci ebeveyni ekleme',[
+    [38,192,1239,72,'Ebeveyn adı','Yeni ebeveynin adını girin.'],
+    [38,332,1239,72,'Rol','Anne, baba veya vasi rolünü seçin.'],
+    [38,473,1239,72,'Yeni PIN','Yeni ebeveyn kendi kodunu belirlesin.'],
+    [38,613,1239,72,'PIN tekrarı','Yeni kodu tekrar yazın.'],
+    [38,754,1239,72,'Kendi PIN’iniz','İşlemi mevcut ebeveynin koduyla doğrulayın.'],
+    [38,844,197,72,'Ebeveyn Ekle','Adı ve rolü kontrol edip kişiyi ekleyin.']
+  ]);
+  source('ornek-win-yedek','ekranlar/ornek-win-yedek.png',1314,765,[0,0,1314,765],'Şifreli aile yedeği');
+  W('yedek','ornek-win-yedek','Şifreli aile yedeği',[
+    [38,192,1239,72,'Ebeveyn PIN’i','İşlem için kendi PIN’inizi girin.'],
+    [38,332,1239,72,'Yedek parolası','En az sekiz karakterlik bir parola belirleyip güvenli bir yerde saklayın.'],
+    [38,473,1239,72,'Parola tekrarı','Aynı parolayı ikinci kez yazın.'],
+    [38,609,272,72,'Şifreli yedek oluştur','Yedek dosyasını oluşturup saklayacağınız konumu seçin.'],
+    [321,609,271,72,'Yedekten geri yükle','Doğru yedek dosyasını seçin. Geri yüklemeden önce güncel verileri yedekleyin.']
+  ]);
+  source('ornek-win-istek','ekranlar/ornek-win-istek.png',1314,302,[0,0,1314,302],'Çocuğun yeni soru isteği');
+  W('odul banka','ornek-win-istek','Çocuğun yeni soru isteği',[
+    [38,145,187,72,'İsteği kapat','Üstte istenen konuyu kontrol edin. Yeni soruları ekledikten sonra isteği kapatın.'],
+    [236,145,378,72,'Çözülenleri sıfırla','Bilinen soruların yeniden sorulmasını sağlar. Yalnız isteği kapatmak için kullanmayın.']
+  ]);
+  source('ornek-win-matematik','ekranlar/ornek-win-matematik.png',1314,288,[0,0,1314,288],'Otomatik matematik soruları');
+  W('odul','ornek-win-matematik','Otomatik matematik soruları',[
+    [1193,38,84,72,'Otomatik üret','Otomatik matematik sorularını açın.'],
+    [38,178,238,72,'Kolay','Başlangıç düzeyini seçin.'],
+    [288,178,238,72,'Orta','Orta zorlukta sorular üretin.'],
+    [538,178,238,72,'Zor','Daha zor alıştırmalar için seçin.']
+  ]);
+  source('ornek-win-soru','ekranlar/ornek-win-soru.png',1314,584,[0,0,1314,584],'Kayıtlı soruyu bulma ve düzenleme');
+  W('banka','ornek-win-soru','Kayıtlı soruyu bulma ve düzenleme',[
+    [38,141,181,72,'+ Soru ekle','Boş bir soru formu açın.'],
+    [230,141,171,72,'Toplu ekle','Birden fazla soruyu birlikte eklemek için açın.'],
+    [414,141,284,72,'Excel şablonu kaydet','Dosya düzenini görmek için şablonu kaydedin.'],
+    [709,141,179,72,'Tümünü sil','Bütün soruları etkiler. Tek bir soru için satırdaki Sil’i kullanın.'],
+    [38,276,1159,72,'Soru ara','Sorudan birkaç sözcük yazın.'],
+    [1028,366,148,72,'Düzenle','Soru metni ve doğru şıkkı kontrol etmek için ilgili satırı açın.'],
+    [1188,366,88,72,'Sil','Yalnız seçtiğiniz soruyu kaldırır.'],
+    [448,474,136,72,'Önceki','Önceki sayfaya dönün. İlk sayfada kullanılamaz.'],
+    [723,474,143,72,'Sonraki','Daha fazla soru varsa sonraki sayfayı açın.']
+  ]);
+  source('ornek-win-mesaj','ekranlar/ornek-win-mesaj.png',840,1121,[0,0,840,1121],'Eşleşmiş cihazla konuşma');
+  W('mesaj bildirim','ornek-win-mesaj','Eşleşmiş cihazla konuşma',[
+    [38,126,162,72,'Sessize al','Bu konuşmanın bildirimlerini susturun.'],
+    [211,126,216,72,'Cihaz işlemleri','Üstte adı yazan cihazın işlemlerini açın.'],
+    [439,126,143,72,'Temizle','Bu konuşmanın geçmişini temizler. Önce alıcıyı kontrol edin.'],
+    [38,210,231,72,'Eşleşmeyi kaldır','Cihazın aile bağlantısını kaldırır. Sohbeti temizlemek için kullanmayın.'],
+    [57,364,726,72,'Eski mesajları yükle','Daha önceki iletileri görüntüleyin.'],
+    [57,583,98,72,'Yanıtla · gelen','Çocuğun mesajını alıntılayarak cevap yazın.'],
+    [536,762,98,72,'Yanıtla · giden','Kendi mesajınıza bağlı bir yanıt başlatın.'],
+    [639,762,144,72,'Tekrar dene','Bağlantı döndüğünde yalnız başarısız iletiyi tekrar gönderin.'],
+    [38,872,615,131,'Mesaj alanı','İletinizi yazın. Yeni satır için Shift ve Enter’a birlikte basın.'],
+    [664,930,138,72,'Gönder','Üstteki alıcıyı ve metni kontrol ettikten sonra gönderin.']
+  ]);
+  source('ornek-and-kitap','ekranlar/ornek-and-kitap.png',824,1680,[0,0,824,1000],'Kitap bitişini bildir');
+  A('cocuktan','ornek-and-kitap','Kitap bitişini bildir',[
+    [40,48,154,80,'Geri','Önceki ekrana dön.'],
+    [40,660,744,136,'Yanıtın','Kitabın adını kontrol et. Varsa bitiş sorusunu yanıtla.'],
+    [40,860,744,80,'Bitirdim · ebeveyne gönder','Kitabı bitirdiğini bildir. Ödül için ebeveyninin onayını bekle.']
+  ]);
+  source('ornek-and-disari','ekranlar/ornek-and-disari.png',824,1680,[0,0,824,770],'Ekran dışı görev bildirimi');
+  A('cocuktan','ornek-and-disari','Ekran dışı görev bildirimi',[
+    [40,48,154,80,'Geri','Önceki ekrana dön.'],
+    [40,644,744,80,'Ekranı kullanmadım · ebeveyne gönder','Görevi ekran kullanmadan bitirdiysen buraya dokun. İki kat ödülü ebeveynin onaylar.']
+  ]);
+  source('ornek-and-soz','ekranlar/ornek-and-soz.png',824,2540,[0,0,824,1210],'Aile anlaşması · çocuk ekranı');
+  A('cocuktan','ornek-and-soz','Aile anlaşması · çocuk ekranı',[
+    [32,40,154,80,'Geri','Önceki ekrana dön.'],
+    [32,779,760,136,'Senin sözün','Kuralları ve ailenin sözünü oku. Dilersen kendi sözünü ekle.'],
+    [32,939,760,96,'Kabul ediyorum','Maddelere katılıyorsan onayla.'],
+    [32,1059,760,96,'Şimdilik değil','Henüz karar vermediysen bu seçeneğe dokun.']
+  ]);
+  source('ornek-and-odev','ekranlar/ornek-and-odev.png',824,2540,[0,0,824,540],'Atanmış ödev · konu anlatımı');
+  A('cocuktan gorev','ornek-and-odev','Atanmış ödev · konu anlatımı',[
+    [40,409,744,80,'Okudum, 10 soruluk mini quize başla','Konu anlatımını okuyunca aynı konuya bağlı sorulara geç.']
+  ]);
+  source('ornek-and-odevsoru','ekranlar/ornek-and-odevsoru.png',824,2540,[0,0,824,968],'Ödev · ilk soru');
+  A('cocuktan gorev','ornek-and-odevsoru','Ödev · ilk soru',[
+    [40,495,744,96,'A seçeneği','45 yanıtını vermek için bu satıra dokun.'],
+    [40,603,744,96,'B seçeneği','55 yanıtını vermek için bu satıra dokun.'],
+    [40,711,744,96,'C seçeneği','75 yanıtını vermek için bu satıra dokun.'],
+    [40,819,744,96,'D seçeneği','95 yanıtını vermek için bu satıra dokun.']
+  ]);
+  source('ornek-and-quiz','ekranlar/ornek-and-quiz.png',824,12000,[0,0,824,485],'Yeni soru isteği');
+  A('odul banka','ornek-and-quiz','Yeni soru isteği',[
+    [24,272,776,80,'İsteği temizle','Yeni soruları kaydettikten sonra bekleyen isteği kapatın.'],
+    [24,368,776,80,'Ustalıkları sıfırla','Bilinen soruların yeniden sorulmasını sağlar. İsteği kapatmak için üstteki düğmeyi kullanın.']
+  ]);
+  source('ornek-and-hazirla','ekranlar/ornek-and-quiz.png',824,12000,[0,4610,824,550],'Son paketten görev hazırlama');
+  A('gorev','ornek-and-hazirla','Son paketten görev hazırlama',[
+    [24,4899,776,116,'Soru sayısı','En son onayladığınız paketten kaç soru seçileceğini yazın.'],
+    [24,5039,776,80,'Çocuğa görev hazırla','Soru sayısını kontrol edip bu paketten görev oluşturun.']
+  ]);
+  source('ornek-and-kaldir','ekranlar/ornek-and-quiz.png',824,12000,[0,7025,824,630],'Soru bankasında tek kayıt ve toplu silme');
+  A('banka','ornek-and-kaldir','Soru bankasında tek kayıt ve toplu silme',[
+    [24,7042,380,113,'Ders içeriğini toplu kaldır','Dersin tamamını etkileyen işlemi önizleyin.'],
+    [420,7042,380,113,'Tümünü sil','Bütün soruları etkiler. Tek soru için satırındaki Kaldır’ı kullanın.'],
+    [24,7179,776,136,'Soru ara','Sorunun birkaç kelimesini yazarak sonuçları daraltın.'],
+    [668,7373,132,80,'Kaldır · birinci soru','İlk satırdaki metni kontrol edin. Yalnız bu soruyu kaldırmak için dokunun.'],
+    [668,7536,132,80,'Kaldır · ikinci soru','İkinci satırdaki soruyu kaldırmak için bu düğmeyi kullanın.']
+  ]);
+  source('ornek-and-lgs','ekranlar/ornek-and-lgs.png',824,2300,[0,0,824,1702],'Yüklü LGS paketi · kapsam ve oturumlar');
+  A('sinav oturum','ornek-and-lgs','Yüklü LGS paketi · kapsam ve oturumlar',[
+    [24,317,162,64,'Form 1','Yüklü paketten formu seçin.'],
+    [24,472,279,64,'İşlenen konular','İşlenen konulara göre soru dağılımını kontrol edin.'],
+    [319,472,188,64,'Tam LGS','Tüm konulardan deneme hazırlayın.'],
+    [24,705,171,64,'Ara yok','Oturumları arka arkaya başlatın.'],
+    [211,705,142,64,'15 dk','İki oturum arasında 15 dakika ara verin.'],
+    [369,705,142,64,'30 dk','İki oturum arasında 30 dakika ara verin.'],
+    [527,705,142,64,'45 dk','İki oturum arasında 45 dakika ara verin.'],
+    [24,801,189,64,'1 sa 0 dk','İki oturum arasında 60 dakika ara verin.'],
+    [229,801,207,64,'1 sa 30 dk','İki oturum arasında 90 dakika ara verin.'],
+    [452,801,189,64,'2 sa 0 dk','İki oturum arasında 120 dakika ara verin.'],
+    [24,905,776,495,'Oturum önizlemesi','Sözel ve sayısal bölümlerin sürelerini, soru sayılarını ve arayı kontrol edin.'],
+    [24,1423,776,136,'Tarih ve saat','Denemenin başlangıcını alanda gösterilen biçimde girin.'],
+    [24,1583,776,80,'Takvime ekle','Programı kontrol edin. Deneme zaten listede ise tekrar eklemeyin.']
+  ]);
+  source('ornek-and-cihaz','ekranlar/ornek-and-cihaz.png',824,703,[0,0,824,703],'Eşleşmiş cihazı adlandırma');
+  A('mesaj esle gonder','ornek-and-cihaz','Eşleşmiş cihazı adlandırma',[
+    [0,194,824,105,'Eşleşmiş cihaz','Teknik adı ve görünen adı karşılaştırarak doğru cihazı seçin.'],
+    [0,323,824,136,'Ailede görünen cihaz adı','Ailede kolay tanınacak bir ad yazın.'],
+    [0,491,824,80,'Cihaz adını kaydet','Yeni adı kaydedin ve cihaz listesinde kontrol edin.'],
+    [0,611,824,80,'Cihazı kaldır','Bu cihazın eşleşmesini kaldırır. Ad değiştirmek için üstteki Kaydet’i kullanın.']
+  ]);
+  source('ornek-and-family','ekranlar/ornek-and-family.png',824,2540,[0,0,824,2440],'Aile cihazları · seçili tabletin işlemleri');
+  A('mesaj gonder gorev bildirim kumanda','ornek-and-family','Aile cihazları · seçili tabletin işlemleri',[
+    [32,40,154,80,'Geri','Önceki ekrana dönün.'],
+    [56,543,241,64,'Bu cihazı seç','Cihazın adını, rolünü ve bağlantısını kontrol edin. Örnek tablet çevrimdışı görünüyor.'],
+    [32,752,760,80,'Mesaj gönder','Seçilen cihazın konuşmasını açın.'],
+    [32,872,760,80,'Süre paylaş / aktar','Yalnız uygun cihazlarda kullanılabilir. Ebeveyn rolünde kapalı görünebilir.'],
+    [32,992,760,80,'Soru veya mini quiz gönder','Soruyu, iki seçeneği ve doğru cevabı hazırlayın.'],
+    [32,1112,760,80,'Görev gönder','Görev adını, açıklamasını ve onay ödülünü yazın.'],
+    [32,1232,760,80,'Ödev gönder','En az 10 bağlı soru içeren onaylı konu anlatımlarını açın.'],
+    [32,1352,760,80,'Sınav planla','Tarih, süre ve soru sayısını ayarlayın.'],
+    [32,1472,760,80,'Ödev/görev kapısını yönet','Bitmemiş ödev ve görevler için engeli ayrı ayrı seçin.'],
+    [32,1592,760,80,'Cihazı şimdi kilitle','Yalnız doğru hedefi seçtiğinizi doğruladıktan sonra kullanın.'],
+    [32,1712,760,80,'Kilidi geçici aç','Seçili cihazın geçici açma penceresine geçin.'],
+    [32,1832,760,80,'Gece kilidini esnet','Geçici açma süresini dakika olarak belirleyin.'],
+    [32,1952,760,80,'Cihazı aileden kaldır','Aileden çıkarılacak cihazın adını onay ekranında kontrol edin.'],
+    [32,2072,760,80,'Oyuna davet et','Desteklenen cihazı oyun oturumuna davet edin.'],
+    [32,2192,760,80,'Ortak ekrana bağlan','Ortak ekranın açık ve erişilebilir olduğunu kontrol edin.'],
+    [32,2312,760,80,'Haftalık analiz ve grafikler','Seçili cihazın hafta içindeki kullanımını inceleyin.']
+  ]);
+  source('ornek-and-gece','ekranlar/ornek-and-gece.png',683,532,[0,0,683,532],'Gece kilidini esnetme süresi');
+  A('mesaj','ornek-and-gece','Gece kilidini esnetme süresi',[
+    [48,208,560,132,'Dakika','Seçili cihaz için 1 ile 480 arasında bir süre yazın.'],
+    [356,396,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [488,396,147,80,'Uygula','Cihazın adını ve dakikayı kontrol ederek geçici açmayı uygulayın.']
+  ]);
+  source('ornek-and-kilit','ekranlar/ornek-and-kilit.png',560,384,[0,0,560,384],'Geçici açma onayı');
+  A('mesaj','ornek-and-kilit','Geçici açma onayı',[
+    [233,248,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [365,248,147,80,'Uygula','Seçili cihazın kilidini geçici olarak açmayı onaylayın.']
+  ]);
+  source('ornek-and-ayir','ekranlar/ornek-and-ayir.png',641,384,[0,0,641,384],'Aileden çıkarma onayı');
+  A('mesaj esle','ornek-and-ayir','Aileden çıkarma onayı',[
+    [131,248,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [263,248,330,80,'Cihazı aileden kaldır','Adı yazılı cihazın aile bağlantısını kaldırır. Emin değilseniz Geri’yi seçin.']
+  ]);
+  source('ornek-and-ata','ekranlar/ornek-and-ata.png',824,832,[0,0,824,832],'Tablete görev gönderme');
+  A('gonder gorev','ornek-and-ata','Tablete görev gönderme',[
+    [48,204,560,136,'Görev','Yapılacak işi kısaca yazın.'],
+    [48,356,560,136,'Nasıl yapılacak?','Çocuğun izleyeceği adımları açıklayın.'],
+    [48,508,560,132,'Onay ödülü','Onay sonrası verilecek dakikayı belirtin.'],
+    [493,696,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [625,696,151,80,'Gönder','Üstteki hedefi ve girdiğiniz bilgileri son kez kontrol edip gönderin.']
+  ]);
+  source('ornek-and-sinav','ekranlar/ornek-and-sinav.png',824,824,[0,0,824,824],'Tablete sınav planlama');
+  A('gonder sinav','ornek-and-sinav','Tablete sınav planlama',[
+    [48,204,560,132,'Tarih ve saat','Gün ve saat arasına T koyun. Örnekteki biçimi izleyin.'],
+    [48,352,560,132,'Süre','Sınav süresini dakika olarak girin.'],
+    [48,500,560,132,'Soru sayısı','Çocuğun çözeceği soru sayısını belirleyin.'],
+    [493,688,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [625,688,151,80,'Gönder','Üstteki hedefi ve girdiğiniz bilgileri son kez kontrol edip gönderin.']
+  ]);
+  source('ornek-and-soru','ekranlar/ornek-and-soru.png',824,984,[0,0,824,984],'Tablete iki seçenekli mini quiz gönderme');
+  A('gonder','ornek-and-soru','Tablete iki seçenekli mini quiz gönderme',[
+    [48,204,560,136,'Soru','Tek doğru yanıtı olan bir soru yazın.'],
+    [48,356,560,136,'1. seçenek','İlk cevabı yazın.'],
+    [48,508,560,136,'2. seçenek','İkinci cevabı yazın.'],
+    [48,660,560,132,'Doğru seçenek','Doğru cevabın sıra numarasını girin. Yalnız 1 veya 2 yazın.'],
+    [493,848,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [625,848,151,80,'Gönder','Üstteki hedefi ve girdiğiniz bilgileri son kez kontrol edip gönderin.']
+  ]);
+  source('ornek-and-kapisi','ekranlar/ornek-and-kapisi.png',824,624,[0,0,824,624],'Ödev ve görev kapısı');
+  A('gonder gorev','ornek-and-kapisi','Ödev ve görev kapısı',[
+    [72,168,48,48,'Kapıyı etkinleştir','Alttaki koşulları uygulamak için ana kutuyu işaretleyin.'],
+    [72,264,48,48,'Bitmemiş ödevleri engelle','Ödevler bitene kadar serbest kullanımı bekletin.'],
+    [72,360,48,48,'Bitmemiş görevleri engelle','Görevler bitene kadar serbest kullanımı bekletin.'],
+    [493,488,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.'],
+    [625,488,151,80,'Gönder','Üstteki hedefi ve girdiğiniz bilgileri son kez kontrol edip gönderin.']
+  ]);
+  source('ornek-and-ilet','ekranlar/ornek-and-ilet.png',824,601,[0,0,824,601],'Tablete konu anlatımlı ödev gönderme');
+  A('gonder gorev','ornek-and-ilet','Tablete konu anlatımlı ödev gönderme',[
+    [48,256,728,153,'Konu anlatımı · 10 bağlı soru','Önce cihazı ve konuyu kontrol edin. Konu satırına dokununca gönderim başlar.'],
+    [660,465,116,80,'Geri','İşlemi uygulamadan pencereyi kapatın.']
+  ]);
+  source('ornek-and-ata-yerel','ekranlar/ornek-and-isler.png',824,2540,[0,0,824,810],'Görev atama ve tür seçimi');
+  A('gorev','ornek-and-ata-yerel','Görev atama ve tür seçimi',[
+    [24,181,776,136,'Görev adı','Yapılacak işi en fazla 120 karakterle yazın.'],
+    [48,357,48,48,'Kitap bitirme görevi','Kitap ve mini quiz alanlarını açın.'],
+    [48,453,48,48,'Ekran dışı görev · 2×','Ekran kullanılmadan yapılacak görevi seçin.'],
+    [24,571,776,116,'Dakika','Ödülü 0–60 dakika arasında belirleyin.'],
+    [24,711,776,80,'Çocuğa ata','Bilgileri kontrol edin. Görev zaten aşağıdaki listedeyse yeniden atamayın.']
+  ]);
+  source('ornek-and-isler','ekranlar/ornek-and-isler.png',824,2540,[0,817,824,944],'Ödülü eksik ve iptal edilmiş görevler');
+  A('gorev','ornek-and-isler','Ödülü eksik ve iptal edilmiş görevler',[
+    [48,1069,376,80,'Ödülü yeniden dene','Onay kaydedilmiş ancak süre eklenememişse ödülü bu satırdan tekrar deneyin.'],
+    [48,1357,214,80,'Kaydı kaldır','İptal edilmiş kaydın adını kontrol edin. Listedeki kaydı kaldırmak için dokunun.'],
+    [48,1645,148,80,'İptal et','Artık yapılmayacak görevi geri çekin.']
+  ]);
+  source('ornek-and-teslim','ekranlar/ornek-and-isler.png',824,2540,[0,1768,824,772],'Ekran dışı görev ve kitap teslimi');
+  A('gorev cocuktan','ornek-and-teslim','Ekran dışı görev ve kitap teslimi',[
+    [48,2006,148,80,'İptal et','Ekran dışı görev artık gerekmiyorsa iptal edin.'],
+    [48,2401,196,80,'Onayla','Soruyu ve çocuğun yanıtını karşılaştırın. Uygunsa teslimi onaylayın.'],
+    [260,2401,261,80,'Geri gönder','Görevin yeniden yapılması gerekiyorsa çocuğa geri gönderin.']
+  ]);
+  source('ornek-and-komut','ekranlar/ornek-and-komut.png',824,757,[0,0,824,757],'Seçili cihazın uzaktan yönetimi');
+  A('mesaj esle','ornek-and-komut','Seçili cihazın uzaktan yönetimi',[
+    [0,116,160,80,'Ping','Seçilen cihazın cevap verip vermediğini kontrol edin. Görseldeki adres sadece test içindir.'],
+    [176,116,191,80,'Durum','Cihazın güncel durumunu isteyin.'],
+    [0,236,824,80,'Rapor','Kullanım raporunu isteyin.'],
+    [0,388,181,80,'Kilitle','Yalnız üstte adı yazan hedefi kilitlemek istiyorsanız seçin.'],
+    [197,388,214,80,'Kilidi Aç','Seçili cihazın kilidini açın.'],
+    [427,388,192,80,'+15 dk','Hedefe 15 dakika ekleyin. Sonucu kontrol etmeden tekrarlamayın.'],
+    [0,500,824,136,'Günlük toplam limit','0 ile 1440 arasında dakika girin.'],
+    [0,668,824,80,'Günlük limiti gönder','Yeni günlük sınırı seçili cihaza iletin.']
+  ]);
+  source('ornek-and-gecmis','ekranlar/ornek-and-remote.png',824,2540,[0,1793,824,229],'Uzaktan Yönetim · eski mesajlar');
+  A('bildirim mesaj','ornek-and-gecmis','Uzaktan Yönetim · eski mesajlar',[
+    [24,1897,682,84,'Eski mesajlar','İletiyi ve teslim durumunu buradan okuyun. Cevap yazmak için Aile cihazları’nda aynı cihazı seçip Mesaj gönder’i açın.']
+  ]);
+  source('ornek-and-chat','ekranlar/ornek-and-chat.png',824,1680,[0,0,824,1680],'Aile mesajları · konuşma');
+  A('mesaj bildirim','ornek-and-chat','Aile mesajları · konuşma',[
+    [16,16,96,96,'Konuşmalara dön','Başka bir alıcı seçmek için geri dönün.'],
+    [712,16,96,96,'Konuşma seçenekleri','Bildirim, geçmiş ve cihaz işlemlerini açın.'],
+    [24,148,776,80,'Bu cihazda işlem yap','Konuştuğunuz cihazın desteklediği işlemleri açın.'],
+    [24,256,776,80,'Eski mesajları yükle','Daha önceki mesajları gösterin.'],
+    [630,596,146,80,'Yanıtla · gelen','Çocuğun mesajını alıntılayarak yanıt yazın.'],
+    [630,817,146,80,'Yanıtla · giden','Gönderdiğiniz bir iletiyi alıntılayın.'],
+    [493,913,283,80,'Yeniden dene','Yalnız gönderilemeyen mesaj için bağlantı döndüğünde dokunun.'],
+    [16,1480,577,184,'Mesaj yazın','Metni girin. Alttaki sayaç 2000 karakter sınırını gösterir.'],
+    [609,1552,199,112,'Gönder','Üstteki cihaz adını ve mesajı kontrol edip gönderin.']
+  ]);
+  source('ornek-and-reply','ekranlar/ornek-and-reply.png',824,1680,[0,1310,824,370],'Alıntılanan mesajı kontrol etme');
+  A('mesaj bildirim','ornek-and-reply','Alıntılanan mesajı kontrol etme',[
+    [692,1360,116,80,'İptal','Yanlış mesajı seçtiyseniz alıntıyı kaldırın.'],
+    [16,1480,577,184,'Yanıt metni','Yukarıdaki alıntıyı kontrol edip yanıtınızı yazın.'],
+    [609,1552,199,112,'Gönder','Yanıtı konuşmaya gönderin.']
+  ]);
+  source('ornek-win-takvim','ekranlar/ornek-win-takvim.png',1314,348,[0,0,1314,348],'Programlanmış sınavlar');
+  W('sinav','ornek-win-takvim','Programlanmış sınavlar',[
+    [1188,95,88,72,'Sil','İptal etmek istediğiniz sınavı tarihinden bulun. Satırdaki Sil’i seçip değişikliği kaydedin.'],
+    [38,237,1058,72,'Tarih ve saat','Yeni sınavın başlangıcını girin.'],
+    [1107,237,169,72,'Sınav ekle','Yeni kaydı listeye ekleyin. Tarihi kontrol edip değişiklikleri kaydedin.']
+  ]);
+  source('ornek-win-bildirim','ekranlar/ornek-win-bildirim.png',1314,693,[0,0,1314,693],'Çocuktan gelen geri bildirime yanıt');
+  W('bildirim','ornek-win-bildirim','Çocuktan gelen geri bildirime yanıt',[
+    [745,152,230,72,'Okundu işaretle','Yalnız bu iletiyi okundu olarak işaretleyin.'],
+    [988,152,134,72,'Yanıtla','İletinin altında yanıt kutusunu açın.'],
+    [1134,152,143,72,'Temizle','Bu iletiyi listeden kaldırır.'],
+    [38,287,1239,131,'Yanıtınız','En fazla 500 karakterlik bir yanıt yazın.'],
+    [38,430,138,72,'Gönder','Yanıtı kontrol edip çocuğa iletin.'],
+    [188,430,136,72,'Vazgeç','Göndermeden yanıt kutusunu kapatın.'],
+    [38,538,320,72,'Tümünü okundu işaretle','Listedeki bütün iletileri okundu yapın.'],
+    [369,538,263,72,'Okunanları temizle','Okunmuş kayıtları topluca kaldırır. Önce yanıt bekleyenleri kontrol edin.']
+  ]);
+  source('ornek-and-secenek','ekranlar/ornek-and-secenek.png',824,2540,[0,0,346,320],'Konuşma seçenekleri');
+  A('mesaj','ornek-and-secenek','Konuşma seçenekleri',[
+    [0,16,346,96,'Bu cihazda işlem yap','Konuştuğunuz cihazın işlemlerine geçin.'],
+    [0,112,346,96,'Bildirimleri sessize al','Bu konuşmanın bildirimlerini susturun. Geri açmak için aynı menüye dönün.'],
+    [0,208,346,96,'Geçmişi temizle','Konuşma geçmişini temizler. Önce konuştuğunuz cihazı doğrulayın.']
+  ]);
+  source('ornek-win-odev','ekranlar/ornek-win-odev.png',1314,1022,[0,0,1314,1022],'Eşleşmiş tablete konu anlatımlı ödev');
+  W('gorev mesaj gonder','ornek-win-odev','Eşleşmiş tablete konu anlatımlı ödev',[
+    [38,267,301,91,'Ders tableti','Adı, cihaz rolünü ve bağlantıyı kontrol edin.'],
+    [38,474,238,72,'Adını değiştir','Seçilen cihaza ayırt edici bir ad verin.'],
+    [288,474,238,72,'Sohbeti aç','Hedef cihazdaki kişiyle konuşmaya geçin.'],
+    [538,474,238,72,'Ekran süresi gönder','Göndereceğiniz süreyi belirleyin.'],
+    [788,474,238,72,'Son 7 Gün Ekran Süresi','Cihazın haftalık kullanımını inceleyin.'],
+    [1038,474,238,72,'Görev gönder','Günlük görev formunu açın.'],
+    [38,558,238,72,'Soru gönder','Soruyu ve şıkları hazırlayın.'],
+    [288,558,238,72,'Sınav planla','Sınav tarihini ve süresini belirleyin.'],
+    [538,558,238,72,'Ödev gönder','Kütüphanedeki uygun anlatımları listeleyin.'],
+    [788,558,238,72,'Ödev kilidi','Bekletme kuralını kontrol edin.'],
+    [38,775,1239,72,'Konu anlatımı','En az 10 bağlı soru olan konuyu seçin.'],
+    [38,865,318,72,'10 soruluk ödevi gönder','Yukarıdaki cihazı ve seçili konuyu doğrulayıp ödevi gönderin.']
+  ]);
+
+  source('ornek-win-ilk','ekranlar/ornek-win-ilk.png',680,732,[0,0,680,732],'Deneme · soru ve kalan süre');
+  W('oturum','ornek-win-ilk','Deneme · soru ve kalan süre',[
+    [18,672,140,48,'Boş bırak','Bu soruyu yanıtlamadan geçmek için seç.'],
+    [492,672,170,48,'Sonraki soru','Seçiminden sonra bir sonraki soruya geç.'],
+    [34,184,612,58,'A · 45','45 yanıtını seçmek için bu satıra bas.'],
+    [34,252,612,58,'B · 60','60 yanıtını seçmek için bu satıra bas.'],
+    [34,320,612,58,'C · 75','75 yanıtını seçmek için bu satıra bas.'],
+    [34,388,612,58,'D · 105','105 yanıtını seçmek için bu satıra bas.'],
+    [446,22,207,35,'Soru ve kalan süre','Hangi soruda olduğunu ve ne kadar süren kaldığını burada kontrol et.']
+  ]);
+  source('ornek-win-son','ekranlar/ornek-win-son.png',680,732,[0,0,680,732],'Deneme · son soruyu kontrol etme');
+  W('oturum','ornek-win-son','Deneme · son soruyu kontrol etme',[
+    [18,672,140,48,'Boş bırak','Bu soruyu yanıtlamadan geçmek için seç.'],
+    [492,672,170,48,'Sınavı bitir','Seçimini kontrol ettikten sonra sınavı bitir.'],
+    [34,184,612,58,'A · 75','75 yanıtını seçmek için bu satıra bas.'],
+    [34,252,612,58,'B · 90','90 yanıtını seçmek için bu satıra bas.'],
+    [34,320,612,58,'C · 105','105 yanıtını seçmek için bu satıra bas.'],
+    [34,388,612,58,'D · 135','135 yanıtını seçmek için bu satıra bas.'],
+    [446,22,207,35,'Soru ve kalan süre','Hangi soruda olduğunu ve ne kadar süren kaldığını burada kontrol et.']
+  ]);
+  source('ornek-win-sonuc','ekranlar/ornek-win-sonuc.png',680,732,[0,0,680,732],'Sonuç karnesi ve açıklamalar');
+  W('oturum','ornek-win-sonuc','Sonuç karnesi ve açıklamalar',[
+    [522,672,140,48,'Kapat','Karneni inceledikten sonra çık.'],
+    [38,229,598,61,'Konu özeti','Doğru, yanlış ve boş sayılarını ders ve konu satırından oku.'],
+    [32,296,605,134,'Açıklamalar','Çözümü bulunan soruların açıklamalarını burada oku.']
+  ]);
+  source('ornek-win-baglanti','ekranlar/ornek-win-baglanti.png',840,1518,[0,0,840,719],'Çevrimdışı cihaz · kilit işlemleri');
+  W('mesaj esle','ornek-win-baglanti','Çevrimdışı cihaz · kilit işlemleri',[
+    [38,126,162,72,'Sessize al','Bu konuşmanın bildirimlerini susturun.'],
+    [211,126,216,72,'Cihaz işlemleri','Üstte adı yazan cihazın işlemlerini açın.'],
+    [439,126,143,72,'Temizle','Bu konuşmanın geçmişini temizler. Önce alıcıyı kontrol edin.'],
+    [38,210,231,72,'Eşleşmeyi kaldır','Cihazın aile bağlantısını kaldırır. Sohbeti temizlemek için kullanmayın.'],
+    [56,409,254,72,'Ekranı şimdi kilitle','Bu komut için cihazın çevrimiçi olmasını bekleyin.'],
+    [473,499,72,72,'Süreyi azalt','Geçici açma süresini kısaltın.'],
+    [713,499,72,72,'Süreyi artır','Geçici açma süresini uzatın.'],
+    [56,589,224,72,'Ekranı geçici aç','Seçili cihaz bağlandığında ekranı belirlenen süreyle açın.'],
+    [292,589,255,72,'Gece kilidini esnet','Hedef çevrimiçiyken ayarladığınız süre boyunca gece kilidini esnetin.'],
+    [36,82,160,36,'Bağlantı durumu','Çevrim dışı yazıyorsa kilit komutları sıraya alınmaz. İki cihazın bağlantısını kontrol edin.']
+  ]);
+  source('ornek-and-ses','ekranlar/ornek-and-ses.png',824,2540,[0,0,824,1110],'Sesli soru · örneği dinleme');
+  A('calisma','ornek-and-ses','Sesli soru · örneği dinleme',[
+    [24,407,776,80,'Model sesi dinle','Önce örnek okunuşu dinle.'],
+    [24,511,776,80,'Kendi sesimi kaydet','Mikrofon iznini kontrol edip kendi kaydını başlat.'],
+    [0,653,824,96,'A · Kalem','Dinleme ve kayıt adımlarından sonra yanıtın “Kalem” ise bu şıkkı seç.'],
+    [0,761,824,96,'B · Kitap','Dinleme ve kayıt adımlarından sonra yanıtın “Kitap” ise bu şıkkı seç.'],
+    [0,869,824,96,'C · Çanta','Dinleme ve kayıt adımlarından sonra yanıtın “Çanta” ise bu şıkkı seç.'],
+    [0,977,824,96,'D · Defter','Dinleme ve kayıt adımlarından sonra yanıtın “Defter” ise bu şıkkı seç.']
+  ]);
+  source('ornek-and-kayit','ekranlar/ornek-and-kayit.png',824,2540,[0,0,824,1110],'Sesli soru · kayıt sırasında');
+  A('calisma','ornek-and-kayit','Sesli soru · kayıt sırasında',[
+    [24,407,776,80,'Model sesi yeniden dinle','Örneği yeniden dinle.'],
+    [24,511,776,80,'Kaydı tamamla','Sözcüğü söyledikten sonra kaydı durdur.'],
+    [0,653,824,96,'A · Kalem','Dinleme ve kayıt adımlarından sonra yanıtın “Kalem” ise bu şıkkı seç.'],
+    [0,761,824,96,'B · Kitap','Dinleme ve kayıt adımlarından sonra yanıtın “Kitap” ise bu şıkkı seç.'],
+    [0,869,824,96,'C · Çanta','Dinleme ve kayıt adımlarından sonra yanıtın “Çanta” ise bu şıkkı seç.'],
+    [0,977,824,96,'D · Defter','Dinleme ve kayıt adımlarından sonra yanıtın “Defter” ise bu şıkkı seç.']
+  ]);
+  source('ornek-and-dinle','ekranlar/ornek-and-dinle.png',824,2540,[0,0,824,1200],'Sesli soru · kendi kaydını dinleme');
+  A('calisma','ornek-and-dinle','Sesli soru · kendi kaydını dinleme',[
+    [24,407,776,80,'Model sesi yeniden dinle','Örneği yeniden dinle.'],
+    [24,511,776,80,'Kendi sesimi kaydet','Mikrofon iznini kontrol edip kendi kaydını başlat.'],
+    [24,607,776,80,'Kaydımı dinle ve karşılaştır','Kaydını dinleyip model sesle karşılaştır.'],
+    [0,749,824,96,'A · Kalem','Dinleme ve kayıt adımlarından sonra yanıtın “Kalem” ise bu şıkkı seç.'],
+    [0,857,824,96,'B · Kitap','Dinleme ve kayıt adımlarından sonra yanıtın “Kitap” ise bu şıkkı seç.'],
+    [0,965,824,96,'C · Çanta','Dinleme ve kayıt adımlarından sonra yanıtın “Çanta” ise bu şıkkı seç.'],
+    [0,1073,824,96,'D · Defter','Dinleme ve kayıt adımlarından sonra yanıtın “Defter” ise bu şıkkı seç.']
+  ]);
+
   return {sources,maps};
 })();

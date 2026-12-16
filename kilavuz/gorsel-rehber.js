@@ -18,11 +18,11 @@ const guideTargets = {
     },
     profil: {
       1: ['w-122', 'Yeni çocuk bilgileri'],
-      2: ['w-122', 'Ebeveynler'],
+      2: ['ornek-win-ebeveyn', 'Ebeveyn adı'],
       3: ['w-130', 'Yaş grubu'],
       7: ['w-122', 'Düzenle'],
       8: ['w-122', 'Arşivle'],
-      9: ['w-122', 'Ebeveynler'],
+      9: ['ornek-win-ebeveyn', 'Rol'],
       10: ['w-130', 'Yaş grubu']
     },
     cocuk: {
@@ -30,13 +30,16 @@ const guideTargets = {
       3: ['windows-soru-coz', 'Günlük ödül']
     },
     cocuktan: {
-      1: ['windows-gorevler', 'Kitap görevi'],
-      2: ['windows-gorevler', 'Ekran dışı görev']
+      1: ['ornek-win-cocuk-gorev', 'Tamamladım · kitap'],
+      2: ['ornek-win-cocuk-gorev', 'Tamamladım · ekran dışı']
     },
     calisma: {
-      3: ['windows-soru-coz', 'Soru alanı'],
-      4: ['windows-soru-coz', 'Soru alanı'],
-      9: ['windows-soru-coz', 'Soru alanı']
+      3: ['ornek-win-pratik', 'Ödülsüz pratik başlat'],
+      4: ['ornek-win-ses', 'Çözüm Kâğıdı'],
+      9: ['ornek-win-ses', 'Model sesi dinle'],
+      12: ['ornek-win-kayit', 'Kaydı tamamla'],
+      13: ['ornek-win-dinle', 'Kaydımı dinle'],
+      14: ['ornek-win-kagit', 'Kalem 1']
     },
     gunluk: {
       1: ['windows-kurallar', 'Her gün verilen süre'],
@@ -86,8 +89,8 @@ const guideTargets = {
       1: ['w-13', 'Bir dakika için doğru sayısı'],
       2: ['w-13', 'Günlük kazanç'],
       3: ['windows-kurallar', 'Sorular'],
-      4: ['windows-kurallar', 'Sorular'],
-      7: ['windows-kurallar', 'Sorular']
+      4: ['ornek-win-matematik', 'Orta'],
+      7: ['ornek-win-matematik', 'Otomatik üret']
     },
     yanlis: {
       1: ['masaustu-yanlis', 'Soru başına süre sınırı'],
@@ -97,11 +100,12 @@ const guideTargets = {
       6: ['masaustu-ortalama', 'Günlük ortalamaya göre ödül']
     },
     banka: {
-      1: ['w-50', 'Soru ekle'],
+      1: ['ornek-win-soru', '+ Soru ekle'],
       2: ['w-50', 'Toplu ekle'],
-      4: ['w-50', 'Soru ekle'],
+      4: ['ornek-win-istek', 'İsteği kapat'],
       7: ['w-50', 'Toplu ekle'],
-      8: ['w-50', 'Toplu ekle']
+      8: ['w-50', 'Toplu ekle'],
+      10: ['ornek-win-soru', 'Düzenle']
     },
     aktar: {
       1: ['w-73', 'Ders Arşivi'],
@@ -117,11 +121,13 @@ const guideTargets = {
       9: ['w-73', 'Diğer İçerikler']
     },
     gorev: {
-      1: ['windows-gorevler', 'Görev adı'],
-      2: ['windows-gorevler', 'Bugün verilen ödül'],
-      7: ['windows-gorevler', 'Görev türü'],
-      8: ['windows-gorevler', 'Görevler'],
-      9: ['windows-gorevler', 'Atanmış görev']
+      1: ['ornek-win-ekle', 'Görev adı'],
+      2: ['ornek-win-gorev-ayar', 'Ödül tavanını artır'],
+      6: ['ornek-win-odev', '10 soruluk ödevi gönder'],
+      7: ['ornek-win-ekle', 'Kitap bitirme'],
+      8: ['ornek-win-gorev-ayar', 'Serbest süreyi beklet'],
+      9: ['ornek-win-gorevler', 'Ödülü dene'],
+      12: ['ornek-win-gorevler', 'Onayla']
     },
     ders: {
       1: ['w-43', 'Ders ekle'],
@@ -139,20 +145,26 @@ const guideTargets = {
     sinav: {
       1: ['w-59', 'Deneme sınavını etkinleştir'],
       2: ['w-59', 'Tarih ve saat'],
-      4: ['w-59', 'LGS denemesi'],
-      5: ['w-59', 'Sınavı başlat'],
-      8: ['w-59', 'LGS denemesi']
+      4: ['ornek-win-lgs', 'Form 1'],
+      5: ['ornek-win-takvim', 'Sil'],
+      6: ['ornek-win-oturum', 'Sınavı durdur'],
+      8: ['ornek-win-lgs', 'İşlenen konular']
     },
     oturum: {
-      3: ['w-59', 'LGS denemesi']
+      1: ['ornek-win-ilk', 'Soru ve kalan süre'],
+      2: ['ornek-win-ilk', 'Boş bırak'],
+      3: ['ornek-win-lgs', 'Oturum önizlemesi'],
+      4: ['ornek-win-sonuc', 'Açıklamalar'],
+      5: ['ornek-win-son', 'Sınavı bitir']
     },
     esle: {
       1: ['wk-76', 'Telefonu bağla'],
       2: ['wk-76', 'Telefonu bağla'],
-      6: ['w-146', 'Cihaz ekle']
+      4: ['ornek-win-baglanti', 'Bağlantı durumu'],
+      6: ['ornek-win-esleme', 'Kodlar aynı, onayla']
     },
     gonder: {
-      1: ['masaustu-gonder', 'Hedef cihaz'],
+      1: ['ornek-win-odev', 'Ders tableti'],
       2: ['masaustu-gonder', 'Ekran süresi gönder'],
       3: ['masaustu-gonder', 'Görev gönder'],
       4: ['masaustu-gonder', 'Soru gönder'],
@@ -160,14 +172,16 @@ const guideTargets = {
       8: ['masaustu-gonder', 'Ödev kilidi']
     },
     mesaj: {
-      1: ['masaustu-gonder', 'Hedef cihaz'],
+      1: ['ornek-win-odev', 'Ders tableti'],
       2: ['masaustu-mesaj', 'Ekranı şimdi kilitle'],
       3: ['masaustu-gonder', 'Ekran süresi gönder'],
       4: ['masaustu-gonder', 'Sohbeti aç'],
-      6: ['masaustu-mesaj', 'Sessize al'],
-      10: ['masaustu-mesaj', 'Temizle'],
+      6: ['ornek-win-mesaj', 'Yanıtla · gelen'],
+      7: ['ornek-win-mesaj', 'Tekrar dene'],
+      10: ['ornek-win-mesaj', 'Temizle'],
       11: ['masaustu-mesaj', 'Gece kilidini esnet'],
-      13: ['masaustu-mesaj', 'Açık kalma süresi']
+      13: ['masaustu-mesaj', 'Açık kalma süresi'],
+      14: ['ornek-win-baglanti', 'Bağlantı durumu']
     },
     ortak: {
       1: ['masaustu-ortak', 'Ekran adı'],
@@ -186,7 +200,7 @@ const guideTargets = {
     bildirim: {
       1: ['w-98', 'Yenile'],
       2: ['w-114', 'Yenile'],
-      3: ['w-114', 'Geri bildirimler']
+      3: ['ornek-win-bildirim', 'Yanıtla']
     },
     pin: {
       1: ['w-138', 'Yeni PIN'],
@@ -203,8 +217,8 @@ const guideTargets = {
       1: ['w-130', 'Görünüm']
     },
     yedek: {
-      1: ['w-138', 'Şifreli aile yedeği'],
-      2: ['w-138', 'Şifreli aile yedeği'],
+      1: ['ornek-win-yedek', 'Şifreli yedek oluştur'],
+      2: ['ornek-win-yedek', 'Yedekten geri yükle'],
       4: ['w-73', 'Araçlar']
     },
     destek: {
@@ -245,18 +259,22 @@ const guideTargets = {
       3: ['android-soru-coz', 'Bugünkü kazanç']
     },
     cocuktan: {
-      1: ['android-cocuk-ana', 'Bugünkü çalışmalarım'],
-      2: ['hizli', 'Dış dünya görevleri'],
-      3: ['android-cocuk-ana', 'Bugünkü çalışmalarım'],
-      4: ['android-anlasma', 'Madde'],
+      1: ['ornek-and-kitap', 'Bitirdim · ebeveyne gönder'],
+      2: ['ornek-and-disari', 'Ekranı kullanmadım · ebeveyne gönder'],
+      3: ['ornek-and-odev', 'Okudum, 10 soruluk mini quize başla'],
+      4: ['ornek-and-soz', 'Kabul ediyorum'],
       5: ['vitrin', 'Vitrin'],
-      7: ['vitrin', 'Satın al']
+      7: ['vitrin', 'Satın al'],
+      8: ['ornek-and-odevsoru', 'C seçeneği']
     },
     calisma: {
       1: ['android-cocuk-ana', 'Okulda işlediklerim'],
       2: ['android-cocuk-ana', 'Kütüphanemi aç'],
       8: ['android-soru-coz', 'Bugünkü kazanç'],
-      10: ['yanit', 'Çözüm kâğıdını aç']
+      9: ['ornek-and-ses', 'Model sesi dinle'],
+      10: ['yanit', 'Çözüm kâğıdını aç'],
+      15: ['ornek-and-kayit', 'Kaydı tamamla'],
+      16: ['ornek-and-dinle', 'Kaydımı dinle ve karşılaştır']
     },
     gunluk: {
       4: ['limit', 'Dakika'],
@@ -318,7 +336,7 @@ const guideTargets = {
       2: ['android-kazanc', 'Günlük kazanılabilir üst sınır'],
       3: ['android-kazanc', 'Soru çözerek süre kazanma açık'],
       7: ['android-matematik', 'Otomatik üret'],
-      9: ['soru-yeni', 'Soru ekle']
+      9: ['ornek-and-quiz', 'İsteği temizle']
     },
     yanlis: {
       1: ['android-kazanc', 'Soru başına süre sınırı'],
@@ -329,10 +347,10 @@ const guideTargets = {
     banka: {
       1: ['soru-yeni', 'Soru ekle'],
       3: ['soru-yeni', 'XLSX ile konu ve soru ekle'],
-      4: ['soru-yeni', 'Soru ekle'],
+      4: ['ornek-and-quiz', 'İsteği temizle'],
       5: ['icerik-indir', 'ChatGPT ile soru bankası hazırla'],
       6: ['soru-form', 'Doğru yap'],
-      9: ['icerik-indir', 'Kütüphaneyi düzenle'],
+      9: ['ornek-and-kaldir', 'Kaldır · birinci soru'],
       11: ['soru-form', 'Bağlı konu anlatımını seç']
     },
     aktar: {
@@ -349,8 +367,13 @@ const guideTargets = {
       10: ['icerik-indir', 'Kütüphaneyi düzenle']
     },
     gorev: {
-      1: ['hizli', 'Görev adı'],
-      4: ['a-119', 'Ödev kapısı']
+      1: ['ornek-and-ata-yerel', 'Görev adı'],
+      3: ['ornek-and-teslim', 'Onayla'],
+      4: ['a-119', 'Ödev kapısı'],
+      5: ['ornek-and-hazirla', 'Çocuğa görev hazırla'],
+      10: ['ornek-and-ata-yerel', 'Çocuğa ata'],
+      11: ['ornek-and-teslim', 'Geri gönder'],
+      13: ['ornek-and-isler', 'Ödülü yeniden dene']
     },
     ders: {
       1: ['android-plan', 'Haftalık hedefler'],
@@ -369,43 +392,49 @@ const guideTargets = {
     sinav: {
       1: ['android-sinav', 'Deneme sınavını etkinleştir'],
       3: ['android-sinav', 'Tarih ve saat'],
-      4: ['android-lgs', 'LGS denemesi'],
+      4: ['ornek-and-lgs', 'Form 1'],
       7: ['android-sinav', 'Soru sayısı'],
-      8: ['android-lgs', 'LGS denemesi'],
+      8: ['ornek-and-lgs', 'İşlenen konular'],
       9: ['android-sinav', 'Tarih ve saat']
     },
     oturum: {
       1: ['soru', 'Seçenekler'],
       2: ['soru', 'Boş bırak'],
-      3: ['android-lgs', 'LGS denemesi'],
+      3: ['ornek-and-lgs', 'Oturum önizlemesi'],
       4: ['sonuc', 'Açıklamalar']
     },
     esle: {
       2: ['ev-43', '6 haneli kısa kod'],
       3: ['ak-82', 'Aileye Katıl'],
+      4: ['ornek-and-cihaz', 'Eşleşmiş cihaz'],
       5: ['a-80', 'Manuel adres'],
       7: ['ev-43', '6 haneli kısa kod'],
       8: ['ak-82', 'Aileye Katıl']
     },
     gonder: {
-      1: ['ev-92', 'Bilgisayar'],
+      1: ['ornek-and-family', 'Bu cihazı seç'],
       2: ['ev-177', 'Dakika'],
-      3: ['ev-128', 'Görev'],
-      4: ['ev-135', 'Soru'],
-      6: ['ev-153', 'Tarih ve saat'],
-      7: ['ev-158', 'Kapıyı etkinleştir'],
-      9: ['ev-190', 'Günler']
+      3: ['ornek-and-ata', 'Görev'],
+      4: ['ornek-and-soru', 'Soru'],
+      6: ['ornek-and-sinav', 'Tarih ve saat'],
+      7: ['ornek-and-kapisi', 'Kapıyı etkinleştir'],
+      9: ['ornek-and-family', 'Oyuna davet et'],
+      10: ['ornek-and-ilet', 'Konu anlatımı · 10 bağlı soru']
     },
     mesaj: {
-      1: ['ev-92', 'Bilgisayar'],
-      2: ['ev-101', 'Cihazı şimdi kilitle'],
-      5: ['ev-190', 'Hedef ve güncellik'],
-      6: ['ev-118', 'Mesaj gönder'],
-      7: ['ev-118', 'Mesaj gönder'],
-      8: ['ev-118', 'Mesaj gönder'],
-      9: ['ev-118', 'Mesaj gönder'],
-      11: ['ev-101', 'İşlem hedefi'],
-      12: ['a-80', 'Uzaktan Yönetim']
+      1: ['ornek-and-family', 'Bu cihazı seç'],
+      2: ['ornek-and-family', 'Cihazı şimdi kilitle'],
+      5: ['ornek-and-cihaz', 'Cihaz adını kaydet'],
+      6: ['ornek-and-chat', 'Yanıtla · gelen'],
+      7: ['ornek-and-chat', 'Yeniden dene'],
+      8: ['ornek-and-chat', 'Mesaj yazın'],
+      9: ['ornek-and-chat', 'Konuşma seçenekleri'],
+      11: ['ornek-and-gece', 'Dakika'],
+      12: ['ornek-and-komut', 'Ping'],
+      15: ['ornek-and-kilit', 'Uygula'],
+      16: ['ornek-and-reply', 'İptal'],
+      17: ['ornek-and-ayir', 'Cihazı aileden kaldır'],
+      18: ['ornek-and-secenek', 'Bildirimleri sessize al']
     },
     tv: {
       1: ['android-arkadas-oner', 'Aile TV'],
@@ -444,7 +473,8 @@ const guideTargets = {
     },
     bildirim: {
       1: ['karne', 'Olaylar'],
-      4: ['a-80', 'Uzaktan Yönetim']
+      4: ['ornek-and-chat', 'Mesaj yazın'],
+      5: ['ornek-and-gecmis', 'Eski mesajlar']
     },
     pin: {
       2: ['android-pin', 'Yeni PIN'],
@@ -485,32 +515,11 @@ const guideTargets = {
 const guideNotes = {
   win: {
     kurulum7:'Kuruluma dönmek için Kurulum sihirbazı’nı açın. İlk kurulumda dil ve bilgilendirme adımlarıyla başlayın.',
-    calisma3:'Bu örnek normal soru ekranıdır. Süre kazanmak istemiyorsanız çocuğun çalışma bölümünden Ödülsüz pratik başlat’ı seçin.',
-    calisma4:'Sorunun araçlarından Çözüm Kâğıdı’nı açın. Bu metin sorusu örneğinde araç çubuğu görünmüyor. Çizimi kapatınca doğru şıkkı ayrıca seçin.',
-    calisma9:'Bu örnek metin sorusudur. Sesli soruda aynı alanda Model sesi dinle’yi, kayıt istenirse Kendi sesimi kaydet’i seçin.',
-    gorev8:'Görevler’i açın. Aşağıdaki Görev ayarları bölümünde ödevler ve görevler tamamlanana kadar serbest süreyi bekleten seçeneği açıp kaydedin.',
-    gorev9:'İşlem yapmak istediğiniz kaydı bulun. Bekleyen görevde İptal et, ödülü verilememiş görevde Ödülü dene görünür. İşlem düğmeleri görevin durumuna bağlıdır.',
-    esle6:'Cihaz ekle ile eşleştirmeyi başlatın. Sonraki ekranda kodlar aynıysa onaylayın. Farklıysa işlemi iptal edin.',
-    odul4:'Sorular bölümünü açın. Otomatik matematik sorularında zorluk seviyesini seçin.',
-    odul7:'Sorular bölümünü açın. Otomatik üret’i etkinleştirin ve zorluk seviyesini seçin.',
-    sinav5:'Yalnız hemen başlatmak istiyorsanız bu düğmeyi kullanın. İptal için Programlanmış sınavlar listesindeki ilgili kaydı bulun.',
-    yedek2:'Şifreli aile yedeği başlığına ilerleyin. Altındaki geri yükleme seçeneğiyle yedek dosyanızı seçin. Bu örnekte bölümün başlığı görünüyor.'
   },
   and: {
     kurulum2:'Telefonun kullanımına uygun rolü seçin. Örnekte çocuğun telefonu işaretli. Ortak telefon ve ebeveyn telefonu diğer iki seçenektir.',
-    cocuktan1:'Atanmış kitap görevini Bugünkü çalışmalarım bölümünden açın. Mini quiz varsa yanıtlayıp Bitirdim veya Onaya gönder’i seçin.',
-    cocuktan4:'Bu örnekte anlaşmanın ebeveyn tarafından düzenlenen maddesi görünüyor. Çocuk cihazında Aile anlaşmamız’ı açın, maddeleri okuyup Kabul ediyorum veya Şimdilik değil’i seçin.',
     gunluk10:'Örnekte cumartesi işaretli. Yalnız değiştireceğiniz günün dakikasını düzenleyin ve haftalık bölümün altındaki Kaydet’e dokunun.',
-    banka4:'Yeni bir soru ekleyin ve kaydedin. Sonra çocuğun bekleyen isteğini kapatın. Tümünü sil’i kullanmayın.',
-    banka9:'Kütüphaneyi düzenle’yi açın. Soru ara ile kaydı bulun ve yalnız o satırdaki Kaldır’ı seçin. Tek soru için toplu kaldırma seçeneklerini kullanmayın.',
-    odul9:'Çocuğunuz soru istediyse yeni soruyu ekleyip kaydedin. Ardından İsteği temizle’yi seçin.',
     sinav9:'Tarih ve saati kontrol edin. Sınav zaten listeleniyorsa tekrar eklemeyin. Hedef cihazda sınav modunun ve programın etkin olduğunu doğrulayın.',
-    mesaj5:'Bu örnekte hedef ve son güncelleme bilgisi görünüyor. Ad değiştirmek için cihazın işlem ekranına dönün ve Cihaz adını kaydet’i kullanın.',
-    mesaj6:'Doğru cihazda Mesaj gönder ile konuşmayı açın. İlgili mesajda Yanıtla’yı, bildirimler için konuşma menüsünden Sessize al’ı seçin.',
-    mesaj7:'Mesaj gönder ile konuşmayı açın. Gönderilemedi yazıyorsa Tekrar dene’yi kullanın. Sıradaki mesajı yeniden göndermeyin.',
-    mesaj9:'Mesaj gönder ile konuşmaya geçin. Konuşma içinde Bu cihazda işlem yap’ı seçin. Alıcıyı değiştirmek için Konuşmalara dön’ü kullanın.',
-    mesaj11:'Önce hedefi ve bağlantıyı kontrol edin. Destekleyen cihazda Gece kilidini esnet’i seçin. Bu örnekte yalnız hedef görünüyor.',
-    bildirim4:'Uzaktan Yönetim’i açıp hedefi seçin. Çocuktan geri bildirim bölümünde iletiyi açarak yanıtınızı yazın.',
     pin7:'Bu girişte cihazın son kurtarma kodu gerekir. Dosyayı veya basılı kopyayı kontrol edin. Eşleştirme kodu ve lisans kodu burada çalışmaz.',
     koruma16:'Ayar bekçisi etkinse korunan sistem ekranlarında ebeveyn PIN’i istenir. Bu örnekte anahtar kapalıdır.'
   }

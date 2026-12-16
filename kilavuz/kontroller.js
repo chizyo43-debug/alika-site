@@ -98,7 +98,7 @@
   add('gorev',[
     ['Görev türü ve ödül alanları','Görev adını yazın. Kitap bitirme veya ekran dışı görev türünü seçin. Görev başına 0–240 dakika ve 0–1000 ALTIN alanlarını kontrol edin. Görevler açık seçiliyken günde en fazla 1–20 görev ve 0–1440 ödül dakikası belirlenebilir. Günlük ödül tavanında 0 sınırı kaldırır.','win'],
     ['Serbest ekran süresini bekletme','Görev ayarlarında Ödev ve görevler tamamlanmadan serbest ekran süresini kullanma seçeneğini açıp kaydedin. Atanmış iş varken yalnız çalışma yolları açık kalır. Bekleyen görevi inceleyip onaylayın veya reddedin. Durumunu listede doğrulayın.','win'],
-    ['İptal, ödülü yeniden deneme ve silme','Bekleyen bir işi geri çekmek için İptal et’i seçin. Tamamlanmış görevde ödül verilemediyse Ödülü dene’yi kullanın. Silme onayı istenirse adı yeniden okuyun. İkinci kez basınca kayıt geri alınamayacak şekilde silinir.','win'],
+    ['Görevi silme ve ödülü yeniden deneme', 'Bekleyen görevi kaldırmak için doğru satırdaki Sil’i seçin. Onay kaydedildiği hâlde süre eklenmediyse Ödülü dene’yi kullanın. Silme onayından önce görev adını yeniden kontrol edin.', 'win'],
     ['Görevi gönderemiyorum','Görev adı ve yazar en çok 120, mini quiz sorusu 300 karakterdir. Görev ödülü 0–60 dakikadır. ALTIN alanına ekran dışı görevde en fazla 500, diğer görevde 1000 girin. Günlük tavan dolduysa tekrar görev göndermeden ödül durumuna bakın.','and'],
     ['Geri gönder, İptal et ve Kaydı kaldır','Yeniden yapılması gereken işi geri gönderin. Artık gerekli olmayan görevi iptal edin. Kaydı kaldır ile listedeki kaydı kaldırmadan önce ödül durumunu kontrol edin. Ödeme sorunu için Ödülü yeniden dene’yi kullanın.','and']
   ]);
@@ -113,7 +113,7 @@
   ]);
   add('sinav',[
     ['Planlı sınavı başlatma veya iptal etme','Yerel deneme süresi 5–300 dakika, soru sayısı 5–200 arasındadır. Saatinden sonra bir saat içinde geciken sınavı başlatabilirsiniz. Hazır sınav yoksa Sınavı başlat yeni bir oturum açabilir. Listeden çıkarma, çocuğun açık sınav penceresini kapatmayabilir.','win'],
-    ['Sınavı durdur ve sınavı iptal et','İşlem düğmesindeki metni okuyun. İptal et planlanmış sınavı, Durdur süren oturumu hedefler. Onaydan sonra takvimi ve çocuğun ekranını kontrol edin. Aynı sınavı hemen tekrar başlatmayın.','win'],
+    ['Sınavı durdur ve sınavı iptal et', 'Süren oturum için Sınavı durdur’u seçin. Henüz başlamamış sınavı iptal etmek için Programlanmış sınavlar listesinde tarihini kontrol edin, satırdaki Sil’e basın ve değişikliği kaydedin.', 'win'],
     ['Soru sayısı, tarih ve ara','Süre ve soru adedi en az 1 olmalı. Yeni oturuma ekrandaki biçimle tarih ve saat yazın. LGS için geçmişte kalmış veya dolu saate kayıt yapılamaz. Ara yok seçimiyle ikinci oturuma beklemeden geçilir.','and'],
     ['İşlenen konular mı, tam LGS mi?','İşlenen konular seçildiğinde önizlemede kapsanan soru sayısını okuyun. Eksikse önce sınıfı ve işlenen konu listesini kontrol edin. Tam LGS bütün formu kapsar. Sonuçları incelerken aynı form ve kapsamı karşılaştırın.']
   ]);
@@ -139,7 +139,7 @@
     ['Sınav başlarken','Saat geldiğinde hazır sınavı açın. Sınav saati geçti uyarısında ebeveyn takvimden yeni bir saat seçebilir. Alıştırma yapmak istediğinizde planlı denemeyi başlatmadan önce sınavın adı ve süresini kontrol edin.'],
     ['Bir soruyu boş bırakma','Cevabı seçip Sonraki soru ile ilerleyin. Bilmiyorsanız Boş bırak’ı seçin. Sınavı bitir düğmesinden önce cevaplarınızı kontrol edin. Süre bittiğinde oturum otomatik tamamlanabilir.'],
     ['LGS’de iki oturum','Sözel ve sayısal oturumları ayrı takip edin. Kontrol ekranında Sorulara dön ile eksikleri inceleyin. Oturumu bitir’den sonra seçilen ara süresini izleyin. Sonuçta doğru, yanlış ve boş sayılarını ayrı okuyun.'],
-    ['Yanlışları inceleme','Sonuç karnesinde ders ve konulara bakın. Çözümleri gör ile verdiğiniz cevabı doğru seçenekle karşılaştırın. Anlatım bağlantısı olmayan sorularda ilgili derse Kütüphane’den ulaşın.']
+    ['Yanlışları inceleme', 'Windows’ta Sonuç karnesi altındaki konu özetine ve Açıklamalar bölümüne bakın. Android’de Çözümleri gör ile verdiğiniz cevabı doğru seçenekle karşılaştırın.']
   ]);
   add('esle',[
     ['QR sonrasında iki ekranı kontrol edin','İki cihazda da görünen doğrulama kodlarını karşılaştırın. Aynıysa onaylayın. Farklıysa Reddet veya İptal’i seçin ve yeniden başlatın. İşlem sonunda hedef adı eşleşenler listesine eklenmelidir. Yeni cihaz için Başka cihaz bağla’yı seçin.'],
@@ -162,7 +162,7 @@
     ['Yanıtlama ve sessize alma','Mesajdan Yanıtla’yı seçin ve alıntıyı kontrol edin. İptal ile alıntıyı kaldırabilirsiniz. Sessize al bildirim sesini keser. Tekrar duymak için Sesi aç veya Bildirim sesini aç’ı seçin.'],
     ['Mesaj gitmiyor','Gönderilmek üzere sırada durumunda bağlantıyı bekleyin. Gönderilemedi yazıyorsa Tekrar dene’yi kullanın. Gönderildi ile Teslim edildi farklı durumlardır. Eski mesajları yükle ile önceki iletilere geçin.'],
     ['Mesaj uzunluğu','Mesaj boş olamaz. En fazla 2.000 karakter ve 8.192 bayt kullanılabilir. Kopyaladığınız metin reddedilirse görünmeyen karakterleri temizleyin veya metni kısa parçalar halinde yeniden yazın.','and'],
-    ['Konuşma seçenekleri','Aile mesajları’nda konuşmayı seçin. Bu cihazda işlem yap ile desteklenen cihaz komutlarını açın. Konuşmalara dön ile alıcı değiştirin. Mesaj yanıtı ile çocuğun geri bildirimine verilen yanıtı ayrı ekranlardan takip edin.','and'],
+    ['Konuşma seçenekleri','Aile mesajları’nda konuşmayı seçin. Bu cihazda işlem yap ile desteklenen cihaz komutlarını açın. Konuşmalara dön ile alıcı değiştirin. Sağ üstteki üç noktadan bildirim ve geçmiş seçeneklerine ulaşabilirsiniz.','and'],
     ['Mesajı silmek mi, cihazı ayırmak mı?','Temizle seçili sohbeti bu bilgisayardan kaldırır. Eşleşmeyi kaldır cihazla bağlantıyı keser, yerel mesaj geçmişi kalır. Eski mesajlar penceresini Kapat ile kapatabilirsiniz.','win'],
     ['Gece kilidini esnet','Önce hedefi seçin. Açık kalma süresini dakika olarak belirleyin. Gece kilidini esnet yalnız seçtiğiniz istisnayı gönderir. Düzenli değişiklik gerekiyorsa hedef cihazdaki uyku planını düzenleyin.']
   ]);
@@ -199,7 +199,7 @@
     ['Hangi kural devreye girdi?','Çocuğun ekranındaki uyarı saatine yakın kaydı açın. Süre limiti, gece kilidi veya uygulama engeli bilgisini okuyun. Zamanı ve cihazı karşılaştırın. Olaylar geçmişi gösterir. Değişikliği Kurallar’da yapın.'],
     ['Teknik ayrıntılar ve anomaliler','Cihaz ve mesajlar → Cihaz Sağlığı’ndan son kontrol saatini okuyun. Uyarı satırında tekrar sayısını ve son görülme zamanını inceleyin. Klasik panelde Olaylar ve Anomaliler → Etkinleştir ve Yenile ile listeyi güncelleyin. İstenen onarım için ebeveyn PIN’i gerekir.','win'],
     ['Çocuğa yanıt verin','Cihaz ve mesajlar → Çocuk geri bildirimleri’nde ilgili kaydı seçin. Yanıtla ile 1–500 karakter yazın. Tümünü okundu işaretle mesajları okundu yapar. Okunanları temizle listeden kaldırır. Önce yanıt bekleyenleri gözden geçirin.','win'],
-    ['Çocuktan geri bildirime yanıt','Cihazlar → Uzaktan Yönetim’de doğru hedefi seçin. Çocuktan geri bildirim bölümünde iletiyi açıp yanıt alanını doldurun. İletişim durumunu kontrol edin. Çocuk yanıtı Mesajlarım ekranından görebilir.','and']
+    ['Çocuktan geri bildirime yanıt', 'Uzaktan Yönetim’de Eski mesajlar bölümünden iletiyi okuyun. Cevap yazmak için Aile cihazları’nda aynı cihazı seçin, Mesaj gönder’i açın. Mesaj yazın alanına cevabınızı girip Gönder’e dokunun. Yanıt ayrı bir sohbet iletisi olarak gider.', 'and']
   ]);
   add('koruma',[
     ['Başlangıç ve koruma durumunu ayırın','Otomatik Başlatma bilgisayar açılışını, Koruma Motoru o anda kuralların uygulanmasını yönetir. Durum SORUNLU görünüyorsa Başlangıçta başlatmayı etkinleştir’i kullanın. Klasik panelde Korumayı yeniden başlat seçeneği varsa ardından Cihaz Sağlığı’nı yenileyin.','win'],
@@ -236,7 +236,7 @@
     ['Hızlı süre düğmeleri','Panel → Süre hediye et kartında +5, +15, +30 veya +60 dakikadan birini seçin. Örneğin 15 dakika vermek için +15’e bir kez dokunun. Bonus süre toplamını kontrol edin.','and']
   ]);
   add('calisma',[
-    ['Sesli soruyu yanıtlama','Model sesi dinle ile soruyu dinleyin. Kayıt istenen soruda Kendi sesimi kaydet’i seçin ve mikrofon iznini kontrol edin. Konuşmanız bitince Kaydı tamamla’ya basın. Kaydımı dinle ile karşılaştırın, sonra cevabı işaretleyin. Ses dosyası yoksa ilgili ders paketini kontrol edin.']
+    ['Sesli soruyu yanıtlama', 'Model sesi dinle ile başlayın. Windows’ta Sesimi kaydet, Android’de Kendi sesimi kaydet ile kayıt başlatın. Mikrofon iznini kontrol edin. Konuşmanız bitince Kaydı tamamla’yı seçin, kendi kaydınızı dinleyip cevabı işaretleyin.']
   ]);
   add('profil',[
     ['Arşivden geri alma','Arşivlenmiş kaydı seçip Geri al’a basın. Adın etkin listede yeniden göründüğünü kontrol edin. Bu işlem yalnız arşivlenen kayıtlar içindir. Kalıcı silmeyi geri almaz.','win']
@@ -304,5 +304,36 @@
   ]);
   add('kumanda',[
     ['Kalkış ve ortak komutlar','Yeterli sayıda oyuncu bağlandığında Kalkış’a dokunun. Senin panelin bölümündeki düğmeleri inceleyin. Yüksek sesle söyle uyarısındaki komutu ekibe okuyun. İlgili düğme sizdeyse BAS, AÇ veya KAPA işlemini uygulayın. Tur sonunda Yeniden kalkış ile tekrar oynayabilirsiniz.','and']
+  ]);
+  add('gorev',[
+    ['Teslim edilen kitabı onaylama', 'Görev listesinde kitabı ve çocuğun yanıtını kontrol edin. Onayla ile ödülü verin veya Reddet ile teslimi geri çevirin.', 'win'],
+    ['Ödül eklenmedi veya görev iptal edildi', 'Onaylanan görevde ödül yazılamadıysa Ödülü yeniden dene’ye dokunun. İptal edilen kayıtta Kaydı kaldır görünür. Bekleyen görevde İptal et’i kullanın.', 'and']
+  ]);
+  add('calisma',[
+    ['Ses kaydını bitirme', 'Sözcüğü söyledikten sonra Kaydı tamamla’ya bas. Sonraki ekranda dinleyebilir veya tekrar kaydedebilirsin.', 'win'],
+    ['Kendi sesini dinleme', 'Kaydımı dinle ile son kaydı dinle. Model sesi yeniden dinle ile karşılaştır. Yeniden kaydet ile tekrar dene.', 'win'],
+    ['Çözüm Kâğıdı araçları', 'Bir kalem rengi seçip çiz. Temizle çizimleri siler. Kapat ile soruya dön ve doğru cevabı ayrıca seç.', 'win']
+  ]);
+  add('cocuktan',[
+    ['Konu anlatımından sonra soruyu yanıtlama', 'Soruyu oku ve yanıtının bulunduğu satıra dokun. Üstteki sayaç kaçıncı soruda olduğunu gösterir. Seçeneklerin sırası değişebilir.', 'and']
+  ]);
+  add('gonder',[
+    ['Konu anlatımlı ödev gönderme', 'Aile cihazları’nda hedefi seçip Ödev gönder’i açın. En az 10 bağlı soru içeren onaylı konular listelenir. Doğru cihazı ve konuyu kontrol edin. Konuya dokunduğunuzda gönderim başlar.', 'and']
+  ]);
+  add('mesaj',[
+    ['Geçici açma işlemini onaylama', 'Aile cihazları’nda hedefi seçin. Kilidi geçici aç penceresinde Uygula’ya dokunun. Gece kilidi için ayrı süre alanını kullanın.', 'and'],
+    ['Yanıt alıntısını kaldırma', 'Alıntı yanlışsa İptal’e dokunun. Ardından doğru iletide Yanıtla’yı seçip metni yeniden kontrol edin.', 'and'],
+    ['Cihazı aileden çıkarma', 'Cihazı aileden kaldır seçeneğiyle açılan pencerede adı kontrol edin. Yanlış cihazsa Geri’yi seçin. Onay, cihazın aile bağlantısını kaldırır.', 'and'],
+    ['Konuşma bildirimlerini kapatma', 'Konuşmanın sağ üstündeki üç noktaya dokunun. Bildirimleri sessize al’ı seçin. Geçmişi temizle konuşma kaydını etkiler.', 'and']
+  ]);
+  add('bildirim',[
+    ['Önceki iletiyi bulma', 'Uzaktan Yönetim’de Eski mesajlar başlığının altında iletiyi ve teslim durumunu kontrol edin. Yanıt yazmak için aynı cihazın konuşmasına geçin.', 'and']
+  ]);
+  add('oturum',[
+    ['Sınavı bitirme', 'Son soruda seçtiğin yanıtın yanında Senin cevabın yazar. Cevabını kontrol et ve Sınavı bitir’e bas.', 'win']
+  ]);
+  add('calisma',[
+    ['Telefonda kaydı bitirme', 'Model sesi dinledikten sonra Kendi sesimi kaydet’i seç. Konuşman bitince Kaydı tamamla’ya dokun.', 'and'],
+    ['Telefonda kaydı karşılaştırma', 'Kaydımı dinle ve karşılaştır ile kendi sesini dinle. İstersen tekrar kaydet. Ardından cevabını seç.', 'and']
   ]);
 })();
