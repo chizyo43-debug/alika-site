@@ -310,7 +310,8 @@ const pictureGuide = (() => {
     [1017,136,137,82,'Kalan süre','Çocuğun bugün kullanabileceği dakikaya bakın.'],
     [304,435,205,105,'Soru ödülü','Soruyla kazanılan dakikayı ve doğru sayısını birlikte okuyun.'],
     [747,435,214,105,'Doğru cevap oranı','Doğru sayısını toplam soru sayısıyla karşılaştırın.'],
-    [973,435,186,109,'En çok açılanlar','Bugün en çok kullanılan uygulamalar bu kartta sıralanır.']
+    [973,435,186,109,'En çok açılanlar','Bugün en çok kullanılan uygulamalar bu kartta sıralanır.'],
+    [308,238,630,43,'Bugünkü hak','Günlük planı, soruyla kazanılan süreyi ve üst sınırı bu satırda karşılaştırın.']
   ]);
   W('havuz','windows-panel-bugun','Biriken süreyi bulun',[
     [18,79,213,49,'Bugün','Sol menüden Bugün’e geçin.'],
@@ -420,7 +421,9 @@ const pictureGuide = (() => {
     [942,205,108,58,'Düzenle','Mevcut çocuk profilini değiştirmek için adının sağındaki Düzenle’yi seçin.'],
     [308,404,840,273,'Yeni çocuk bilgileri','Adı, yaşı ve ergen kilidi seçimini girin.'],
     [311,680,138,56,'Çocuk Ekle','Yeni profili listeye ekleyin.'],
-    [1012,862,136,57,'PIN Değiştir','Bir ebeveynin PIN’ini değiştirmek için kendi satırındaki düğmeyi seçin.']
+    [1012,862,136,57,'PIN Değiştir','Bir ebeveynin PIN’ini değiştirmek için kendi satırındaki düğmeyi seçin.'],
+    [1055,207,93,55,'Arşivle','Profili etkin listeden çıkarmak için doğru çocuğun satırındaki Arşivle’yi kullanın. Kalıcı silme ayrı işlemdir.'],
+    [309,825,201,101,'Ebeveynler','Ebeveynler listesinin hemen altındaki Ebeveyn Ekle formuna kaydırın. Adı ve rolü seçin, PIN alanlarını doldurun.']
   ]);
   W('gorunum profil:3,10','w-130','Dil, görünüm ve sayaç',[
     [310,372,205,56,'Türkçe','Dil bölümünden Türkçe’yi seçin. Dil seçimi hemen uygulanır.'],
@@ -817,6 +820,193 @@ const pictureGuide = (() => {
   source('android-arkadas-oner','ekranlar/android-arkadas-oner.png',1236,2550,[0,0,1236,1190],'Ek özellikler · Aile');
   A('aile:4','android-arkadas-oner','Arkadaş ailesine öner seçeneğini açın',[
     [987,954,174,114,'Arkadaş ailesine öner','Ek özellikler → Aile bölümünde “Arkadaş ailesine öner” satırının sağındaki anahtarı açın. Paylaşmak için Profil’e dönüp aynı adlı seçeneğe dokunun.']
+  ]);
+
+  // Android ebeveyn panelindeki ayarların kendi ekranları. Önceki paylaşım bağlantılarının sırası korunur.
+  source('android-hediye','ekranlar/android-hediye.png',824,485,[0,0,824,485],'Süre hediye et');
+  A('hediye','android-hediye','Süre hediye et',[
+    [21,241,386,86,'+5 dk ver','Bugüne beş dakika eklemek için bir kez dokunun.'],
+    [417,241,386,86,'+15 dk ver','Örneğin 15 dakika vermek için bu düğmeye bir kez dokunun. Yukarıdaki toplamı kontrol edin.'],
+    [21,353,386,86,'+30 dk ver','Bugüne yarım saat ekler. Hediye edilen süre uyku saatini aşmaz.'],
+    [417,353,386,86,'+60 dk ver','Bugüne bir saat ekler. Bu işlem günlük planı değiştirmez.']
+  ]);
+  source('android-plan','ekranlar/android-plan.png',824,1250,[0,0,824,1250],'Çalışma planı ve haftalık takvim');
+  A('ders','android-plan','Çalışma planı ve haftalık takvim',[
+    [689,104,118,78,'Çalışma planını etkinleştir','Çalışma planını açın ve haftanın hedeflerini girin.'],
+    [21,392,782,190,'Haftalık hedefler','Ders ile soru sayısını iki noktayla ayırın. Örneğin Matematik:30 yazın.'],
+    [21,693,782,142,'Zayıf konu eşiği','Tekrar gerektiren konuları belirlemek için başarı yüzdesini girin.'],
+    [21,935,782,86,'PDF çalışma kâğıdı oluştur ve paylaş','Sonuçlar ve kütüphanedeki sorularla çalışma kâğıdı hazırlamak için dokunun.'],
+    [21,1031,782,86,'Takvim dilimi ekle','Günü ve saatleri seçin. Çakışan dilimleri düzeltin.'],
+    [21,1127,782,86,'Kaydet','Hedef ve dilim değişikliklerini kaydedin.']
+  ]);
+  source('android-havuz','ekranlar/android-havuz.png',824,1237,[0,0,824,1237],'Süre havuzu');
+  A('havuz','android-havuz','Süre havuzu',[
+    [689,293,118,78,'Kullanılmayan süreyi devret','Kullanılmayan süreyi biriktirmek için bu anahtarı açın.'],
+    [21,439,782,122,'Günlük kazanma tavanı','Bir günde havuza aktarılabilecek dakikayı yazın.'],
+    [21,617,782,122,'Günlük harcama tavanı','Havuzdan günde en fazla kaç dakika kullanılacağını belirleyin.'],
+    [21,795,782,122,'Havuz bakiyesi tavanı','Buraya toplam birikim sınırını yazın. Bu alan mevcut bakiyeyi göstermez.'],
+    [21,973,782,122,'Son kullanma süresi','Birikimin kaç gün geçerli kalacağını girin.'],
+    [21,1113,782,86,'Kaydet','Dört sınırı kontrol edip kaydedin.']
+  ]);
+  source('android-gece','ekranlar/android-gece.png',824,695,[0,0,824,695],'Gece modu');
+  A('uyku','android-gece','Gece modu',[
+    [689,207,118,78,'Gece modu açık','Gece kilidini kullanmak için anahtarı açın.'],
+    [21,307,386,142,'Başlangıç','Kilidin başlayacağı saati ve dakikayı girin. Ek süre bu saati değiştirmez.'],
+    [417,307,386,142,'Bitiş','Sabah kilidin kalkacağı saati kontrol edin.'],
+    [21,567,782,86,'Kaydet','Her iki alanı da SS:DD biçiminde doldurup kaydedin.']
+  ]);
+  source('android-odak','ekranlar/android-odak.png',824,1260,[0,0,824,1260],'Odak modu');
+  A('odak','android-odak','Odak modu',[
+    [689,293,118,78,'Odak modu açık','Ekrandan uzak kalmayı ödüllendirmek için odak modunu açın.'],
+    [21,439,782,122,'Minimum uzak kalma süresi','Ödül kazanmak için gereken en kısa süreyi dakika olarak girin.'],
+    [21,617,782,122,'Günlük ödül sınırı','Günde kazanılabilecek toplam dakikayı belirleyin.'],
+    [21,795,782,122,'Ödül oranı','Ekrandan uzak geçirilen bir dakika için kazanılacak süreyi yazın.'],
+    [21,973,782,122,'Oturumlar arası bekleme','İki oturum arasında kaç dakika beklenmesi gerektiğini girin.']
+  ]);
+  source('android-uygulama','ekranlar/android-uygulama.png',824,1190,[0,0,824,1190],'Uygulama kuralları');
+  A('oyun','android-uygulama','Uygulama kuralları',[
+    [21,208,782,86,'Uygulama limiti ekle','Oyunu seçip dakika sınırını girin.'],
+    [689,682,118,78,'Yeni uygulamalar onayımı beklesin','Yeni kurulacak uygulamalar için onay istemek üzere bu anahtarı açın.'],
+    [21,1025,782,86,'Engelli uygulama ekle','Engellemek istediğiniz uygulamayı listeden seçin.']
+  ]);
+  source('android-muaf','ekranlar/android-muaf.png',824,955,[0,0,824,955],'Muaf ve eğitim uygulamaları');
+  A('oyun odak','android-muaf','Muaf ve eğitim uygulamaları',[
+    [21,346,782,86,'Muaf uygulama ekle','Kurallardan muaf tutacağınız uygulamayı seçin.'],
+    [21,827,782,86,'Eğitim uygulaması ekle','Eğitim için kullanılacak uygulamayı seçin.']
+  ]);
+  source('android-web','ekranlar/android-web.png',824,986,[0,0,824,986],'Web filtresi');
+  A('web','android-web','Web filtresi',[
+    [689,381,118,78,'Web filtresi açık','Filtreyi açın. Android yerel VPN izni isterse açıklamayı okuyun ve onaylayın.'],
+    [689,493,118,78,'Güvenli arama','Arama sonuçlarını filtrelemek için bu anahtarı açın.'],
+    [21,703,782,142,'Alan adı','Yalnız alan adını girin. Örneğin example.com yazın.'],
+    [21,863,782,86,'Siteyi engelle','Alan adını kontrol edin. Ardından bu düğmeye dokunun.']
+  ]);
+  source('android-kazanc','ekranlar/android-kazanc.png',824,1599,[0,0,824,1599],'Soru sistemi ve günlük sınırlar');
+  A('odul yanlis','android-kazanc','Soru sistemi ve günlük sınırlar',[
+    [689,104,118,78,'Soru çözerek süre kazanma açık','Sorular gelmiyorsa önce soru sisteminin açık olduğunu kontrol edin.'],
+    [21,258,782,122,'Gereken doğru sayısı','Bir dakika kazanmak için gereken doğru sayısını yazın.'],
+    [21,436,782,122,'Günlük kazanılabilir üst sınır','Bir günde sorulardan kazanılabilecek toplam dakikayı girin.'],
+    [21,614,782,122,'Günlük soru üst sınırı','Günlük soru sayısını belirleyin.'],
+    [21,792,782,122,'Ceza için üst üste yanlış','Kaç yanlışta ceza uygulanacağını yazın. 0 ile kapatılır.'],
+    [21,970,782,122,'Yanlış cezası','Ceza uygulandığında düşülecek dakikayı yazın.'],
+    [689,1122,118,78,'Soru başına süre sınırı','Her soru için süre sınırı istiyorsanız bu anahtarı açın.'],
+    [689,1469,118,78,'Dünkü ortalamaya göre ödül ve ceza','Dünkü ortalamayı kullanmak için bu anahtarı açın.']
+  ]);
+  source('android-matematik','ekranlar/android-matematik.png',824,343,[0,0,824,343],'Otomatik matematik soruları');
+  A('odul','android-matematik','Otomatik matematik soruları',[
+    [689,106,118,78,'Otomatik üret','Matematik sorusu üretmek için açın. Yalnız kendi soru bankanızı kullanmak için kapatın.'],
+    [21,230,421,70,'Soru zorluğu','Kolay, Orta veya Zor seçeneklerinden birini seçin.']
+  ]);
+  source('android-sinav','ekranlar/android-sinav.png',824,1220,[0,0,824,1220],'Deneme sınavı ve programı');
+  A('sinav','android-sinav','Deneme sınavı ve programı',[
+    [689,114,118,78,'Deneme sınavını etkinleştir','Deneme sınavını açın. Süre ve soru adedini belirleyip kaydedin.'],
+    [21,268,782,122,'Süre','Sınav süresini dakika olarak yazın.'],
+    [21,446,782,122,'Soru sayısı','En az bir soru olacak şekilde soru adedini girin.'],
+    [21,925,782,142,'Tarih ve saat','Programlanmış sınavlar bölümünde gelecekteki boş bir saati ekrandaki biçimle girin.'],
+    [21,1085,782,86,'Sınav ekle','Tarihi ve saati kontrol ettikten sonra sınavı programa ekleyin.']
+  ]);
+  source('android-lgs','ekranlar/android-lgs.png',824,565,[0,0,824,565],'LGS denemesi');
+  A('sinav oturum','android-lgs','LGS denemesi',[
+    [21,37,782,204,'LGS denemesi','Deneme sınavının altında bu bölümü bulun. Form ve kapsam seçenekleri için önce LGS deneme paketini Kütüphane’den içe aktarın. Örnekte paket yüklü değil.']
+  ]);
+  source('android-pin','ekranlar/android-pin.png',824,530,[0,0,824,530],'Ebeveyn PIN’i');
+  A('pin','android-pin','Ebeveyn PIN’i',[
+    [21,93,782,142,'Yeni PIN','En az dört haneli yeni ebeveyn PIN’inizi girin.'],
+    [21,245,782,142,'Yeni PIN (tekrar)','PIN’i doğrulamak için aynı rakamları yeniden yazın.'],
+    [21,413,782,86,'Kaydet','İki girişi kontrol edip kaydedin.']
+  ]);
+  source('android-durum','ekranlar/android-durum.png',824,1040,[0,0,824,1040],'Koruma ve uygulamadan çıkış');
+  A('koruma','android-durum','Koruma ve uygulamadan çıkış',[
+    [21,459,782,86,'Korumayı başlat','Örnekte koruma durdurulmuş. Takip ve kısıtlamaları yeniden başlatmak için bu düğmeyi kullanın.'],
+    [21,914,782,102,'Uygulamadan çık','Bu düğme ekranları kapatır. Koruma zaten çalışıyorsa arka planda devam eder.']
+  ]);
+  source('android-balon','ekranlar/android-balon.png',824,710,[0,0,824,710],'Yüzen süre baloncuğu');
+  A('gorunum','android-balon','Yüzen süre baloncuğu',[
+    [689,289,118,78,'Baloncuğu göster','Kalan süreyi ekranda görmek için bu anahtarı açın.'],
+    [657,499,146,86,'Üstte gösterme','İzin eksikse Düzelt’e dokunarak Android ayarlarına gidin.']
+  ]);
+  source('android-mola','ekranlar/android-mola.png',824,940,[0,0,824,940],'İyi oluş');
+  A('gorunum','android-mola','İyi oluş',[
+    [689,287,118,78,'Yumuşak iniş','Süre bitimine yaklaşırken ekranın kademeli kararması için açın.'],
+    [21,433,782,122,'Kararma eşiği','Kararmanın kaç dakika önce başlayacağını girip Kaydet’e dokunun.'],
+    [689,815,118,78,'Göz molası hatırlatması','Mola hatırlatmalarını bu anahtardan açıp kapatın.']
+  ]);
+  source('android-egitim','ekranlar/android-egitim.png',824,975,[0,0,824,975],'Eğitim modu');
+  A('odak','android-egitim','Eğitim modu',[
+    [689,204,118,78,'Eğitim modu açık','Eğitim modu için bu anahtarı açın.'],
+    [21,350,782,122,'Eğitim için günlük tavan','Eğitim süresini dakika olarak girin. 0 sınırsızdır.'],
+    [21,528,782,122,'Dönüşüm oranı','Oyun süresine dönüştürülecek oranı yüzde olarak yazın. 0 dönüşümü kapatır.'],
+    [21,706,782,122,'Günlük bonus tavanı','Günde en çok kaç dakika kazanılabileceğini belirleyip kaydedin.']
+  ]);
+  source('android-koruma','ekranlar/android-koruma.png',824,1190,[0,0,824,1190],'Koruma modülleri');
+  A('koruma','android-koruma','Koruma modülleri',[
+    [21,316,782,86,'Kaldırma korumasını aç','Android’in cihaz yöneticisi açıklamasını inceleyip onaylayın.'],
+    [21,666,486,92,'Ayar bekçisi','Durumu buradan kontrol edin. Örnekte Ayar bekçisi kapalı.'],
+    [21,958,782,86,'Uygulama bilgilerini aç','Bu uyarı görünüyorsa önce uygulama bilgilerindeki izin açıklamalarını izleyin.'],
+    [21,1070,782,86,'Erişilebilirliği aç','Ayar bekçisi için erişilebilirlik ekranını açın. Android’in izin açıklamasını okuyun.']
+  ]);
+  source('android-izin','ekranlar/android-izin.png',824,815,[0,0,824,815],'İzin durumu');
+  A('koruma','android-izin','İzin durumu',[
+    [657,172,146,86,'Üstte gösterme','Kilit görünmüyorsa bu satırdaki Düzelt düğmesini kullanın.'],
+    [657,362,146,86,'Bildirim izni','Bildirimler için bu satırdaki Düzelt düğmesine dokunun.'],
+    [657,552,146,86,'Pil optimizasyonu muafiyeti','Pil ayarlarını incelemek için bu satırdaki Düzelt düğmesine dokunun.'],
+    [21,734,782,49,'Geliştirici seçenekleri ve USB','Bu satırda cihazın bildirdiği durumu okuyun.']
+  ]);
+  source('android-hafta','ekranlar/android-hafta.png',824,1778,[0,0,824,1778],'Haftalık tavan');
+  A('gunluk','android-hafta','Haftalık tavan',[
+    [689,291,118,78,'Haftalık tavan açık','Her güne ayrı dakika vermek için bu anahtarı açın.'],
+    [21,437,782,122,'Pazartesi','Pazartesi için toplam süreyi dakika olarak girin.'],
+    [21,615,782,122,'Salı','Salı için toplam süreyi dakika olarak girin.'],
+    [21,793,782,122,'Çarşamba','Çarşamba için toplam süreyi dakika olarak girin.'],
+    [21,971,782,122,'Perşembe','Perşembe için toplam süreyi dakika olarak girin.'],
+    [21,1149,782,122,'Cuma','Cuma için toplam süreyi dakika olarak girin.'],
+    [21,1327,782,122,'Cumartesi','Cumartesi için toplam süreyi dakika olarak girin.'],
+    [21,1505,782,122,'Pazar','Pazar için toplam süreyi dakika olarak girin.'],
+    [21,1653,782,86,'Kaydet','Yedi günü kontrol edip haftalık tavanın altındaki Kaydet’e dokunun.']
+  ]);
+  source('android-anlasma','ekranlar/android-anlasma.png',824,1661,[0,0,824,1661],'Aile anlaşması');
+  A('aile','android-anlasma','Aile anlaşması',[
+    [53,380,718,142,'Madde','Birlikte belirlediğiniz maddeyi yazın.'],
+    [53,528,718,142,'Neden','Bu maddeyi neden seçtiğinizi açıklayın.'],
+    [53,819,718,102,'Madde ekle','Gözden geçirme aralığını seçip maddeyi ekleyin.'],
+    [53,1136,718,142,'Sözünüz','Ebeveyn olarak kendi sözünüzü yazın.'],
+    [53,1284,718,102,'Söz ekle','Yazdığınız sözü anlaşmaya ekleyin.'],
+    [29,1478,766,102,'Anlaşmayı kaydet','En az bir madde ve bir ebeveyn sözü ekledikten sonra kaydedin.']
+  ]);
+  source('android-lig','ekranlar/android-lig.png',824,1144,[0,0,824,1144],'Aile ligi');
+  A('aile','android-lig','Aile ligi',[
+    [53,342,718,142,'Ligde görünen adın','Aile tablosunda görünecek adı yazın.'],
+    [53,494,676,214,'Süreni seç','Kendi günlük hedefinizi seçin.'],
+    [29,750,766,102,'Ligi güncelle','Çocuk cihazlarından son verileri almak ve aile tablosunu yenilemek için dokunun.']
+  ]);
+  W('cocuktan gorev','windows-gorevler','Görev listesindeki kayıtlar',[
+    [307,411,570,88,'Kitap görevi','Kitap başlığını ve varsa soruyu kontrol edin. Bu ebeveyn listesidir. Çocuk kendi görevinde Bitirdim veya Onaya gönder ile yanıt verir.'],
+    [307,326,470,72,'Ekran dışı görev','Görevin türü ve ödülü başlığın altında yazar. Çocuk kendi görev ekranında tamamlandığını bildirir.'],
+    [307,237,450,79,'Atanmış görev','İlgili görevi ve durumunu bulun. Kayıt için sunulan işlemler görevin durumuna göre değişir.'],
+    [307,202,587,33,'Bugün verilen ödül','Bugünkü toplamı kontrol edin. Sınırları değiştirmek için aynı sayfada Görev ayarları bölümüne kaydırın.']
+  ]);
+  W('calisma','windows-soru-coz','Çocuğun soru alanı',[
+    [248,221,1225,145,'Soru alanı','Örnekte normal bir metin sorusu var. Ses ve çözüm araçları soru türüne ve sürüme göre görünür.']
+  ],true);
+  A('tv','android-arkadas-oner','Ek özellikler · Aile TV',[
+    [987,556,174,114,'Aile TV','Ebeveyn telefonunda Aile TV’yi açın. Ardından eşleşmiş televizyonu seçin.']
+  ]);
+  A('kurulum','a-92','Profilde ek özellikler',[profile.extra],true);
+  // Aynı denetimi anlatan ek konulara, görseli ve işaretleri kopyalamadan bağla.
+  function also(os, topic, from, id) {
+    const route = maps[os][from].find(r=>r.id===id);
+    maps[os][topic].push({...route,steps:[]});
+  }
+  also('win','hediye','gunluk','windows-kurallar');
+  also('and','hediye','gunluk','limit');
+  also('and','odul','banka','soru-yeni');
+  also('and','cocuktan','aile','android-anlasma');
+  also('and','kurulum','gunluk','limit');
+  also('and','kurulum','bugun','android-panel');
+  also('and','mesaj','gonder','ev-190');
+  source('android-pin-giris','ekranlar/android-pin-giris.png',824,1630,[0,318,824,1000],'Ebeveyn paneli girişi');
+  A('pin','android-pin-giris','PIN kurtarma ekranını açın',[
+    [45,1150,734,102,'PIN’imi unuttum','Panel girişinde PIN’imi unuttum’a dokunun. Bu cihazın en son kurtarma kodunu ve eşleşen iki yeni PIN’i girin.']
   ]);
   return {sources,maps};
 })();
