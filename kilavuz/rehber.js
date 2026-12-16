@@ -21,7 +21,7 @@ const handbook = (() => {
   page('bugun','Bugünkü kullanım ve kalan süre','Bugün','Panel → Günlük özet',[
     ['Kalan zamanı okuyun','Bugünkü kullanım harcanan süreyi gösterir. Ek süre verildiyse toplam hak değişebilir. Bir oyun açılmıyorsa önce oyunun kendi limitini, sonra uyku saatini kontrol edin.'],
     ['Bugünkü kurallar','Bugünkü hak ve Soru çözerek kazandı değerlerini karşılaştırın. Süre havuzu birikimini ayrı okuyun. Kuralları değiştir ile planı düzenleyin. Sizi bekleyen bölümünden görevleri açın.','win'],
-    ['Hızlı işlemler','Uygulama limitleri altında Tümü ile listeye geçin. Yaklaşan program bir sonraki zaman aralığını gösterir. Cihazlarım altında bağlı cihazın çevrimiçi olup olmadığına bakın.','and'],
+    ['Hızlı işlemler','Hızlı işlemler bölümünden Zaman Yönetimi, Uygulama Yönetimi, Raporlar veya Öğrenme’yi açın. Uygulama sınırlarına bakmak için Uygulama Yönetimi’ne dokunun. Bağlı cihazları görmek için panelde Cihazlarım satırındaki Tümü’nü seçin.','and'],
     ['Hangi uygulamada ne kadar kaldı?', 'Toplam kullanım ile uygulama kullanımını ayrı okuyun. Örneğin 60 dakikalık günün 20 dakikasını 20 dakika sınırı olan bir oyunda geçiren çocuk için 40 dakika kalır. Oyun kendi sınırına ulaşmıştır.']
   ],{image:['windows-panel-bugun','android-panel'],video:['windows-ebeveyn-paneli','android-ebeveyn-paneli']});
   page('profil','Çocuk ve ebeveyn profilleri','Aile ve Profiller',prefs+' → Çocuk profili',[
@@ -37,8 +37,8 @@ const handbook = (() => {
     ['Soru çöz, süre kazan','Bu seçenek görünüyorsa soruyu açın, cevabı işaretleyin ve sonucu kontrol edin. Ebeveynin belirlediği doğru sayısına ulaşınca ek dakika kazanırsınız. Günlük ödül sınırı dolduysa başka soru çözmek o gün ek süre kazandırmaz.'],
     ['Biriken dakikaları kullanma','Kilit ekranında Havuzdan kullan seçeneği görünüyorsa gösterilen dakika miktarına bakıp seçin. Bakiye yetersizse, harcama tavanı dolduysa veya gece kilidi geçerliyse süre eklenmeyebilir.'],
     ['Önce görevlerini tamamla','Sıradaki sorumluluğu açın. Ödevi bitirin veya verilen işi tamamladığınızı bildirin. Ebeveyn onayı gerektiren bir işse onaydan sonra tekrar kontrol edin.'],
-    ['Yardım isteme','Ebeveynime geri bildirim gönder ekranında Yardıma ihtiyacım var, Görevimi tamamladım veya Bu kuralı konuşmak istiyorum seçeneğine dokunun. Alıcı cihazı seçip mesajınızı gönderin. Mesajlarım bölümünde yanıtı kontrol edin.','and'],
-    ['Geçici izin','Ebeveyn: PIN ile 5 dk izin ver görünüyorsa ebeveyn kendi PIN’ini girerek kısa süreli izin verebilir. Çocuk başka bir uygulamaya geçmek istiyorsa Ana ekrana dön’ü seçebilir.','and'],
+    ['Yardım isteme','Kilit ekranında Ebeveynime geri bildirim gönder’e dokunun. Alıcı cihazı seçin. Aileme mesajım alanına en fazla 500 karakter yazıp Gönder’e dokunun. Mesajlarım bölümünde yanıtı kontrol edin. Mesaj göndermek kilidi açmaz.','and'],
+    ['Geçici izin','Kilit ekranında Ebeveyn girişi’ne dokunup telefonu ebeveyne verin. Ebeveyn, PIN ile 5 dk izin ver bölümünde PIN’ini girip Onayla’ya dokunur. Ortak telefonlarda bu işlem ebeveyn oturumunu açabilir. İzin gerekmiyorsa Ana ekrana dön’ü seçin.','and'],
     ['Ebeveyn girişi','Kilit ekranında ebeveyn kendi PIN’iyle açabilir. Yeniden kilitlenme süresini Kurallar → Uyku saati bölümünde belirleyin. Bilgisayarı Kapat düğmesi bilgisayarı kapatır.','win']
   ],{image:['windows-soru-coz','android-cocuk-ana']});
   group = 'Süre ve sınırlar';
@@ -86,7 +86,7 @@ const handbook = (() => {
   page('web','Web filtresi ve güvenli arama','Uygulama ve internet → Web filtresi',rules+' → Web filtresi',[
     ['Bir siteyi engelleyin','Web filtresini açın. Engelli siteler alanına yalnız alan adını girin, örneğin example.com. Ekle veya Siteyi engelle ile listeye alın. Geri almak için ilgili satırı kaldırın ve kaydedin.'],
     ['Güvenli arama','Önce web filtresini, ardından Güvenli arama’yı açın. Tek bir alan adını engellemek istiyorsanız ayrıca Engelli siteler listesine ekleyin.'],
-    ['Site süre limitleri','Site ekle ile alan adını ve günlük dakika hakkını girin. Süre dolunca site gün sonuna kadar kapanır. Tamamen yasaklı bir siteye süre tanımlarken engelli listesini de gözden geçirin.','win'],
+    ['Site süre limitleri','Site adresini girip Site ekle’ye basın. Yeni satırda eksi ve artı ile günlük dakika sınırını ayarlayıp kaydedin. Süre dolunca site gün sonuna kadar kapanır. Site tamamen engellenmişse engelli listesini de kontrol edin.','win'],
     ['Tarayıcı beyaz listesi','İzin verilen tarayıcıları seçin, sonra beyaz listeyi etkinleştirip kaydedin. Kullanılmasını istediğiniz tarayıcının listede kaldığını kontrol edin.','win'],
     ['Web filtresi VPN’i','Bilgilendirmeyi okuyup kabul ediyorsanız Android’in bağlantı isteğini onaylayın. Filtre çalışmıyorsa başka bir VPN’in etkin olup olmadığına ve AliKa’nın filtre durumuna bakın.','and']
   ]);
@@ -102,7 +102,7 @@ const handbook = (() => {
     ['Günlük ödül ve soru sınırı','Günde en fazla kazanılan süreyi dakika olarak girin. Ödül tavanı 5 dakika ise 12 doğruyla hesaplanan 6 dakikanın en fazla 5’i eklenir. Günlük soru üst sınırı ise kaç soru çözülebileceğini belirler.'],
     ['Soru gelmiyorsa','Soru bankasındaki dersleri ve işlenen konu seçimini kontrol edin. Otomatik matematik sorularını açarak hazır soru olmadan da işlem soruları üretebilirsiniz.'],
     ['Matematik zorluğu','Sorular → Otomatik matematik soruları üret kutusunu açıp zorluğu seçin. Günlük en fazla soru alanında 0, soru adedini sınırsız bırakır. Kaydet’i seçin.','win'],
-    ['Şans Çarkı','İsterseniz Şans çarkını aç seçeneğini etkinleştirin. Çocuk Odam ekranından erişir. Çevirme başına ALTIN maliyeti, günlük hak, ödüller ve olasılıklar ekranda gösterilir.','and']
+    ['Şans Çarkı','ALTIN özelliği olan sürümlerde Şans çarkını aç anahtarını açıp Kaydet’e dokunun. Çocuk Odam ekranında ücreti ve kalan hakkı kontrol edip Çevir’e dokunur. Bu özellik mevcut sürümde gizli. Görsel, test ortamında açılan özelliği gösterir.','and']
   ],{image:['windows-soru-coz','android-odul-kurali']});
   page('yanlis','Soru süresi, yanlışlar ve ortalama','Sorular → Soru ayarları',quiz+' → Soru sistemi',[
     ['Soru başına süre sınırı','Süre sınırını açın ve saniye girin. Okuma süresi yetmiyorsa değeri artırın veya sayacı kapatın.'],

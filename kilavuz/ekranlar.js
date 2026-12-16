@@ -1472,5 +1472,836 @@ const pictureGuide = (() => {
     [0,1073,824,96,'D · Defter','Dinleme ve kayıt adımlarından sonra yanıtın “Defter” ise bu şıkkı seç.']
   ]);
 
+  // Test profilleriyle alınan ayar ekranları. Koordinatlar özgün piksellerdir.
+  W('kurulum', 'windows-panel-bugun', 'Bugünkü hakkı okuyun', [
+    [303,137,231,84,'Kullanılan süre','Bugün harcanan süre burada görünür.'],
+    [1017,136,137,82,'Kalan süre','Çocuğun bugün kullanabileceği dakikaya bakın.'],
+    [304,435,205,105,'Soru ödülü','Soruyla kazanılan dakikayı ve doğru sayısını birlikte okuyun.'],
+    [747,435,214,105,'Doğru cevap oranı','Doğru sayısını toplam soru sayısıyla karşılaştırın.'],
+    [973,435,186,109,'En çok açılanlar','Bugün en çok kullanılan uygulamalar bu kartta sıralanır.'],
+    [308,238,630,43,'Bugünkü hak','Günlük planı, soruyla kazanılan süreyi ve üst sınırı bu satırda karşılaştırın.']
+  ]);
+
+  W('cocuk', 'ornek-win-cocuk-gorev', 'Çocuk ekranında bekleyen görevler', [
+    [30,95,151,52,'Tamamladım · kitap','Kitabı bitirdiğinde kendi kitabının altındaki düğmeye bas.'],
+    [30,264,151,52,'Tamamladım · ekran dışı','Görevi bitirince buraya bas. Ekran kullanımıyla ilgili soruyu yanıtla ve onayı bekle.']
+  ]);
+
+  W('esle', 'ak-82', 'Aileye katılın veya cihaz ekleyin', [
+    [1302,343,394,50,'Aileye Katıl','Aileye katılacak cihazda ilk düğmeyi kullanın.'],
+    [1302,400,394,50,'Cihaz Ekle','Ebeveyn cihazında yeni bağlantı için ikinci düğmeyi seçin.']
+  ]);
+
+  W('destek', 'windows-kurallar', 'Günlük sınırı değiştirin', [
+    [18,132,212,48,'Kurallar','Aile panelinin solundan Kurallar’ı açın.'],
+    [935,298,210,48,'Her gün verilen süre','Eksi ile süreyi azaltın, artı ile artırın. Ortadaki değer günlük başlangıç hakkıdır.'],
+    [935,358,210,48,'Bir günde en fazla','Ödül ve havuz dahil üst sınırı bu satırdaki artı ve eksi ile ayarlayın.'],
+    [1083,463,61,40,'Haftalık tablo','Günler farklı olacaksa sağdaki anahtarı açın. Günleri düzenledikten sonra sayfanın aşağısındaki Kaydet’e basın.']
+  ]);
+
+  A('cocuk', 'ornek-and-kitap', 'Kitap bitişini bildir', [
+    [40,48,154,80,'Geri','Önceki ekrana dön.'],
+    [40,660,744,136,'Yanıtın','Kitabın adını kontrol et. Varsa bitiş sorusunu yanıtla.'],
+    [40,860,744,80,'Bitirdim · ebeveyne gönder','Kitabı bitirdiğini bildir. Ödül için ebeveyninin onayını bekle.']
+  ]);
+
+  A('destek', 'android-hafta', 'Haftalık tavan', [
+    [689,291,118,78,'Haftalık tavan açık','Her güne ayrı dakika vermek için bu anahtarı açın.'],
+    [21,437,782,122,'Pazartesi','Pazartesi için toplam süreyi dakika olarak girin.'],
+    [21,615,782,122,'Salı','Salı için toplam süreyi dakika olarak girin.'],
+    [21,793,782,122,'Çarşamba','Çarşamba için toplam süreyi dakika olarak girin.'],
+    [21,971,782,122,'Perşembe','Perşembe için toplam süreyi dakika olarak girin.'],
+    [21,1149,782,122,'Cuma','Cuma için toplam süreyi dakika olarak girin.'],
+    [21,1327,782,122,'Cumartesi','Cumartesi için toplam süreyi dakika olarak girin.'],
+    [21,1505,782,122,'Pazar','Pazar için toplam süreyi dakika olarak girin.'],
+    [21,1653,782,86,'Kaydet','Yedi günü kontrol edip haftalık tavanın altındaki Kaydet’e dokunun.']
+  ]);
+
+  source('ayar-win-dil', 'ekranlar/ayar-win-dil.png', 1020, 681, [0,0,1020,681], 'İlk açılış · Dil');
+  W('kurulum:1', 'ayar-win-dil', 'İlk açılış · Dil', [
+    [38,275,227,72,'Deutsch','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [277,275,227,72,'English','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [516,275,227,72,'Español','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [755,275,227,72,'Français','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [38,359,227,72,'日本語','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [277,359,227,72,'한국어','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [516,359,227,72,'Português (Brasil)','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [755,359,227,72,'Русский','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [38,443,227,72,'Türkçe','Panel ve çocuk ekranlarının dilini seçin. Ardından Devam’a basın.'],
+    [849,570,133,72,'Devam','Seçilen dille PIN adımına geçin.']
+  ]);
+
+  source('ayar-win-ilkpin', 'ekranlar/ayar-win-ilkpin.png', 1020, 704, [0,0,1020,704], 'Ebeveyn PIN’i');
+  W('kurulum pin', 'ayar-win-ilkpin', 'Ebeveyn PIN’i', [
+    [38,325,945,72,'PIN','Çocuğun bilmediği 4–12 rakam girin.'],
+    [38,466,945,72,'PIN tekrarı','Aynı sayıyı tekrar yazın.'],
+    [38,594,107,72,'Geri','Dil seçimine dönün.'],
+    [849,594,133,72,'Devam','PIN’i doğrulayıp kurtarma adımına geçin.']
+  ]);
+
+  source('ayar-win-kurtar', 'ekranlar/ayar-win-kurtar.png', 1020, 513, [0,0,1020,513], 'Kurtarma kodu');
+  W('kurulum pin', 'ayar-win-kurtar', 'Kurtarma kodu', [
+    [38,275,304,72,'Kurtarma kodu oluştur','Kodu oluşturup güvenli bir yere kaydedin.'],
+    [38,402,107,72,'Geri','Önceki adıma dönün.'],
+    [664,402,167,72,'Şimdilik atla','Kod oluşturmayı erteler. Daha sonra Güvenlik bölümünden oluşturabilirsiniz.'],
+    [849,402,133,72,'Devam','Kodu kaydettiğinizi onayladıktan sonra ilerleyin.']
+  ]);
+
+  source('ayar-win-bilgi', 'ekranlar/ayar-win-bilgi.png', 1020, 977, [0,0,1020,977], 'Rıza ve gizlilik');
+  W('kurulum:7', 'ayar-win-bilgi', 'Rıza ve gizlilik', [
+    [38,710,36,36,'Onay kutusu','Bilgilendirmeyi okuyun. Yalnız kabul ediyorsanız kutuyu işaretleyin.'],
+    [38,866,107,72,'Geri','Önceki adıma dönün.'],
+    [849,866,133,72,'Devam','Onay verdiyseniz kurulumu sürdürün.']
+  ]);
+
+  source('ayar-win-ileri', 'ekranlar/ayar-win-ileri.png', 1314, 552, [0,0,1314,552], 'Gelişmiş · Çocuk ve Kurallar');
+  W('bugun:6', 'ayar-win-ileri', 'Gelişmiş · Çocuk ve Kurallar', [
+    [1187,95,90,72,'Zaman Yönetimi','Günlere göre süreleri açın.'],
+    [1187,204,90,72,'Uygulamaları yönet','Engelleri ve uygulama sınırlarını açın.'],
+    [1187,314,90,72,'Kurallar','Kural ayarlarına geçin.'],
+    [1187,423,90,72,'Sınav','Sınav ayarlarını açın.']
+  ]);
+
+  source('ayar-win-arsiv', 'ekranlar/ayar-win-arsiv.png', 1314, 269, [0,0,1314,269], 'Çocuklar · Arşivlenmiş profil');
+  W('profil:12', 'ayar-win-arsiv', 'Çocuklar · Arşivlenmiş profil', [
+    [818,95,148,72,'Düzenle','Bu çocuğun adını ve profil bilgilerini inceleyin.'],
+    [978,95,135,72,'Geri Al','Arşivlenen profili etkin listeye döndürün.'],
+    [1125,95,151,72,'Kalıcı Sil','Yalnız kaydı kalıcı olarak kaldırmak istiyorsanız seçin. Bu işlem geri alınamaz.']
+  ]);
+
+  source('ayar-win-fazla', 'ekranlar/ayar-win-fazla.png', 1314, 444, [0,0,1314,444], 'Kurallar · Daha fazla seçenek');
+  W('bugun:10', 'ayar-win-fazla', 'Kurallar · Daha fazla seçenek', [
+    [1128,95,148,72,'Uygulama ve site sınırları','Uygulama ve internet sayfasını açın.'],
+    [1128,204,148,72,'Yanlış cevap kuralı','Sorular sayfasındaki yanlış cevap ayarlarına gidin.'],
+    [1128,314,148,72,'Yeni uygulamalar','Yeni kurulan uygulamalar için onay kuralını inceleyin.']
+  ]);
+
+  source('ayar-win-misafir', 'ekranlar/ayar-win-misafir.png', 1314, 468, [0,0,1314,468], 'Misafir modu · Başlatma');
+  W('takvim:3', 'ayar-win-misafir', 'Misafir modu · Başlatma', [
+    [965,222,72,72,'Süreyi azalt','Süreyi 15 dakika azaltın. En az 15 dakika seçebilirsiniz.'],
+    [1205,222,72,72,'Süreyi artır','Süreyi 15 dakika artırın. En fazla 720 dakika seçebilirsiniz.'],
+    [38,312,298,72,'Misafir modunu başlat','Etkin profili ve süreyi kontrol edip geçici arayı başlatın.'],
+    [348,312,283,72,'Misafir modunu bitir','Sayaç açıksa misafir modunu erken sonlandırıp normal plana dönün.']
+  ]);
+
+  source('ayar-win-sayac', 'ekranlar/ayar-win-sayac.png', 1314, 468, [0,0,1314,468], 'Misafir modu · Kalan süre');
+  W('takvim:7', 'ayar-win-sayac', 'Misafir modu · Kalan süre', [
+    [965,222,72,72,'Süreyi azalt','Süreyi 15 dakika azaltın. En az 15 dakika seçebilirsiniz.'],
+    [1205,222,72,72,'Süreyi artır','Süreyi 15 dakika artırın. En fazla 720 dakika seçebilirsiniz.'],
+    [38,312,298,72,'Misafir modunu başlat','Etkin profili ve süreyi kontrol edip geçici arayı başlatın.'],
+    [348,312,283,72,'Misafir modunu bitir','Sayaç açıksa misafir modunu erken sonlandırıp normal plana dönün.'],
+    [38,141,1239,63,'Bitiş saati ve kalan süre','Sayaç satırında normal kuralların ne zaman döneceğine bakın.']
+  ]);
+
+  source('ayar-win-havuz', 'ekranlar/ayar-win-havuz.png', 1314, 255, [0,0,1314,255], 'Kurallar · Süre havuzu');
+  W('havuz:1', 'ayar-win-havuz', 'Kurallar · Süre havuzu', [
+    [1193,38,84,72,'Süre havuzu','Devretmeyi açın. Bakiye sınırı ve saklama süresini okuyup Kurallar sayfasını kaydedin.']
+  ]);
+
+  source('ayar-win-site', 'ekranlar/ayar-win-site.png', 1314, 360, [0,0,1314,360], 'Site süre limitleri');
+  W('web:3', 'ayar-win-site', 'Site süre limitleri', [
+    [882,141,72,72,'Dakikayı azalt','Bu alan adı için günlük süreyi azaltın.'],
+    [1098,141,72,72,'Dakikayı artır','Bu siteye daha uzun süre tanıyın.'],
+    [1188,141,88,72,'Sil','Yalnız bu satırdaki süre sınırını kaldırır.'],
+    [38,249,1075,72,'Site adresi','Alan adını yazın. Örnekte example.org kullanılmıştır.'],
+    [1124,249,152,72,'Site ekle','Adresi listeye ekleyin. Ardından dakikayı ayarlayıp değişiklikleri kaydedin.']
+  ]);
+
+  source('ayar-win-program', 'ekranlar/ayar-win-program.png', 1314, 485, [0,0,1314,485], 'Uygulama seçimi');
+  W('oyun:7', 'ayar-win-program', 'Uygulama seçimi', [
+    [1151,39,124,72,'Kapat','Seçiciyi kapatıp listeye dönün.'],
+    [39,129,1013,72,'Uygulama ara','Programın adını veya dosya adını yazın.'],
+    [39,219,232,72,'Dosyadan (.exe)','Listede yoksa programın çalıştırılabilir dosyasını seçin.'],
+    [283,219,125,72,'Yenile','Bilgisayardaki uygulama listesini yeniden yükleyin.'],
+    [1163,354,106,72,'Ekle','Bu uygulamayı seçili listeye ekleyin. Süre sınırı koyuyorsanız dakikayı da düzenleyin.']
+  ]);
+
+  source('ayar-win-tarayici', 'ekranlar/ayar-win-tarayici.png', 1314, 363, [0,0,1314,363], 'Tarayıcı beyaz listesi');
+  W('web:4', 'ayar-win-tarayici', 'Tarayıcı beyaz listesi', [
+    [1193,38,84,72,'Beyaz liste','Seçtiğiniz tarayıcılara izin vermek için listeyi etkinleştirip kaydedin.'],
+    [38,253,301,72,'Microsoft Edge','Bu satır her zaman izinlidir ve kapatılamaz.'],
+    [350,253,301,72,'Firefox','Firefox kullanımına izin vermek için seçin.'],
+    [663,253,301,72,'Chrome','Chrome kullanımına izin vermek için seçin.']
+  ]);
+
+  source('ayar-win-iyi', 'ekranlar/ayar-win-iyi.png', 1314, 659, [0,0,1314,659], 'İyi Oluş ve Öğrenme');
+  W('gorunum:3,4,8,9', 'ayar-win-iyi', 'İyi Oluş ve Öğrenme', [
+    [1193,123,84,72,'Öğrenme kaydını aç','Çözülen soruları ve çalışmaları raporlarda kullanmak için açın.'],
+    [1193,249,84,72,'Yumuşak iniş','Ekranın süre sonuna doğru kararmasını etkinleştirin.'],
+    [965,348,72,72,'Eşiği azalt','Kararmayı süre sonuna yaklaştırın.'],
+    [1205,348,72,72,'Eşiği artır','Kararmanın daha erken başlamasını sağlayın.'],
+    [1193,457,84,72,'Göz molası hatırlatması','Düzenli göz molası hatırlatmalarını açın.'],
+    [965,547,72,72,'Aralığı azalt','Daha sık hatırlatma alın.'],
+    [1205,547,72,72,'Aralığı artır','İki hatırlatma arasındaki süreyi uzatın.']
+  ]);
+
+  source('ayar-win-erisim', 'ekranlar/ayar-win-erisim.png', 1314, 920, [0,0,1314,920], 'Cihaz ve mesajlar · Erişilebilirlik');
+  W('gorunum:5,7', 'ayar-win-erisim', 'Cihaz ve mesajlar · Erişilebilirlik', [
+    [1193,95,84,72,'Erişilebilirlik','Alttaki seçenekleri düzenlemek için açın.'],
+    [1193,231,84,72,'Disleksi dostu yazı tipi','Okumayı kolaylaştıran yazı tipini deneyin.'],
+    [1193,321,84,72,'Azaltılmış hareket','Geçişlerdeki hareketi azaltın.'],
+    [1193,411,84,72,'Yüksek kontrast','Metin ile arka plan arasındaki farkı artırın.'],
+    [1193,501,84,72,'Renk paleti','Göstergelerin renklerini daha kolay ayırt etmek için açın.'],
+    [1193,591,84,72,'Klavye odağı','Tab ile seçili denetimin görünmesini sağlayın.'],
+    [38,762,238,72,'%100','Normal boyutu kullanın.'],
+    [288,762,238,72,'%125','Metni ve pencereyi dörtte bir büyütün.'],
+    [538,762,238,72,'%150','Bir buçuk kat ölçeği deneyin.'],
+    [788,762,238,72,'%200','İki kat ölçek için seçin. Kaydettikten sonra programı yeniden başlatın.']
+  ]);
+
+  source('ayar-win-lisans', 'ekranlar/ayar-win-lisans.png', 1314, 732, [0,0,1314,732], 'Ayarlar · Lisans ve sürüm');
+  W('yedek:3', 'ayar-win-lisans', 'Ayarlar · Lisans ve sürüm', [
+    [38,175,138,72,'Satın al','Microsoft Store’daki satın alma sayfasını açın.'],
+    [188,175,257,72,'Yeniden kontrol et','Daha önce satın aldıysanız aynı mağaza hesabıyla lisansı yeniden sorgulayın.'],
+    [38,283,1239,72,'Erişim kodum var','Kod girişini açın.'],
+    [38,400,1239,72,'Erişim kodu','Size verilen AKY1 kodunun tamamını girin. Kodu başkalarıyla paylaşmayın.'],
+    [38,484,231,72,'Kodu etkinleştir','Kodu doğrulatın ve sonucu kontrol edin.']
+  ]);
+
+  source('ayar-win-satin', 'ekranlar/ayar-win-satin.png', 540, 929, [0,0,540,929], 'İlk açılış · Deneme süresi doldu');
+  W('yedek:5', 'ayar-win-satin', 'İlk açılış · Deneme süresi doldu', [
+    [38,374,465,72,'Satın al','Microsoft Store’daki satın alma sayfasını açın.'],
+    [38,464,465,72,'Yeniden kontrol et','Daha önce satın aldıysanız aynı mağaza hesabıyla lisansı yeniden sorgulayın.'],
+    [38,572,465,72,'Erişim kodum var','Kod girişini açın.'],
+    [38,689,465,72,'Erişim kodu','Size verilen AKY1 kodunun tamamını girin. Kodu başkalarıyla paylaşmayın.'],
+    [38,773,231,72,'Kodu etkinleştir','Kodu doğrulatın ve sonucu kontrol edin.']
+  ]);
+
+  source('ayar-win-kapat', 'ekranlar/ayar-win-kapat.png', 1314, 324, [0,0,1314,324], 'Programı Kapat');
+  W('koruma:11', 'ayar-win-kapat', 'Programı Kapat', [
+    [38,169,211,72,'AliKa’yı Kapat','Çalışan uygulamadan çıkış içindir. Yalnız panelden ayrılmak için Paneli kilitle’yi kullanın.']
+  ]);
+
+  source('ayar-win-sorular', 'ekranlar/ayar-win-sorular.png', 1314, 465, [0,0,1314,465], 'Sorular · Ödül ve günlük sınırlar');
+  W('odul:6', 'ayar-win-sorular', 'Sorular · Ödül ve günlük sınırlar', [
+    [1193,38,84,72,'Soru sistemi açık','Soru çözerek süre kazanmayı açın veya durdurun.'],
+    [965,174,72,72,'Doğru sayısını azalt','Bir dakika için daha az doğru cevap isteyin.'],
+    [1205,174,72,72,'Doğru sayısını artır','Bir dakika için en fazla 20 doğru isteyebilirsiniz.'],
+    [965,264,72,72,'Ödül tavanını azalt','Günlük dakika sınırını düşürün. Sıfır sınırı kaldırır.'],
+    [1205,264,72,72,'Ödül tavanını artır','Günlük ödül sınırını yükseltin.'],
+    [965,354,72,72,'Soru sınırını azalt','Günlük soru sayısını düşürün. Sıfır sınırı kaldırır.'],
+    [1205,354,72,72,'Soru sınırını artır','Günlük soru sayısını yükseltin.']
+  ]);
+
+  source('ayar-win-duzen', 'ekranlar/ayar-win-duzen.png', 1239, 1146, [0,0,1239,1146], 'Soru düzenleyicisi · Doğru şık');
+  W('banka:6', 'ayar-win-duzen', 'Soru düzenleyicisi · Doğru şık', [
+    [27,116,1185,72,'Ders','Sorunun dersini yazın.'],
+    [27,245,1185,131,'Soru','Soru metnini girin.'],
+    [45,448,36,36,'A doğru','Doğru yanıt A ise bu daireyi seçin.'],
+    [153,430,1059,72,'A seçeneği','A şıkkının metnini yazın.'],
+    [45,532,36,36,'B doğru','Doğru yanıt B ise bu daireyi seçin.'],
+    [153,514,1059,72,'B seçeneği','B şıkkının metnini yazın.'],
+    [45,616,36,36,'C doğru','Doğru yanıt C ise bu daireyi seçin.'],
+    [153,598,1059,72,'C seçeneği','C şıkkının metnini yazın.'],
+    [45,700,36,36,'D doğru','Doğru yanıt D ise bu daireyi seçin.'],
+    [153,682,1059,72,'D seçeneği','D şıkkının metnini yazın.'],
+    [45,784,36,36,'E doğru','Doğru yanıt E ise bu daireyi seçin.'],
+    [153,766,1059,72,'E seçeneği','E şıkkının metnini yazın.'],
+    [27,895,1185,98,'Açıklama','Doğru cevabın nedenini açıklayın.'],
+    [27,1044,133,72,'Kaydet','Tek bir doğru şıkkın seçildiğini doğrulayıp kaydedin.'],
+    [172,1044,136,72,'Vazgeç','Düzenleyiciyi kaydetmeden kapatın.']
+  ]);
+
+  source('ayar-win-toplu', 'ekranlar/ayar-win-toplu.png', 1314, 1680, [0,0,1314,1680], 'Toplu soru ekle');
+  W('banka:8 aktar', 'ayar-win-toplu', 'Toplu soru ekle', [
+    [56,354,1203,203,'Sabit bölüm','Çıktı biçimi için verilen kuralları koruyun.'],
+    [56,568,1203,164,'İstem metni','Ülke, sınıf ve ders bilgilerini kendi çalışmanıza göre düzenleyin.'],
+    [56,744,148,72,'Kopyala','Hazırladığınız istemi panoya alın.'],
+    [38,968,1239,72,'Konu','Gerekirse sorulara ortak bir konu yazın.'],
+    [38,1058,251,72,'Dosyadan yükle','Hazır dosyayı seçin.'],
+    [38,1148,1239,359,'Soruları yapıştır','Soru, şıklar ve doğru cevap bilgisini buraya yapıştırın.'],
+    [38,1570,129,72,'Önizle','Atlanan satırları inceleyin. Düzeltirseniz tekrar önizleyin.'],
+    [179,1570,211,72,'İçe aktar','Soru sayısı ve cevaplar doğruysa içe aktarın.'],
+    [402,1570,136,72,'Vazgeç','Toplu eklemeyi kapatın.']
+  ]);
+
+  source('ayar-win-sihir', 'ekranlar/ayar-win-sihir.png', 1314, 1398, [0,0,1314,1398], 'Soru bankamı hazırla · Kapsam');
+  W('banka:5 aktar', 'ayar-win-sihir', 'Soru bankamı hazırla · Kapsam', [
+    [39,233,1236,72,'Ülke','Müfredatın ülkesini belirleyin.'],
+    [39,374,84,72,'1. sınıf','Hedef sınıf 1 ise burayı seçin.'],
+    [135,374,84,72,'2. sınıf','Hedef sınıf 2 ise burayı seçin.'],
+    [231,374,84,72,'3. sınıf','Hedef sınıf 3 ise burayı seçin.'],
+    [327,374,84,72,'4. sınıf','Hedef sınıf 4 ise burayı seçin.'],
+    [423,374,84,72,'5. sınıf','Hedef sınıf 5 ise burayı seçin.'],
+    [519,374,84,72,'6. sınıf','Hedef sınıf 6 ise burayı seçin.'],
+    [615,374,84,72,'7. sınıf','Hedef sınıf 7 ise burayı seçin.'],
+    [711,374,84,72,'8. sınıf','Hedef sınıf 8 ise burayı seçin.'],
+    [807,374,84,72,'9. sınıf','Hedef sınıf 9 ise burayı seçin.'],
+    [903,374,84,72,'10. sınıf','Hedef sınıf 10 ise burayı seçin.'],
+    [999,374,84,72,'11. sınıf','Hedef sınıf 11 ise burayı seçin.'],
+    [1095,374,84,72,'12. sınıf','Hedef sınıf 12 ise burayı seçin.'],
+    [39,515,238,72,'Tek konu','Yalnız aşağıdaki konuyu kullanın.'],
+    [289,515,238,72,'Dersin tamamı','Seçilen dersin tamamını kapsayın.'],
+    [538,515,238,72,'Tüm dersler','Sınıfın tamamını kapsayın.'],
+    [39,655,1236,72,'Ders','Ders adını seçin veya yazın.'],
+    [39,796,1236,72,'Konu','Tek konu seçtiyseniz konuyu girin.'],
+    [39,936,84,72,'25 soru','Bankada 25 soru isteyin.'],
+    [135,936,84,72,'50 soru','Bankada 50 soru isteyin.'],
+    [231,936,84,72,'100 soru','Bankada 100 soru isteyin.'],
+    [327,936,84,72,'200 soru','Bankada 200 soru isteyin.'],
+    [39,1077,1236,72,'Banka adı','Listede tanıyacağınız bir ad verin.'],
+    [39,1242,396,72,'İstemi kopyala ve ChatGPT’yi aç','Seçimlerinizi doğrulayın. İstemi açılan sayfaya yapıştırın.'],
+    [447,1242,418,72,'İçerik kataloğu','Hazır içeriklere bakın.'],
+    [877,1242,136,72,'Vazgeç','Sihirbazı kapatın.']
+  ]);
+
+  source('ayar-win-bul', 'ekranlar/ayar-win-bul.png', 1314, 1488, [0,0,1314,1488], 'Soru bankası · Dosyayı doğrula');
+  W('banka aktar:7', 'ayar-win-bul', 'Soru bankası · Dosyayı doğrula', [
+    [39,233,1236,72,'Ülke','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,374,84,72,'1. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [135,374,84,72,'2. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [231,374,84,72,'3. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [327,374,84,72,'4. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [423,374,84,72,'5. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [519,374,84,72,'6. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [615,374,84,72,'7. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [711,374,84,72,'8. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [807,374,84,72,'9. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [903,374,84,72,'10. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [999,374,84,72,'11. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [1095,374,84,72,'12. sınıf','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,515,238,72,'Tek konu','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [289,515,238,72,'Dersin tamamı','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [538,515,238,72,'Tüm dersler','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,655,1236,72,'Ders','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,796,1236,72,'Konu','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,936,84,72,'25 soru','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [135,936,84,72,'50 soru','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [231,936,84,72,'100 soru','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [327,936,84,72,'200 soru','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,1077,1236,72,'Banka adı','Hazırlanan isteğin seçimleri kilitlidir. Dosyayı denetlemeden önce bu değeri kontrol edin.'],
+    [39,1242,391,72,'İndirilen dosyayı bul ve denetle','Bu istek için indirilen özgün ZIP dosyasını seçin.'],
+    [442,1242,378,72,'Tam bankayı kütüphaneye kur','Denetim tamamlandığında sayı ve konu doğruysa kurulumu onaylayın.'],
+    [833,1242,418,72,'İçerik kataloğu','Hazır içerikleri açın.'],
+    [39,1326,136,72,'Vazgeç','Kurulum yapmadan kapatın.']
+  ]);
+
+  source('ayar-win-ekle', 'ekranlar/ayar-win-ekle.png', 1314, 1382, [0,0,1314,1382], 'Kütüphane · İçerik Ekle');
+  W('aktar:1,2,3 banka', 'ayar-win-ekle', 'Kütüphane · İçerik Ekle', [
+    [1187,251,90,72,'Doğrulanmış içerik indir','Katalogdan ülke, sınıf ve ders seçin.'],
+    [1159,360,118,72,'Soru bankası hazırla','Kapsam ve soru sayısını belirlemek için Başla’ya basın.'],
+    [1119,533,157,72,'XLSX içe aktar','AliKa XLSX dosyasını seçin ve önizleyin.'],
+    [1119,642,157,72,'AliKa paketi','Doğrulanmış .alika dosyasını seçin.'],
+    [1119,752,157,72,'Belge veya kitap','PDF, EPUB veya metin dosyasını seçin.'],
+    [1094,925,182,72,'Şablon','Boş şablonu indirin.'],
+    [1119,1034,157,72,'Konu ve soru CSV','Birlikte hazırlanmış iki dosyayı seçin.'],
+    [1119,1144,157,72,'Hızlı soru CSV','Tek soru dosyasını doğrulayın.'],
+    [1084,1253,193,72,'Klasörü tara','Desteklenen içeriklerin bulunduğu klasörü seçin.']
+  ]);
+
+  source('ayar-win-zorluk', 'ekranlar/ayar-win-zorluk.png', 1314, 1449, [0,0,1314,1449], 'Ders Arşivi · Arama ve soru önizleme');
+  W('kutuphane:6', 'ayar-win-zorluk', 'Ders Arşivi · Arama ve soru önizleme', [
+    [38,38,107,72,'Geri','Bir üst düzeye çıkın.'],
+    [162,38,129,72,'Ders Arşivi','Arşivin başına dönün.'],
+    [304,38,139,72,'Matematik','Örnekte seçilen derse geri dönün.'],
+    [38,128,1239,72,'Ara','Ders, konu veya başlık arayın. Tüm kayıtları görmek için metni silin.'],
+    [38,262,238,72,'Tüm müfredatlar','Müfredat filtresini kaldırın.'],
+    [288,262,238,72,'MEB','Yalnız MEB müfredatını gösterin.'],
+    [38,505,238,72,'Tüm zorluklar','Zorluk filtresini kaldırın.'],
+    [288,505,238,72,'Zorluk 1','Yalnız 1. düzeydeki soruları gösterin.'],
+    [538,505,238,72,'Zorluk 2','Yalnız 2. düzeydeki soruları gösterin.'],
+    [788,505,238,72,'Zorluk 3','Yalnız 3. düzeydeki soruları gösterin.'],
+    [1038,505,238,72,'Zorluk 4','Yalnız 4. düzeydeki soruları gösterin.'],
+    [38,589,238,72,'Zorluk 5','Yalnız 5. düzeydeki soruları gösterin.'],
+    [1152,895,124,72,'Kapat','Soru önizlemesini kapatın.'],
+    [62,1263,175,72,'Hata bildir','İçerikteki yanlışı bildirin.'],
+    [249,1263,214,72,'Kaynağı kaldır','Kaynağı silmek istiyorsanız etkisini kontrol edin. Bu işlem filtreleri temizlemez.']
+  ]);
+
+  source('ayar-win-sinif', 'ekranlar/ayar-win-sinif.png', 1239, 852, [0,0,1239,852], 'Sınıflandırılmamış içerik');
+  W('kutuphane:8', 'ayar-win-sinif', 'Sınıflandırılmamış içerik', [
+    [0,142,1239,72,'Ülke kodu','Türkiye için TR girin.'],
+    [0,270,1239,72,'Müfredat','İlgili müfredatı yazın.'],
+    [0,399,1239,72,'Sınıf','Hedef sınıfı girin.'],
+    [0,527,1239,72,'Ders','İçeriğin ait olduğu dersi girin.'],
+    [0,656,1239,72,'Konu','Doğru konu adını yazın.'],
+    [0,740,133,72,'Kaydet','İçeriği arşive yerleştirin. Ardından ilgili konuyu kontrol edin.']
+  ]);
+
+  source('ayar-win-kitap', 'ekranlar/ayar-win-kitap.png', 1314, 530, [0,0,1314,530], 'Diğer İçerikler · Kitaplar ve paketler');
+  W('kutuphane:9', 'ayar-win-kitap', 'Diğer İçerikler · Kitaplar ve paketler', [
+    [38,374,166,72,'Oyun ekle','Desteklenen oyun paketini seçip onaydan önce içeriği inceleyin.']
+  ]);
+
+  source('ayar-win-arsivyedek', 'ekranlar/ayar-win-arsivyedek.png', 1314, 740, [0,0,1314,740], 'Kütüphane · Yedekleme');
+  W('kutuphane:2 yedek:4', 'ayar-win-arsivyedek', 'Kütüphane · Yedekleme', [
+    [38,204,630,72,'Ebeveyn PIN’i','İşlemi ebeveyn olarak doğrulayın.'],
+    [38,365,630,72,'Yedek parolası','Oluştururken yeni parola belirleyin. Geri yüklerken dosyanın parolasını girin.'],
+    [38,493,630,72,'Parola tekrarı','Yeni yedek için aynı parolayı yeniden girin.'],
+    [38,583,207,72,'Yedek oluştur','Kütüphanenin şifreli kopyasını kaydedin.'],
+    [257,583,170,72,'Geri yükle','Dosyayı seçip etkilenecek kayıtları kontrol edin.']
+  ]);
+
+  source('ayar-win-merkez', 'ekranlar/ayar-win-merkez.png', 1314, 432, [0,0,1314,432], 'Öğrenme Merkezi · Erişim');
+  W('ders calisma', 'ayar-win-merkez', 'Öğrenme Merkezi · Erişim', [
+    [1193,95,84,72,'Öğrenme Merkezi','Öğrenme özelliklerini etkinleştirin.'],
+    [1193,185,84,72,'Çocuk notları','Çocuğun kendi notunu eklemesine izin verin.'],
+    [1193,275,84,72,'Uyku saatinde ders','İzin verilen yaş grubunun ders erişimini düzenleyin.']
+  ]);
+
+  source('ayar-win-cihaz', 'ekranlar/ayar-win-cihaz.png', 1314, 863, [0,0,1314,863], 'Cihazlara işlem gönder · Ad değiştirme');
+  W('esle:9', 'ayar-win-cihaz', 'Cihazlara işlem gönder · Ad değiştirme', [
+    [38,267,301,91,'Hedef cihaz','Adını değiştireceğiniz eşleşmiş cihazı seçin.'],
+    [38,474,238,72,'Adını değiştir','Ad düzenleme işlemini seçin.'],
+    [38,598,1239,72,'Cihaz adını düzenle','Kolay tanınacak bir ad yazın.'],
+    [38,706,133,72,'Kaydet','Yeni adı kaydedip cihaz listesinde kontrol edin.']
+  ]);
+
+  source('ayar-win-sinav', 'ekranlar/ayar-win-sinav.png', 1314, 566, [0,0,1314,566], 'Planlı sınav · Başlama zamanı');
+  W('sinav:5', 'ayar-win-sinav', 'Planlı sınav · Başlama zamanı', [
+    [38,410,193,72,'Sınavı başlat','Tarihi, süreyi ve soru sayısını kontrol edip sınavı başlatın.'],
+    [242,410,207,72,'İptal','Yalnız bu sınavı iptal etmek için kullanın.']
+  ]);
+
+  source('ayar-win-gecmis', 'ekranlar/ayar-win-gecmis.png', 1314, 495, [0,0,1314,495], 'Tarama geçmişi');
+  W('rapor:2', 'ayar-win-gecmis', 'Tarama geçmişi', [
+    [38,153,110,72,'Tümü','Kaydedilen tüm başlıkları gösterin.'],
+    [160,153,177,72,'Yalnız video','Listeyi video kayıtlarına daraltın.'],
+    [38,340,229,72,'Geçmişi temizle','Yalnız kayıtları silmek istiyorsanız kullanın.']
+  ]);
+
+  source('ayar-win-istatistik', 'ekranlar/ayar-win-istatistik.png', 1314, 366, [0,0,1314,366], 'Başarı istatistiği');
+  W('rapor:8', 'ayar-win-istatistik', 'Başarı istatistiği', [
+    [38,210,226,72,'İstatistiği sıfırla','Konu başarı kayıtlarını sıfırlar. Soruları yeniden çözdürmek için Sorular bölümünü kullanın.']
+  ]);
+
+  source('ayar-win-karne', 'ekranlar/ayar-win-karne.png', 1314, 737, [0,0,1314,737], 'Çalışma planı · Karne ve Kapsül');
+  W('rapor:6,9', 'ayar-win-karne', 'Çalışma planı · Karne ve Kapsül', [
+    [1193,95,84,72,'Karne modülü aktif','Karne hazırlamayı açın.'],
+    [1193,185,84,72,'Tam ad göster','Paylaşım öncesinde adın görünürlüğünü kontrol edin.'],
+    [38,355,238,72,'Ekran süresi','Günlük süreleri karneye ekleyin.'],
+    [288,355,238,72,'Ders ve konu hedefi','Çalışma hedeflerini dahil edin.'],
+    [538,355,238,72,'Sınavlar','Sınav sonuçlarını dahil edin.'],
+    [965,445,72,72,'Ayı azalt','Kapsülün süresini bir ay kısaltın.'],
+    [1205,445,72,72,'Ayı artır','En çok 12 ay seçebilirsiniz.'],
+    [38,582,338,72,'Karneyi dışa aktar','Önce ayarları kaydedin. Sonra HTML dosyasını oluşturun.']
+  ]);
+
+  source('ayar-win-cikti', 'ekranlar/ayar-win-cikti.png', 1770, 1295, [190,0,1390,1240], 'Dışa aktarılan haftalık karne');
+  W('rapor:10', 'ayar-win-cikti', 'Dışa aktarılan haftalık karne', [
+    [260,35,1250,66,'Karne dönemi','Başlıkta haftalık, aylık veya yıllık dönemi okuyun.'],
+    [260,101,1250,39,'Ad bilgisi','Örnekte tam ad kapalı olduğu için yalnız baş harf görünür.'],
+    [260,148,1250,38,'Tarih','Karnenin oluşturulduğu tarihi kontrol edin.'],
+    [894,270,300,125,'Çalışılan gün','Dönemde kaç gün çalışıldığını okuyun.'],
+    [250,465,1270,340,'Günlük süreler','Grafikte tarih ve kullanım dakikalarını karşılaştırın.']
+  ]);
+
+  source('ayar-win-olay', 'ekranlar/ayar-win-olay.png', 1314, 305, [0,0,1314,305], 'Bildirimler · Olay saati ve ayrıntılar');
+  W('bildirim:1,2', 'ayar-win-olay', 'Bildirimler · Olay saati ve ayrıntılar', [
+    [38,38,125,72,'Yenile','Son kayıtları yükleyin. Kilit saatiyle olay saatini karşılaştırın.'],
+    [38,194,1239,72,'Teknik ayrıntılar','Seçilen olayın ayrıntısını açın.']
+  ]);
+
+  source('ayar-win-uyari', 'ekranlar/ayar-win-uyari.png', 1314, 258, [0,0,1314,258], 'Sistem uyarıları');
+  W('bildirim destek', 'ayar-win-uyari', 'Sistem uyarıları', [
+    [32,133,1248,98,'Tekrar ve son görülme','Aynı uyarının kaç kez oluştuğunu ve en son ne zaman görüldüğünü kontrol edin.']
+  ]);
+
+  source('ayar-win-yanit', 'ekranlar/ayar-win-yanit.png', 1314, 536, [0,0,1314,536], 'Çocuk geri bildirimleri');
+  W('destek bildirim', 'ayar-win-yanit', 'Çocuk geri bildirimleri', [
+    [745,152,230,72,'Okundu işaretle','Yalnız bu mesajı okundu olarak işaretleyin.'],
+    [988,152,134,72,'Yanıtla · kural','Bu mesaja cevap yazın.'],
+    [1134,152,143,72,'Temizle · kural','Yalnız bu kaydı kaldırın.'],
+    [988,272,134,72,'Yanıtla · ödev','Ödev mesajına cevap yazın.'],
+    [1134,272,143,72,'Temizle · ödev','Ödev bildirimini kaldırın.'],
+    [38,380,320,72,'Tümünü okundu işaretle','Okunmamış bildirimleri topluca işaretleyin.'],
+    [369,380,263,72,'Okunanları temizle','Okundu durumundaki kayıtları temizleyin.']
+  ]);
+
+  source('ayar-win-kisa', 'ekranlar/ayar-win-kisa.png', 370, 354, [0,0,370,354], 'Bildirim alanı · Kısa panel');
+  W('bugun:7', 'ayar-win-kisa', 'Bildirim alanı · Kısa panel', [
+    [328,25,21,31,'Kapat','Yalnız kısa paneli kapatın.'],
+    [32,101,89,29,'Bugünkü kullanım','Bugün geçen süreyi okuyun.'],
+    [206,184,36,26,'Koruma','Koruma durumunu kontrol edin.'],
+    [30,251,45,26,'Hedef','Planlanan günlük süreyi okuyun.'],
+    [180,251,78,26,'Kalan süre','Bugün kullanılabilecek süreyi görün.'],
+    [21,290,328,43,'Paneli Aç','Kuralları düzenlemek için ebeveyn girişini açın.']
+  ]);
+
+  source('ayar-win-kilit', 'ekranlar/ayar-win-kilit.png', 1160, 940, [0,0,1160,940], 'Günlük sınır · Çocuk kilit ekranı');
+  W('cocuk:1,3,7 havuz', 'ayar-win-kilit', 'Günlük sınır · Çocuk kilit ekranı', [
+    [474,257,600,74,'Kilit nedeni','Başlığı ve altındaki kuralı okuyun.'],
+    [474,390,600,26,'Neden kilitli?','Kilidin hangi kurala bağlı olduğunu kontrol edin.'],
+    [977,469,77,43,'Havuz bakiyesi','Biriken dakikaları okuyun.'],
+    [500,526,548,54,'Havuzdan 15 dk kullan','Bakiyeniz ve günlük harcama hakkınız yeterliyse süreyi kullanın.'],
+    [480,626,279,54,'Ders Çalış','Erişime açık dersleri ve görevleri bulun.'],
+    [789,626,279,54,'Aileme mesaj gönder','Kural hakkında ailenize yazın.'],
+    [1010,871,126,53,'Ebeveyn girişi','Ebeveyn kendi PIN’iyle giriş yapar.'],
+    [24,871,144,53,'Bilgisayarı Kapat','Bu düğme bilgisayarı kapatır. Devam etmek istiyorsanız kullanmayın.']
+  ]);
+
+  source('ayar-win-gorus', 'ekranlar/ayar-win-gorus.png', 620, 570, [0,0,620,510], 'Kilit ekranı · Aileme mesaj');
+  W('cocuktan:6 cocuk', 'ayar-win-gorus', 'Kilit ekranı · Aileme mesaj', [
+    [24,114,572,120,'Aileme mesaj','Sorunuzu en fazla 500 karakterle yazın.'],
+    [24,288,100,51,'Gönder','Mesajı eşleşmiş aile cihazına iletin.'],
+    [132,288,120,50,'Durumu yenile','Teslim durumunu ve yeni yanıtı kontrol edin.'],
+    [525,288,71,50,'Kapat','Kilit ekranına dönün.'],
+    [35,452,550,23,'Ebeveyn yanıtı','Gelen cevabı ilgili mesajın altında okuyun.']
+  ]);
+
+  source('ayar-win-konu', 'ekranlar/ayar-win-konu.png', 780, 480, [0,0,780,205], 'Okulda işlediklerim · Konu seçimi');
+  W('calisma:1', 'ayar-win-konu', 'Okulda işlediklerim · Konu seçimi', [
+    [15,15,750,50,'Sınıfın tamamı','Tüm sınıfın konularını kapsamak istiyorsanız işaretleyin.'],
+    [16,75,62,62,'Dersin tamamı','Bu dersteki bütün konuları seçin.'],
+    [78,81,686,50,'Dersi aç','Konu listesini açmak veya kapatmak için ders başlığına basın.'],
+    [32,138,732,50,'Kesirler','Yalnız işlediğiniz konuyu işaretleyin. Parantez içindeki sayı soru adedidir.']
+  ]);
+
+  source('ayar-win-plan', 'ekranlar/ayar-win-plan.png', 740, 395, [0,0,740,328], 'Sınav çalışma planı');
+  W('calisma:5', 'ayar-win-plan', 'Sınav çalışma planı', [
+    [497,24,147,50,'Planı düzenle','Mevcut planın süresini ve konularını değiştirin.'],
+    [656,24,61,50,'Sil','Yalnız bu planı kaldırmak istiyorsanız seçin.'],
+    [159,104,554,19,'Sınav adı','Sınavı tanıyacağınız bir ad girin.'],
+    [159,133,554,19,'Sınav tarihi','Sınav gününü ekrandaki biçimde yazın.'],
+    [159,162,554,19,'Günlük dakika','Her gün ayıracağınız çalışma süresini girin.'],
+    [159,191,554,19,'Konular','Ders ve konuyu aralarına eğik çizgi koyarak yazın.'],
+    [27,248,140,54,'Plan oluştur','Planı kaydedin. Ardından eksik içerik uyarılarını inceleyin.']
+  ]);
+
+  source('ayar-win-studio', 'ekranlar/ayar-win-studio.png', 820, 840, [0,0,820,840], 'Ders stüdyosu · Deneme sorusu');
+  W('calisma:6', 'ayar-win-studio', 'Ders stüdyosu · Deneme sorusu', [
+    [708,10,92,55,'Kapat','Soru penceresini kapatın.'],
+    [41,154,143,53,'Konudan hatırlat','Soruyu yanıtlamadan önce ders ipucunu okuyun.'],
+    [92,226,662,55,'A · 1/4','A seçeneğini işaretleyin.'],
+    [92,297,662,55,'B · 2/4','B seçeneğini işaretleyin.'],
+    [92,368,662,55,'C · 3/4','C seçeneğini işaretleyin.'],
+    [92,439,662,55,'D · 4/4','D seçeneğini işaretleyin.'],
+    [24,767,156,59,'Önceki aşama','Bir önceki çalışma ekranına dönün.'],
+    [606,765,190,63,'Cevabı kontrol et','Şıkkı seçtikten sonra yanıtı denetleyin.']
+  ]);
+
+  source('ayar-win-not', 'ekranlar/ayar-win-not.png', 570, 370, [0,0,570,370], 'Notlarım');
+  W('calisma', 'ayar-win-not', 'Notlarım', [
+    [18,64,534,197,'Not metni','Dersle ilgili kısa notunuzu yazın.'],
+    [411,300,141,56,'Notu kaydet','Yazıyı saklayıp çalışma defterinden kontrol edin.']
+  ]);
+
+  source('ayar-win-defter', 'ekranlar/ayar-win-defter.png', 890, 710, [0,0,890,710], 'Çalışma Defterim');
+  W('calisma', 'ayar-win-defter', 'Çalışma Defterim', [
+    [788,13,83,53,'Kapat','Defteri kapatın.'],
+    [663,270,169,54,'Defterden çıkar','Kaydedilen örneği kaldırın.'],
+    [658,337,174,54,'Örneğin dersini aç','Örneğin bağlı olduğu derse dönün.'],
+    [43,499,170,52,'Notun dersini aç','Notun kaydedildiği derse gidin.'],
+    [703,499,131,52,'Notu kaldır','İlgili notu silmek için seçin.'],
+    [43,653,170,52,'Yer iminin dersini aç','Kaydedilen ders adımına dönün.'],
+    [671,653,163,52,'Yer imini kaldır','İlgili yer imini listeden çıkarın.']
+  ]);
+
+  source('ayar-win-odak', 'ekranlar/ayar-win-odak.png', 450, 320, [62,0,326,245], 'Çocuk ekranı · Odak oturumu');
+  W('calisma:7 odak', 'ayar-win-odak', 'Çocuk ekranı · Odak oturumu', [
+    [167,64,115,50,'Geçen süre','Oturum süresini ödül koşuluyla karşılaştırın.'],
+    [135,166,180,48,'Odağı Bitir','Oturumu bitirir. Erken bitirirseniz ödül alamayabilirsiniz.']
+  ]);
+
+  source('ayar-win-detay', 'ekranlar/ayar-win-detay.png', 790, 423, [0,0,555,349], 'Klasik panel · Süre Havuzu');
+  W('havuz:6', 'ayar-win-detay', 'Klasik panel · Süre Havuzu', [
+    [15,68,101,24,'Süre Havuzu','Kullanılmayan süreyi biriktirmeyi açın.'],
+    [275,134,80,28,'Günlük kazanma','Bir günde birikebilecek dakika miktarını yazın.'],
+    [275,166,80,28,'Günlük harcama','Bir günde harcanabilecek dakika miktarını yazın.'],
+    [275,198,80,28,'Bakiye tavanı','Toplam birikim sınırını belirleyin.'],
+    [275,230,80,28,'Son kullanma süresi','Birikimin kaç gün saklanacağını yazın.'],
+    [15,294,120,28,'Kaydet','Dört sınırı kontrol edip kaydedin.']
+  ]);
+
+  source('ayar-win-yonet', 'ekranlar/ayar-win-yonet.png', 835, 370, [0,0,835,222], 'Öğrenme Merkezi · Planlar ve özel notlar');
+  W('ders:9', 'ayar-win-yonet', 'Öğrenme Merkezi · Planlar ve özel notlar', [
+    [728,63,89,28,'Planı düzenle','Çalışma planının günlük süresini düzenleyin.'],
+    [662,63,60,28,'Planı sil','Seçilen planı kaldırır.'],
+    [747,169,70,28,'İncele','Bu çocuğun notunu açın.'],
+    [681,169,60,28,'Notu sil','Yalnız seçilen özel notu kaldırır.']
+  ]);
+
+  source('ayar-win-carkayar', 'ekranlar/ayar-win-carkayar.png', 800, 255, [0,0,560,202], 'Şans Çarkı · Destekleyen sürümler');
+  W('odul:8', 'ayar-win-carkayar', 'Şans Çarkı · Destekleyen sürümler', [
+    [30,61,162,24,'Şans Çarkı’nı etkinleştir','ALTIN özelliği bulunan sürümlerde çarkı açın.'],
+    [30,156,120,28,'Kaydet','Çevirme ücretini ve kalan hakkı kontrol edip kaydedin.']
+  ]);
+
+  source('ayar-win-cark', 'ekranlar/ayar-win-cark.png', 450, 604, [0,0,450,535], 'Şans Çarkı · Örnek çocuk ekranı');
+  W('odul', 'ayar-win-cark', 'Şans Çarkı · Örnek çocuk ekranı', [
+    [16,12,67,28,'ALTIN','Çevirme ücretine yetecek bakiye var mı kontrol edin.'],
+    [393,12,41,28,'Kalan hak','Bugünkü çevirme hakkını okuyun.'],
+    [135,420,180,48,'ÇEVİR','Gösterilen ücret karşılığında bir çevirme başlatın.']
+  ]);
+
+  source('ayar-win-pin', 'ekranlar/ayar-win-pin.png', 320, 105, [0,0,320,105], 'Klasik panel · PIN kurtarma');
+  W('pin:6,7', 'ayar-win-pin', 'Klasik panel · PIN kurtarma', [
+    [63,26,194,19,'Kurtarma kodu','Bu bilgisayara ait 32 karakterlik kodu girin. Kodunuzu kimseyle paylaşmayın.'],
+    [75,55,80,26,'OK','Yeni PIN girişine ilerleyin ve yeni PIN’i iki kez yazın.'],
+    [165,55,80,26,'Cancel','Kodunuz yoksa işlemi veri kaybetmeden kapatın.']
+  ]);
+
+  source('ayar-win-kaldir', 'ekranlar/ayar-win-kaldir.png', 600, 285, [0,0,600,187], 'Klasik panel · Kaldırma onayı');
+  W('koruma:4', 'ayar-win-kaldir', 'Klasik panel · Kaldırma onayı', [
+    [20,60,540,24,'Yerel verileri de sil','Verileri korumak istiyorsanız boş bırakın. İşaretlerseniz kayıtlarınız da silinir.'],
+    [460,134,120,28,'Vazgeç','Kaldırmayı başlatmadan geri dönün.'],
+    [250,134,200,28,'Yönetici onayıyla kaldır','Yedeğinizi kontrol ettikten sonra kaldırma talebine devam edin.']
+  ]);
+
+  source('ayar-and-plan', 'ekranlar/ayar-and-plan.png', 824, 2540, [0,568,824,1412], 'Abonelik · Test teklifleri');
+  A('abonelik:1', 'ayar-and-plan', 'Abonelik · Test teklifleri', [
+    [88,1098,648,80,'Aylık','Aylık teklifin güncel fiyatını ve yenileme tarihini Google Play’de kontrol edin.'],
+    [88,1210,648,80,'Yıllık','Yıllık teklifi açın. Görseldeki teklifler test verisidir.'],
+    [88,1330,648,80,'Ücretsiz erişim kodu','AliKa’nın verdiği kodunuz varsa bu pencereyi açın.'],
+    [88,1450,648,80,'Satın almayı geri yükle','Satın aldığınız Google Play hesabıyla tekrar deneyin.'],
+    [88,1562,648,80,'Aile aboneliğine katıl','Mevcut aile aboneliğine katılın.'],
+    [201,1674,422,80,'Uygulama inceleme erişimi','Yalnız inceleme kodu verilen kişiler içindir.']
+  ]);
+
+  source('ayar-and-kod', 'ekranlar/ayar-and-kod.png', 824, 784, [0,0,824,784], 'Ücretsiz aile lisansı');
+  A('abonelik:4', 'ayar-and-kod', 'Ücretsiz aile lisansı', [
+    [48,456,728,136,'Erişim kodu','Size verilen tek kullanımlık kodu girin.'],
+    [295,648,145,80,'Vazgeç','Kodu kullanmadan kapatın.'],
+    [456,648,320,80,'Kodu etkinleştir','Doğrulamayı başlatın. Sonucu bekleyin.']
+  ]);
+
+  source('ayar-and-ozet', 'ekranlar/ayar-and-ozet.png', 824, 2540, [0,1240,824,425], 'Bugünün özeti · Bonus süre');
+  A('bugun:9', 'ayar-and-ozet', 'Bugünün özeti · Bonus süre', [
+    [56,1422,712,80,'Süre ekle','Bu güne ek süre tanımlayın.'],
+    [56,1534,712,80,'Bonusu sıfırla','Bugünkü ek dakikalar için onay penceresini açar.']
+  ]);
+
+  source('ayar-and-sifir', 'ekranlar/ayar-and-sifir.png', 824, 432, [0,0,824,432], 'Bonus sıfırlama onayı');
+  A('bugun', 'ayar-and-sifir', 'Bonus sıfırlama onayı', [
+    [326,296,145,80,'Vazgeç','Bugünkü bonusu değiştirmeden dönün.'],
+    [487,296,289,80,'Bonusu sıfırla','Verilen ve kazanılan bonusları birlikte sıfırlar.']
+  ]);
+
+  source('ayar-and-uygsure', 'ekranlar/ayar-and-uygsure.png', 824, 4500, [0,2240,824,290], 'Bugünün özeti · Uygulama başına');
+  A('bugun:4', 'ayar-and-uygsure', 'Bugünün özeti · Uygulama başına', [
+    [50,2350,724,64,'Kelime oyunu · 20 dk','Bu satır yalnız ilgili uygulamanın kullanımını gösterir. Günlük toplamdan ayrı değerlendirin.'],
+    [50,2423,724,64,'Okuyucu · 10 dk','İkinci uygulamanın kendi süresini okuyun.']
+  ]);
+
+  source('ayar-and-kilit', 'ekranlar/ayar-and-kilit.png', 824, 2540, [0,1000,824,1530], 'Çocuk ekranı · Süre doldu');
+  A('cocuk', 'ayar-and-kilit', 'Çocuk ekranı · Süre doldu', [
+    [80,1520,664,112,'Ana ekrana dön','Başka bir izinli uygulamaya geçin.'],
+    [80,1664,664,112,'Ebeveynime geri bildirim gönder','Mesaj yazma ekranını açın.'],
+    [501,2380,243,96,'Ebeveyn girişi','PIN girişi için telefonu ebeveyne verin.']
+  ]);
+
+  source('ayar-and-izinpin', 'ekranlar/ayar-and-izinpin.png', 824, 2540, [0,795,824,955], 'Ebeveyn girişi · Geçici izin');
+  A('cocuk:6', 'ayar-and-izinpin', 'Ebeveyn girişi · Geçici izin', [
+    [80,1290,664,136,'PIN','Ebeveyn kendi PIN’ini girer. Bu örnekte izin beş dakikadır.'],
+    [80,1450,664,112,'Onayla','PIN’i doğrulayıp geçici izin verin.'],
+    [80,1586,664,112,'Vazgeç','Süre vermeden kilit ekranına dönün.']
+  ]);
+
+  source('ayar-and-yardim', 'ekranlar/ayar-and-yardim.png', 824, 2540, [0,24,824,1336], 'Çocuk ekranı · Aileme mesaj');
+  A('cocuk:5', 'ayar-and-yardim', 'Çocuk ekranı · Aileme mesaj', [
+    [64,72,116,80,'Geri','Mesajı göndermeden geri dönün.'],
+    [64,475,359,64,'Alıcı cihaz','Ulaşmak istediğiniz eşleşmiş aile cihazını seçin.'],
+    [64,579,696,288,'Aileme mesajım','İsteğinizi en fazla 500 karakterle anlatın.'],
+    [64,891,696,112,'Gönder','Mesajı seçtiğiniz cihaza iletin. Göndermek kilidi açmaz.'],
+    [64,1035,696,80,'Soru çöz, süre kazan','Uygunsa sorulara geçin.'],
+    [64,1187,184,49,'Mesajlarım','Gönderilen mesajların durumunu ve yanıtı buradan kontrol edin.']
+  ]);
+
+  source('ayar-and-odak', 'ekranlar/ayar-and-odak.png', 824, 2540, [0,36,824,720], 'Odak sürüyor');
+  A('calisma:7 odak', 'ayar-and-odak', 'Odak sürüyor', [
+    [32,595,760,112,'Odağı bitir','Oturumu sonlandırmadan önce geçen sürenin ödüle yettiğini kontrol edin.']
+  ]);
+
+  source('ayar-and-konular', 'ekranlar/ayar-and-konular.png', 824, 2540, [0,0,824,560], 'Konularımı seç · Sınıf, ders ve ünite');
+  A('calisma:11', 'ayar-and-konular', 'Konularımı seç · Sınıf, ders ve ünite', [
+    [688,48,104,64,'Sınıfın tamamı','Sınıfın bütün konularını tek seferde işaretlemek için açın.'],
+    [144,152,646,96,'Dersi aç','Ders adına dokunarak üniteleri açın.'],
+    [72,176,48,48,'Dersin tamamı','Bu dersteki tüm konuları kapsayın.'],
+    [88,272,48,48,'Ünite','Yalnız bu üniteyi işaretleyin.'],
+    [120,368,48,48,'Kesirler','12 soru içeren bu konuyu tek başına seçin.'],
+    [120,464,48,48,'Çarpanlar','8 soru içeren bu konuyu seçin.']
+  ]);
+
+  source('ayar-and-carkayar', 'ekranlar/ayar-and-carkayar.png', 824, 2540, [0,0,824,597], 'Şans Çarkı · Destekleyen sürümler');
+  A('odul:5', 'ayar-and-carkayar', 'Şans Çarkı · Destekleyen sürümler', [
+    [664,258,104,64,'Şans çarkını aç','ALTIN desteği olan sürümlerde çarkı açın.'],
+    [56,464,712,80,'Kaydet','Ücreti ve günlük hakkı okuyup ayarı kaydedin.']
+  ]);
+
+  source('ayar-and-cark', 'ekranlar/ayar-and-cark.png', 824, 2540, [0,0,824,900], 'Şans Çarkı · Örnek çocuk ekranı');
+  A('odul', 'ayar-and-cark', 'Şans Çarkı · Örnek çocuk ekranı', [
+    [296,766,233,80,'Çevir','Kalan hakkı ve gösterilen ALTIN ücretini kontrol edin. Düğme bir çevirme başlatır.']
+  ]);
+
+  source('ayar-and-ag', 'ekranlar/ayar-and-ag.png', 824, 2540, [0,0,824,780], 'Yerel ağ erişimi');
+  A('esle:1,10', 'ayar-and-ag', 'Yerel ağ erişimi', [
+    [64,377,696,80,'Yerel ağ erişimine izin ver','İki cihazı aynı ev ağına alın. Bu uyarı görünürse sistem iznini açın.'],
+    [64,497,696,80,'Uygulama izinlerini aç','İstek çıkmadığında sistem ayarlarından yerel ağ iznini inceleyin.']
+  ]);
+
+  source('ayar-and-onay', 'ekranlar/ayar-and-onay.png', 824, 2540, [0,0,824,780], 'Aileye katılma · Kod karşılaştırma');
+  A('esle:6', 'ayar-and-onay', 'Aileye katılma · Kod karşılaştırma', [
+    [198,195,429,112,'Doğrulama kodu','Bu örnek kodu kullanmayın. Kendi iki ekranınızdaki altı rakamı karşılaştırın.'],
+    [257,497,310,80,'Onayla ve Katıl','Yalnız iki ekrandaki kodlar aynıysa onaylayın.'],
+    [338,649,149,80,'Reddet','Kodlar farklıysa vazgeçip eşleştirmeyi yeniden başlatın.']
+  ]);
+  W('esle', 'ayar-and-onay', 'Aileye katılma · Kod karşılaştırma', [
+    [198,195,429,112,'Doğrulama kodu','Bu örnek kodu kullanmayın. Kendi iki ekranınızdaki altı rakamı karşılaştırın.'],
+    [257,497,310,80,'Onayla ve Katıl','Yalnız iki ekrandaki kodlar aynıysa onaylayın.'],
+    [338,649,149,80,'Reddet','Kodlar farklıysa vazgeçip eşleştirmeyi yeniden başlatın.']
+  ]);
+
+  source('ayar-and-tv', 'ekranlar/ayar-and-tv.png', 2000, 1120, [0,0,2000,807], 'TV · Aile Panosu');
+  A('tvayar:5', 'ayar-and-tv', 'TV · Aile Panosu', [
+    [52,90,425,197,'Aile profili','TV’de hangi profilin özetlendiğine bakın.'],
+    [546,90,425,197,'Bugünkü kullanım','Bugün kullanılan süreyi okuyun.'],
+    [1040,90,425,197,'Bu hafta','Yedi günlük toplamı kontrol edin.'],
+    [1534,90,425,197,'TV süre bakiyesi','Televizyonda kullanılabilecek dakikaları okuyun.'],
+    [52,440,425,197,'Doğru cevap','Doğru sayısını kontrol edin.'],
+    [546,440,425,197,'Çalışma serisi','Arka arkaya kaç gün çalışıldığını görün.'],
+    [1040,440,425,197,'Rozetler','Kazanılan ve toplam rozet sayısını karşılaştırın.'],
+    [1534,440,425,197,'Güçlü konu','Yeterli kayıt varsa öne çıkan konuyu okuyun.']
+  ]);
+
+  source('ayar-and-sec', 'ekranlar/ayar-and-sec.png', 824, 2540, [0,0,824,875], 'Telefon kumandası · Soru turu');
+  for (const [platform, steps] of [[A, 'kumanda:2'], [W, 'kumanda:2']]) {
+    platform(steps, 'ayar-and-sec', 'Telefon kumandası · Soru turu', [
+      [32,285,760,80,'30','Bu şıkkı göndermek için dokunun. Seçimden önce soruyu okuyun.'],
+      [32,437,760,80,'45','Bu şıkkı göndermek için dokunun. Seçimden önce soruyu okuyun.'],
+      [32,589,760,80,'60','Örnekte doğru seçenek 60. Dokunduktan sonra cevabın kaydedilmesini bekleyin.'],
+      [32,741,760,80,'90','Bu şıkkı göndermek için dokunun. Seçimden önce soruyu okuyun.']
+    ]);
+  }
+
+  source('ayar-and-sehir', 'ekranlar/ayar-and-sehir.png', 824, 2540, [0,0,824,880], 'Telefon kumandası · Harf turu');
+  for (const [platform, steps] of [[A, 'kumanda'], [W, 'kumanda']]) {
+    platform(steps, 'ayar-and-sehir', 'Telefon kumandası · Harf turu', [
+      [32,167,760,136,'İsim','Verilen harfle başlayan bir isim yazın.'],
+      [32,359,760,136,'Şehir','Aynı harfle bir şehir girin.'],
+      [32,551,760,136,'Hayvan','Bu harfle başlayan bir hayvan adı girin.'],
+      [32,751,760,80,'Cevapları gönder','Kutuları kontrol edip yanıtları ortak ekrana iletin.']
+    ]);
+  }
+
+  source('ayar-and-cevir', 'ekranlar/ayar-and-cevir.png', 824, 2540, [0,0,824,970], 'Telefon kumandası · Sıra sizde');
+  for (const [platform, steps] of [[A, 'kumanda:3'], [W, 'kumanda:3']]) {
+    platform(steps, 'ayar-and-cevir', 'Telefon kumandası · Sıra sizde', [
+      [32,568,760,80,'Çarkı çevir','Sıra sizdeyse çevirin. Sonra harf alanı açılır.'],
+      [32,676,760,136,'Kelime tahmini','Tüm kelimeyi biliyorsanız buraya yazın.'],
+      [32,840,760,80,'Kelimeyi çöz','Yazdığınız tam tahmini gönderin.']
+    ]);
+  }
+
+  source('ayar-and-harf', 'ekranlar/ayar-and-harf.png', 824, 2540, [0,0,824,1200], 'Telefon kumandası · Harf ve çözüm');
+  for (const [platform, steps] of [[A, 'kumanda'], [W, 'kumanda']]) {
+    platform(steps, 'ayar-and-harf', 'Telefon kumandası · Harf ve çözüm', [
+      [32,637,760,136,'Harf','Denenmemiş bir harf yazın.'],
+      [32,801,760,80,'Harfi gönder','Tek harfi gönderin ve tahtayı kontrol edin.'],
+      [32,909,760,136,'Kelime tahmini','Tam yanıtı buraya girin.'],
+      [32,1073,760,80,'Kelimeyi çöz','Kelimeyi göndermek için dokunun.']
+    ]);
+  }
+
+  source('ayar-and-bekleme', 'ekranlar/ayar-and-bekleme.png', 824, 2540, [0,0,824,455], 'Uzay İstasyonu · Hazırlık');
+  A('kumanda:6', 'ayar-and-bekleme', 'Uzay İstasyonu · Hazırlık', [
+    [64,256,696,128,'Kalkış','Yeterli oyuncu bağlandığında turu başlatın.']
+  ]);
+
+  source('ayar-and-sektor', 'ekranlar/ayar-and-sektor.png', 824, 2540, [0,0,824,905], 'Uzay İstasyonu · Senin panelin');
+  A('kumanda', 'ayar-and-sektor', 'Uzay İstasyonu · Senin panelin', [
+    [64,548,338,280,'BAS','Komuttaki aygıt sizin panelinizdeyse ilgili düğmeye basın.'],
+    [442,720,145,88,'KAPA','Komut bu aygıtı kapatmanızı istiyorsa seçin.'],
+    [595,720,145,88,'AÇ','Komut bu aygıtı açmanızı istiyorsa seçin.']
+  ]);
+
+  source('ayar-and-meteor', 'ekranlar/ayar-and-meteor.png', 824, 2540, [0,0,824,740], 'Uzay İstasyonu · Meteor yağmuru');
+  A('kumanda:5', 'ayar-and-meteor', 'Uzay İstasyonu · Meteor yağmuru', [
+    [192,216,440,440,'KALKAN','Kalkan komutunda kendi telefonunuzdaki düğmeye dokunun. Ortak ekrandan durumu kontrol edin.']
+  ]);
+
+  source('ayar-and-zafer', 'ekranlar/ayar-and-zafer.png', 824, 2540, [0,0,824,430], 'Uzay İstasyonu · Tur sonu');
+  A('kumanda', 'ayar-and-zafer', 'Uzay İstasyonu · Tur sonu', [
+    [64,224,696,128,'Yeniden kalkış','Yeni bir tur başlatmak için dokunun.']
+  ]);
+
+  source('ayar-and-hafta', 'ekranlar/ayar-and-hafta.png', 824, 2540, [0,865,824,420], 'Paylaşım gizliliği');
+  A('rapor:5', 'ayar-and-hafta', 'Paylaşım gizliliği', [
+    [664,999,104,64,'Çocuğun adını ekle','Adın görünmesini istemiyorsanız kapalı bırakın.'],
+    [32,1143,372,80,'Haftayı paylaş','Haftalık karneyi paylaşmadan önce alıcıyı ve adı kontrol edin.'],
+    [420,1143,372,80,'Kapsülü paylaş','Yıllık kapsül için paylaşım seçeneklerini açın.']
+  ]);
+
+  source('ayar-and-kalici', 'ekranlar/ayar-and-kalici.png', 824, 2540, [0,0,824,1160], 'Korumayı kalıcı yap · Üreticiye göre değişir');
+  A('koruma:15', 'ayar-and-kalici', 'Korumayı kalıcı yap · Üreticiye göre değişir', [
+    [628,237,140,80,'Pil optimizasyonu · Düzelt','Gerekliyse AliKa için pil optimizasyonu ayarını açın.'],
+    [80,580,48,48,'Otomatik başlatma · Yaptım','Telefonun ayarını değiştirdikten sonra bu kutuyu işaretleyin.'],
+    [609,564,159,80,'Otomatik başlatma · Ayarı aç','Üreticinin başlangıç ayarına gidin ve AliKa’ya izin verin.'],
+    [80,813,48,48,'Pil tasarrufu · Yaptım','Kısıtlamayı kaldırdıktan sonra işaretleyin.'],
+    [609,797,159,80,'Pil tasarrufu · Ayarı aç','AliKa için arka plan kısıtlamasını kontrol edin.'],
+    [80,1046,48,48,'Son uygulamalar · Yaptım','Son uygulamalarda AliKa’yı kilitledikten sonra işaretleyin. Bu kutular sistem ayarlarını değiştirmez.']
+  ]);
+
+  source('ayar-and-eka', 'ekranlar/ayar-and-eka.png', 824, 4500, [0,0,824,1660], 'Ek özellikler · Çocuk cihazı');
+  A('aile:1 destek:2 kurulum:10', 'ayar-and-eka', 'Ek özellikler · Çocuk cihazı', [
+    [16,4,96,96,'Geri','Profil ekranına dönün.'],
+    [664,375,104,64,'Odak modu','Odak ayarlarını görünür hale getirin.'],
+    [664,506,104,64,'Hafta sonu havuzu','Hafta sonu süre seçeneklerini açın.'],
+    [664,631,104,64,'Çalışma planı','Ders hedefi ve plan ayarlarını açın.'],
+    [664,757,104,64,'Ödev kapısı','Ödev koşulunu yapılandırmak için açın.'],
+    [664,888,104,64,'Gerçek hayat görevleri','Görev atama ve kontrol seçeneklerini açın.'],
+    [664,1019,104,64,'Sınav modu','Sınav ayarlarını görünür hale getirin.'],
+    [664,1273,104,64,'Aile anlaşması','Aile kurallarını birlikte belirlemek için açın.'],
+    [664,1404,104,64,'Aile ligi','Aile hedeflerini görünür hale getirin.'],
+    [664,1535,104,64,'Arkadaş ailesine öner','Öneri seçeneğini etkinleştirin.']
+  ]);
+
+  source('ayar-and-ek', 'ekranlar/ayar-and-ek.png', 824, 2540, [0,0,824,765], 'Ek özellikler · Ebeveyn cihazı');
+  A('aile kurulum tv', 'ayar-and-ek', 'Ek özellikler · Ebeveyn cihazı', [
+    [16,4,96,96,'Geri','Profile dönün.'],
+    [664,375,104,64,'Aile TV','TV kilidi ve dönüş saati ayarlarını açın.'],
+    [664,506,104,64,'Aile ligi','Aile hedeflerini açın.'],
+    [664,637,104,64,'Arkadaş ailesine öner','Öneri seçeneğini açın.']
+  ]);
+
+  source('ayar-and-ortak', 'ekranlar/ayar-and-ortak.png', 824, 4500, [0,1470,824,560], 'Paylaşım · Ebeveyn oturumu');
+  A('paylasim:4', 'ayar-and-ortak', 'Paylaşım · Ebeveyn oturumu', [
+    [696,1502,104,64,'Biyometrik ile kilit aç','Önce cihazda kayıtlı biyometrilerin yalnız ebeveyne ait olduğundan emin olun.'],
+    [24,1898,776,80,'Kaydet','Paylaşım ayarlarını onaylayın.']
+  ]);
+
+  source('ayar-and-hiz', 'ekranlar/ayar-and-hiz.png', 824, 4500, [0,771,824,640], 'Panel · Hızlı işlemler');
+  A('bugun:3', 'ayar-and-hiz', 'Panel · Hızlı işlemler', [
+    [0,860,824,171,'Zaman Yönetimi','Süre ve zamanlama ayarlarını açın.'],
+    [0,1047,404,171,'Uygulama Yönetimi','Uygulamaların sınırlarına ve engellerine gidin.'],
+    [420,1047,404,171,'Raporlar','Kullanım geçmişini inceleyin.'],
+    [0,1234,824,155,'Öğrenme','Soru çözme durumunu ve çalışma önerilerini açın.']
+  ]);
+
+  source('ayar-and-dar', 'ekranlar/ayar-and-dar.png', 824, 2540, [0,0,824,1080], 'Kurallar · Bölümleri açıp kapatma');
+  A('destek:7', 'ayar-and-dar', 'Kurallar · Bölümleri açıp kapatma', [
+    [663,44,137,80,'Daralt','Bu bölümün ayrıntılarını kapatır. Kuralın etkinliğini değiştirmez.'],
+    [24,304,776,116,'Dakika','Günlük toplam süreyi düzenleyin.'],
+    [24,452,776,80,'Kaydet','Bu bölümdeki değişikliği kaydedin.'],
+    [594,620,206,80,'Ayrıntıyı aç','Haftalık tavanın ayarlarını gösterin.'],
+    [594,788,206,80,'Profil takvimi','Takvim ayarlarını açın.'],
+    [594,956,206,80,'Misafir modu','Misafir modu seçeneklerini gösterin.']
+  ]);
+
+  source('ayar-win-kilitpin', 'ekranlar/ayar-win-kilitpin.png', 925, 940, [0,698,925,242], 'Kilit ekranı · Ebeveyn PIN’i');
+  W('cocuk', 'ayar-win-kilitpin', 'Kilit ekranı · Ebeveyn PIN’i', [
+    [267,725,118,48,'Ebeveyn PIN’i','Ebeveyn PIN’ini buraya girin.'],
+    [399,727,74,45,'Aç','PIN ile doğrulayıp ekran kilidini açın.'],
+    [775,871,126,53,'Ebeveyn girişi','PIN satırını gösterin veya gizleyin.'],
+    [24,871,144,53,'Bilgisayarı Kapat','Yalnız bilgisayarı kapatmak istiyorsanız seçin.']
+  ]);
+
+  source('ayar-win-ornek', 'ekranlar/ayar-win-ornek.png', 980, 780, [0,0,980,780], 'Çözümlü örnek · Defter');
+  W('calisma', 'ayar-win-ornek', 'Çözümlü örnek · Defter', [
+    [24,341,134,50,'Gelişmiş bilgiler','İçeriğin teknik bilgilerini gösterin.'],
+    [866,12,92,55,'Kapat','Ders okuyucuyu kapatın.'],
+    [19,538,925,57,'Deftere ekle','Bu örneği çalışma defterinde saklayın.'],
+    [19,601,925,57,'Çalışma Defterimi aç','Kaydedilen örnekleri görün. Not ve yer imi için buradaki listeyi aşağı kaydırın.'],
+    [24,706,156,59,'Önceki aşama','Konuya geri dönün.'],
+    [799,704,157,63,'Sorulara geç','Örnekten sonra deneme sorularını açın.']
+  ]);
+
+  source('ayar-win-kaydir', 'ekranlar/ayar-win-kaydir.png', 980, 780, [0,565,980,215], 'Çözümlü örnek · Listeyi aşağı kaydırınca');
+  W('calisma', 'ayar-win-kaydir', 'Çözümlü örnek · Listeyi aşağı kaydırınca', [
+    [19,568,925,57,'Not ekle','Bu ders adımı için bir not yazın.'],
+    [19,631,925,57,'Bu adıma yer imi ekle','Bu örneğe daha sonra dönmek için yer imi bırakın.'],
+    [24,706,156,59,'Önceki aşama','Konuya dönün.'],
+    [799,704,157,63,'Sorulara geç','Soru çözmeye başlayın.']
+  ]);
+
   return {sources,maps};
 })();
