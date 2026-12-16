@@ -29,7 +29,11 @@
 .pv-crop{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
 .pv-picture img{display:block;position:absolute;max-width:none;max-height:none;pointer-events:none}
 .pv-detail .pv-picture{cursor:zoom-out}
-/* İşareti piksel koordinatlarından hesaplanan alanın dışına çiz. */
+/* Görseli kendi sınırında kırp, kenardaki işaretlere çerçeve payı bırak. */
+.pv-overlay{
+  position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  overflow:hidden;overflow:clip;overflow-clip-margin:4px;
+}
 .pv-box{
   position:absolute;border-radius:4px;pointer-events:none;
   box-shadow:0 0 0 1px #fff,0 0 0 4px #c8470b,0 0 0 150vmax #162d354f;
