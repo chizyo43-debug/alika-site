@@ -5,11 +5,11 @@ const guideTargets = {
   win: {
     kurulum: {
       1: ['ayar-win-dil', 'Türkçe'],
-      3: ['wk-46', 'Günlük süre'],
+      3: ['wk-46', 'Günlük süreyi artır'],
       4: ['wk-69', 'Güvenli Mod'],
       6: ['windows-panel-bugun', 'Kullanılan süre'],
       7: ['ayar-win-bilgi', 'Onay kutusu'],
-      8: ['wk-46', 'Günlük süre'],
+      8: ['wk-46', 'Günlük süreyi artır'],
       13: ['guncel-win-child', 'Çocuğun adı'],
       14: ['guncel-win-summary', 'Kurulumu bitir'],
       15: ['guncel-win-kurtarma', 'Kodu güvenli bir yere kaydettim']
@@ -107,7 +107,7 @@ const guideTargets = {
       7: ['ayar-win-program', 'Uygulama ara']
     },
     web: {
-      1: ['guncel-win-filtre', 'Siteyi engelle'],
+      1: ['guncel-win-filtre', 'Ekle · Siteyi engelle'],
       2: ['guncel-win-filtre', 'Güvenli arama'],
       3: ['ayar-win-site', 'Site ekle'],
       4: ['ayar-win-tarayici', 'Beyaz liste'],
@@ -167,7 +167,7 @@ const guideTargets = {
       8: ['ornek-win-gorev-ayar', 'Serbest süreyi beklet'],
       9: ['ornek-win-gorevler', 'Ödülü dene'],
       12: ['ornek-win-gorevler', 'Onayla'],
-      14: ['guncel-win-yazar', 'Kontrol sorusu']
+      14: ['guncel-win-yazar', 'Mini quiz sorusu']
     },
     ders: {
       1: ['guncel-win-hedef', 'Ders ekle'],
@@ -426,7 +426,7 @@ const guideTargets = {
     },
     paylasim: {
       1: ['a-100', 'Paylaşım modu'],
-      2: ['a-100', 'Çocuğa açık uygulamalar'],
+      2: ['a-100', 'İzin verilen uygulama ekle'],
       3: ['a-100', 'Günlük temel süre'],
       4: ['ayar-and-ortak', 'Biyometrik ile kilit aç'],
       5: ['ak-22', 'Ortak kullanılan telefon'],

@@ -504,9 +504,9 @@ const pictureGuide = (() => {
   ]);
   W('kurulum:3,8 gunluk:7','wk-46',"İlk kurulum · Günlük plan",[
     [671,167,72,72,"Günlük süreyi azalt","İlk kurulumun günlük dakikasını azaltın."],
-    [911,167,72,72,"Günlük süre","Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
+    [911,167,72,72,"Günlük süreyi artır","Her gün verilen süre satırındaki artı düğmesiyle günlük süreyi artırın."],
     [671,257,72,72,"Üst sınırı azalt","Bu satırda eksiyle değeri azaltın. Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
-    [911,257,72,72,"Üst sınır","Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
+    [911,257,72,72,"Üst sınırı artır","Bir günde en fazla satırındaki artı düğmesiyle ödüller dahil günlük üst sınırı artırın."],
     [899,347,84,72,"Uyku saati","Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
     [38,476,240,72,"Başlangıç","Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
     [296,476,240,72,"Bitiş","Günlük süreyi ve ödüllerle çıkılabilecek üst sınırı ayrı belirleyin. Uyku saatlerini ve kullanılmayan sürenin havuza aktarılmasını kontrol edip Devam’a basın."],
@@ -567,8 +567,8 @@ const pictureGuide = (() => {
   frame('a-64','Öğrenme');
   frame('a-80','Cihazlar',[94,65,452,570]);
   source("a-92","ekranlar/a-92.png?v=20261216j",824,1230,[0,0,824,1230],"Profilde ebeveyn araçları");
-  source("a-100","ekranlar/a-100.png?v=20261216j",824,2244,[0,0,824,2244],"Ortak telefonda süre ve gece modu");
-  source("a-110","ekranlar/a-110.png?v=20261216j",824,1366,[0,0,824,1366],"Erişilebilirlik seçeneklerini kaydetme");
+  source("a-100","ekranlar/a-100.png?v=20261216k",824,2264,[0,0,824,2264],"Ortak telefonda süre ve gece modu");
+  source("a-110","ekranlar/a-110.png?v=20261216k",824,1366,[0,0,824,1366],"Erişilebilirlik seçeneklerini kaydetme");
   source("a-119","ekranlar/a-119.png?v=20261216j",824,1632,[0,0,824,1632],"Ek özellikler");
   frame('a-128','Yardım');
   frame('ak-22','İlk kurulum · Telefonun rolü',[1276,81,448,565]);
@@ -671,16 +671,16 @@ const pictureGuide = (() => {
     [76,1500,920,191,'Ergen kilidi','Kapalı, açık veya otomatik seçimini bu listeden yapın.']
   ]);
   A('gorunum','a-110',"Erişilebilirlik seçeneklerini kaydetme",[
-    [664,208,104,64,"Erişilebilirlik","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [664,320,104,64,"Disleksi dostu yazı tipi","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [664,432,104,64,"Hareketleri azalt","Bu satırda eksiyle değeri azaltın. Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [664,544,104,64,"Yüksek kontrast","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [664,656,104,64,"Renk paleti","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [80,831,48,48,"1,0×","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [80,935,48,48,"1,25×","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [80,1039,48,48,"1,5×","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [80,1143,48,48,"2,0×","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."],
-    [56,1243,194,80,"Kaydet","Profil → Ayarlar’da Dil’in altına kaydırın. Erişilebilirlik ayarlarını kullan’ı açın. Yazı tipi, hareket, kontrast, renk paleti ve boyutu seçip bu bölümün Kaydet düğmesine dokunun."]
+    [664,208,104,64,"Erişilebilirlik","Profil → Ayarlar’da Dil bölümünün altına kaydırın. Seçenekler soluksa önce Erişilebilirlik ayarlarını kullan anahtarını açın."],
+    [664,320,104,64,"Disleksi dostu yazı tipi","Erişilebilirlik açıkken Disleksi dostu yazı tipi satırının sağındaki anahtarı açın. Alttaki Kaydet’e dokunun."],
+    [664,432,104,64,"Hareketleri azalt","Hareketleri azalt satırının sağındaki anahtarı açın. Tercihinizi bu bölümün altındaki Kaydet düğmesiyle kaydedin."],
+    [664,544,104,64,"Yüksek kontrast","Yüksek kontrast satırındaki anahtarı açın ve Kaydet’e dokunun."],
+    [664,656,104,64,"Renkleri ayırt etme paleti","Renkleri ayırt etme paleti satırının sağındaki anahtarı açın ve Kaydet’e dokunun."],
+    [80,831,48,48,"1,0×","Standart boyut için 1.0× yanındaki daireyi seçin. Ardından Kaydet’e dokunun."],
+    [80,935,48,48,"1,25×","Yazıyı yüzde 25 büyütmek için 1.25× yanındaki daireyi seçin ve Kaydet’e dokunun."],
+    [80,1039,48,48,"1,5×","Yazıyı yüzde 50 büyütmek için 1.5× yanındaki daireyi seçin ve Kaydet’e dokunun."],
+    [80,1143,48,48,"2,0×","Yazıyı iki kat büyütmek için 2.0× yanındaki daireyi seçin ve Kaydet’e dokunun."],
+    [56,1243,194,80,"Kaydet","Yazı boyutu seçeneklerinin hemen altındaki Kaydet’e dokunun. Bu tercihler yalnızca bu cihazda geçerlidir."]
   ]);
   A('gunluk uyku:1,6 oyun:1,3 odak:1,2','limit','Kural ayrıntıları',[
     [76,813,924,170,'Dakika','Günlük toplam süre kartına istediğiniz dakikayı yazın. Bu alana 0 yazarsanız süre sınırı kalkar.'],
@@ -724,14 +724,14 @@ const pictureGuide = (() => {
     [32,492,760,123,"İnternet filtresi","Kurallar sekmesinde değiştirmek istediğiniz satıra dokunun. Kural ayrıntıları açıldığında ilgili başlığı genişletin."]
   ]);
   A('paylasim','a-100',"Ortak telefonda süre ve gece modu",[
-    [664,372,104,64,"Paylaşım modu","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [56,643,712,80,"Engelli uygulama ekle","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [56,932,712,80,"Çocuğa açık uygulamalar","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [56,1106,712,116,"Günlük temel süre","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [56,1292,712,116,"Ödüller dahil tavan","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [664,1542,104,64,"Biyometrik ile kilit aç","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [56,1938,712,80,"Kaydet","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."],
-    [562,2130,206,80,"Gece modu ayrıntıları","Profil → Paylaşım’da izin verilen ve engellenen uygulamaları ayrı seçin. Temel dakika ve ödüller dahil tavanı yazıp Kaydet’e dokunun. Gece modu için en alttaki Ayrıntıyı aç’ı kullanın."]
+    [664,372,104,64,"Paylaşım modu","Profil → Paylaşım’da Paylaşım modu açık anahtarını açın. Uygulama ve süre seçenekleri etkinleşir. Tercihlerinizi Kaydet ile saklayın."],
+    [56,605,712,80,"Engelli uygulama ekle","Paylaşım modunu açın. Engelli uygulama ekle’ye dokunun ve engelleyeceğiniz uygulamayı seçin."],
+    [56,894,712,80,"İzin verilen uygulama ekle","Çocuğa açık uygulamalar altında İzin verilen uygulama ekle’ye dokunun. Liste boşken süre içinde tüm normal uygulamalar açılabilir."],
+    [56,1068,712,116,"Günlük temel süre","Günlük temel süre alanına çocuğa her gün verilecek dakikayı yazın. 1 ile 1440 arasında bir değer girin."],
+    [56,1254,712,116,"Ödüller dahil tavan","Soru ödülleri dahil günlük tavan alanına toplam dakika sınırını yazın. Sonra Kaydet’e dokunun."],
+    [664,1504,104,64,"Biyometrik ile kilit aç","Parmak izi veya yüz ile ebeveyn oturumu açmak için anahtarı açın. Cihazda kayıtlı tüm biyometrik verilerin kimlere ait olduğunu kontrol edin."],
+    [56,1900,712,80,"Kaydet","Paylaşım seçeneklerini uygulamak için Biyometrik ile kilit aç bölümünün altındaki Kaydet’e dokunun."],
+    [562,2140,206,80,"Gece modu ayrıntıları","Gece modu kartındaki Ayrıntıyı aç düğmesine dokunun."]
   ]);
   A('paylasim:1,4,5','a-92','Ortak kullanım ayarlarına giriş',[profile.share],true);
   A('odul','android-odul-kurali',"Ödül kuralı ve sayaç kapalıyken",[
@@ -2559,7 +2559,7 @@ const pictureGuide = (() => {
   source("guncel-and-dil","ekranlar/guncel-and-dil.png",824,1135,[0,0,824,1135],"Telefonda uygulama dilini değiştirme");
   source("guncel-and-cocuk","ekranlar/guncel-and-cocuk.png",824,1439,[0,0,824,1439],"Telefonda çocuk profili ve yaş seçimi");
   source("guncel-and-rol","ekranlar/guncel-and-rol.png",824,996,[0,0,824,996],"İlk kurulumdan sonra telefonun rolü");
-  source("guncel-and-panel","ekranlar/guncel-and-panel.png",824,459,[0,0,824,459],"Ayarlar’dan ebeveyn panelini kapatma");
+  source("guncel-and-panel","ekranlar/guncel-and-panel.png?v=20261216k",824,530,[0,0,824,530],"Ayarlar’dan ebeveyn panelini kapatma");
   source("guncel-and-izin","ekranlar/guncel-and-izin.png",824,810,[0,0,824,810],"Eksik izin için doğru Düzelt düğmesi");
   source("guncel-and-ortalama","ekranlar/guncel-and-ortalama.png",824,1242,[0,0,824,1242],"Dünkü ortalama için sınırları kaydetme");
   source("guncel-and-ekle","ekranlar/guncel-and-ekle.png",824,1460,[0,0,824,1460],"Telefondan konu anlatımı ekleme");
@@ -2573,9 +2573,9 @@ const pictureGuide = (() => {
   source("guncel-and-tvac","ekranlar/guncel-and-tvac.png",1920,195,[0,0,1920,195],"TV’de otomatik kilidi yeniden açma");
   W("gunluk","guncel-win-hafta","Haftanın her gününe ayrı süre",[
     [965,95,72,72,"Günlük süreyi azalt","Haftalık tablo açıksa bu alan pasiftir. Her gün için aynı süreyi vermek isterseniz önce haftalık tabloyu kapatın."],
-    [1205,95,72,72,"Günlük süreyi artır","Bu satırda artıyla değeri artırın. Haftalık tabloyu açın. Pazartesiden pazara her kutuya o gün için dakika yazın. Bir günde en fazla değeri ek süreleri de sınırlar. Kurallar sayfasında Kaydet’e basın."],
-    [965,185,72,72,"Üst sınırı azalt","Bu satırda eksiyle değeri azaltın. Haftalık tabloyu açın. Pazartesiden pazara her kutuya o gün için dakika yazın. Bir günde en fazla değeri ek süreleri de sınırlar. Kurallar sayfasında Kaydet’e basın."],
-    [1205,185,72,72,"Üst sınırı artır","Bu satırda artıyla değeri artırın. Haftalık tabloyu açın. Pazartesiden pazara her kutuya o gün için dakika yazın. Bir günde en fazla değeri ek süreleri de sınırlar. Kurallar sayfasında Kaydet’e basın."],
+    [1205,95,72,72,"Günlük süreyi artır","Haftalık tablo açıkken günlük süre düğmeleri pasiftir. Her güne aynı süreyi vermek için önce haftalık tabloyu kapatın, ardından artıya basın."],
+    [965,185,72,72,"Üst sınırı azalt","Bir günde en fazla satırındaki eksi düğmesiyle ödüller dahil günlük üst sınırı azaltın."],
+    [1205,185,72,72,"Üst sınırı artır","Bir günde en fazla satırındaki artı düğmesiyle ödüller dahil günlük üst sınırı artırın."],
     [1193,340,84,72,"Haftalık tablo","Haftalık tabloyu açın. Pazartesiden pazara her kutuya o gün için dakika yazın. Bir günde en fazla değeri ek süreleri de sınırlar. Kurallar sayfasında Kaydet’e basın."],
     [38,465,167,72,"Pazartesi","Pazartesi için toplam dakikayı bu kutuya yazın ve Kurallar’ı kaydedin."],
     [216,465,167,72,"Salı","Salı için toplam dakikayı bu kutuya yazın ve Kurallar’ı kaydedin."],
@@ -2592,16 +2592,16 @@ const pictureGuide = (() => {
     [38,249,219,72,"Uygulama ekle","Uygulama ve internet bölümünde Uygulama limitleri’ni açın. Oyun satırındaki eksi ve artıyla dakikayı değiştirin. Sil yalnızca bu sınırı kaldırır. Kaydet’e basın."]
   ]);
   W("oyun","guncel-win-engel","Engeli kaldırma ve yeni uygulamalar",[
-    [1186,141,90,72,"Engeli kaldır","Engelli uygulamalar’da Sil ile uygulamayı listeden çıkarın. Yeni kurulan uygulamaların onay beklemesini istiyorsanız alttaki anahtarı açıp kaydedin."],
-    [38,249,253,72,"Uygulama engelle","Engelli uygulamalar’da Sil ile uygulamayı listeden çıkarın. Yeni kurulan uygulamaların onay beklemesini istiyorsanız alttaki anahtarı açıp kaydedin."],
-    [1193,367,84,72,"Yeni uygulamalar","Engelli uygulamalar’da Sil ile uygulamayı listeden çıkarın. Yeni kurulan uygulamaların onay beklemesini istiyorsanız alttaki anahtarı açıp kaydedin."]
+    [1186,141,90,72,"Sil · Engeli kaldır","Engeli kaldırmak için yalnızca ilgili uygulamanın karşısındaki Sil’e basın. Örnekteki uygulama Yarış."],
+    [38,249,253,72,"Uygulama engelle","Uygulama engelle’ye basın ve engellenecek uygulamayı seçin."],
+    [1193,367,84,72,"Yeni uygulamalar","Yeni kurulan uygulamaların onayınızı beklemesi için bu anahtarı açın."]
   ]);
   W("web","guncel-win-filtre","Engel listesine site ekleme ve listeden çıkarma",[
-    [1193,38,84,72,"Web filtresi","Uygulama ve internet → Web filtresi bölümünde filtreyi açın. Adres kutusuna yalnızca alan adını yazın ve ekleyin. Sil ile engeli kaldırabilirsiniz. Son olarak kaydedin."],
-    [1193,193,84,72,"Güvenli arama","Arama sonuçlarını süzmek için web korumasını ve bu anahtarı açın."],
-    [1186,334,90,72,"Engeli sil","Uygulama ve internet → Web filtresi bölümünde filtreyi açın. Adres kutusuna yalnızca alan adını yazın ve ekleyin. Sil ile engeli kaldırabilirsiniz. Son olarak kaydedin."],
-    [38,442,1119,72,"Alan adı","Uygulama ve internet → Web filtresi bölümünde filtreyi açın. Adres kutusuna yalnızca alan adını yazın ve ekleyin. Sil ile engeli kaldırabilirsiniz. Son olarak kaydedin."],
-    [1169,442,108,72,"Siteyi engelle","Uygulama ve internet → Web filtresi bölümünde filtreyi açın. Adres kutusuna yalnızca alan adını yazın ve ekleyin. Sil ile engeli kaldırabilirsiniz. Son olarak kaydedin."]
+    [1193,38,84,72,"Web filtresi","Web filtresi satırındaki anahtarı açın. Engellenecek siteleri alt bölümden ekleyebilirsiniz."],
+    [1193,193,84,72,"Güvenli arama","Web filtresi açıkken Güvenli arama anahtarını açın."],
+    [1186,334,90,72,"Engeli sil","Engeli kaldırmak istediğiniz alan adının karşısındaki Sil’e basın."],
+    [38,442,1119,72,"Alan adı","Yalnızca alan adını yazın. Örneğin example.org yazıp Ekle’ye basın."],
+    [1169,442,108,72,"Ekle · Siteyi engelle","Alan adını kontrol edin ve yanındaki Ekle düğmesine basın."]
   ]);
   W("takvim","guncel-win-donem","Bir tarih aralığını kaldırma",[
     [1186,152,90,72,"Aralığı sil","Takvim ve misafir → Tarih aralıkları’nda dönemi ve iki tarihi kontrol edin. Sil yalnızca seçtiğiniz aralığı kaldırır. Değişikliği kaydedin."],
@@ -2738,41 +2738,41 @@ const pictureGuide = (() => {
     [1151,328,125,72,"Cihazı kaldır","Cihaz ve mesajlar’da Ekosistem anahtarını kontrol edin. Bağlantıyı kesmek için listedeki cihaz adını doğrulayıp yalnızca o satırdaki Kaldır’a basın."]
   ]);
   W("ortak","guncel-win-ac","Ortak ekranı başlatmadan önce",[
-    [38,237,219,72,"Ortak ekranı aç","Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [38,406,1239,72,"Ekran adı","Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [965,496,72,72,"Oyuncuyu azalt","Bu satırda eksiyle değeri azaltın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [1205,496,72,72,"Oyuncuyu artır","Bu satırda artıyla değeri artırın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [965,586,72,72,"Zaman aşımını azalt","Bu satırda eksiyle değeri azaltın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [1205,586,72,72,"Zaman aşımını artır","Bu satırda artıyla değeri artırın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [965,676,72,72,"Soruyu azalt","Bu satırda eksiyle değeri azaltın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [1205,676,72,72,"Soruyu artır","Bu satırda artıyla değeri artırın. Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [1193,766,84,72,"Süreden düş","Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [38,936,238,72,"Ders Quiz’i","Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."],
-    [38,1026,133,72,"Kaydet","Cihaz ve mesajlar → Ortak Ekran’da ekran adını, oyuncu sayısını, boşta kalma süresini ve soru sayısını ayarlayın. Süreden düşme seçimini kontrol edin. Kaydedip ortak ekranı açın."]
+    [38,237,219,72,"Ortak ekranı aç","Ekran adını ve oyun ayarlarını kontrol edin. Değişiklik yaptıysanız önce Kaydet’e, ardından Ortak ekranı aç’a basın."],
+    [38,406,1239,72,"Ekran adı","Ortak ekranın cihazlarda hangi adla görüneceğini yazın. Değişikliği alttaki Kaydet düğmesiyle saklayın."],
+    [965,496,72,72,"Oyuncuyu azalt","En fazla oyuncu satırındaki eksi düğmesiyle oyuncu sayısını azaltın."],
+    [1205,496,72,72,"Oyuncuyu artır","En fazla oyuncu satırındaki artı düğmesiyle oyuncu sayısını artırın."],
+    [965,586,72,72,"Zaman aşımını azalt","Eksi düğmesiyle hareketsizlik halinde beklenecek süreyi kısaltın."],
+    [1205,586,72,72,"Zaman aşımını artır","Artı düğmesiyle hareketsizlik halinde beklenecek süreyi uzatın."],
+    [965,676,72,72,"Soruyu azalt","Tur başına soru satırında eksiye basarak bir turdaki soru sayısını azaltın."],
+    [1205,676,72,72,"Soruyu artır","Tur başına soru satırında artıya basarak bir turdaki soru sayısını artırın."],
+    [1193,766,84,72,"Süreden düş","Oyunda geçen sürenin çocuğun günlük limitinden düşmesini istiyorsanız bu anahtarı açın."],
+    [38,936,238,72,"Ders Quiz’i","Yüklü derslerden karma sorular için Ders Quiz’i seçeneğini kullanın."],
+    [38,1026,133,72,"Kaydet","Bu örnekte kaydedilmemiş değişiklik olmadığı için Kaydet gri görünüyor. Bir ayarı değiştirdiğinizde Kaydet’e basın. Bu düğme oturumu açmaz veya kapatmaz."]
   ]);
   W("ortak","guncel-win-ekran","Açık ortak ekranı kapatma",[
-    [38,237,258,72,"Ortak ekranı kapat","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [38,406,1239,72,"Ekran adı","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [965,496,72,72,"Oyuncuyu azalt","Bu satırda eksiyle değeri azaltın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [1205,496,72,72,"Oyuncuyu artır","Bu satırda artıyla değeri artırın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [965,586,72,72,"Zaman aşımını azalt","Bu satırda eksiyle değeri azaltın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [1205,586,72,72,"Zaman aşımını artır","Bu satırda artıyla değeri artırın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [965,676,72,72,"Soruyu azalt","Bu satırda eksiyle değeri azaltın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [1205,676,72,72,"Soruyu artır","Bu satırda artıyla değeri artırın. Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [1193,766,84,72,"Süreden düş","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [38,936,238,72,"Ders Quiz’i","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."],
-    [38,1026,133,72,"Kaydet","Ortak Ekran açıkken üstteki düğme kapanış içindir. Oturumu bitirmek için bu düğmeye basın. Alttaki Kaydet yalnızca seçenekleri kaydeder."]
+    [38,237,258,72,"Ortak ekranı kapat","Açık oturumu bitirmek için Ortak ekranı kapat’a basın."],
+    [38,406,1239,72,"Ekran adı","Ortak ekranın cihazlarda hangi adla görüneceğini yazın. Değişikliği alttaki Kaydet düğmesiyle saklayın."],
+    [965,496,72,72,"Oyuncuyu azalt","En fazla oyuncu satırındaki eksi düğmesiyle oyuncu sayısını azaltın."],
+    [1205,496,72,72,"Oyuncuyu artır","En fazla oyuncu satırındaki artı düğmesiyle oyuncu sayısını artırın."],
+    [965,586,72,72,"Zaman aşımını azalt","Eksi düğmesiyle hareketsizlik halinde beklenecek süreyi kısaltın."],
+    [1205,586,72,72,"Zaman aşımını artır","Artı düğmesiyle hareketsizlik halinde beklenecek süreyi uzatın."],
+    [965,676,72,72,"Soruyu azalt","Tur başına soru satırında eksiye basarak bir turdaki soru sayısını azaltın."],
+    [1205,676,72,72,"Soruyu artır","Tur başına soru satırında artıya basarak bir turdaki soru sayısını artırın."],
+    [1193,766,84,72,"Süreden düş","Oyunda geçen sürenin çocuğun günlük limitinden düşmesini istiyorsanız bu anahtarı açın."],
+    [38,936,238,72,"Ders Quiz’i","Yüklü derslerden karma sorular için Ders Quiz’i seçeneğini kullanın."],
+    [38,1026,133,72,"Kaydet","Bu örnekte kaydedilmemiş değişiklik olmadığı için Kaydet gri görünüyor. Bir ayarı değiştirdiğinizde Kaydet’e basın. Bu düğme oturumu açmaz veya kapatmaz."]
   ]);
   W("gorev","guncel-win-yazar","Kitap görevine kontrol sorusu ekleme",[
-    [38,145,1239,72,"Kitap adı","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [38,286,405,72,"Genel görev","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [455,286,405,72,"Kitap bitirme","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [872,286,405,72,"Ekran dışı görev","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [38,421,1239,72,"Yazar","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [38,549,1239,98,"Kontrol sorusu","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [965,706,72,72,"Ödülü azalt","Bu satırda eksiyle değeri azaltın. Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [1205,706,72,72,"Ödülü artır","Bu satırda artıyla değeri artırın. Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."],
-    [38,841,177,72,"Görevi ekle","Görevler → Yeni görev’de Kitap bitirme’yi seçin. Kitabın adını, yazarı ve çocuğun yanıtlayacağı soruyu girin. Ödül süresini ayarlayıp görevi ekleyin."]
+    [38,145,1239,72,"Görev adı · Kitap adı","Kitap bitirme görevinde kitabın adını Görev adı alanına yazın."],
+    [38,286,405,72,"Genel görev","Kitap veya ekran dışı etkinlik gerektirmeyen görevler için Genel görev’i seçin."],
+    [455,286,405,72,"Kitap bitirme","Kitap bitirme’yi seçin. Görev adı alanına kitap adını yazın. Yazar ve mini quiz sorusu isteğe bağlıdır."],
+    [872,286,405,72,"Ekran dışı görev","Ekran dışı görev seçeneğini kullanın. Bu seçenekteki 2× işaretine dikkat edin."],
+    [38,421,1239,72,"Yazar","İsterseniz Yazar alanına kitabın yazarını yazın."],
+    [38,549,1239,98,"Mini quiz sorusu","Çocuğun kitaptan yanıtlayacağı soruyu Mini quiz sorusu alanına yazabilirsiniz. Bu alan isteğe bağlıdır."],
+    [965,706,72,72,"Ödülü azalt","Ödül süresi satırında eksiye basarak dakika sayısını azaltın."],
+    [1205,706,72,72,"Ödülü artır","Ödül süresi satırında artıya basarak dakika sayısını artırın."],
+    [38,841,177,72,"Görevi ekle","Görev adını, türünü ve ödül süresini kontrol edip Görevi ekle’ye basın."]
   ]);
   W("yanlis","guncel-win-yanlis","Soru süresini saniye olarak ayarlama",[
     [1193,38,84,72,"Süre sınırı","Sorular → Soru başına süre sınırı anahtarını açın. Eksi ve artı ile saniyeyi ayarlayın ve kaydedin."],
@@ -2877,7 +2877,7 @@ const pictureGuide = (() => {
     [38,338,418,72,"Başlangıçta başlat","Otomatik başlatmayı yeniden etkinleştirmek için kullanın."],
     [38,485,1239,72,"Geri yükleme PIN’i","Güvenli Mod’un yönetici görünümünde geri yükleme alanına ebeveyn PIN’ini girin. Hesap ve işlemi kontrol edip onaylayın. Alttaki kaldırma bölümü ayrı bir işlemdir."],
     [38,569,322,72,"Yetkiyi geri ver","Güvenli Mod’un yönetici görünümünde geri yükleme alanına ebeveyn PIN’ini girin. Hesap ve işlemi kontrol edip onaylayın. Alttaki kaldırma bölümü ayrı bir işlemdir."],
-    [38,671,36,36,"Yönetici hesabını gizle","Ebeveyn hesabının Windows giriş ekranında gösterilip gösterilmeyeceğini seçin."],
+    [38,671,36,36,"Ebeveyn hesabını gizle","Ebeveyn hesabını Windows giriş ekranında gizlemek istiyorsanız kutuyu işaretleyin."],
     [38,804,1239,72,"Kaldırma PIN’i","Yalnızca AliKa’yı bu bilgisayardan kaldırmak istiyorsanız bu alana ebeveyn PIN’ini girin."],
     [38,894,36,36,"Yerel verileri de sil","Yerel kopyaları korumak için bu kutuyu boş bırakın. İşaretlerseniz kaldırma sırasında bu bilgisayardaki veriler geri alınamaz biçimde silinir."],
     [38,1004,303,72,"Yönetici onayıyla kaldır","Kaldırmayı başlatmadan önce veri silme seçimini kontrol edin. Bu işlem bilgisayardaki tüm hesapları etkiler."]
@@ -3021,7 +3021,7 @@ const pictureGuide = (() => {
     [38,327,228,72,"Dosyaya kaydet","Kodunuzu Dosyaya kaydet ile saklayın. Dosyayı kontrol edip Kodu güvenli bir yere kaydettim kutusunu işaretleyin. Ardından Devam’a basın. Resimdeki kod örnektir."],
     [38,435,36,36,"Kodu güvenli bir yere kaydettim","Kodunuzu Dosyaya kaydet ile saklayın. Dosyayı kontrol edip Kodu güvenli bir yere kaydettim kutusunu işaretleyin. Ardından Devam’a basın. Resimdeki kod örnektir."],
     [38,544,106,72,"Geri","Bir önceki ekrana dönün."],
-    [850,544,133,72,"Devam","Bu adımdaki seçimi kontrol edip bir sonraki adıma geçin."]
+    [850,544,133,72,"Devam","Devam düğmesi kodu sakladığınızı onaylayana kadar gri kalır. Önce kurtarma kodunuzu güvenli bir yere kaydedin, ardından onay kutusunu işaretleyip Devam’a basın."]
   ]);
   W("koruma","guncel-win-koruma","Ayarlar’dan Güvenlik sayfasına geçme",[
     [38,141,278,72,"Güvenlik sayfasını aç","Ayarlar’da Güvenlik ve aile profilleri kartına inin. Güvenlik sayfasını aç ile PIN, kurtarma kodu, yedek ve koruma seçeneklerine geçin."]
@@ -3082,12 +3082,12 @@ const pictureGuide = (() => {
     [330,873,240,80,"Cihaz Ekle","Profil → Ayarlar’da Bu telefon kimin? bölümünü açın. Rolü seçmeden önce açıklamayı okuyun. Alttaki Aileye Katıl ve Cihaz Ekle düğmeleri farklı bağlantı işlemleri içindir."]
   ]);
   A("koruma","guncel-and-panel","Ayarlar’dan ebeveyn panelini kapatma",[
-    [32,349,760,80,"Paneli kapat","Ayarların en altındadır. Ebeveyn panelinden çıkmak için kullanın."]
+    [32,405,760,80,"Paneli kapat","Ayarlar’ın en altına kaydırın. Dürüst sınırlar kartının altında Paneli kapat’a dokunarak ebeveyn panelinden çıkın."]
   ]);
   A("koruma","guncel-and-izin","Eksik izin için doğru Düzelt düğmesi",[
-    [628,167,140,80,"Üstte gösterme · Düzelt","Ayarlar → İzin durumu’nda eksik iznin kendi satırındaki Düzelt’e dokunun. Android ayarından döndüğünüzde Verildi yazısını kontrol edin. Verilmiş izinlerde Düzelt görünmez."],
-    [628,357,140,80,"Bildirim izni · Düzelt","Ayarlar → İzin durumu’nda eksik iznin kendi satırındaki Düzelt’e dokunun. Android ayarından döndüğünüzde Verildi yazısını kontrol edin. Verilmiş izinlerde Düzelt görünmez."],
-    [628,547,140,80,"Pil optimizasyonu · Düzelt","Ayarlar → İzin durumu’nda eksik iznin kendi satırındaki Düzelt’e dokunun. Android ayarından döndüğünüzde Verildi yazısını kontrol edin. Verilmiş izinlerde Düzelt görünmez."]
+    [628,167,140,80,"Üstte gösterme · Düzelt","Üstte gösterme satırındaki ilk Düzelt’e dokunun. Android ayarlarında AliKa’nın diğer uygulamaların üzerinde görünmesine izin verin."],
+    [628,357,140,80,"Bildirim izni · Düzelt","Bildirim izni satırındaki ikinci Düzelt’e dokunun. AliKa bildirimlerini etkinleştirin."],
+    [628,547,140,80,"Pil optimizasyonu · Düzelt","Pil optimizasyonu muafiyeti satırındaki üçüncü Düzelt’e dokunun. AliKa için arka plan çalışmasına izin verin."]
   ]);
   A("yanlis","guncel-and-ortalama","Dünkü ortalama için sınırları kaydetme",[
     [664,112,104,64,"Dünkü ortalamaya göre ödül ve ceza","Profil → Sorular → Dünkü ortalamaya göre ödül ve ceza bölümünde anahtarı açın. En az soru sayısı ile başarı ve başarısızlık eşiklerini yazın. Ödül ve ceza dakika cinsindendir. Alttaki Kaydet’i kullanın."],
@@ -3115,8 +3115,8 @@ const pictureGuide = (() => {
     [56,355,712,80,"Konu anlatımı ve soru CSV","Profil → Sorular’da Diğer yöntemler ve araçlar’a dokunun. Konu ve sorular için birlikte CSV seçebilir veya boş XLSX şablonunu indirebilirsiniz. Alt sıradaki kaldırma seçenekleri mevcut içeriği etkiler."],
     [56,459,348,113,"Boş XLSX şablonunu indir","Profil → Sorular’da Diğer yöntemler ve araçlar’a dokunun. Konu ve sorular için birlikte CSV seçebilir veya boş XLSX şablonunu indirebilirsiniz. Alt sıradaki kaldırma seçenekleri mevcut içeriği etkiler."],
     [420,459,348,113,"Excel şablonu kaydet","Profil → Sorular’da Diğer yöntemler ve araçlar’a dokunun. Konu ve sorular için birlikte CSV seçebilir veya boş XLSX şablonunu indirebilirsiniz. Alt sıradaki kaldırma seçenekleri mevcut içeriği etkiler."],
-    [56,596,348,113,"Ders içeriğini toplu kaldır","Profil → Sorular’da Diğer yöntemler ve araçlar’a dokunun. Konu ve sorular için birlikte CSV seçebilir veya boş XLSX şablonunu indirebilirsiniz. Alt sıradaki kaldırma seçenekleri mevcut içeriği etkiler."],
-    [420,596,348,113,"Tümünü sil","Mevcut soru bankasını boşaltmak istemiyorsanız bu işlemi onaylamayın."]
+    [56,596,348,113,"Ders içeriğini toplu kaldır","Örnekte soru bankası boş olduğu için bu düğme pasif. İçerik varsa yalnızca ilgili dersi seçin ve kaldırılacak içeriği onaydan önce kontrol edin."],
+    [420,596,348,113,"Tümünü sil","Banka boşken bu düğme pasiftir. Tümünü sil, bankanın tamamını etkiler. Tek ders için soldaki düğmeyi kullanın."]
   ]);
   A("kutuphane","guncel-and-konular","Öğrenilen konular ve sınıf",[
     [664,112,104,64,"Yalnız işlenen konulardan soru sor","Profil → Sorular’da yalnızca işlenen konulardan soru sormak için anahtarı açın. Sınıf seçimine dokunup kütüphanedeki konuları kontrol edin."],
