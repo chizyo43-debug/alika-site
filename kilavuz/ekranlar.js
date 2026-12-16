@@ -2075,6 +2075,7 @@ const pictureGuide = (() => {
 
   source('ayar-and-kilit', 'ekranlar/ayar-and-kilit.png', 824, 2540, [0,1000,824,1530], 'Çocuk ekranı · Süre doldu');
   A('cocuk', 'ayar-and-kilit', 'Çocuk ekranı · Süre doldu', [
+    [80,1328,664,101,'Kilit nedeni','Ekranın uygulama sınırı, günlük süre, uyku saati veya görev nedeniyle mi kapandığını okuyun.'],
     [80,1520,664,112,'Ana ekrana dön','Başka bir izinli uygulamaya geçin.'],
     [80,1664,664,112,'Ebeveynime geri bildirim gönder','Mesaj yazma ekranını açın.'],
     [501,2380,243,96,'Ebeveyn girişi','PIN girişi için telefonu ebeveyne verin.']
@@ -2301,6 +2302,32 @@ const pictureGuide = (() => {
     [19,631,925,57,'Bu adıma yer imi ekle','Bu örneğe daha sonra dönmek için yer imi bırakın.'],
     [24,706,156,59,'Önceki aşama','Konuya dönün.'],
     [799,704,157,63,'Sorulara geç','Soru çözmeye başlayın.']
+  ]);
+
+  source('ayar-win-kapi', 'ekranlar/ayar-win-kapi.png', 1160, 940, [0,0,1160,940], 'Görev kilidi · Bekleyen iş');
+  W('cocuk:4', 'ayar-win-kapi', 'Görev kilidi · Bekleyen iş', [
+    [474,501,600,69,'Bekleyen görev','İşin adını ve açıklamasını okuyun.'],
+    [480,658,279,54,'Ders Çalış','Görev listesini açın. Kitabı bitirdiğinizde ilgili satırdaki Tamamladım düğmesini kullanın.'],
+    [789,658,279,54,'Aileme mesaj gönder','Görevle ilgili yardım isteyin.'],
+    [1010,871,126,53,'Ebeveyn girişi','Yalnız ebeveyn kendi PIN’iyle giriş yapar.'],
+    [24,871,144,53,'Bilgisayarı Kapat','Yalnız bilgisayarı kapatmak istiyorsanız seçin.']
+  ]);
+
+  source('ayar-and-havuz', 'ekranlar/ayar-and-havuz.png', 824, 2540, [0,817,824,1713], 'Günlük sınır · Birikmiş süreyi kullanma');
+  A('cocuk:3 havuz', 'ayar-and-havuz', 'Günlük sınır · Birikmiş süreyi kullanma', [
+    [80,1327,664,112,'Ana ekrana dön','Kilit ekranından ana ekrana dönün.'],
+    [120,1590,584,129,'Havuzdan 15 dk kullan','Örnekte 45 dakika var. Harcama hakkınız varsa düğmeye dokunarak 15 dakika kullanın.'],
+    [80,1783,664,112,'Ebeveynime geri bildirim gönder','Ailenize mesaj göndermek için dokunun.'],
+    [501,2380,243,96,'Ebeveyn girişi','PIN girişi için cihazı ebeveyne verin.']
+  ]);
+
+  source('ayar-and-kapi', 'ekranlar/ayar-and-kapi.png', 824, 2540, [0,704,824,1826], 'Görev kilidi · Sıradaki sorumluluğun');
+  A('cocuk:4', 'ayar-and-kapi', 'Görev kilidi · Sıradaki sorumluluğun', [
+    [144,1444,227,80,'Tamamladım · Masayı hazırla','İşi bitirdikten sonra kendi görev satırınızdaki düğmeye dokunun.'],
+    [144,1664,227,80,'Tamamladım · Deniz Feneri','Kitap görevini açın. Soru varsa yanıtlayıp ebeveyninize gönderin.'],
+    [80,1840,664,112,'Ana ekrana dön','Kilit ekranından çıkın. Bekleyen görev silinmez.'],
+    [80,1984,664,112,'Ebeveynime geri bildirim gönder','Yardıma ihtiyacınız varsa ailenize yazın.'],
+    [501,2380,243,96,'Ebeveyn girişi','Ebeveyn PIN’ini girmek için telefonu ebeveyne verin.']
   ]);
 
   return {sources,maps};

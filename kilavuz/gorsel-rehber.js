@@ -308,10 +308,10 @@ const guideTargets = {
       11: ['yas', 'Önerilen modu kullan']
     },
     cocuk: {
-      1: ['android-cocuk-ana', 'Kalan süre'],
+      1: ['ayar-and-kilit', 'Kilit nedeni'],
       2: ['android-cocuk-ana', 'Soru çöz, süre kazan'],
-      3: ['android-soru-coz', 'Bugünkü kazanç'],
-      4: ['ornek-and-kitap', 'Bitirdim · ebeveyne gönder'],
+      3: ['ayar-and-havuz', 'Havuzdan 15 dk kullan'],
+      4: ['ayar-and-kapi', 'Tamamladım · Deniz Feneri'],
       5: ['ayar-and-yardim', 'Aileme mesajım'],
       6: ['ayar-and-izinpin', 'PIN']
     },
