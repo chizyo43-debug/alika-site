@@ -1,82 +1,545 @@
 'use strict';
+// Adımların numarası platforma göre süzmeden önceki sıradır. Aynı görüntü
+// birden fazla galeride kullanılabildiği için işareti adıyla birlikte seç.
+const guideTargets = {
+  win: {
+    kurulum: {
+      3: ['wk-46', 'Günlük süre'],
+      4: ['wk-69', 'Güvenli Mod'],
+      7: ['w-146', 'Kurulum sihirbazı'],
+      8: ['wk-46', 'Günlük süre']
+    },
+    bugun: {
+      1: ['windows-panel-bugun', 'Kalan süre'],
+      2: ['windows-panel-bugun', 'Bugünkü hak'],
+      4: ['windows-panel-bugun', 'En çok açılanlar'],
+      5: ['windows-panel-bugun', 'Bugünkü hak'],
+      6: ['w-146', 'Gelişmiş']
+    },
+    profil: {
+      1: ['w-122', 'Yeni çocuk bilgileri'],
+      2: ['w-122', 'Ebeveynler'],
+      3: ['w-130', 'Yaş grubu'],
+      7: ['w-122', 'Düzenle'],
+      8: ['w-122', 'Arşivle'],
+      9: ['w-122', 'Ebeveynler'],
+      10: ['w-130', 'Yaş grubu']
+    },
+    cocuk: {
+      2: ['windows-soru-coz', 'Cevap seçenekleri'],
+      3: ['windows-soru-coz', 'Günlük ödül']
+    },
+    cocuktan: {
+      1: ['windows-gorevler', 'Kitap görevi'],
+      2: ['windows-gorevler', 'Ekran dışı görev']
+    },
+    calisma: {
+      3: ['windows-soru-coz', 'Soru alanı'],
+      4: ['windows-soru-coz', 'Soru alanı'],
+      9: ['windows-soru-coz', 'Soru alanı']
+    },
+    gunluk: {
+      1: ['windows-kurallar', 'Her gün verilen süre'],
+      2: ['windows-kurallar', 'Bir günde en fazla'],
+      3: ['windows-kurallar', 'Haftalık tablo'],
+      7: ['windows-kurallar', 'Her gün verilen süre'],
+      8: ['windows-kurallar', 'Her gün verilen süre'],
+      9: ['windows-kurallar', 'Her gün verilen süre']
+    },
+    uyku: {
+      1: ['windows-kurallar', 'Başlangıç'],
+      2: ['windows-kurallar', 'Bitiş'],
+      3: ['windows-kurallar', 'PIN ile geçici açma'],
+      4: ['windows-kurallar', 'Uyku saati'],
+      5: ['windows-kurallar', 'PIN ile geçici açma']
+    },
+    takvim: {
+      1: ['w-20', 'Profil takvimi'],
+      2: ['w-20', 'Takvim dışında'],
+      5: ['w-20', 'Tarih aralığı'],
+      6: ['w-20', 'Tarih aralığı ekle']
+    },
+    havuz: {
+      2: ['windows-panel-bugun', 'Süre havuzu']
+    },
+    hediye: {
+      1: ['w-66', 'Ek süre nereye'],
+      2: ['w-66', 'Bugünkü ek süreler'],
+      4: ['windows-kurallar', 'Her gün verilen süre'],
+      5: ['w-66', 'Eklenecek dakika'],
+      6: ['w-66', 'Sıfırla']
+    },
+    oyun: {
+      1: ['w-28', 'Uygulama ekle'],
+      2: ['w-28', 'Uygulama ekle'],
+      4: ['w-28', 'Uygulama engelle'],
+      5: ['w-28', 'Yeni uygulamalar'],
+      7: ['w-28', 'Uygulama ekle']
+    },
+    web: {
+      1: ['w-28', 'Site adresi'],
+      2: ['wk-61', 'Güvenli arama'],
+      4: ['w-28', 'Web filtresi'],
+      6: ['w-28', 'Site adresi']
+    },
+    odul: {
+      1: ['w-13', 'Bir dakika için doğru sayısı'],
+      2: ['w-13', 'Günlük kazanç'],
+      3: ['windows-kurallar', 'Sorular'],
+      4: ['windows-kurallar', 'Sorular'],
+      7: ['windows-kurallar', 'Sorular']
+    },
+    yanlis: {
+      1: ['masaustu-yanlis', 'Soru başına süre sınırı'],
+      2: ['masaustu-yanlis', 'Kaç yanlışta ceza'],
+      4: ['masaustu-ortalama', 'Günlük ortalamaya göre ödül'],
+      5: ['masaustu-yanlis', 'Süre (saniye)'],
+      6: ['masaustu-ortalama', 'Günlük ortalamaya göre ödül']
+    },
+    banka: {
+      1: ['w-50', 'Soru ekle'],
+      2: ['w-50', 'Toplu ekle'],
+      4: ['w-50', 'Soru ekle'],
+      7: ['w-50', 'Toplu ekle'],
+      8: ['w-50', 'Toplu ekle']
+    },
+    aktar: {
+      1: ['w-73', 'Ders Arşivi'],
+      2: ['w-73', 'İçerik Ekle'],
+      3: ['w-73', 'İçerik Ekle'],
+      4: ['w-50', 'Toplu ekle']
+    },
+    kutuphane: {
+      1: ['w-73', 'Ders Arşivi'],
+      2: ['w-73', 'Araçlar'],
+      5: ['w-50', 'Öğrenilen konular ve soru kapsamı'],
+      7: ['w-73', 'Onay Bekleyenler'],
+      9: ['w-73', 'Diğer İçerikler']
+    },
+    gorev: {
+      1: ['windows-gorevler', 'Görev adı'],
+      2: ['windows-gorevler', 'Bugün verilen ödül'],
+      7: ['windows-gorevler', 'Görev türü'],
+      8: ['windows-gorevler', 'Görevler'],
+      9: ['windows-gorevler', 'Atanmış görev']
+    },
+    ders: {
+      1: ['w-43', 'Ders ekle'],
+      2: ['w-43', 'Takvim dilimi ekle'],
+      3: ['w-43', 'Zayıf konu eşiği'],
+      4: ['w-43', 'Zayıf konu seti yazdır'],
+      6: ['w-43', 'Takvim dilimi ekle'],
+      7: ['w-43', 'Zayıf konu eşiği']
+    },
+    odak: {
+      1: ['masaustu-odak', 'Odak Modu'],
+      2: ['masaustu-odak', 'Ödül oranı'],
+      5: ['masaustu-odak', 'Ödül için en kısa süre']
+    },
+    sinav: {
+      1: ['w-59', 'Deneme sınavını etkinleştir'],
+      2: ['w-59', 'Tarih ve saat'],
+      4: ['w-59', 'LGS denemesi'],
+      5: ['w-59', 'Sınavı başlat'],
+      8: ['w-59', 'LGS denemesi']
+    },
+    oturum: {
+      3: ['w-59', 'LGS denemesi']
+    },
+    esle: {
+      1: ['wk-76', 'Telefonu bağla'],
+      2: ['wk-76', 'Telefonu bağla'],
+      6: ['w-146', 'Cihaz ekle']
+    },
+    gonder: {
+      1: ['masaustu-gonder', 'Hedef cihaz'],
+      2: ['masaustu-gonder', 'Ekran süresi gönder'],
+      3: ['masaustu-gonder', 'Görev gönder'],
+      4: ['masaustu-gonder', 'Soru gönder'],
+      5: ['masaustu-gonder', 'Sınav planla'],
+      8: ['masaustu-gonder', 'Ödev kilidi']
+    },
+    mesaj: {
+      1: ['masaustu-gonder', 'Hedef cihaz'],
+      2: ['masaustu-mesaj', 'Ekranı şimdi kilitle'],
+      3: ['masaustu-gonder', 'Ekran süresi gönder'],
+      4: ['masaustu-gonder', 'Sohbeti aç'],
+      6: ['masaustu-mesaj', 'Sessize al'],
+      10: ['masaustu-mesaj', 'Temizle'],
+      11: ['masaustu-mesaj', 'Gece kilidini esnet'],
+      13: ['masaustu-mesaj', 'Açık kalma süresi']
+    },
+    ortak: {
+      1: ['masaustu-ortak', 'Ekran adı'],
+      2: ['masaustu-ortak', 'Tur başına soru'],
+      3: ['masaustu-ortak', 'Ortak ekranı aç'],
+      4: ['masaustu-ortak', 'En fazla oyuncu']
+    },
+    kumanda: {
+      1: ['ev-201', 'Telefondan cevaplayın']
+    },
+    rapor: {
+      1: ['w-91', 'Saatlik kullanım'],
+      7: ['w-82', 'Konu karşılaştırması'],
+      11: ['w-82', 'Çalışma önceliği']
+    },
+    bildirim: {
+      1: ['w-98', 'Yenile'],
+      2: ['w-114', 'Yenile'],
+      3: ['w-114', 'Geri bildirimler']
+    },
+    pin: {
+      1: ['w-138', 'Yeni PIN'],
+      3: ['w-138', 'Kurtarma kodu oluştur']
+    },
+    koruma: {
+      1: ['windows-guvenli-mod', 'Koruma Motoru'],
+      2: ['windows-guvenli-mod', 'Yönetici olarak aç'],
+      3: ['windows-guvenli-mod', 'Yönetici olarak aç'],
+      9: ['windows-guvenli-mod', 'Otomatik Başlatma'],
+      10: ['wk-69', 'Güvenli Mod']
+    },
+    gorunum: {
+      1: ['w-130', 'Görünüm']
+    },
+    yedek: {
+      1: ['w-138', 'Şifreli aile yedeği'],
+      2: ['w-138', 'Şifreli aile yedeği'],
+      4: ['w-73', 'Araçlar']
+    },
+    destek: {
+      3: ['w-114', 'Ne oldu?'],
+      4: ['w-114', 'Raporu hazırla']
+    }
+  },
+  and: {
+    kurulum: {
+      2: ['ak-22', 'Çocuğun telefonu'],
+      3: ['ak-51', 'Günlük süre'],
+      5: ['izin', 'Kullanım erişimi'],
+      6: ['android-panel', 'Bugünkü kullanım'],
+      9: ['izin', 'Kullanım erişimi'],
+      10: ['a-92', 'Ek özellikler'],
+      11: ['ak-51', 'Günlük süre'],
+      12: ['ak-58', 'Gereken doğru sayısı']
+    },
+    abonelik: {
+      2: ['ev-20', 'Satın almayı geri yükle'],
+      3: ['ev-20', 'Aile aboneliğine katıl']
+    },
+    bugun: {
+      1: ['android-panel', 'Bugünkü kullanım'],
+      3: ['hizli', 'Zaman Yönetimi'],
+      8: ['a-19', 'Günlük, haftalık veya aylık'],
+      11: ['android-kurallar', 'Kurallar']
+    },
+    profil: {
+      4: ['yas', 'Önerilen modu kullan'],
+      5: ['yas', 'Ergen kilidi'],
+      6: ['ak-22', 'Çocuğun telefonu'],
+      11: ['yas', 'Önerilen modu kullan']
+    },
+    cocuk: {
+      1: ['android-cocuk-ana', 'Kalan süre'],
+      2: ['android-cocuk-ana', 'Soru çöz, süre kazan'],
+      3: ['android-soru-coz', 'Bugünkü kazanç']
+    },
+    cocuktan: {
+      1: ['android-cocuk-ana', 'Bugünkü çalışmalarım'],
+      2: ['hizli', 'Dış dünya görevleri'],
+      3: ['android-cocuk-ana', 'Bugünkü çalışmalarım'],
+      4: ['android-anlasma', 'Madde'],
+      5: ['vitrin', 'Vitrin'],
+      7: ['vitrin', 'Satın al']
+    },
+    calisma: {
+      1: ['android-cocuk-ana', 'Okulda işlediklerim'],
+      2: ['android-cocuk-ana', 'Kütüphanemi aç'],
+      8: ['android-soru-coz', 'Bugünkü kazanç'],
+      10: ['yanit', 'Çözüm kâğıdını aç']
+    },
+    gunluk: {
+      4: ['limit', 'Dakika'],
+      5: ['android-hafta', 'Pazartesi'],
+      6: ['android-hafta', 'Haftalık tavan açık'],
+      7: ['limit', 'Dakika'],
+      10: ['android-hafta', 'Cumartesi']
+    },
+    uyku: {
+      1: ['android-gece', 'Gece modu açık'],
+      2: ['android-gece', 'Bitiş'],
+      4: ['android-gece', 'Başlangıç'],
+      6: ['android-gece', 'Kaydet']
+    },
+    takvim: {
+      1: ['profil-sure', 'Profil takvimini kullan'],
+      2: ['profil-sure', 'Takvim dışında kullanılacak profil'],
+      3: ['misafir-sure', 'Misafir süresi'],
+      4: ['tarih-sec', 'Başlangıç'],
+      5: ['tarih-sec', 'Kaldır']
+    },
+    havuz: {
+      1: ['android-havuz', 'Kullanılmayan süreyi devret'],
+      3: ['android-havuz', 'Günlük kazanma tavanı'],
+      4: ['android-havuz', 'Havuz bakiyesi tavanı'],
+      5: ['android-havuz', 'Kaydet']
+    },
+    hediye: {
+      3: ['android-hediye', '+15 dk ver'],
+      4: ['limit', 'Dakika'],
+      5: ['ev-177', 'Dakika'],
+      7: ['android-hediye', '+5 dk ver']
+    },
+    oyun: {
+      1: ['android-uygulama', 'Uygulama limiti ekle'],
+      3: ['uygulama', 'Sınırlı'],
+      4: ['uygulama', 'Engelli'],
+      5: ['android-uygulama', 'Yeni uygulamalar onayımı beklesin'],
+      6: ['android-muaf', 'Muaf uygulama ekle'],
+      8: ['android-uygulama', 'Yeni uygulamalar onayımı beklesin']
+    },
+    web: {
+      1: ['android-web', 'Siteyi engelle'],
+      2: ['android-web', 'Güvenli arama'],
+      5: ['android-web', 'Web filtresi açık'],
+      6: ['android-web', 'Alan adı'],
+      7: ['android-web', 'Güvenli arama']
+    },
+    paylasim: {
+      1: ['a-100', 'Paylaşım modu'],
+      2: ['a-100', 'Çocuğa açık uygulamalar'],
+      3: ['a-100', 'Günlük temel süre'],
+      4: ['a-92', 'Paylaşım'],
+      5: ['ak-22', 'Ortak kullanılan telefon'],
+      6: ['a-100', 'Ödüller dahil tavan']
+    },
+    odul: {
+      1: ['android-kazanc', 'Gereken doğru sayısı'],
+      2: ['android-kazanc', 'Günlük kazanılabilir üst sınır'],
+      3: ['android-kazanc', 'Soru çözerek süre kazanma açık'],
+      7: ['android-matematik', 'Otomatik üret'],
+      9: ['soru-yeni', 'Soru ekle']
+    },
+    yanlis: {
+      1: ['android-kazanc', 'Soru başına süre sınırı'],
+      3: ['android-kazanc', 'Ceza için üst üste yanlış'],
+      4: ['android-kazanc', 'Dünkü ortalamaya göre ödül ve ceza'],
+      7: ['android-kazanc', 'Dünkü ortalamaya göre ödül ve ceza']
+    },
+    banka: {
+      1: ['soru-yeni', 'Soru ekle'],
+      3: ['soru-yeni', 'XLSX ile konu ve soru ekle'],
+      4: ['soru-yeni', 'Soru ekle'],
+      5: ['icerik-indir', 'ChatGPT ile soru bankası hazırla'],
+      6: ['soru-form', 'Doğru yap'],
+      9: ['icerik-indir', 'Kütüphaneyi düzenle'],
+      11: ['soru-form', 'Bağlı konu anlatımını seç']
+    },
+    aktar: {
+      1: ['icerik-indir', 'AliKa.tr’den doğrulanmış içerik indir'],
+      5: ['icerik-indir', 'ChatGPT ile soru bankası hazırla'],
+      6: ['veri-arac', 'Hızlı CSV soru ekle'],
+      7: ['soru-yeni', 'İndirilen sınıf ZIP’ini ekle'],
+      8: ['icerik-indir', 'Yapay zekâ ile içerik hazırla']
+    },
+    kutuphane: {
+      3: ['icerik-indir', 'AliKa.tr’den doğrulanmış içerik indir'],
+      4: ['veri-arac', 'Ders içeriğini toplu kaldır'],
+      5: ['konu-kapsam', 'Yalnız işlenen konulardan soru sor'],
+      10: ['icerik-indir', 'Kütüphaneyi düzenle']
+    },
+    gorev: {
+      1: ['hizli', 'Görev adı'],
+      4: ['a-119', 'Ödev kapısı']
+    },
+    ders: {
+      1: ['android-plan', 'Haftalık hedefler'],
+      2: ['android-plan', 'Takvim dilimi ekle'],
+      3: ['android-plan', 'Zayıf konu eşiği'],
+      5: ['android-plan', 'PDF çalışma kâğıdı oluştur ve paylaş'],
+      8: ['android-plan', 'Takvim dilimi ekle']
+    },
+    odak: {
+      1: ['android-odak', 'Odak modu açık'],
+      2: ['android-odak', 'Ödül oranı'],
+      3: ['android-egitim', 'Eğitim modu açık'],
+      4: ['android-egitim', 'Dönüşüm oranı'],
+      6: ['android-odak', 'Ödül oranı']
+    },
+    sinav: {
+      1: ['android-sinav', 'Deneme sınavını etkinleştir'],
+      3: ['android-sinav', 'Tarih ve saat'],
+      4: ['android-lgs', 'LGS denemesi'],
+      7: ['android-sinav', 'Soru sayısı'],
+      8: ['android-lgs', 'LGS denemesi'],
+      9: ['android-sinav', 'Tarih ve saat']
+    },
+    oturum: {
+      1: ['soru', 'Seçenekler'],
+      2: ['soru', 'Boş bırak'],
+      3: ['android-lgs', 'LGS denemesi'],
+      4: ['sonuc', 'Açıklamalar']
+    },
+    esle: {
+      2: ['ev-43', '6 haneli kısa kod'],
+      3: ['ak-82', 'Aileye Katıl'],
+      5: ['a-80', 'Manuel adres'],
+      7: ['ev-43', '6 haneli kısa kod'],
+      8: ['ak-82', 'Aileye Katıl']
+    },
+    gonder: {
+      1: ['ev-92', 'Bilgisayar'],
+      2: ['ev-177', 'Dakika'],
+      3: ['ev-128', 'Görev'],
+      4: ['ev-135', 'Soru'],
+      6: ['ev-153', 'Tarih ve saat'],
+      7: ['ev-158', 'Kapıyı etkinleştir'],
+      9: ['ev-190', 'Günler']
+    },
+    mesaj: {
+      1: ['ev-92', 'Bilgisayar'],
+      2: ['ev-101', 'Cihazı şimdi kilitle'],
+      5: ['ev-190', 'Hedef ve güncellik'],
+      6: ['ev-118', 'Mesaj gönder'],
+      7: ['ev-118', 'Mesaj gönder'],
+      8: ['ev-118', 'Mesaj gönder'],
+      9: ['ev-118', 'Mesaj gönder'],
+      11: ['ev-101', 'İşlem hedefi'],
+      12: ['a-80', 'Uzaktan Yönetim']
+    },
+    tv: {
+      1: ['android-arkadas-oner', 'Aile TV'],
+      2: ['tv-saat', 'Hafta içi dönüşe kadar kilitle'],
+      3: ['tv-pin', 'Günlük toplam limit'],
+      4: ['tv-pin', 'Yeni TV PIN’i'],
+      5: ['tv-gecici', 'Durum'],
+      6: ['tv-saat', 'Otomatik kilit'],
+      7: ['tv-gecici', '15 dk aç']
+    },
+    tvayar: {
+      1: ['tv-kur', 'Aile ağına telefon ekle'],
+      2: ['tv-kur', 'Gerçek TV kilidini etkinleştir'],
+      3: ['tv-kur', 'Gerçek TV kilidini etkinleştir'],
+      4: ['tv-kur', 'Ebeveyn kurtarma'],
+      6: ['tv-kur', 'Ebeveyn kurtarma']
+    },
+    kumanda: {
+      1: ['ev-201', 'Telefondan cevaplayın'],
+      4: ['ev-201', 'Telefondan cevaplayın']
+    },
+    aile: {
+      1: ['a-92', 'Ek özellikler'],
+      2: ['android-anlasma', 'Madde'],
+      3: ['android-lig', 'Ligde görünen adın'],
+      4: ['android-arkadas-oner', 'Arkadaş ailesine öner'],
+      5: ['android-anlasma', 'Sözünüz'],
+      6: ['android-lig', 'Ligi güncelle']
+    },
+    rapor: {
+      3: ['karne', 'Haftalık Karne'],
+      4: ['karne', 'Web / Video'],
+      7: ['a-64', 'Soru ve doğru oranı'],
+      10: ['a-64', 'Dönem'],
+      11: ['a-64', 'Soru ve doğru oranı']
+    },
+    bildirim: {
+      1: ['karne', 'Olaylar'],
+      4: ['a-80', 'Uzaktan Yönetim']
+    },
+    pin: {
+      2: ['android-pin', 'Yeni PIN'],
+      4: ['android-panel', 'PIN kurtarma kodu'],
+      5: ['android-pin-giris', 'PIN’imi unuttum'],
+      7: ['android-pin-giris', 'PIN’imi unuttum']
+    },
+    koruma: {
+      5: ['izin', 'Kullanım erişimi'],
+      6: ['android-izin', 'Üstte gösterme'],
+      7: ['android-izin', 'Pil optimizasyonu muafiyeti'],
+      8: ['android-koruma', 'Kaldırma korumasını aç'],
+      12: ['android-durum', 'Uygulamadan çık'],
+      13: ['android-koruma', 'Kaldırma korumasını aç'],
+      14: ['android-koruma', 'Erişilebilirliği aç'],
+      16: ['android-koruma', 'Ayar bekçisi'],
+      17: ['android-izin', 'Geliştirici seçenekleri ve USB']
+    },
+    gorunum: {
+      2: ['android-balon', 'Baloncuğu göster'],
+      3: ['android-mola', 'Yumuşak iniş'],
+      4: ['android-mola', 'Göz molası hatırlatması'],
+      6: ['a-110', 'Erişilebilirlik'],
+      7: ['a-110', 'Erişilebilirlik'],
+      10: ['android-mola', 'Göz molası hatırlatması']
+    },
+    destek: {
+      2: ['a-92', 'Ek özellikler'],
+      3: ['hata-raporu', 'Hata raporu gönder'],
+      5: ['hata-raporu', 'Hata raporu gönder'],
+      7: ['a-92', 'Ek özellikler']
+    }
+  }
+};
+
+// Bazı düğmeler yalnız belirli bir kayıt, oturum veya cihaz varsa görünür.
+// Bu adımlarda başlangıç noktası ile sonraki işlemi ayır.
+const guideNotes = {
+  win: {
+    kurulum7:'Kuruluma dönmek için Kurulum sihirbazı’nı açın. İlk kurulumda dil ve bilgilendirme adımlarıyla başlayın.',
+    calisma3:'Bu örnek normal soru ekranıdır. Süre kazanmak istemiyorsanız çocuğun çalışma bölümünden Ödülsüz pratik başlat’ı seçin.',
+    calisma4:'Sorunun araçlarından Çözüm Kâğıdı’nı açın. Bu metin sorusu örneğinde araç çubuğu görünmüyor. Çizimi kapatınca doğru şıkkı ayrıca seçin.',
+    calisma9:'Bu örnek metin sorusudur. Sesli soruda aynı alanda Model sesi dinle’yi, kayıt istenirse Kendi sesimi kaydet’i seçin.',
+    gorev8:'Görevler’i açın. Aşağıdaki Görev ayarları bölümünde ödevler ve görevler tamamlanana kadar serbest süreyi bekleten seçeneği açıp kaydedin.',
+    gorev9:'İşlem yapmak istediğiniz kaydı bulun. Bekleyen görevde İptal et, ödülü verilememiş görevde Ödülü dene görünür. İşlem düğmeleri görevin durumuna bağlıdır.',
+    esle6:'Cihaz ekle ile eşleştirmeyi başlatın. Sonraki ekranda kodlar aynıysa onaylayın. Farklıysa işlemi iptal edin.',
+    odul4:'Sorular bölümünü açın. Otomatik matematik sorularında zorluk seviyesini seçin.',
+    odul7:'Sorular bölümünü açın. Otomatik üret’i etkinleştirin ve zorluk seviyesini seçin.',
+    sinav5:'Yalnız hemen başlatmak istiyorsanız bu düğmeyi kullanın. İptal için Programlanmış sınavlar listesindeki ilgili kaydı bulun.',
+    yedek2:'Şifreli aile yedeği başlığına ilerleyin. Altındaki geri yükleme seçeneğiyle yedek dosyanızı seçin. Bu örnekte bölümün başlığı görünüyor.'
+  },
+  and: {
+    kurulum2:'Telefonun kullanımına uygun rolü seçin. Örnekte çocuğun telefonu işaretli. Ortak telefon ve ebeveyn telefonu diğer iki seçenektir.',
+    cocuktan1:'Atanmış kitap görevini Bugünkü çalışmalarım bölümünden açın. Mini quiz varsa yanıtlayıp Bitirdim veya Onaya gönder’i seçin.',
+    cocuktan4:'Bu örnekte anlaşmanın ebeveyn tarafından düzenlenen maddesi görünüyor. Çocuk cihazında Aile anlaşmamız’ı açın, maddeleri okuyup Kabul ediyorum veya Şimdilik değil’i seçin.',
+    gunluk10:'Örnekte cumartesi işaretli. Yalnız değiştireceğiniz günün dakikasını düzenleyin ve haftalık bölümün altındaki Kaydet’e dokunun.',
+    banka4:'Yeni bir soru ekleyin ve kaydedin. Sonra çocuğun bekleyen isteğini kapatın. Tümünü sil’i kullanmayın.',
+    banka9:'Kütüphaneyi düzenle’yi açın. Soru ara ile kaydı bulun ve yalnız o satırdaki Kaldır’ı seçin. Tek soru için toplu kaldırma seçeneklerini kullanmayın.',
+    odul9:'Çocuğunuz soru istediyse yeni soruyu ekleyip kaydedin. Ardından İsteği temizle’yi seçin.',
+    sinav9:'Tarih ve saati kontrol edin. Sınav zaten listeleniyorsa tekrar eklemeyin. Hedef cihazda sınav modunun ve programın etkin olduğunu doğrulayın.',
+    mesaj5:'Bu örnekte hedef ve son güncelleme bilgisi görünüyor. Ad değiştirmek için cihazın işlem ekranına dönün ve Cihaz adını kaydet’i kullanın.',
+    mesaj6:'Doğru cihazda Mesaj gönder ile konuşmayı açın. İlgili mesajda Yanıtla’yı, bildirimler için konuşma menüsünden Sessize al’ı seçin.',
+    mesaj7:'Mesaj gönder ile konuşmayı açın. Gönderilemedi yazıyorsa Tekrar dene’yi kullanın. Sıradaki mesajı yeniden göndermeyin.',
+    mesaj9:'Mesaj gönder ile konuşmaya geçin. Konuşma içinde Bu cihazda işlem yap’ı seçin. Alıcıyı değiştirmek için Konuşmalara dön’ü kullanın.',
+    mesaj11:'Önce hedefi ve bağlantıyı kontrol edin. Destekleyen cihazda Gece kilidini esnet’i seçin. Bu örnekte yalnız hedef görünüyor.',
+    bildirim4:'Uzaktan Yönetim’i açıp hedefi seçin. Çocuktan geri bildirim bölümünde iletiyi açarak yanıtınızı yazın.',
+    pin7:'Bu girişte cihazın son kurtarma kodu gerekir. Dosyayı veya basılı kopyayı kontrol edin. Eşleştirme kodu ve lisans kodu burada çalışmaz.',
+    koruma16:'Ayar bekçisi etkinse korunan sistem ekranlarında ebeveyn PIN’i istenir. Bu örnekte anahtar kapalıdır.'
+  }
+};
+
 // Her adımda tek hedef vurgulanır. Kaynak görüntü değiştirilmez.
 function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   const routes = pictureGuide.maps[system][topic];
   const host = document.getElementById('picture-guide');
   const dialog = document.getElementById('picture-view');
   if (!routes?.length || !host) return;
-  const preferred = {
-    win: {
-      gunluk1:['windows-kurallar',2], gunluk2:['windows-kurallar',3], gunluk3:['windows-kurallar',4],
-      gunluk8:['windows-kurallar',2],gunluk9:['windows-kurallar',2],
-      uyku2:['windows-kurallar',3],uyku3:['windows-kurallar',4],uyku5:['windows-kurallar',4],
-      profil8:['w-122',1],profil9:['w-122',4], bugun6:['w-146',4],
-      odul2:['w-13',2],oyun4:['w-28',2],oyun5:['w-28',3],oyun2:['w-28',1],
-      web1:['w-28',3],web2:['wk-61',2],web4:['w-28',3],web6:['w-28',1],
-      hediye2:['w-66',4],hediye6:['w-66',5],takvim2:['w-20',3],takvim5:['w-20',4],
-      gorev2:['windows-gorevler',3],gorev9:['windows-gorevler',2],
-      ders2:['w-43',3],ders3:['w-43',4],ders4:['w-43',5],ders6:['w-43',3],ders7:['w-43',4],
-      banka2:['w-50',2],banka4:['w-50',4],banka7:['w-50',2],banka8:['w-50',2],
-      aktar2:['w-73',3],aktar3:['w-73',3],aktar4:['w-50',2],
-      kutuphane2:['w-73',6],kutuphane7:['w-73',2],kutuphane9:['w-73',5],
-      sinav2:['w-59',3],sinav4:['w-59',1],sinav5:['w-59',5],
-      rapor7:['w-82',2],bildirim3:['w-114',2],pin3:['w-138',4],
-      gorunum1:['w-130',3],yedek1:['w-138',5],yedek2:['w-138',5],yedek4:['w-73',6],
-      odak1:['masaustu-odak',1],odak2:['masaustu-odak',4],odak5:['masaustu-odak',2],
-      mesaj1:['w-105',1],mesaj2:['masaustu-mesaj',1],mesaj6:['masaustu-mesaj',7],
-      mesaj10:['masaustu-mesaj',8],mesaj11:['masaustu-mesaj',3],mesaj13:['masaustu-mesaj',6],
-      gonder1:['masaustu-gonder',1],gonder2:['masaustu-gonder',2],gonder3:['masaustu-gonder',3],
-      gonder4:['masaustu-gonder',4],gonder5:['masaustu-gonder',5],gonder8:['masaustu-gonder',6],
-      ortak1:['masaustu-ortak',1],ortak2:['masaustu-ortak',4],ortak3:['masaustu-ortak',8],ortak4:['masaustu-ortak',2],
-      yanlis1:['masaustu-yanlis',1],yanlis2:['masaustu-yanlis',3],yanlis5:['masaustu-yanlis',2],
-      esle1:['wk-76',1],
-      kurulum7:['w-146',3],destek3:['w-114',3],destek4:['w-114',4],koruma3:['windows-guvenli-mod',4]
-    },
-    and: {
-      takvim1:['profil-sure',1],takvim2:['profil-sure',2],takvim3:['misafir-sure',1],
-      takvim4:['tarih-sec',2],takvim5:['tarih-sec',5],
-      banka1:['soru-yeni',1],banka3:['soru-yeni',3],banka5:['icerik-indir',3],
-      banka4:['veri-arac',7],banka6:['soru-form',4],banka9:['veri-arac',1],banka11:['soru-form',1],
-      aktar1:['icerik-indir',1],aktar5:['icerik-indir',3],aktar6:['veri-arac',2],
-      aktar7:['soru-yeni',4],aktar8:['icerik-indir',2],
-      kutuphane3:['icerik-indir',1],kutuphane4:['veri-arac',6],kutuphane5:['konu-kapsam',1],
-      kutuphane10:['arsiv-yonet',1],destek3:['hata-raporu',1],destek5:['hata-raporu',1],
-      tv1:['tv-saat',1],tv2:['tv-saat',4],tv3:['tv-pin',4],tv4:['tv-pin',1],
-      tv5:['tv-gecici',1],tv6:['tv-saat',3],tv7:['tv-gecici',4],
-      tvayar1:['tv-kur',1],tvayar2:['tv-kur',2],tvayar3:['tv-kur',2],
-      tvayar4:['tv-kur',6],tvayar6:['tv-kur',6],
-      kurulum5:['izin',1],kurulum9:['izin',1],kurulum11:['ak-51',1],
-      abonelik3:['ev-20',2],bugun3:['hizli',1],bugun8:['a-19',1],
-      profil5:['yas',4],profil6:['ak-22',1],cocuk2:['android-soru-coz',3],
-      gunluk5:['limit',3],gunluk6:['limit',3],gunluk10:['limit',3],
-      uyku1:['limit',4],uyku6:['limit',4],uyku2:['android-kurallar',2],
-      oyun1:['uygulama',4],oyun3:['uygulama',2],oyun4:['uygulama',3],
-      oyun5:['android-kurallar',2],web2:['ak-66',2],web7:['ak-66',2],
-      paylasim1:['a-92',1],paylasim2:['a-100',3],paylasim3:['a-100',4],paylasim6:['a-100',5],
-      odul1:['android-odul-kurali',2],odul2:['android-odul-kurali',3],yanlis1:['android-odul-kurali',3],
-      yanlis3:['android-odul-kurali',1],yanlis7:['android-odul-kurali',3],
-      sinav1:['a-54',2],sinav3:['a-54',2],odak1:['limit',5],odak2:['limit',5],
-      oturum1:['soru',1],oturum2:['soru',3],esle3:['ak-82',1],esle5:['a-80',3],esle7:['ev-43',1],
-      mesaj1:['ev-118',1],mesaj2:['ev-101',2],mesaj5:['ev-211',1],mesaj12:['a-80',2],
-      rapor3:['karne',1],rapor4:['karne',2],bildirim1:['karne',3],
-      gorunum6:['a-110',2],gorunum7:['a-110',2],koruma6:['izin',2],koruma7:['izin',4],
-      aile3:['a-119',2],aile6:['a-119',2],pin4:['android-panel',2],gorev4:['a-119',1],
-      hediye3:['android-panel',3],hediye7:['android-panel',3],cocuktan7:['vitrin',3]
-    }
-  };
   const initial = {
     win: {havuz:2,aktar:2,yedek:5,esle:2,kumanda:2,mesaj:5},
     and: {uyku:2,hediye:3,bildirim:3,calisma:3}
   };
-  const visible = routes.map((route,i)=>({route,i}));
-  const stepRoute = n => visible.find(({route})=>route.steps.includes(n))?.i;
-  const defaultRoute = visible.find(({route})=>!route.steps.length)?.i ?? 0;
+  const targets = new Map();
+  for (const [step,[id,label]] of Object.entries(guideTargets[system]?.[topic] || {})) {
+    const screen = routes.findIndex(r=>r.id===id && r.points.some(p=>p.label===label));
+    if(screen<0) continue;
+    targets.set(Number(step),{screen,pin:routes[screen].points.findIndex(p=>p.label===label)});
+  }
+  const defaultRoute = Math.max(0,routes.findIndex(r=>!r.steps.length));
   let index = 0, point = 0, zoom = false;
+  let activeStep = 0;
   function locate(n, term='') {
-    const pair = preferred[system][topic+n];
-    const suggested = pair && routes.findIndex(r=>r.id===pair[0] && pair[1]<=r.points.length);
-    index = suggested >= 0 ? suggested : (stepRoute(n) ?? defaultRoute);
-    point = suggested >= 0 ? pair[1]-1 : index === defaultRoute ? (initial[system][topic] || 1)-1 : 0;
+    activeStep = n;
+    const exact = targets.get(n);
+    index = exact?.screen ?? defaultRoute;
+    point = exact?.pin ?? ((initial[system][topic] || 1)-1);
     const target = fold(term);
     if (target.length < 3) return;
     let best = 0;
@@ -102,6 +565,9 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   }
   function draw(container, large) {
     const route = routes[index], pin = route.points[point];
+    const activeTarget = targets.get(activeStep);
+    const note = activeTarget?.screen===index && activeTarget.pin===point
+      ? guideNotes[system][topic+activeStep] : null;
     host.dataset.screen = String(index + 1);
     host.dataset.pin = String(point + 1);
     const src = pictureGuide.sources[route.id];
@@ -129,7 +595,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
           '<span aria-hidden="true" class="pv-box" style="left:'+pct((pin.x-x)/w)+';top:'+pct((pin.y-y)/h)+';width:'+pct(pin.w/w)+';height:'+pct(pin.h/h)+'"></span></span>'+
           '<b aria-hidden="true" class="pv-pin" style="--at:'+middle+'">'+(point+1)+'</b></button>'+
           '<button class="pv-zoom" data-action="zoom">'+icon('expand')+tool+'</button></div>'+
-          '<div class="pv-read"><div class="pv-help" aria-live="polite" aria-atomic="true"><div class="pv-action"><strong>'+(point+1)+'. '+pin.label+'</strong>'+controls+'</div><p>'+pin.action+'</p></div>'+
+          '<div class="pv-read"><div class="pv-help" aria-live="polite" aria-atomic="true"><div class="pv-action"><strong>'+(point+1)+'. '+pin.label+'</strong>'+controls+'</div><p>'+(note||pin.action)+'</p></div>'+
           '<div class="pv-index" role="group" aria-label="Görseldeki işaretler">'+actions+'</div></div></div>'+
       '</section>';
     container.querySelector('img').onerror=()=>{
@@ -203,12 +669,13 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   };
   document.querySelectorAll('#article details[data-step]').forEach(row=>{
     const step=Number(row.dataset.step);
-    if(stepRoute(step)===undefined&&!preferred[system][topic+step]) return;
+    if(!targets.has(step)) return;
     const btn=document.createElement('button');
     btn.className='pv-link';
     btn.type='button';
     btn.textContent='İlgili ekranı aç';
-    btn.onclick=()=>{locate(step, step===chosen.number ? query : '');openViewer();};
+    btn.setAttribute('aria-label','İlgili ekranı aç · '+row.querySelector('summary').lastChild.textContent);
+    btn.onclick=()=>{locate(step);openViewer();};
     row.append(btn);
   });
   draw(host,false);
