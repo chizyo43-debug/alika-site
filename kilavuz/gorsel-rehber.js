@@ -358,7 +358,7 @@ const guideTargets = {
       6: ['ayar-and-izinpin', 'PIN']
     },
     cocuktan: {
-      1: ['ornek-and-kitap', 'Bitirdim · ebeveyne gönder'],
+      1: ["islem-and-cocuktan-ornek-and-kitap","Kitap bitişini bildir"],
       2: ['ornek-and-disari', 'Ekranı kullanmadım · ebeveyne gönder'],
       3: ['ornek-and-odev', 'Okudum, 10 soruluk mini quize başla'],
       4: ['ornek-and-soz', 'Kabul ediyorum'],
@@ -418,7 +418,7 @@ const guideTargets = {
       8: ['android-uygulama', 'Yeni uygulamalar onayımı beklesin']
     },
     web: {
-      1: ['android-web', 'Siteyi engelle'],
+      1: ["islem-and-web-android-web","Engelli siteler"],
       2: ['android-web', 'Güvenli arama'],
       5: ["islem-and-web-web0","Web filtresi VPN’i"],
       6: ['android-web', 'Alan adı'],
@@ -600,7 +600,7 @@ const guideTargets = {
       5: ['ornek-and-gecmis', 'Eski mesajlar']
     },
     pin: {
-      2: ['android-pin', 'Yeni PIN'],
+      2: ["islem-and-pin-android-pin","Ebeveyn PIN’i"],
       4: ["islem-and-pin-recovery0","Kurtarma kodu oluştur"],
       5: ["islem-and-pin-retry0","Kurtarma koduyla yeni PIN"],
       7: ['android-pin-giris', 'PIN’imi unuttum']
@@ -656,7 +656,6 @@ const guideNotes = {
     cocuk6:'Ana ekranda Ebeveyn girişi’ne dokunun. Ardından ebeveyn PIN’ini bu alana girip Onayla’yı seçin.',
     kurulum2:'Telefonun kullanımına uygun rolü seçin. Örnekte çocuğun telefonu işaretli. Ortak telefon ve ebeveyn telefonu diğer iki seçenektir.',
     gunluk10:'Örnekte cumartesi işaretli. Yalnız değiştireceğiniz günün dakikasını düzenleyin ve haftalık bölümün altındaki Kaydet’e dokunun.',
-    sinav9:'Tarih ve saati kontrol edin. Sınav zaten listeleniyorsa tekrar eklemeyin. Hedef cihazda sınav modunun ve programın etkin olduğunu doğrulayın.',
     pin7:'Bu girişte cihazın son kurtarma kodu gerekir. Dosyayı veya basılı kopyayı kontrol edin. Eşleştirme kodu ve lisans kodu burada çalışmaz.',
     koruma16:'Ayar bekçisi etkinse korunan sistem ekranlarında ebeveyn PIN’i istenir. Bu örnekte anahtar kapalıdır.'
   }
