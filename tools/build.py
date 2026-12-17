@@ -2479,6 +2479,16 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Bir litre suyu üç bardağa paylaştırırken sonlu ve devirli ondalık gösterimleri, devir çizgisini ve devirli sayıları kesre çevirmeyi öğreniyoruz.",
             },
+            {
+                "code": "m7-t03",
+                "title": "Rasyonel sayıları karşılaştırma ve sıralama",
+                "youtube": "342cEVkVHhE",
+                "duration": ("5:10", "PT5M10S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Kesirleri ve ondalık gösterimleri sayı doğrusu, eş paydalar ve günlük örnekler üzerinden karşılaştırıp sıralıyoruz.",
+            },
         )},
     )},
 )
