@@ -2103,7 +2103,7 @@ HOWTO_GROUPS = (
 )
 
 DERS_PATH = "ders"
-DERS_UPDATED = ("2026-12-10", "10 Aralık 2026")
+DERS_UPDATED = ("2026-12-17", "17 Aralık 2026")
 
 # Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
 # yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
@@ -2454,6 +2454,20 @@ DERS_SECTIONS = (
                 "outcome": "FB.7.7.2",
                 "questions": 5,
                 "summary": "Açık bırakılan bir lavabo hakkında söylenen söz doğru mu? Su nöbetçisiyle tatlı su kaynaklarının sınırlı olduğunu, atık suyun uygun yönetilmesini, doğrudan ve dolaylı kullanımı kapsayan su ayak izini, ölçülebilir bir soru ve güvenli gözlem planı kurmayı ve eşit koşullu karşılaştırmayı öğreniyoruz.",
+            },
+        )},
+    )},
+    {"key": "7-sinif-matematik", "title": "7. Sınıf Matematik", "units": (
+        {"key": "sayilar-ve-nicelikler", "title": "1. Ünite: Sayılar ve Nicelikler", "videos": (
+            {
+                "code": "m7-t01",
+                "title": "Tam sayılar, rasyonel sayılar ve mutlak değer",
+                "youtube": "uSsGGLv-MGA",
+                "duration": ("6:35", "PT6M35S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Kat numaraları, gelir ve gider, sayı doğrusu ve ölçüm hataları üzerinden işaretin ve mutlak değerin ne anlattığını öğreniyoruz.",
             },
         )},
     )},
@@ -3500,6 +3514,8 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
+    "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar ve mutlak değer",
+                            "İşaret, sayı doğrusu ve sıfıra uzaklık."),
     "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
                   "Roket ve uydular, teleskop, uzay kirliliği, yıldızlar ve galaksiler."),
     "kuvvet-ve-enerji": ("fiziksel anlamda iş, kinetik ve potansiyel enerji, enerji dönüşümü ve enerjinin korunumu",
@@ -3532,7 +3548,12 @@ def ders_units() -> list[tuple[dict, dict]]:
 
 def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
     """Tek video. Özet ve VideoObject yalnız ünite sayfasında (detailed) yer alır; /ders/ listesinde yinelenmez."""
-    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]} · Öğrenme {"çıktıları" if "," in video["outcome"] else "çıktısı"} {video["outcome"]}'
+    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]}'
+    if outcome := video.get("outcome"):
+        meta += f' · Öğrenme {"çıktıları" if "," in outcome else "çıktısı"} {outcome}'
+    worksheet = ""
+    if video.get("worksheet"):
+        worksheet = f'<p><a href="/assets/ders/yazili/{video["code"]}.pdf">Yazılı provası ve cevap anahtarı (PDF)</a></p>'
     extra = ""
     if detailed:
         schema = {
@@ -3558,7 +3579,7 @@ def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
             <{level}>{esc(video['title'])}</{level}>
             {howto_embed(video, DERS_PATH)}
             <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>{extra}
-            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>
+            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>{worksheet}
           </article>"""
 
 
@@ -3611,7 +3632,7 @@ def ders_unit_body(section: dict, unit: dict) -> str:
       <nav class="guide-breadcrumb" aria-label="Sayfa yolu"><a href="/">AliKa</a><span>›</span><a href="/{DERS_PATH}/">Konu anlatımı</a></nav>
       <header class="guide-index-hero">
         <p class="eyebrow">{esc(section['title'])} · {index + 1}. Ünite</p>
-        <h1>{esc(ders_unit_name(unit))}: 7. sınıf Fen Bilimleri konu anlatımı</h1>
+        <h1>{esc(ders_unit_name(unit))}: {esc(section["title"])} konu anlatımı</h1>
         <p>Bu ünitede {esc(DERS_UNIT_COPY[unit['key']][0])} anlatılıyor. {len(unit['videos'])} videoda toplam {questions} yazılı sorusu adım adım çözülüyor.</p>
       </header>
       <section class="howto-group ders-unit">{videos}
@@ -4172,8 +4193,8 @@ def build() -> None:
         DIST / DERS_PATH / "index.html",
         guide_document(
             locales,
-            "Konu Anlatımı Videoları: 7. Sınıf Fen Bilimleri",
-            "7. sınıf Fen Bilimleri konu anlatımı videoları: uzay, kuvvet ve enerji, vücut sistemleri, ışık ve mercekler; her konuda çözümlü yazılı soruları.",
+            "Konu Anlatımı Videoları: 7. Sınıf Fen Bilimleri ve Matematik",
+            "7. sınıf Fen Bilimleri ve Matematik konu anlatımı videoları, yazılı soruları ve çözümleri.",
             ders_url,
             ders_body(),
             schema_type="WebPage",
@@ -4191,8 +4212,8 @@ def build() -> None:
             DIST / ders_unit_href(section, unit).strip("/") / "index.html",
             guide_document(
                 locales,
-                f"7. Sınıf Fen: {name} Konu Anlatımı",
-                f"7. sınıf Fen Bilimleri {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
+                f"{section['title']}: {name} Konu Anlatımı",
+                f"{section['title']} {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
                 unit_url,
                 ders_unit_body(section, unit),
                 schema_type="WebPage",
