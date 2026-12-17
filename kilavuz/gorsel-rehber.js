@@ -41,7 +41,7 @@ const guideTargets = {
     },
     cocuk: {
       1: ['ayar-win-kilit', 'Kilit nedeni'],
-      2: ['windows-soru-coz', 'Cevap seçenekleri'],
+      2: ["islem-win-cocuk-earn","Soru çöz, süre kazan"],
       3: ['ayar-win-kilit', 'Havuzdan 15 dk kullan'],
       4: ['ornek-win-cocuk-gorev', 'Tamamladım · kitap'],
       7: ['ayar-win-kilit', 'Ebeveyn girişi']
@@ -52,7 +52,7 @@ const guideTargets = {
       6: ['ayar-win-gorus', 'Aileme mesaj']
     },
     calisma: {
-      1: ['ayar-win-konu', 'Kesirler'],
+      1: ["islem-win-calisma-school","Okulda işlediklerim"],
       3: ['ornek-win-pratik', 'Ödülsüz pratik başlat'],
       4: ['ornek-win-ses', 'Çözüm Kâğıdı'],
       5: ['ayar-win-plan', 'Plan oluştur'],
@@ -135,7 +135,7 @@ const guideTargets = {
       4: ['ornek-win-istek', 'İsteği kapat'],
       5: ['ayar-win-sihir', 'İstemi kopyala ve ChatGPT’yi aç'],
       6: ['ayar-win-duzen', 'B doğru'],
-      7: ['w-50', 'Toplu ekle'],
+      7: ["islem-win-banka-bulk","Toplu soru metni"],
       8: ['ayar-win-toplu', 'Önizle'],
       10: ['ornek-win-soru', 'Düzenle'],
       12: ['guncel-win-banka', 'Devam et'],
@@ -152,7 +152,7 @@ const guideTargets = {
     kutuphane: {
       1: ['w-73', 'Ders Arşivi'],
       2: ['ayar-win-arsivyedek', 'Yedek oluştur'],
-      5: ['w-50', 'Öğrenilen konular ve soru kapsamı'],
+      5: ["islem-win-kutuphane-scope","Yalnız işlenen konulardan soru sor"],
       6: ['ayar-win-zorluk', 'Ara'],
       7: ['guncel-win-onay', 'Kullanıma aç'],
       8: ['ayar-win-sinif', 'Kaydet'],
@@ -270,14 +270,14 @@ const guideTargets = {
     pin: {
       1: ['w-138', 'Yeni PIN'],
       3: ['w-138', 'Kurtarma kodu oluştur'],
-      6: ['ayar-win-pin', 'Kurtarma kodu'],
+      6: ["islem-win-pin-pin","PIN’i unuttum"],
       7: ['ayar-win-pin', 'Kurtarma kodu'],
       8: ['guncel-win-giris', 'Ebeveyn PIN’i'],
       9: ['guncel-win-kod', 'Dosyaya kaydet']
     },
     koruma: {
       1: ['guncel-win-motor', 'Korumayı etkinleştir'],
-      2: ['windows-guvenli-mod', 'Yönetici olarak aç'],
+      2: ["islem-win-koruma-safe","Güvenli Modu etkinleştir"],
       3: ['windows-guvenli-mod', 'Yönetici olarak aç'],
       4: ['ayar-win-kaldir', 'Yerel verileri de sil'],
       9: ['guncel-win-anahtar', 'Aç'],
@@ -370,7 +370,7 @@ const guideTargets = {
       1: ['android-cocuk-ana', 'Okulda işlediklerim'],
       2: ['android-cocuk-ana', 'Kütüphanemi aç'],
       7: ['and-odak-baslat', 'Hazırım, odağı başlat'],
-      8: ['android-soru-coz', 'Bugünkü kazanç'],
+      8: ["islem-and-calisma-solved0","Yeni soru iste"],
       9: ['ornek-and-ses', 'Model sesi dinle'],
       10: ['yanit', 'Çözüm kâğıdını aç'],
       11: ['ayar-and-konular', 'Kesirler'],
@@ -411,7 +411,7 @@ const guideTargets = {
     },
     oyun: {
       1: ['android-uygulama', 'Uygulama limiti ekle'],
-      3: ['uygulama', 'Sınırlı'],
+      3: ["islem-and-oyun-limits0","Süreyi değiştir"],
       4: ['uygulama', 'Engelli'],
       5: ['android-uygulama', 'Yeni uygulamalar onayımı beklesin'],
       6: ['android-muaf', 'Muaf uygulama ekle'],
@@ -420,7 +420,7 @@ const guideTargets = {
     web: {
       1: ['android-web', 'Siteyi engelle'],
       2: ['android-web', 'Güvenli arama'],
-      5: ['android-web', 'Web filtresi açık'],
+      5: ["islem-and-web-web0","Web filtresi VPN’i"],
       6: ['android-web', 'Alan adı'],
       7: ['android-web', 'Güvenli arama']
     },
@@ -462,22 +462,22 @@ const guideTargets = {
     },
     aktar: {
       1: ['guncel-and-ekle', 'AliKa.tr’den doğrulanmış içerik indir'],
-      5: ['guncel-and-ekle', 'ChatGPT ile soru bankası hazırla'],
+      5: ["islem-and-aktar-gpt0","Güvenli istemi hazırla"],
       6: ['guncel-and-araclar', 'Hızlı CSV soru ekle'],
       7: ['guncel-and-ekle', 'İndirilen sınıf ZIP’ini ekle'],
-      8: ['icerik-indir', 'Yapay zekâ ile içerik hazırla'],
+      8: ["islem-and-aktar-gemini0","Hedef yapay zekâ"],
       10: ['guncel-and-araclar', 'Boş XLSX şablonunu indir']
     },
     kutuphane: {
       3: ['guncel-and-ekle', 'AliKa.tr’den doğrulanmış içerik indir'],
-      4: ['guncel-and-araclar', 'Ders içeriğini toplu kaldır'],
+      4: ["islem-and-kutuphane-remove0","Etkileri göster"],
       5: ['guncel-and-konular', 'Yalnız işlenen konulardan soru sor'],
       10: ['guncel-and-ekle', 'Kütüphaneyi düzenle']
     },
     gorev: {
       1: ['ornek-and-ata-yerel', 'Görev adı'],
       3: ['ornek-and-teslim', 'Onayla'],
-      4: ['a-119', 'Ödev kapısı'],
+      4: ["islem-and-gorev-gate2","Önce sorumlulukları tamamla"],
       5: ['ornek-and-hazirla', 'Çocuğa görev hazırla'],
       10: ['ornek-and-ata-yerel', 'Çocuğa ata'],
       11: ['ornek-and-teslim', 'Geri gönder'],
@@ -503,13 +503,13 @@ const guideTargets = {
       4: ['ornek-and-lgs', 'Form 1'],
       7: ['android-sinav', 'Soru sayısı'],
       8: ['ornek-and-lgs', 'İşlenen konular'],
-      9: ['android-sinav', 'Tarih ve saat']
+      9: ["islem-and-sinav-lack0","Yetersiz soru"]
     },
     oturum: {
       1: ['soru', 'Seçenekler'],
       2: ['soru', 'Boş bırak'],
-      3: ['ornek-and-lgs', 'Oturum önizlemesi'],
-      4: ['sonuc', 'Açıklamalar']
+      3: ["islem-and-oturum-last0","Oturumu bitir"],
+      4: ["islem-and-oturum-results0","Çözümleri gör"]
     },
     esle: {
       1: ['ayar-and-ag', 'Yerel ağ erişimine izin ver'],
@@ -569,10 +569,10 @@ const guideTargets = {
       10: ['guncel-and-tvac', 'Otomatik kilidi yeniden aç']
     },
     kumanda: {
-      1: ['ev-201', 'Telefondan cevaplayın'],
+      1: ["islem-and-kumanda-family0","Aile yarışmasına katıl"],
       2: ['ayar-and-sec', '60'],
       3: ['ayar-and-cevir', 'Çarkı çevir'],
-      4: ['ev-201', 'Telefondan cevaplayın'],
+      4: ["islem-and-kumanda-rally0","Işık Hızı Rallisi"],
       5: ['ayar-and-meteor', 'KALKAN'],
       6: ['ayar-and-bekleme', 'Kalkış']
     },
@@ -595,14 +595,14 @@ const guideTargets = {
       14: ['guncel-and-ayrinti', 'Raporlar']
     },
     bildirim: {
-      1: ['karne', 'Olaylar'],
-      4: ['ornek-and-chat', 'Mesaj yazın'],
+      1: ["islem-and-bildirim-events0","Teknik ayrıntılar"],
+      4: ["islem-and-bildirim-feedback0","Çocuktan geri bildirim"],
       5: ['ornek-and-gecmis', 'Eski mesajlar']
     },
     pin: {
       2: ['android-pin', 'Yeni PIN'],
-      4: ['android-panel', 'PIN kurtarma kodu'],
-      5: ['android-pin-giris', 'PIN’imi unuttum'],
+      4: ["islem-and-pin-recovery0","Kurtarma kodu oluştur"],
+      5: ["islem-and-pin-retry0","Kurtarma koduyla yeni PIN"],
       7: ['android-pin-giris', 'PIN’imi unuttum']
     },
     koruma: {
