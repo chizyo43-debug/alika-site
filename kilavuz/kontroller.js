@@ -98,7 +98,7 @@
   add('gorev',[
     ['Görev türü ve ödül alanları','Görev adını yazın. Kitap bitirme veya ekran dışı görev türünü seçin. Görev başına 0–240 dakika ve 0–1000 ALTIN alanlarını kontrol edin. Görevler açık seçiliyken günde en fazla 1–20 görev ve 0–1440 ödül dakikası belirlenebilir. Günlük ödül tavanında 0 sınırı kaldırır.','win'],
     ['Serbest ekran süresini bekletme','Görev ayarlarında Ödev ve görevler tamamlanmadan serbest ekran süresini kullanma seçeneğini açıp kaydedin. Atanmış iş varken yalnız çalışma yolları açık kalır. Bekleyen görevi inceleyip onaylayın veya reddedin. Durumunu listede doğrulayın.','win'],
-    ['Görevi silme ve ödülü yeniden deneme', 'Bekleyen görevi kaldırmak için doğru satırdaki Sil’i seçin. Onay kaydedildiği hâlde süre eklenmediyse Ödülü dene’yi kullanın. Silme onayından önce görev adını yeniden kontrol edin.', 'win'],
+    ['Görevi silme ve ödülü yeniden deneme', 'Bekleyen görevi kaldırmak için doğru satırdaki Sil’i seçin. Onay kaydedildiği hâlde süre eklenmediyse Ödülü dene’yi kullanın. Silme onayından önce görev adını yeniden kontrol edin. Silmekten vazgeçtiyseniz Evet, devam et’e basmadan 6 saniye bekleyin.', 'win'],
     ['Görevi gönderemiyorum','Görev adı ve yazar en çok 120, mini quiz sorusu 300 karakterdir. Görev ödülü 0–60 dakikadır. ALTIN alanına ekran dışı görevde en fazla 500, diğer görevde 1000 girin. Günlük tavan dolduysa tekrar görev göndermeden ödül durumuna bakın.','and'],
     ['Geri gönder, İptal et ve Kaydı kaldır','Yeniden yapılması gereken işi geri gönderin. Artık gerekli olmayan görevi iptal edin. Kaydı kaldır ile listedeki kaydı kaldırmadan önce ödül durumunu kontrol edin. Ödeme sorunu için Ödülü yeniden dene’yi kullanın.','and']
   ]);

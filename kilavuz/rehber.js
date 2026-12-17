@@ -196,7 +196,7 @@ const handbook = (() => {
   group = 'Ayarlar ve destek';
   page('pin','PIN değiştirme ve kurtarma','Güvenlik → PIN Değiştir',prefs+' → Ebeveyn PIN’i',[
     ['Yeni PIN belirleme','Mevcut PIN’i girin. Yeni PIN’i iki kez yazıp PIN’i değiştir’i seçin. Birden çok ebeveyn varsa yalnızca giriş yaptığınız profilin PIN’i değişir. Paneli kilitle ile yeni PIN’i deneyin.','win'],
-    ['Yeni PIN belirleme','4–8 rakamlı yeni ebeveyn PIN’ini iki alana aynı şekilde yazıp PIN güncelle’ye dokunun. Paneli kapatıp tekrar açarak doğrulayın.','and'],
+    ['Yeni PIN belirleme','4–8 rakamlı yeni ebeveyn PIN’ini iki alana aynı şekilde yazıp Kaydet’e dokunun. Paneli kapatıp tekrar açarak doğrulayın.','and'],
     ['Kurtarma kodunu saklama','Güvenlik → Kurtarma kodu oluştur ile PIN’inizi doğrulayın. Dosyaya kaydet’i seçin ve kopyanın açıldığını kontrol edin. Yeni bir kod oluşturmak eski kodu geçersiz kılar.','win'],
     ['Kurtarma kodunu saklama','İlk kurulumda Kurtarma kodu oluştur’u seçin. Adımı atladıysanız Panel → Kurulumu tamamlayın → PIN kurtarma kodu bölümüne bakın. Yeni kod oluşturunca eskisi geçersiz olur.','and'],
     ['PIN’imi unuttum','Ebeveyn paneli girişinde PIN’imi unuttum’a dokunun. Bu cihazın en son kurtarma kodunu ve eşleşen iki yeni PIN’i girin. Bekleme sayacı çıkarsa dolmasını bekleyin. Kullanılan kod geçersiz olur. Panelden hemen yeni kod oluşturun.','and'],

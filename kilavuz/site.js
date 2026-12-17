@@ -183,10 +183,11 @@ function lookup(system, query) {
     const best=Math.max(...scores);
     const direct=buttons.find(b=>b.label===term);
     const named=intent?.topic===page.id && intent.number;
-    const score=Math.max(best,named?14:0,direct?13:0,matches(fold(page.title))?10:0,
+    const indexed=best===12 && direct;
+    const score=Math.max(best,indexed?15:0,named?14:0,direct?13:0,matches(fold(page.title))?10:0,
       matches(aliases[page.id]||'')?9:0,matches(main)?6:0,matches(full)?1:0,
       words.length && buttons.some(b=>matches(b.label))?3:0);
-    const number=named || (best<11 && direct?.step);
+    const number=indexed ? 0 : named || (best<11 && direct?.step);
     const first=number ? steps.findIndex(s=>s.number===number) : scores.indexOf(best);
     return {page,steps,score,first:Math.max(0,first)};
   }).filter(item=>item.score).sort((a,b)=>b.score-a.score);
