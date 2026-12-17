@@ -3452,19 +3452,19 @@ const pictureGuide = (() => {
   ]);
   guide("win","web:4","ayar-win-tarayici","Tarayıcı beyaz listesi",[
     [1193,38,84,72,"Tarayıcı beyaz listesi","Seçtiğiniz tarayıcılara izin vermek için listeyi etkinleştirip kaydedin."],
-    [38,253,301,72,"İzin verilen tarayıcılar","İzin verilecek tarayıcıları tek tek işaretleyin. Örnekte Microsoft Edge gösteriliyor."]
+    [350,253,301,72,"İzin verilen tarayıcılar","İzin vermek için Firefox’u seçin ve kaydedin. Microsoft Edge her zaman izinlidir, bu seçenek kapatılamaz."]
   ]);
   guide("win","odul:4","ornek-win-matematik","Otomatik matematik soruları üret",[
     [1193,38,84,72,"Otomatik matematik soruları üret","Otomatik matematik sorularını açın."],
     [288,178,238,72,"Matematik zorluğu","Kolay, Orta veya Zor’u seçin. İşaret Orta seçeneğini gösteriyor."]
   ]);
-  source("islem-win-banka-correct","ekranlar/islem-win-correct.png",1314,1656,[0,0,1314,1656],"Doğru şık");
+  source("islem-win-banka-correct","ekranlar/islem-win-correct.png",1314,1656,[28,365,905,866],"Doğru şık");
   guide("win","banka:1","islem-win-banka-correct","Doğru şık",[
-    [83,808,36,36,"Doğru şık","Doğru cevabın solundaki daireyi seçin. Örnekte 12 ÷ 3 için B şıkkı olan 4 işaretli."],
-    [83,724,36,36,"A şıkkını doğru yap","İlk seçeneğin doğru olduğu sorularda bu daireyi işaretleyin."],
-    [83,892,36,36,"C şıkkını doğru yap","Üçüncü seçeneği doğru cevap olarak seçer."],
-    [83,976,36,36,"D şıkkını doğru yap","Dördüncü seçeneği doğru cevap olarak seçer."],
-    [83,1060,36,36,"E şıkkını doğru yap","Beş seçenekli bir soruda E doğruysa bu daireyi seçin."]
+    [68,795,111,62,"Doğru şık","Doğru cevabın solundaki daireyi seçin. Örnekte 12 ÷ 3 için B şıkkı olan 4 işaretli."],
+    [68,711,111,62,"A şıkkını doğru yap","İlk seçeneğin doğru olduğu sorularda bu daireyi işaretleyin."],
+    [68,879,111,62,"C şıkkını doğru yap","Üçüncü seçeneği doğru cevap olarak seçer."],
+    [68,963,111,62,"D şıkkını doğru yap","Dördüncü seçeneği doğru cevap olarak seçer."],
+    [68,1047,111,62,"E şıkkını doğru yap","Beş seçenekli bir soruda E doğruysa bu daireyi seçin."]
   ]);
   source("islem-win-banka-bulk","ekranlar/islem-win-bulk.png",1314,1682,[0,652,1314,1030],"Toplu soru metni");
   guide("win","banka:7","islem-win-banka-bulk","Toplu soru metni",[
@@ -3477,8 +3477,9 @@ const pictureGuide = (() => {
   guide("win","banka:10","ornek-win-soru","Soruyu düzenle",[
     [1028,366,148,72,"Soruyu düzenle","Soru metni ve doğru şıkkı kontrol etmek için ilgili satırı açın."]
   ]);
-  guide("win","aktar:3","ayar-win-ekle","Hazır klasörü tara",[
-    [1106,1270,149,39,"Hazır klasörü tara","Klasörü Tara’yı seçip hazırladığınız içerik klasörünü gösterin."]
+  source("islem-win-aktar-ayar-win-ekle","ekranlar/ayar-win-ekle.png",1314,1382,[493,777,821,605],"Hazır klasörü tara");
+  guide("win","aktar:3","islem-win-aktar-ayar-win-ekle","Hazır klasörü tara",[
+    [1085,1253,192,72,"Hazır klasörü tara","Klasörü Tara’yı seçip hazırladığınız içerik klasörünü gösterin."]
   ]);
   guide("win","kutuphane:1","guncel-win-bankagec","Kütüphane’yi aç",[
     [57,102,191,47,"Kütüphane’yi aç","Kütüphane’yi aç ile soru bankası yönetimine geçin."]
@@ -3497,8 +3498,9 @@ const pictureGuide = (() => {
   guide("win","kutuphane:8","ayar-win-sinif","İçeriği ders arşivine yerleştir",[
     [0,740,133,72,"İçeriği ders arşivine yerleştir","İçeriği arşive yerleştirin. Ardından ilgili konuyu kontrol edin."]
   ]);
-  guide("win","kutuphane:9","ayar-win-kitap","Kitaplar",[
-    [25,121,111,46,"Kitaplar","Kitabın adının altında okuma durumu yazar. Bu örnekte Okunuyor görünüyor."]
+  source("islem-win-kutuphane-ayar-win-kitap","ekranlar/ayar-win-kitap.png",1314,530,[0,0,510,211],"Kitaplar");
+  guide("win","kutuphane:9","islem-win-kutuphane-ayar-win-kitap","Kitaplar",[
+    [28,86,188,82,"Kitaplar","Kitaplar altında kitabın adını ve güncel durumunu okuyun. Örnekte Deniz Feneri için Okunuyor yazıyor."]
   ]);
   source("islem-win-kutuphane-problem","ekranlar/islem-win-problem.png",1314,134,[0,0,1314,134],"Sorunlu Dosyalar");
   guide("win","kutuphane:9","islem-win-kutuphane-problem","Sorunlu Dosyalar",[
@@ -3540,8 +3542,9 @@ const pictureGuide = (() => {
   guide("win","gonder:1","ag-islem","Ağ işlemleri",[
     [139,226,325,35,"Ağ işlemleri","Ağ işlemleri altında Hedef cihaz listesini açın. Komutu göndermeden önce hedefi kontrol edin."]
   ]);
-  guide("win","rapor:1","w-91","Son olaylar",[
-    [751,775,117,39,"Son olaylar","Raporun Son olaylar bölümünde son kayıtları kontrol edin."]
+  source("islem-win-rapor-w-91","ekranlar/w-91.png",1920,1080,[451,527,744,438],"Son olaylar");
+  guide("win","rapor:1","islem-win-rapor-w-91","Son olaylar",[
+    [760,824,133,55,"Son olaylar","Son olaylar kartında Tümünü gör’e basın. Olayı saatine ve cihazına göre bulun."]
   ]);
   guide("win","rapor:2","ayar-win-gecmis","Tarama geçmişi",[
     [38,153,110,72,"Tarama geçmişi","Kaydedilen tüm başlıkları gösterin."]
@@ -3549,13 +3552,13 @@ const pictureGuide = (() => {
   guide("win","rapor:9","ayar-win-karne","Kapsül ay sayısı",[
     [1205,445,72,72,"Kapsül ay sayısı","En çok 12 ay seçebilirsiniz."]
   ]);
-  source("islem-win-rapor-w-82","ekranlar/w-82.png",1920,1080,[0,0,1920,1080],"Öğrenme");
+  source("islem-win-rapor-w-82","ekranlar/w-82.png",1920,1080,[0,305,654,619],"Öğrenme");
   guide("win","rapor:11","islem-win-rapor-w-82","Öğrenme",[
-    [60,609,82,32,"Öğrenme","Sol menüde Öğrenme’yi seçin ve rapor dönemini belirleyin."]
+    [15,601,212,48,"Öğrenme","Sol menüde Öğrenme’yi seçin ve rapor dönemini belirleyin."]
   ]);
-  source("islem-win-bildirim-w-98","ekranlar/w-98.png",1920,1080,[0,0,1920,1080],"Bildirimler");
+  source("islem-win-bildirim-w-98","ekranlar/w-98.png",1920,1080,[0,396,654,619],"Bildirimler");
   guide("win","bildirim:1","islem-win-bildirim-w-98","Bildirimler",[
-    [62,715,87,25,"Bildirimler","Bildirimler’i seçin. Olayın saatini ve kuralı kontrol edin."]
+    [15,705,212,48,"Bildirimler","Bildirimler’i seçin. Olayın saatini ve kuralı kontrol edin."]
   ]);
   guide("win","bildirim:2","w-114","Cihaz Sağlığı",[
     [1059,172,84,48,"Cihaz Sağlığı","Cihaz Sağlığı bölümünde Yenile’yi seçin. Son kontrol zamanına ve uyarılara bakın."]
@@ -3578,7 +3581,7 @@ const pictureGuide = (() => {
     [38,207,321,72,"Güvenli Modu etkinleştir","Güvenli Modu etkinleştir’i seçin. Windows yönetici onayı gerektirir. Kurulum öncesinde kurtarma bilgilerinizi saklayın."]
   ]);
   guide("win","koruma:4","ayar-win-kaldir","Tüm yerel kullanıcı verilerini de sil",[
-    [20,60,540,24,"Tüm yerel kullanıcı verilerini de sil","Verileri korumak istiyorsanız boş bırakın. İşaretlerseniz kayıtlarınız da silinir."]
+    [17,56,310,32,"Tüm yerel kullanıcı verilerini de sil","Verileri korumak istiyorsanız boş bırakın. İşaretlerseniz kayıtlarınız da silinir."]
   ]);
   guide("win","gorunum:1","guncel-win-diller","Dil",[
     [38,343,301,72,"Dil","Görünüm ayarlarında kullanacağınız dili seçin. Örnekte Türkçe gösteriliyor."],
@@ -3598,55 +3601,55 @@ const pictureGuide = (() => {
   guide("win","destek:4","w-114","Hata raporu gönder",[
     [313,960,142,48,"Hata raporu gönder","Ne oldu? alanının hemen altındaki Raporu hazırla’ya basın. Paylaşmadan önce dosyanın içeriğini kontrol edin."]
   ]);
-  source("islem-and-kurulum-role0","ekranlar/islem-and-role0.png",840,3740,[0,151,840,980],"Bu telefon kimin?");
+  source("islem-and-kurulum-role0","ekranlar/islem-and-role0.png",840,3740,[0,0,840,1000],"Bu telefon kimin?");
   guide("and","kurulum:2","islem-and-kurulum-role0","Bu telefon kimin?",[
-    [74,333,435,92,"Bu telefon kimin?","Kuralları bu cihazda uygulayacaksanız Çocuğun telefonu’nu seçin. Ortak telefon ve ebeveyn telefonu farklı roller kullanır."],
-    [76,448,520,87,"Kurulum · Ortak telefon","Telefonu sırayla kullanıyorsanız ortak telefon seçeneğini işaretleyin."],
-    [76,559,520,87,"Kurulum · Ebeveyn telefonu","Yalnız yönetim için kullanacaksanız ebeveyn telefonunu seçin."],
-    [599,899,158,51,"Rol seçimini tamamla","Seçimi kontrol edip sonraki adıma geçin."]
+    [56,342,414,76,"Bu telefon kimin?","Kuralları bu cihazda uygulayacaksanız Çocuğun telefonu’nu seçin. Ortak telefon ve ebeveyn telefonu farklı roller kullanır."],
+    [56,454,506,76,"Kurulum · Ortak telefon","Telefonu sırayla kullanıyorsanız ortak telefon seçeneğini işaretleyin."],
+    [56,566,478,76,"Kurulum · Ebeveyn telefonu","Yalnız yönetim için kullanacaksanız ebeveyn telefonunu seçin."],
+    [563,884,229,82,"Rol seçimini tamamla","Seçimi kontrol edip sonraki adıma geçin."]
   ]);
   source("islem-and-kurulum-lang0","ekranlar/islem-and-lang0.png",840,3740,[0,0,840,980],"Dil seçin");
   guide("and","kurulum:9","islem-and-kurulum-lang0","Dil seçin",[
-    [19,207,146,72,"Dil seçin","Kurulumun başında dil adına dokunun. Seçimden sonra Devam et’i kullanın."]
+    [56,184,235,77,"Dil seçin","Kurulumun başında dilin yanındaki daireye dokunun. Örnekte Türkçe seçili. Devam et ile ilerleyin."]
   ]);
   source("islem-and-kurulum-perm0-73","ekranlar/islem-and-perm0.png",840,3740,[0,246,840,980],"İzin sihirbazı");
   guide("and","kurulum:9","islem-and-kurulum-perm0-73","İzin sihirbazı",[
-    [111,704,200,64,"İzin sihirbazı","Verilmedi yazan iznin Ayarlara git düğmesine dokunun. Örnekte üstte gösterme izni açılıyor."]
+    [80,694,260,80,"İzin sihirbazı","Verilmedi yazan iznin Ayarlara git düğmesine dokunun. Örnekte üstte gösterme izni açılıyor."]
   ]);
   source("islem-and-kurulum-perm0-74","ekranlar/islem-and-perm0.png",840,3740,[0,962,840,980],"Kamera izni");
   guide("and","kurulum:9","islem-and-kurulum-perm0-74","Kamera izni",[
-    [111,1420,200,64,"Kamera izni","QR kodu okutmak için Kamera izni satırındaki Ayarlara git’i seçin."]
+    [80,1410,260,80,"Kamera izni","QR kodu okutmak için Kamera izni satırındaki Ayarlara git’i seçin."]
   ]);
   source("islem-and-kurulum-perm0-75","ekranlar/islem-and-perm0.png",840,3740,[0,2743,840,980],"Üretici ayarını aç");
   guide("and","kurulum:9","islem-and-kurulum-perm0-75","Üretici ayarını aç",[
-    [109,3196,272,75,"Üretici ayarını aç","Üreticiye özgü ayar gerekiyorsa bu düğme görünür. İzni verip AliKa’ya dönün."]
+    [80,3194,328,80,"Üretici ayarını aç","Üreticiye özgü ayar gerekiyorsa bu düğme görünür. İzni verip AliKa’ya dönün."]
   ]);
   source("islem-and-kurulum-child0","ekranlar/islem-and-child0.png",840,3740,[0,0,840,980],"Çocuğunuz");
   guide("and","kurulum:11","islem-and-kurulum-child0","Çocuğunuz",[
-    [48,292,740,106,"Çocuğunuz","Çocuğun adını bu alana yazın. Örnekte Deniz yazıyor."],
-    [493,523,121,51,"Sınıfı","Çocuğun sınıfına dokunun. Örnekte 7. sınıf gösteriliyor."]
+    [48,270,744,140,"Çocuğunuz","Çocuğun adını bu alana yazın. Örnekte Deniz yazıyor."],
+    [460,502,187,94,"Sınıfı","Çocuğun sınıfına dokunun. Örnekte 7. sınıf gösteriliyor."]
   ]);
-  source("islem-and-kurulum-summary0","ekranlar/islem-and-summary0.png",840,3740,[0,244,840,980],"Çocuğun göreceği ekran");
+  source("islem-and-kurulum-summary0","ekranlar/islem-and-summary0.png",840,3740,[0,115,840,991],"Çocuğun göreceği ekran");
   guide("and","kurulum:12","islem-and-kurulum-summary0","Çocuğun göreceği ekran",[
-    [50,418,557,322,"Çocuğun göreceği ekran","Kurulum özetinde çocuğun adını ve kalan sürenin nasıl görüneceğini kontrol edin."],
-    [31,812,317,65,"Sonraya bırakılanlar","Sonraya bırakılan adımları okuyun. Listede görünen cihaz bağlantısını daha sonra ana ekrandan tamamlayabilirsiniz."],
-    [529,999,228,51,"Özetten kurulumu bitir","Önizlemeyi kontrol ettiğinizde kurulumu tamamlayın."],
+    [48,387,744,402,"Çocuğun göreceği ekran","Kurulum özetinde çocuğun adını ve kalan sürenin nasıl görüneceğini kontrol edin."],
+    [45,815,706,128,"Sonraya bırakılanlar","Sonraya bırakılan adımları okuyun. Listede görünen cihaz bağlantısını daha sonra ana ekrandan tamamlayabilirsiniz."],
+    [493,977,299,96,"Özetten kurulumu bitir","Önizlemeyi kontrol ettiğinizde kurulumu tamamlayın."],
     [64,999,83,50,"Özetten geri dön","Önizleme beklediğiniz gibi görünmüyorsa Geri’ye dokunun."]
   ]);
   guide("and","abonelik:1","ayar-and-plan","AliKa aile aboneliği",[
     [88,1098,648,80,"AliKa aile aboneliği","AliKa aile aboneliğinde süreyi seçin. İşaret aylık planı gösterir. Ücret ve yenileme koşullarını onaydan önce okuyun."]
   ]);
-  source("islem-and-bugun-hizli","ekranlar/25_dis_dunya_gorevleri.png",1080,2400,[0,1420,1080,980],"Panel · Hızlı işlemler");
+  source("islem-and-bugun-hizli","ekranlar/25_dis_dunya_gorevleri.png",1080,2400,[0,1520,1080,818],"Panel · Hızlı işlemler");
   guide("and","bugun:3","islem-and-bugun-hizli","Panel",[
-    [116,2170,130,64,"Panel","Alt gezinme çubuğunda Panel’e dokunun."]
+    [116,2114,130,110,"Panel","Alt menüdeki Panel simgesine dokunun."]
   ]);
   guide("and","bugun:3","ayar-and-hiz","Hızlı işlemler",[
     [0,860,824,171,"Hızlı işlemler","Hızlı işlemler kartında istediğiniz kısayolu seçin. Örnekte Zaman Yönetimi açılıyor."]
   ]);
   guide("and","bugun:3","a-19","Yaklaşan program",[
-    [108,519,417,95,"Yaklaşan program","Yaklaşan programda sıradaki kural ve saati okuyun. Değişiklik için Kurallar’ı açın."]
+    [110,551,417,60,"Yaklaşan program","Yaklaşan program bölümündeki ilgili satıra dokunun. Örnekte Günlük toplam süre gösteriliyor."]
   ]);
-  source("islem-and-bugun-ayar-and-hiz-85","ekranlar/ayar-and-hiz.png",824,4500,[0,2671,824,980],"Panel · Hızlı işlemler");
+  source("islem-and-bugun-ayar-and-hiz-85","ekranlar/ayar-and-hiz.png",824,4500,[0,2940,824,507],"Panel · Hızlı işlemler");
   guide("and","bugun:3","islem-and-bugun-ayar-and-hiz-85","Cihazlarım",[
     [744,3140,80,43,"Cihazlarım","Cihazlarım satırının sağındaki Tümü’ne dokunun."]
   ]);
@@ -3655,10 +3658,10 @@ const pictureGuide = (() => {
     [441,147,300,116,"Bütçeye sayılan süre","Bu değer günlük bütçeden düşülen kullanımı gösterir."],
     [48,776,738,88,"Muaf uygulamalar (sayılmaz)","Bu satırda görünen süre bütçeden düşülmez."]
   ]);
-  source("islem-and-bugun-gold0","ekranlar/islem-and-gold0.png",840,3740,[0,2187,840,980],"ALTIN ver");
+  source("islem-and-bugun-gold0","ekranlar/islem-and-gold0.png",840,3740,[0,2080,840,869],"ALTIN ver");
   guide("and","bugun:9","islem-and-bugun-gold0","ALTIN ver",[
-    [339,2823,163,51,"ALTIN ver","ALTIN özelliği açık olan test sürümünde miktarı yazın, notu kontrol edin ve ALTIN ver’e dokunun. Standart sürümde bu düğme gizli."],
-    [53,2480,735,110,"Verilecek ALTIN","Bu alan yalnızca ALTIN etkinse görünür. Vermek istediğiniz miktarı yazın."]
+    [52,2808,736,82,"ALTIN ver","ALTIN özelliği açık olan test sürümünde miktarı yazın, notu kontrol edin ve ALTIN ver’e dokunun. Standart sürümde bu düğme gizli."],
+    [52,2458,736,167,"Verilecek ALTIN","Bu alan yalnızca ALTIN etkinse görünür. Vermek istediğiniz miktarı yazın."]
   ]);
   guide("and","bugun:11","android-kurallar","Kurulum izni",[
     [32,353,760,123,"Kurulum izni","Kurallar sekmesinde değiştirmek istediğiniz satıra dokunun. Kural ayrıntıları açıldığında ilgili başlığı genişletin."],
@@ -3671,10 +3674,11 @@ const pictureGuide = (() => {
   source("islem-and-profil-rolepick0","ekranlar/islem-and-rolepick0.png",840,592,[0,0,840,592],"Telefonun sahibini değiştir");
   guide("and","profil:6","islem-and-profil-rolepick0","Telefonun sahibini değiştir",[
     [639,465,146,65,"Telefonun sahibini değiştir","Yeni rolü seçtikten sonra açıklamayı okuyun, ebeveyn PIN’ini girin ve Değiştir’e dokunun."],
-    [67,311,85,58,"Rol değişikliği için PIN","Telefon rolü değişikliğini yetkilendirmek için mevcut ebeveyn PIN’ini girin."]
+    [48,284,744,116,"Rol değişikliği için PIN","Telefon rolü değişikliğini yetkilendirmek için mevcut ebeveyn PIN’ini girin."]
   ]);
-  guide("and","cocuk:1","ayar-and-kilit","Mola zamanı",[
-    [80,1328,664,101,"Mola zamanı","Mola nedenini bu satırdan okuyun. Günlük süre bittiyse kullanılabilir seçenekler kurallara bağlıdır."]
+  source("islem-and-cocuk-ayar-and-kilit","ekranlar/ayar-and-kilit.png",824,2540,[0,1032,824,975],"Mola zamanı");
+  guide("and","cocuk:1","islem-and-cocuk-ayar-and-kilit","Mola zamanı",[
+    [80,1328,664,171,"Mola zamanı","Kilit açıklamasını ve mola mesajını okuyun. Örnekte bu uygulamanın günlük süresi dolmuş."]
   ]);
   guide("and","cocuk:3","ayar-and-havuz","Havuzdan dakika kullan",[
     [120,1590,584,129,"Havuzdan dakika kullan","Örnekte 45 dakika var. Harcama hakkınız varsa düğmeye dokunarak 15 dakika kullanın."]
@@ -3689,26 +3693,27 @@ const pictureGuide = (() => {
   guide("and","cocuk:6","ayar-and-izinpin","PIN ile 5 dk izin ver",[
     [80,1450,664,112,"PIN ile 5 dk izin ver","Ebeveyn PIN’ini yazdıktan sonra beş dakikalık izin için Onayla’ya dokunun."]
   ]);
-  guide("and","cocuktan:1","ornek-and-kitap","Kitap bitişini bildir",[
-    [40,860,744,80,"Kitap bitişini bildir","Önce kitabın sorusunu Yanıtın alanında cevapla. Bitirdim · ebeveyne gönder’e dokun ve onayı bekle."]
+  source("islem-and-cocuktan-ornek-and-kitap","ekranlar/islem-and-book0.png",840,3740,[0,0,840,992],"Kitap bitişini bildir");
+  guide("and","cocuktan:1","islem-and-cocuktan-ornek-and-kitap","Kitap bitişini bildir",[
+    [40,860,760,80,"Kitap bitişini bildir","Kitap görevinde soru varsa önce yanıtı yazın. Etkinleşen Bitirdim · ebeveyne gönder düğmesine dokunun ve onayı bekleyin."]
   ]);
   guide("and","cocuktan:2","ornek-and-disari","Ekran dışı görevi bildir",[
     [40,644,744,80,"Ekran dışı görevi bildir","Görevi ekran kullanmadan bitirdiysen buraya dokun. İki kat ödülü ebeveynin onaylar."]
   ]);
   source("islem-and-cocuktan-home0-101","ekranlar/islem-and-home0.png",840,3740,[0,1038,840,980],"Eğitim ödevi");
   guide("and","cocuktan:3","islem-and-cocuktan-home0-101","Eğitim ödevi",[
-    [312,1496,215,64,"Eğitim ödevi","Eğitim ödevi kartındaki Göreve başla’ya dokunun. Bu örnekte ödev 10 soru içeriyor."]
+    [88,1485,664,82,"Eğitim ödevi","Eğitim ödevi kartındaki Göreve başla’ya dokunun. Bu örnekte ödev 10 soru içeriyor."]
   ]);
   source("islem-and-cocuktan-home0-102","ekranlar/islem-and-home0.png",840,3740,[0,1038,840,980],"Göreve başla");
   guide("and","cocuktan:3","islem-and-cocuktan-home0-102","Göreve başla",[
-    [312,1496,215,64,"Göreve başla","Başlığın Eğitim ödevi olduğunu kontrol edin. Göreve başla ile içeriği açın."]
+    [88,1485,664,82,"Göreve başla","Başlığın Eğitim ödevi olduğunu kontrol edin. Göreve başla ile içeriği açın."]
   ]);
   guide("and","cocuktan:4","ornek-and-soz","Aile anlaşmamız",[
     [32,939,760,96,"Aile anlaşmamız","Maddelere katılıyorsan onayla."]
   ]);
   source("islem-and-cocuktan-room0-104","ekranlar/islem-and-room0.png",840,3740,[0,0,840,980],"Odam");
   guide("and","cocuktan:5","islem-and-cocuktan-room0-104","Odam",[
-    [156,177,135,46,"Odam","Odam içinde Avatarım sekmesine dokunun. Görünen seçenekler çocuğun yaş grubuna bağlıdır."]
+    [32,152,384,96,"Odam","Odam içinde Avatarım sekmesine dokunun. Görünen seçenekler çocuğun yaş grubuna bağlıdır."]
   ]);
   source("islem-and-cocuktan-room0-105","ekranlar/islem-and-room0.png",840,3740,[0,538,840,980],"Karakter");
   guide("and","cocuktan:7","islem-and-cocuktan-room0-105","Karakter",[
@@ -3728,65 +3733,69 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-calisma-lesson0","ekranlar/islem-and-lesson0.png",840,3740,[0,0,840,980],"Bu konuyu yeniden öğren");
   guide("and","calisma:2","islem-and-calisma-lesson0","Bu konuyu yeniden öğren",[
-    [275,151,292,64,"Bu konuyu yeniden öğren","Bu konuyu yeniden öğren kartında Konu anlatımını aç’a dokunun. İçeriğin bir adı varsa başlık olarak o ad görünür."]
+    [60,133,720,96,"Bu konuyu yeniden öğren","Bu konuyu yeniden öğren kartında Konu anlatımını aç’a dokunun. İçeriğin bir adı varsa başlık olarak o ad görünür."]
   ]);
   source("islem-and-calisma-solved0","ekranlar/islem-and-solved0.png",840,3740,[0,0,840,980],"Yeni soru iste");
   guide("and","calisma:8","islem-and-calisma-solved0","Yeni soru iste",[
-    [313,139,214,51,"Yeni soru iste","Bütün soruları tamamladığınızda Yeni soru iste’ye dokunup istek durumunu kontrol edin."]
+    [28,117,784,96,"Yeni soru iste","Bütün soruları tamamladığınızda Yeni soru iste’ye dokunup istek durumunu kontrol edin."]
   ]);
   source("islem-and-calisma-grade0","ekranlar/islem-and-grade0.png",840,3740,[0,0,840,980],"Sınıfı belirsiz");
   guide("and","calisma:11","islem-and-calisma-grade0","Sınıfı belirsiz",[
-    [47,50,208,50,"Sınıfı belirsiz","Birden fazla sınıf varsa sınıf bilgisi bulunmayan konular için bu etiketi seçin."]
+    [34,42,235,65,"Sınıfı belirsiz","Birden fazla sınıf varsa sınıf bilgisi bulunmayan konular için bu etiketi seçin."]
   ]);
-  guide("and","gunluk:4","limit","Günlük toplam süre",[
-    [76,813,924,170,"Günlük toplam süre","Günlük toplam süre kartına istediğiniz dakikayı yazın. Bu alana 0 yazarsanız süre sınırı kalkar."]
+  source("islem-and-gunluk-limit","ekranlar/10c_gunluk_limit.png",1080,2400,[0,250,1080,1050],"Günlük toplam süre");
+  guide("and","gunluk:4","islem-and-gunluk-limit","Günlük toplam süre",[
+    [76,747,924,236,"Günlük toplam süre","Günlük toplam süre kartına istediğiniz dakikayı yazın. Bu alana 0 yazarsanız süre sınırı kalkar."]
   ]);
   guide("and","takvim:1","profil-sure","Profil takvimi",[
     [680,338,104,64,"Profil takvimi","Profil takvimi satırında Ayrıntıyı aç’a dokunun. Ardından bu anahtarı açın."]
   ]);
   source("islem-and-takvim-guest0","ekranlar/islem-and-guest0.png",840,3740,[0,434,840,980],"Misafir modunu bitir");
   guide("and","takvim:3","islem-and-takvim-guest0","Misafir modunu bitir",[
-    [266,899,309,51,"Misafir modunu bitir","Etkin misafir oturumunu süre dolmadan sonlandırmak için Misafir modunu bitir’e dokunun."]
+    [52,884,736,82,"Misafir modunu bitir","Etkin misafir oturumunu süre dolmadan sonlandırmak için Misafir modunu bitir’e dokunun."]
   ]);
   guide("and","havuz:1","android-havuz","Süre Havuzu",[
     [689,293,118,78,"Süre Havuzu","Kullanılmayan süreyi biriktirmek için bu anahtarı açın."]
   ]);
   source("islem-and-oyun-limits0","ekranlar/islem-and-limits0.png",840,3740,[0,2751,840,980],"Süreyi değiştir");
   guide("and","oyun:3","islem-and-oyun-limits0","Süreyi değiştir",[
-    [302,3209,238,65,"Süreyi değiştir","Süre sınırı bulunan uygulamanın satırında Süreyi değiştir’i seçin ve yeni dakikayı girin."]
+    [52,3200,736,80,"Süreyi değiştir","Süre sınırı bulunan uygulamanın satırında Süreyi değiştir’i seçin ve yeni dakikayı girin."]
   ]);
   guide("and","oyun:4","android-uygulama","Engelli uygulamalar",[
     [21,1025,782,86,"Engelli uygulamalar","Engellemek istediğiniz uygulamayı listeden seçin."]
   ]);
-  guide("and","web:1","android-web","Engelli siteler",[
-    [21,863,782,86,"Engelli siteler","Örnekte adres alanı boş. Alan adını girin, ardından Siteyi engelle’ye dokunun. Engellerin uygulanması için Web filtresi açık anahtarını kontrol edin."]
+  source("islem-and-web-android-web","ekranlar/islem-and-engelli-site.png",840,3740,[0,2140,840,980],"Engelli siteler");
+  guide("and","web:1","islem-and-web-android-web","Engelli siteler",[
+    [52,2988,736,80,"Engelli siteler","Engellemek istediğiniz alan adını girin. Siteyi engelle’ye dokunun. Kuralın uygulanması için web filtresinin açık olduğundan emin olun."]
   ]);
   source("islem-and-web-web0","ekranlar/islem-and-web0.png",840,768,[0,0,840,768],"Web filtresi VPN’i");
   guide("and","web:5","islem-and-web-web0","Web filtresi VPN’i",[
     [532,642,252,64,"Web filtresi VPN’i","Bilgilendirmeyi okuyun. Filtreyi etkinleştirmek istiyorsanız Kabul ediyorum’u seçin ve Android VPN iznini inceleyin."]
   ]);
-  guide("and","paylasim:3","a-100","Soru ödülleri dahil günlük tavan",[
-    [56,1254,712,116,"Soru ödülleri dahil günlük tavan","Soru ödülleri dahil günlük tavan alanına toplam dakika sınırını yazın. Sonra Kaydet’e dokunun."]
+  source("islem-and-paylasim-a-100","ekranlar/a-100.png?v=20261216k",824,2264,[0,851,824,942],"Soru ödülleri dahil günlük tavan");
+  guide("and","paylasim:3","islem-and-paylasim-a-100","Soru ödülleri dahil günlük tavan",[
+    [56,1208,712,162,"Soru ödülleri dahil günlük tavan","Soru ödülleri dahil günlük tavan alanına toplam dakika sınırını yazın. Sonra Kaydet’e dokunun."]
   ]);
   source("islem-and-paylasim-home0-123","ekranlar/islem-and-home0.png",840,3740,[0,1726,840,980],"Ebeveyn olarak kullan");
   guide("and","paylasim:5","islem-and-paylasim-home0-123","Ebeveyn olarak kullan",[
-    [250,2184,339,64,"Ebeveyn olarak kullan","Ortak telefonda ebeveyn oturumuna geçmek için Ebeveyn olarak kullan’a dokunun ve PIN ile doğrulayın."]
+    [32,2166,776,96,"Ebeveyn olarak kullan","Ortak telefonda ebeveyn oturumuna geçmek için Ebeveyn olarak kullan’a dokunun ve PIN ile doğrulayın."]
   ]);
-  guide("and","odul:1","android-kazanc","1 dakika için gereken doğru sayısı",[
-    [56,261,712,116,"1 dakika için gereken doğru sayısı","Bir dakika için gereken doğru sayısını yazın."]
+  source("islem-and-odul-android-kazanc","ekranlar/android-kazanc.png?v=20261216j",824,1540,[0,0,824,972],"1 dakika için gereken doğru sayısı");
+  guide("and","odul:1","islem-and-odul-android-kazanc","1 dakika için gereken doğru sayısı",[
+    [56,211,712,166,"1 dakika için gereken doğru sayısı","Bir dakika için gereken doğru sayısını yazın."]
   ]);
   guide("and","odul:7","android-matematik","Otomatik matematik soruları",[
     [664,112,104,64,"Otomatik matematik soruları","Profil → Sorular’da Otomatik üret’i açın. Kolay, Orta ve Zor seçeneklerinden istediğinize dokunun."],
     [215,232,129,64,"Matematik zorluğu","Örnek Orta seçeneğini gösteriyor. Otomatik üretim açıksa uygun zorluk düzeyine dokunun."]
   ]);
-  source("islem-and-odul-recent0","ekranlar/islem-and-recent0.png",840,3740,[0,2760,840,980],"Son sonuçlar");
+  source("islem-and-odul-recent0","ekranlar/islem-and-recent0.png",840,3740,[0,2784,840,922],"Son sonuçlar");
   guide("and","odul:9","islem-and-odul-recent0","Son sonuçlar",[
-    [35,3350,229,65,"Son sonuçlar","Ödev tamamlandığında Son sonuçlar altında başarı oranını okuyun."]
+    [46,3358,333,92,"Son sonuçlar","Ödev bittiğinde Son sonuçlar altında doğru sayısını ve başarı oranını okuyun. Örnekte 10 sorunun 8’i doğru."]
   ]);
   source("islem-and-banka-question0","ekranlar/islem-and-question0.png",840,1684,[0,471,840,980],"Doğru şık");
   guide("and","banka:6","islem-and-banka-question0","Doğru şık",[
     [611,778,174,64,"Doğru şık","Doğru cevabın hizasındaki Doğru yap’a dokunun. Örnekte ikinci şık seçilebilir. Seçtiğiniz satırda Doğru yazdığını kontrol edin."],
-    [665,625,120,65,"İşaretli doğru cevap","Bu satırdaki Doğru etiketi geçerli seçimi gösterir."],
+    [638,621,152,72,"İşaretli doğru cevap","Onay işareti ve Doğru yazısı, geçerli cevabı gösterir. Değiştirmek için başka bir satırda Doğru yap’a dokunun."],
     [611,930,174,64,"Doğru yap · üçüncü şık","Üçüncü cevabı doğru olarak işaretler."],
     [611,1082,174,64,"Doğru yap · dördüncü şık","Dördüncü cevabı doğru olarak işaretler."],
     [611,1234,174,64,"Doğru yap · beşinci şık","Beşinci cevabı doğru olarak işaretler."]
@@ -3799,59 +3808,59 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-aktar-gpt0","ekranlar/islem-and-gpt0.png",840,1513,[0,533,840,980],"Güvenli istemi hazırla");
   guide("and","aktar:5","islem-and-aktar-gpt0","Güvenli istemi hazırla",[
-    [256,1179,327,51,"Güvenli istemi hazırla","Ders, sınıf, konu ve soru sayısını seçip güvenli istemi hazırlayın."]
+    [36,1164,768,82,"Güvenli istemi hazırla","Ders, sınıf, konu ve soru sayısını seçip güvenli istemi hazırlayın."]
   ]);
   source("islem-and-aktar-gptend0","ekranlar/islem-and-gptend0.png",840,1640,[0,660,840,980],"Kopyala ve ChatGPT’yi aç");
   guide("and","aktar:5","islem-and-aktar-gptend0","Kopyala ve ChatGPT’yi aç",[
     [213,1302,390,64,"Kopyala ve ChatGPT’yi aç","Önizlemeyi okuyup istemi kopyalamak ve ChatGPT’yi açmak için buraya dokunun. İstemi kendiniz yapıştırın."],
-    [158,1414,524,64,"ChatGPT soru bankası ZIP’ini yükle","ChatGPT’den indirdiğiniz ZIP dosyasını bu düğmeyle seçin. Önizlemeyi kontrol edin."]
+    [36,1404,768,80,"ChatGPT soru bankası ZIP’ini yükle","ChatGPT’den indirdiğiniz ZIP dosyasını bu düğmeyle seçin. Önizlemeyi kontrol edin."]
   ]);
   source("islem-and-aktar-aiend0","ekranlar/islem-and-aiend0.png",840,1640,[0,660,840,980],"TXT kaydet");
   guide("and","aktar:6,8","islem-and-aktar-aiend0","TXT kaydet",[
     [211,965,195,64,"TXT kaydet","Hazırlanan istemin altındaki TXT kaydet’i seçin. Dosyanın kaydedileceği klasörü belirleyin."],
-    [234,1302,373,64,"Panodaki yanıtı içe aktar","Yanıtın tamamını kopyaladıktan sonra bu düğmeye dokunun ve önizlemeyi inceleyin."],
-    [234,1302,373,64,"Gemini yanıtını içe aktar","Gemini yanıtını kopyaladıysanız Panodaki yanıtı içe aktar’a dokunun. Dosya aldıysanız alttaki dosya seçiciyi kullanın."],
-    [284,1414,272,64,"Yanıt dosyası seç","Kaydettiğiniz yanıt dosyasını seçin. İşlemden önce önizlemeyi inceleyin."]
+    [36,1292,768,80,"Panodaki yanıtı içe aktar","Yanıtın tamamını kopyaladıktan sonra bu düğmeye dokunun ve önizlemeyi inceleyin."],
+    [36,1292,768,80,"Gemini yanıtını içe aktar","Gemini yanıtını kopyaladıysanız Panodaki yanıtı içe aktar’a dokunun. Dosya aldıysanız alttaki dosya seçiciyi kullanın."],
+    [36,1404,768,80,"Yanıt dosyası seç","Kaydettiğiniz yanıt dosyasını seçin. İşlemden önce önizlemeyi inceleyin."]
   ]);
   source("islem-and-aktar-csvready0","ekranlar/islem-and-csvready0.png",840,1640,[0,660,840,980],"İndirilen CSV’yi seç ve doğrula");
   guide("and","aktar:6","islem-and-aktar-csvready0","İndirilen CSV’yi seç ve doğrula",[
-    [189,1126,463,76,"İndirilen CSV’yi seç ve doğrula","Bu oturum için üretilen CSV dosyasını seçip doğrulayın. Yüklemeden önce bulunan soruları kontrol edin."]
+    [36,1125,768,80,"İndirilen CSV’yi seç ve doğrula","Bu oturum için üretilen CSV dosyasını seçip doğrulayın. Yüklemeden önce bulunan soruları kontrol edin."]
   ]);
   source("islem-and-aktar-gemini0","ekranlar/islem-and-gemini0.png",840,1640,[0,59,840,980],"Hedef yapay zekâ");
   guide("and","aktar:8","islem-and-aktar-gemini0","Hedef yapay zekâ",[
-    [358,600,123,50,"Hedef yapay zekâ","Hedef yapay zekâ alanına dokunun ve kullanacağınız aracı seçin. Örnekte Gemini seçili."],
-    [356,449,126,64,"İçerik dili","İçeriğin hazırlanacağı dili seçin. Bu seçim telefonun arayüz dilini değiştirmez."]
+    [36,586,768,80,"Hedef yapay zekâ","Hedef yapay zekâ alanına dokunun ve kullanacağınız aracı seçin. Örnekte Gemini seçili."],
+    [36,439,768,80,"İçerik dili","İçeriğin hazırlanacağı dili seçin. Bu seçim telefonun arayüz dilini değiştirmez."]
   ]);
-  source("islem-and-kutuphane-note0","ekranlar/islem-and-note0.png",840,1232,[0,252,840,980],"Kaydet ve kullanıma hazırla");
+  source("islem-and-kutuphane-note0","ekranlar/islem-and-note0.png?v=20261217c",840,1220,[0,0,840,1220],"Kaydet ve kullanıma hazırla");
   guide("and","kutuphane:3","islem-and-kutuphane-note0","Kaydet ve kullanıma hazırla",[
-    [345,1109,412,58,"Kaydet ve kullanıma hazırla","Ders ve konu bilgilerini kontrol edin. Hazırsa kaydedip kullanıma açın."]
+    [311,1084,481,80,"Kaydet ve kullanıma hazırla","Ders, konu, başlık ve anlatım metnini doldurun. Kaydet ve kullanıma hazırla düğmesi etkinleştiğinde içeriği kontrol edip kaydedin."]
   ]);
   source("islem-and-kutuphane-remove0","ekranlar/islem-and-remove0.png",840,948,[0,0,840,948],"Etkileri göster");
   guide("and","kutuphane:4","islem-and-kutuphane-remove0","Etkileri göster",[
-    [530,822,232,64,"Etkileri göster","Seçili dersin hangi içeriklerinin kaldırılacağını görmek için önce etkileri inceleyin."]
+    [498,812,294,80,"Etkileri göster","Seçili dersin hangi içeriklerinin kaldırılacağını görmek için önce etkileri inceleyin."]
   ]);
   source("islem-and-kutuphane-impact0","ekranlar/islem-and-impact0.png",840,1060,[0,80,840,980],"Onayla ve kaldır");
   guide("and","kutuphane:4","islem-and-kutuphane-impact0","Onayla ve kaldır",[
-    [499,934,262,64,"Onayla ve kaldır","Kaldırılacak içeriklerin sayısını ve kapsamını okuyun. Yalnız silmek istediğinizden eminseniz onaylayın."]
+    [468,924,324,80,"Onayla ve kaldır","Kaldırılacak içeriklerin sayısını ve kapsamını okuyun. Yalnız silmek istediğinizden eminseniz onaylayın."]
   ]);
   source("islem-and-kutuphane-scope0","ekranlar/islem-and-scope0.png",840,3740,[0,148,840,980],"Bugünkü programdaki konuları işlendi say");
   guide("and","kutuphane:5","islem-and-kutuphane-scope0","Bugünkü programdaki konuları işlendi say",[
     [111,606,619,64,"Bugünkü programdaki konuları işlendi say","Bugünkü ders programında konu varsa bu düğmeyle konuları işlendi olarak işaretleyin."]
   ]);
-  source("islem-and-kutuphane-archive0","ekranlar/islem-and-archive0.png",840,3740,[0,90,840,983],"Sınıflandırmayı düzenle");
+  source("islem-and-kutuphane-archive0","ekranlar/islem-and-archive0.png?v=20261217c",840,3740,[0,90,840,983],"Sınıflandırmayı düzenle");
   guide("and","kutuphane:10","islem-and-kutuphane-archive0","Sınıflandırmayı düzenle",[
     [71,215,361,64,"Sınıflandırmayı düzenle","Arşivde kaydı bulun ve Sınıflandırmayı düzenle’ye dokunun."],
     [236,884,368,64,"Gelişmiş bilgileri göster","Aynı kaydın ek bilgilerini görmek için Gelişmiş bilgileri göster’e dokunun."]
   ]);
   source("islem-and-kutuphane-tools0","ekranlar/islem-and-tools0.png",840,3740,[0,0,840,980],"Klasörleri yeniden oluştur");
   guide("and","kutuphane:10","islem-and-kutuphane-tools0","Klasörleri yeniden oluştur",[
-    [223,355,396,64,"Klasörleri yeniden oluştur","Kayıtların klasör yapısını tekrar oluşturmak için bu düğmeyi kullanın."]
+    [76,344,688,82,"Klasörleri yeniden oluştur","Kayıtların klasör yapısını tekrar oluşturmak için bu düğmeyi kullanın."]
   ]);
-  source("islem-and-gorev-tasks0","ekranlar/islem-and-tasks0.png",840,3740,[0,522,840,980],"Mini quiz sorusu");
+  source("islem-and-gorev-tasks0","ekranlar/islem-and-tasks0.png?v=20261217c",840,3740,[0,0,840,1278],"Mini quiz sorusu");
   guide("and","gorev:1,10","islem-and-gorev-tasks0","Mini quiz sorusu",[
-    [53,814,734,115,"Mini quiz sorusu","Kitap bitirme görevini seçince açılan alana kontrol sorunuzu yazın."],
-    [428,967,362,113,"Altın miktarı","ALTIN etkinse dakika alanının yanına ödül miktarını yazın. Standart Android sürümünde bu alan gizli."],
-    [328,1147,185,64,"Kitap görevini çocuğa ata","Görev adını, türünü ve kontrol sorusunu kontrol edip atayın. ALTIN alanı yalnız desteklenen sürümlerde görünür."]
+    [52,801,736,140,"Mini quiz sorusu","Kitap bitirme görevini seçince açılan alana kontrol sorunuzu yazın."],
+    [428,946,360,167,"Altın miktarı","ALTIN etkinse dakika alanının yanına ödül miktarını yazın. Standart Android sürümünde bu alan gizli."],
+    [52,1137,736,80,"Kitap görevini çocuğa ata","Görev adını, soruyu ve ödülü kontrol edin. Çocuğa ata’ya dokunun. ALTIN alanı yalnız bu özelliğin etkin olduğu sürümlerde görünür."]
   ]);
   source("islem-and-gorev-gate2","ekranlar/islem-and-gate2.png",840,3740,[0,1490,840,980],"Önce sorumlulukları tamamla");
   guide("and","gorev:4","islem-and-gorev-gate2","Önce sorumlulukları tamamla",[
@@ -3862,41 +3871,43 @@ const pictureGuide = (() => {
   guide("and","sinav:3","android-sinav","Programlanmış sınavlar",[
     [21,925,782,142,"Programlanmış sınavlar","Programlanmış sınavlar bölümünde tarih ve saati girin. Süre ve soru sayısını kontrol edip sınavı ekleyin."]
   ]);
-  guide("and","sinav:4","ornek-and-lgs","Kapsam",[
+  source("islem-and-sinav-ornek-and-lgs","ekranlar/ornek-and-lgs.png",824,2300,[0,218,824,1205],"Bugünkü kapsamla önizleme");
+  guide("and","sinav:4","islem-and-sinav-ornek-and-lgs","Kapsam",[
     [24,472,279,64,"Kapsam","İşlenen konulara göre soru dağılımını kontrol edin."],
     [211,705,142,64,"Oturumlar arası ara","İki oturum arasında istediğiniz arayı seçin. Örnekte 15 dakika gösteriliyor."],
-    [8,896,461,65,"Bugünkü kapsamla önizleme","Bu önizleme seçtiğiniz kapsama göre güncellenir. Sözel ve sayısal oturumların soru sayılarını karşılaştırın."]
+    [19,905,493,84,"Bugünkü kapsamla önizleme","Bugünkü kapsamla önizleme alanında işlenen soru sayısını toplamla karşılaştırın. Örnekte 40 sorunun 12’si kapsamda."]
   ]);
   source("islem-and-oturum-startexam0","ekranlar/islem-and-startexam0.png",840,3740,[0,1301,840,980],"Sınava başla");
   guide("and","oturum:2","islem-and-oturum-startexam0","Sınava başla",[
-    [315,1759,210,64,"Sınava başla","Hazır sınav kartında Sınava başla’ya dokunun."]
+    [88,1748,664,82,"Sınava başla","Hazır sınav kartında Sınava başla’ya dokunun."]
   ]);
   source("islem-and-oturum-confirm0","ekranlar/islem-and-confirm0.png",840,3740,[0,653,840,980],"Sorulara dön");
   guide("and","oturum:3","islem-and-oturum-confirm0","Sorulara dön",[
-    [63,1118,205,50,"Sorulara dön","Boş soru uyarısında Sorulara dön ile oturumu kapatmadan gözden geçirin."],
-    [690,1118,87,51,"Boş sorularla bitir","Boş kalan soruları gözden geçirdiyseniz oturumu bitirmeyi onaylayın."]
+    [28,1096,276,96,"Sorulara dön","Boş soru uyarısında Sorulara dön ile oturumu kapatmadan gözden geçirin."],
+    [654,1096,158,96,"Boş sorularla bitir","Boş kalan soruları gözden geçirdiyseniz oturumu bitirmeyi onaylayın."]
   ]);
   source("islem-and-oturum-last0","ekranlar/islem-and-last0.png",840,3740,[0,588,840,980],"Oturumu bitir");
   guide("and","oturum:3","islem-and-oturum-last0","Oturumu bitir",[
-    [559,1053,218,51,"Oturumu bitir","Son soruda Oturumu bitir’e dokunun. Boş soru varsa onay ekranı açılır."]
+    [524,1031,288,96,"Oturumu bitir","Son soruda Oturumu bitir’e dokunun. Boş soru varsa onay ekranı açılır."]
   ]);
   source("islem-and-oturum-results0","ekranlar/islem-and-results0.png",840,3740,[0,62,840,980],"Çözümleri gör");
   guide("and","oturum:4","islem-and-oturum-results0","Çözümleri gör",[
-    [553,520,229,64,"Çözümleri gör","Deneme sonucunda Çözümleri gör ile cevapları ve açıklamaları açın."]
+    [522,502,290,96,"Çözümleri gör","Deneme sonucunda Çözümleri gör ile cevapları ve açıklamaları açın."]
   ]);
   guide("and","oturum:4","sonuc","Sonuç karnesi",[
-    [23,129,441,105,"Sonuç karnesi","Sonuç karnesinde doğru, yanlış ve boş sayılarını karşılaştırın."]
+    [34,136,592,221,"Sonuç karnesi","Sonuç karnesinde doğru, yanlış ve boş sayılarını karşılaştırın."]
   ]);
   source("islem-and-esle-pair0","ekranlar/islem-and-pair0.png",840,3740,[0,0,840,980],"Kamera İzni Ver");
   guide("and","esle:7","islem-and-esle-pair0","Kamera İzni Ver",[
-    [60,168,251,65,"Kamera İzni Ver","Kamera İzni Ver’e dokunun ve Android izin penceresinde seçiminizi yapın."]
+    [28,164,314,80,"Kamera İzni Ver","Kamera İzni Ver’e dokunun ve Android izin penceresinde seçiminizi yapın."]
   ]);
   source("islem-and-gonder-home0-163","ekranlar/islem-and-home0.png",840,3740,[0,1389,840,980],"Aile cihazları ve ağ işlemleri");
   guide("and","gonder:1","islem-and-gonder-home0-163","Aile cihazları ve ağ işlemleri",[
-    [208,1847,423,65,"Aile cihazları ve ağ işlemleri","Aile cihazları ve ağ işlemleri’ni açıp doğru cihazı seçin."]
+    [32,1830,776,96,"Aile cihazları ve ağ işlemleri","Aile cihazları ve ağ işlemleri’ni açıp doğru cihazı seçin."]
   ]);
-  guide("and","gonder:2","ev-118","Süre aktar",[
-    [1292,522,416,45,"Süre aktar","Düğme etkin olduğunda süre paylaşımını açar. Bu örnekte işlem kullanılamıyor."]
+  source("islem-and-gonder-ev-118","ekranlar/islem-and-share0.png",840,3740,[0,0,840,1120],"Süre aktar");
+  guide("and","gonder:2","islem-and-gonder-ev-118","Süre aktar",[
+    [32,872,776,80,"Süre aktar","Çocuk veya ortak cihazda, süre alabilen eşleşmiş bir cihaz seçin. Süre paylaş / aktar’a dokunun. Alıcı çevrim dışıysa aktarımı tamamlamak için bağlantıyı kontrol edin."]
   ]);
   guide("and","gonder:7","ev-158","Ödev ve görev kapısını yönet",[
     [1312,474,175,40,"Ödev ve görev kapısını yönet","Ana seçeneği etkinleştirin."]
@@ -3910,19 +3921,20 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-tv-family0","ekranlar/islem-and-family0.png",840,3740,[0,1330,840,980],"TV ayarlarını yeniden oku");
   guide("and","tv:5","islem-and-tv-family0","TV ayarlarını yeniden oku",[
-    [224,1788,391,64,"TV ayarlarını yeniden oku","TV ayarları okunamadığında bağlantıyı kontrol edin ve bu düğmeyle yeniden okuyun."]
+    [28,1778,784,80,"TV ayarlarını yeniden oku","TV ayarları okunamadığında bağlantıyı kontrol edin ve bu düğmeyle yeniden okuyun."]
   ]);
   guide("and","tvayar:2,3","tv-kur","Süre bitiş ekranı",[
     [1016,1102,362,80,"Süre bitiş ekranı","Süre bitiş ekranı kartında Ayarı aç’ı seçin. İzni verip TV’ye dönün."],
     [1490,1077,362,113,"Dakik zaman kilidi","Dakik zaman kilidi için TV’nin zamanlama iznini kontrol edin."],
     [68,1078,362,112,"Uydu TV dışını engelle","Uydu TV dışını engelle kartında Gerçek TV kilidini etkinleştir’i seçin. Etkinleştirmeden önce kurtarma yöntemini kontrol edin."]
   ]);
-  guide("and","tvayar:4","guncel-and-tvsaat","Yeni ebeveyn telefonu eşleştir",[
-    [238,593,226,32,"Yeni ebeveyn telefonu eşleştir","Kurtarma doğrulamasından sonra Yeni ebeveyn telefonu eşleştir’i seçin."]
+  source("islem-and-tvayar-guncel-and-tvsaat","ekranlar/guncel-and-tvsaat.png",1920,660,[0,69,690,591],"Yeni ebeveyn telefonu eşleştir");
+  guide("and","tvayar:4","islem-and-tvayar-guncel-and-tvsaat","Yeni ebeveyn telefonu eşleştir",[
+    [54,588,594,40,"Yeni ebeveyn telefonu eşleştir","TV’de ebeveyn kurtarmayı doğruladıktan sonra sol alttaki Yeni ebeveyn telefonu eşleştir’i seçin."]
   ]);
   source("islem-and-kumanda-family0","ekranlar/islem-and-family0.png",840,3740,[0,0,840,980],"Aile yarışmasına katıl");
   guide("and","kumanda:1","islem-and-kumanda-family0","Aile yarışmasına katıl",[
-    [253,382,334,64,"Aile yarışmasına katıl","Aynı ağda desteklenen bir oyun bulunduğunda doğru TV’nin altındaki katılma düğmesini kullanın."]
+    [52,372,736,80,"Aile yarışmasına katıl","Aynı ağda desteklenen bir oyun bulunduğunda doğru TV’nin altındaki katılma düğmesini kullanın."]
   ]);
   source("islem-and-kumanda-station0","ekranlar/islem-and-station0.png",840,3740,[0,0,840,980],"Uzay İstasyonu");
   guide("and","kumanda:4","islem-and-kumanda-station0","Uzay İstasyonu",[
@@ -3933,29 +3945,29 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-aile-invite0","ekranlar/islem-and-invite0.png",840,3740,[0,528,840,980],"Bağlantıyı paylaş");
   guide("and","aile:4","islem-and-aile-invite0","Bağlantıyı paylaş",[
-    [283,986,275,65,"Bağlantıyı paylaş","AliKa’nın site bağlantısını paylaşmak için bu düğmeyi seçin. Açılan paylaşım menüsünde alıcıyı kontrol edin."]
+    [32,969,776,96,"Bağlantıyı paylaş","AliKa’nın site bağlantısını paylaşmak için bu düğmeyi seçin. Açılan paylaşım menüsünde alıcıyı kontrol edin."]
   ]);
   guide("and","aile:5","android-anlasma","Birlikte gözden geçirme",[
     [219,708,118,98,"Birlikte gözden geçirme","Anlaşmayı ne zaman birlikte inceleyeceğinizi seçin. Örnekte bir ay gösteriliyor."]
   ]);
-  source("islem-and-rapor-ayar-and-hafta","ekranlar/ayar-and-hafta.png",824,2540,[0,0,824,980],"Paylaşım gizliliği");
+  source("islem-and-rapor-ayar-and-hafta","ekranlar/ayar-and-hafta.png",824,2540,[0,0,824,720],"Paylaşım gizliliği");
   guide("and","rapor:3","islem-and-rapor-ayar-and-hafta","Son 7 Gün Ekran Süresi",[
-    [42,62,380,54,"Son 7 Gün Ekran Süresi","Son yedi günün ekran süresini burada okuyun. Paylaşmak isterseniz önce çocuğun adının görünüp görünmediğini kontrol edin."]
+    [32,46,776,150,"Son 7 Gün Ekran Süresi","Son yedi günün ekran süresini bu karttan izleyin. Henüz kullanım kaydedilmediyse örnekteki uyarı görünür."]
   ]);
   guide("and","rapor:4","karne","Web ve Video Geçmişi",[
     [367,399,348,135,"Web ve Video Geçmişi","Geçmişe bakmak için orta sekmeye dokunun."]
   ]);
-  source("islem-and-rapor-history0","ekranlar/islem-and-history0.png",840,3740,[0,0,840,980],"Yalnız video");
+  source("islem-and-rapor-history0","ekranlar/islem-and-history0.png?v=20261217c",840,3740,[0,0,840,980],"Yalnız video");
   guide("and","rapor:4","islem-and-rapor-history0","Yalnız video",[
-    [227,243,109,50,"Yalnız video","Yalnız video kayıtlarını görmek için Video’ya dokunun. Tümü ile bütün kayıtlara dönün."],
-    [284,428,132,47,"Geçmişi temizle","Temizle’ye dokunmadan önce silinecek geçmişi kontrol edin."]
+    [210,236,144,64,"Yalnız video","Yalnız video kayıtlarını görmek için Video’ya dokunun. Tümü ile bütün kayıtlara dönün."],
+    [249,479,204,80,"Geçmişi temizle","Geçmiş kaydı varken Temizle düğmesi etkinleşir. Silmek istediğinizden eminseniz dokunun ve onay penceresini okuyun."]
   ]);
   guide("and","rapor:11","ayar-and-hiz","Öğrenme",[
     [0,1234,824,155,"Öğrenme","Soru çözme durumunu ve çalışma önerilerini açın."]
   ]);
   source("islem-and-rapor-learning0","ekranlar/islem-and-learning0.png",840,3740,[0,1145,840,980],"Çalışma önceliği");
   guide("and","rapor:11","islem-and-rapor-learning0","Çalışma önceliği",[
-    [15,1601,266,68,"Çalışma önceliği","Çalışma önceliği bir öneri alanıdır. Yeterli cevap oluştuğunda çalışılacak konuyu burada okuyabilirsiniz."]
+    [25,1600,790,212,"Çalışma önceliği","Çalışma önceliği bir öneri alanıdır. Yeterli cevap oluştuğunda çalışılacak konuyu burada okuyabilirsiniz."]
   ]);
   source("islem-and-bildirim-events0","ekranlar/islem-and-events0.png",840,3740,[0,0,840,980],"Teknik ayrıntılar");
   guide("and","bildirim:1","islem-and-bildirim-events0","Teknik ayrıntılar",[
@@ -3963,27 +3975,28 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-bildirim-feedback0","ekranlar/islem-and-feedback0.png",840,3740,[0,1099,840,980],"Çocuktan geri bildirim");
   guide("and","bildirim:4","islem-and-bildirim-feedback0","Çocuktan geri bildirim",[
-    [31,1552,383,75,"Çocuktan geri bildirim","Eski mesajlar bölümünde gelen iletiyi okuyun. Yanıt için Aile cihazları’nda aynı alıcının konuşmasını açın."]
+    [28,1536,784,132,"Çocuktan geri bildirim","Eski mesajlar bölümünde gelen iletiyi okuyun. Yanıt için Aile cihazları’nda aynı alıcının konuşmasını açın."]
   ]);
-  guide("and","pin:2","android-pin","Ebeveyn PIN’i",[
-    [21,93,782,142,"Ebeveyn PIN’i","En az dört haneli yeni ebeveyn PIN’inizi girin."],
-    [21,413,782,86,"PIN güncelle","Aynı PIN’i iki alana yazın ve Kaydet’e dokunun."]
+  source("islem-and-pin-android-pin","ekranlar/islem-and-pin0.png",840,3740,[0,249,840,630],"Ebeveyn PIN’i");
+  guide("and","pin:2","islem-and-pin-android-pin","Ebeveyn PIN’i",[
+    [52,350,736,131,"Ebeveyn PIN’i","Yeni ebeveyn PIN’ini ilk alana yazın. İkinci alana aynı PIN’i girin."],
+    [52,665,736,80,"PIN güncelle","İki alandaki PIN aynı olduğunda Kaydet etkinleşir. Dokunduktan sonra paneli yeniden açıp yeni PIN’i doğrulayın."]
   ]);
   source("islem-and-pin-recovery0","ekranlar/islem-and-recovery0.png",840,3740,[0,0,840,980],"Kurtarma kodu oluştur");
   guide("and","pin:4","islem-and-pin-recovery0","Kurtarma kodu oluştur",[
-    [80,340,349,64,"Kurtarma kodu oluştur","Kurtarma kodu oluştur’a dokunun ve kodu çocuğun erişemeyeceği bir yerde saklayın."]
+    [48,322,412,96,"Kurtarma kodu oluştur","Kurtarma kodu oluştur’a dokunun ve kodu çocuğun erişemeyeceği bir yerde saklayın."]
   ]);
   source("islem-and-pin-recoverysave0","ekranlar/islem-and-recoverysave0.png",840,3740,[0,68,840,980],"Dosyaya kaydet");
   guide("and","pin:4","islem-and-pin-recoverysave0","Dosyaya kaydet",[
-    [80,472,253,64,"Dosyaya kaydet","Kendi kodunuzu güvenli bir dosyaya kaydedin. Ekrandaki kod yalnızca test örneğidir."],
+    [48,454,316,96,"Dosyaya kaydet","Kendi kodunuzu güvenli bir dosyaya kaydedin. Ekrandaki kod yalnızca test örneğidir."],
     [66,592,56,52,"Kurtarma kodunu kaydettiğini doğrula","Kodu güvenli bir yere kaydettikten sonra kutuyu işaretleyin."]
   ]);
-  source("islem-and-pin-retry0","ekranlar/islem-and-retry0.png",840,776,[0,0,840,776],"Kurtarma koduyla yeni PIN");
+  source("islem-and-pin-retry0","ekranlar/islem-and-retry0.png?v=20261217c",840,764,[0,0,840,764],"Kurtarma koduyla yeni PIN");
   guide("and","pin:5","islem-and-pin-retry0","Kurtarma koduyla yeni PIN",[
-    [547,650,214,64,"Kurtarma koduyla yeni PIN","Kurtarma kodunuzu yazın, yeni PIN’i iki kez girin ve PIN’i değiştir’e dokunun."],
-    [66,190,268,61,"Kurtarma kodunu gir","Daha önce sakladığınız kurtarma kodunu girin."],
-    [63,342,164,61,"Kurtarmada yeni PIN","Kullanacağınız yeni PIN’i yazın."],
-    [59,490,298,75,"Kurtarmada PIN tekrarı","Aynı PIN’i tekrar yazın."]
+    [515,628,277,80,"Kurtarma koduyla yeni PIN","Kendi kurtarma kodunuzu ve yeni PIN’inizi girin. PIN’i tekrarladıktan sonra PIN’i değiştir’e dokunun. Sıfırlardan oluşan kod yalnızca örnektir."],
+    [48,141,744,136,"Kurtarma kodunu gir","Sakladığınız kurtarma kodunu bu alana girin. Görseldeki sıfırlar test verisidir."],
+    [48,289,744,136,"Kurtarmada yeni PIN","Kullanacağınız yeni PIN’i yazın."],
+    [48,437,744,136,"Kurtarmada PIN tekrarı","Aynı PIN’i tekrar yazın."]
   ]);
   source("islem-and-koruma-perm0-192","ekranlar/islem-and-perm0.png",840,3740,[0,2743,840,980],"Arka planda ekran açma");
   guide("and","koruma:6","islem-and-koruma-perm0-192","Arka planda ekran açma",[
@@ -3991,7 +4004,7 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-koruma-gate4","ekranlar/islem-and-gate4.png",840,3740,[0,1964,840,980],"Koruma sağlığı");
   guide("and","koruma:7","islem-and-koruma-gate4","Koruma sağlığı",[
-    [35,2420,258,68,"Koruma sağlığı","Koruma sağlığındaki durumu okuyun. Kesinti varsa aşağıdaki pil ve başlatma ayarlarını inceleyin."]
+    [29,2412,782,146,"Koruma sağlığı","Koruma sağlığındaki durumu okuyun. Kesinti varsa aşağıdaki pil ve başlatma ayarlarını inceleyin."]
   ]);
   guide("and","koruma:13","android-koruma","Kaldırma koruması",[
     [21,316,782,86,"Kaldırma koruması","Android’in cihaz yöneticisi açıklamasını inceleyip onaylayın."]
@@ -4006,13 +4019,14 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-gorunum-pref0","ekranlar/islem-and-pref0.png",840,3740,[0,0,840,980],"Dil");
   guide("and","gorunum:2","islem-and-gorunum-pref0","Dil",[
-    [143,143,147,75,"Dil","Dil listesinden istediğiniz dile dokunun. İşaret Türkçe’yi gösteriyor."]
+    [62,144,234,72,"Dil","Dil listesinden istediğiniz dile dokunun. İşaret Türkçe’yi gösteriyor."]
   ]);
   guide("and","gorunum:2","android-balon","Yüzen süre baloncuğu",[
     [689,289,118,78,"Yüzen süre baloncuğu","Kalan süreyi ekranda görmek için bu anahtarı açın."]
   ]);
-  guide("and","gorunum:6,13","a-110","Yazı boyutu",[
-    [80,935,48,48,"Yazı boyutu","Erişilebilirlik ayarlarını açtıktan sonra uygun yazı boyutunu seçin. Örnekte 1,25 kat gösteriliyor."],
+  source("islem-and-gorunum-a-110","ekranlar/a-110.png?v=20261216k",824,1366,[0,356,824,993],"Yazı boyutu");
+  guide("and","gorunum:6,13","islem-and-gorunum-a-110","Yazı boyutu",[
+    [66,925,218,68,"Yazı boyutu","Erişilebilirlik ayarlarını açtıktan sonra uygun yazı boyutunu seçin. Örnekte 1,25 kat gösteriliyor."],
     [664,656,104,64,"Renk paleti","Renkleri ayırt etme paleti satırının sağındaki anahtarı açın ve Kaydet’e dokunun."]
   ]);
   guide("and","destek:7","ayar-and-dar","Ayrıntıyı aç",[
@@ -4028,7 +4042,7 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-paylasim-hand0","ekranlar/islem-and-hand0.png",840,3740,[0,1988,840,980],"Çocuğa ver");
   guide("and","paylasim:1","islem-and-paylasim-hand0","Çocuğa ver",[
-    [327,2446,188,65,"Çocuğa ver","Ortak telefonda ebeveyn oturumu açıkken Çocuğa ver’e dokunun. Çocuğa vermeden önce kısıtlı moda geçtiğini kontrol edin."]
+    [32,2436,776,82,"Çocuğa ver","Ortak telefonda ebeveyn oturumu açıkken Çocuğa ver’e dokunun. Çocuğa vermeden önce kısıtlı moda geçtiğini kontrol edin."]
   ]);
   source("islem-and-kumanda-rally0","ekranlar/islem-and-rally0.png",840,3740,[0,0,840,980],"Işık Hızı Rallisi");
   guide("and","kumanda:4","islem-and-kumanda-rally0","Işık Hızı Rallisi",[
@@ -4036,12 +4050,12 @@ const pictureGuide = (() => {
   ]);
   source("islem-and-koruma-protect1","ekranlar/islem-and-protect1.png",840,3740,[0,2546,840,980],"Korumayı durdur");
   guide("and","koruma:12","islem-and-koruma-protect1","Korumayı durdur",[
-    [287,3004,267,64,"Korumayı durdur","Koruma çalışıyorken bu düğmeye dokunun. Onaydan sonra süre takibi ve kısıtlamalar durur. Uygulamadan çık bu işlemi yapmaz."]
+    [52,2993,736,82,"Korumayı durdur","Koruma çalışıyorken bu düğmeye dokunun. Onaydan sonra süre takibi ve kısıtlamalar durur. Uygulamadan çık bu işlemi yapmaz."]
   ]);
   source("islem-and-sinav-lack0","ekranlar/islem-and-lack0.png",840,3740,[0,808,840,980],"Yetersiz soru");
   guide("and","sinav:9","islem-and-sinav-lack0","Yetersiz soru",[
     [23,1105,790,146,"Yetersiz soru","Soru sayısı yetersizse önizlemede eksik sayı görünür. İşlenen konuları veya ders paketini kontrol edin. Sınav saatinde hâlâ yeterli soru yoksa oturum başlamaz."],
-    [316,1441,208,51,"Eksik soruyla takvime ekle","Uyarı varken de planı kaydedebilirsiniz. Bu işlem eksik soruları tamamlamaz."]
+    [24,1426,792,82,"Eksik soruyla takvime ekle","Uyarı varken de planı kaydedebilirsiniz. Bu işlem eksik soruları tamamlamaz."]
   ]);
   return {sources,maps};
 })();
