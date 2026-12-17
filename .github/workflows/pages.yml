@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: chizyo43-debug/alika-icerik
-          ref: 346e26e6b9d4c0d592e51390bd16814c01238aa1
+          ref: ebd97811405af044f89f6c721159e2bffde2a930
           path: _content
       - uses: actions/setup-python@v5
         with:
