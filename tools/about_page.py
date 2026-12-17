@@ -151,6 +151,7 @@ HOWTO_ANDROID = (
 # Sayfada ve llms.txt'de verilen önemli bağlantılar (adres, ad, kısa açıklama).
 KEY_LINKS = (
     ("/", "Ana sayfa", "Özellikler, platformlar, ücretsiz deneme ve sık sorulanlar."),
+    ("/kilavuz/", "Görsel kullanım kılavuzu", "Windows, Android ve TV ayarlarını arayın. Basacağınız düğmeyi AliKa ekranında görün."),
     ("/nasil-kullanilir/", "Nasıl kullanılır", "Kurulum ve kullanım videoları; hangi işin Windows’ta ve Android’de hangi menüde olduğu."),
     ("/icerik/", "Hazır içerik", "Ders, LGS, ilkokul ve oyun paketleri; indirme ve uygulamaya ekleme."),
     ("/rehber/", "Ebeveyn rehberleri", "Windows ve Android’de ekran süresi, ailece plan, ilk telefon, Family Link farkı, evde LGS denemesi."),
@@ -308,6 +309,7 @@ HOWTO_ANDROID_EN = (
 )
 
 KEY_LINKS_EN = (
+    ("/kilavuz/guide.html?lang=en", "Visual guide", "Find controls on Windows, Android and TV screens."),
     ("/en/", "English home page", "Features, platforms, free trial and FAQ."),
     ("/en/content/", "Ready-made content", "Lesson, LGS, primary and game packs; downloading and adding them to the app."),
     ("/en/guides/windows-child-screen-time/", "Windows child screen-time guide", "Agreeing screen-time rules on a Windows 10 or Windows 11 family PC."),

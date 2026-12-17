@@ -70,7 +70,8 @@ dialog.onclose = () => {
 dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
 
 const fold = text => text.toLocaleLowerCase('tr').normalize('NFD')
-  .replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,' ').trim();
+  .replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').normalize('NFC')
+  .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const aliases = {
   uyku:'yatma vakti gece modu uyku saati kapanma', gunluk:'ekran suresi limit sinir dakika hafta sonu',
   oyun:'oyun engel izin limit uygulama suresi youtube roblox', pin:'sifre sifremi pin pinimi unuttum kurtarma kodu parola',
@@ -100,7 +101,23 @@ for (const system of Object.keys(names)) {
       return [{title,body,number,labels:labels.map(fold),heading:fold(title),text:fold(title+' '+body+' '+labels.join(' '))}];
     });
     const main = fold([page.title, page[system], aliases[page.id] || ''].join(' '));
-    return {page,steps,main,full:main+' '+steps.map(s=>s.text).join(' ')};
+    const buttons = pictureGuide.maps[system][page.id].flatMap(route=>route.points.map(p=>{
+      const target=Object.entries(guideTargets[system][page.id]).find(([,pair])=>pair[0]===route.id && pair[1]===p.label);
+      return {label:fold(p.label),step:Number(target?.[0] || route.steps[0] || 0)};
+    }));
+    // Ekrandaki bağımsız düğmeler de adım başlıkları gibi dizinde bulunabilsin.
+    const indexed=new Set(steps.flatMap(s=>s.labels));
+    for (const [screen,route] of pictureGuide.maps[system][page.id].entries()){
+      for (const [pin,p] of route.points.entries()){
+        const label=fold(p.label);
+        if(!label || indexed.has(label))continue;
+        indexed.add(label);
+        const step=buttons.find(b=>b.label===label)?.step;
+        const number=steps.some(s=>s.number===step) ? step : steps[0].number;
+        entries.push({label:p.label,topic:page.title,key:page.id+number,screen,pin});
+      }
+    }
+    return {page,steps,main,buttons,full:main+' '+steps.map(s=>s.text).join(' ')};
   });
   const groups = new Map();
   for (const entry of entries.sort((x,y)=>x.label.localeCompare(y.label,'tr',{numeric:true}))) {
@@ -120,9 +137,10 @@ function directory(letter) {
       '<button data-letter="'+k+'">'+k+'</button>').join('');
   }
   all('[data-letter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.letter === letter)));
-  $('#buttons').replaceChildren(...groups.get(letter).map(({label,topic,key})=>{
+  $('#buttons').replaceChildren(...groups.get(letter).map(({label,topic,key,screen,pin})=>{
     const button = document.createElement('button');
     button.dataset.control = key;
+    if(screen!==undefined){button.dataset.screen=screen;button.dataset.pin=pin;}
     button.textContent = label;
     const caption = document.createElement('small');
     caption.textContent = topic;
@@ -130,19 +148,48 @@ function directory(letter) {
     return button;
   }));
 }
+// İfadelerin sırası önemli. Aynı sözcük farklı işlemlerde geçebilir.
+const intents = [
+  [/aboneli.*(iptal|sonland|durdur|kapat)|(?:iptal|kapat).*aboneli|deneme.*iptal/, 'abonelik',0,1,'iptal'],
+  [/satin al.*geri|aboneli.*geri/,'abonelik',0,2],
+  [/(?:pin|sifre|parola|kurtarma kod).*(?:unutt|sifirla|hatirla|kayip)|unutt.*(?:pin|sifre)/,'pin',6,5],
+  [/(?:tv|televizyon).*(?:kur|esle|bagla)|kumanda.*kur/,'tvayar',0,1],
+  [/uyku saati|yatma vakti|gece kilidi/,'uyku',1,1],
+  [/gunluk (?:ekran )?(?:limit|sure)|ekran suresi (?:ayarla|kisitla)/,'gunluk',1,4],
+  [/youtube.*(?:engel|kapat|yasak)|uygulama.*engel|oyunu? engel/,'oyun',4,4],
+  [/sure ekle|ek sure ver|dakika ekle|sure hediye et/,'hediye',5,3],
+  [/cihaz ekle|telefonu eslestir|qr kod|aileye katil/,'esle',2,3],
+  [/cihaz.*baglanmi|eslesmi|eslesem|baglanti sorunu/,'esle',4,4],
+  [/gorev ekle|yeni gorev|gorev olustur/,'gorev',1,1],
+  [/soru paket|icerik (?:indir|yukle)|ders paket/,'kutuphane',1,3],
+  [/sure sayilm|sure islem|koruma calism/,'koruma',1,5],
+  [/(?:telefon|bilgisayar|cihaz).*kilitle/,'mesaj',2,2],
+  [/guncelleme|yeni surum/,'destek',1,1,'surum'],
+];
+function intentFor(system,term){
+  const found=intents.find(([test])=>test.test(term));
+  if(!found)return;
+  const [,topic,win,and,help]=found;
+  return {topic,number:system==='win'?win:and,help};
+}
 function lookup(system, query) {
-  const term = fold(query);
-  const words = term.split(' ').filter(Boolean);
-  const matches = text => words.every(word => text.includes(word));
-  return catalog[system].map(({page,steps,main,full}) => {
-    if (!term) return {page,steps,score:1,first:0};
-    const scores = steps.map(s => s.labels.includes(term) ? 12 : s.heading === term ? 11 :
-      s.labels.some(matches) ? 8 : matches(s.heading) ? 7 : s.text.includes(term) ? 5 : matches(s.text) ? 4 : 0);
-    const best = Math.max(...scores);
-    const score = Math.max(best, matches(fold(page.title)) ? 10 : matches(aliases[page.id] || '') ? 9 :
-      matches(main) ? 6 : matches(full) ? 1 : 0);
-    return {page,steps,score,first:best ? scores.indexOf(best) : 0};
-  }).filter(item => item.score).sort((a,b) => b.score - a.score);
+  const term=fold(query), intent=intentFor(system,term);
+  const words=term.split(' ').filter(Boolean);
+  const matches=text=>words.every(word=>text.includes(word));
+  return catalog[system].map(({page,steps,main,full,buttons})=>{
+    if(!term)return {page,steps,score:1,first:0};
+    const scores=steps.map(s=>s.labels.includes(term)?12:s.heading===term?11:
+      s.labels.some(matches)?8:matches(s.heading)?7:s.text.includes(term)?5:matches(s.text)?4:0);
+    const best=Math.max(...scores);
+    const direct=buttons.find(b=>b.label===term);
+    const named=intent?.topic===page.id && intent.number;
+    const score=Math.max(best,named?14:0,direct?13:0,matches(fold(page.title))?10:0,
+      matches(aliases[page.id]||'')?9:0,matches(main)?6:0,matches(full)?1:0,
+      words.length && buttons.some(b=>matches(b.label))?3:0);
+    const number=named || (best<11 && direct?.step);
+    const first=number ? steps.findIndex(s=>s.number===number) : scores.indexOf(best);
+    return {page,steps,score,first:Math.max(0,first)};
+  }).filter(item=>item.score).sort((a,b)=>b.score-a.score);
 }
 function display(searching = false, number = 0, selectedLabel = '', shared) {
   if ($('#letters').dataset.system !== os) directory('A');
@@ -169,13 +216,17 @@ function display(searching = false, number = 0, selectedLabel = '', shared) {
   $('#topics').innerHTML = options;
   $('aside').hidden = !results.length;
   const article = $('#article');
-  const controlLabel = number ? controlIndex[os][current+number] : null;
+  const controlLabel = selectedLabel || (number ? controlIndex[os][current+number] : null);
+  const help = q ? intentFor(os,fold(q))?.help : current==='abonelik' ? 'iptal' : '';
+  const shortcut = help==='iptal' ? '<div class="quick-help"><strong>İptal işlemi Google Play’de yapılır.</strong> <a href="#iptal">Abonelik iptalini adım adım göster →</a></div>' :
+    help==='surum' ? '<div class="quick-help"><a href="#surum">Kılavuz sürümleri</a> · <a href="/gelisim/">Güncellemeleri inceleyin →</a></div>' : '';
   const status = q ? '<div class="status" role="status">' + results.length + ' konu bulundu' +
     (count ? '<button data-os="' + other + '">' + names[other] + ' sonuçları (' + count + ') →</button>' : '') +
     '<button data-clear>Aramayı temizle</button></div>' : controlLabel ?
       '<div class="status"><span>' + controlLabel + '</span><button data-index>Dizine dön</button></div>' : '';
   if (!item) {
-    article.innerHTML = status + '<h3>Bu cihazda eşleşme bulunamadı.</h3><p>Daha kısa bir ifade deneyin veya diğer cihazı seçin.</p>';
+    if(shortcut){article.innerHTML=shortcut+'<button class="textlink" data-clear>Aramayı temizle</button>';return;}
+    article.innerHTML = shortcut + status + '<h3>Bu cihazda eşleşme bulunamadı.</h3><p>Daha kısa bir ifade deneyin veya diğer cihazı seçin.</p><a class="textlink" href="#sorunlar">Sorun giderme →</a>';
     return;
   }
   const {page,steps,first} = item;
@@ -183,14 +234,14 @@ function display(searching = false, number = 0, selectedLabel = '', shared) {
   const clip = page.video?.[idx];
   const next = results[(results.indexOf(item)+1) % results.length].page;
   const chosen = steps.find(s => s.number === number) || steps[first];
-  const ordered = [chosen, ...steps.filter(s => s !== chosen)];
-  article.innerHTML = status + '<div class="topic"><div><p class="eyebrow">' + names[os] + ' / ' + page.group +
+  const ordered = steps;
+  article.innerHTML = shortcut + status + '<div class="topic"><div><p class="eyebrow">' + names[os] + ' / ' + page.group +
     '</p><h3>' + page.title + '</h3><p class="route">' + page[os] + '</p>' +
     '<div class="topic-actions"><a href="#kilavuz" data-find>Başka ayar ara</a>' +
     '<button data-copy aria-live="polite">Bağlantıyı kopyala</button></div></div>' +
     '</div><div id="picture-guide"></div>' +
     '<div class="steps">' + ordered.map(({title,body,number:step},i) =>
-      '<details data-step="'+step+'"' + (!i ? (q || number ? ' open data-match' : ' open') : '') + '><summary><span>' +
+      '<details data-step="'+step+'"' + (step===chosen.number ? (q || number ? ' open data-match' : ' open') : '') + '><summary><span>' +
       String(i+1).padStart(2,'0') + '</span>' + title + '</summary><p>' + body + '</p></details>'
     ).join('') + '</div><div class="follow"><button class="textlink" data-all>Tüm adımları aç</button>' +
     (clip ? '<button class="textlink" data-film="' + clip + '">' + icon('play') + ' Videoyu izle</button>' : '') +
@@ -209,9 +260,11 @@ function selectPage(id, system = os, reset = false, focus = true, number = 0, se
   current = id;
   if (reset) field.value = '';
   display(false,number,selectedLabel,shared);
-  const step = (number || field.value.trim()) && $('.steps details')?.dataset.step;
-  const hash = '#kilavuz/' + os + '/' + current + (step ? '/'+step : '');
-  if (!shared && location.hash !== hash) {
+  const step = (number || field.value.trim()) && $('.steps details[open]')?.dataset.step;
+  const view=$('#picture-guide')?.dataset;
+  const hash = '#kilavuz/' + os + '/' + current + (step ? '/'+step : '') +
+    (step && view?.screen && (selectedLabel || field.value.trim()) ? '/'+view.screen+'/'+view.pin : '');
+  if ((!shared || selectedLabel) && location.hash !== hash) {
     try { history.pushState(null,'',hash); } catch { /* Yerel dosya izinleri değişebilir. */ }
   }
   if (focus) {
@@ -220,6 +273,12 @@ function selectPage(id, system = os, reset = false, focus = true, number = 0, se
   }
 }
 function restore() {
+  const panel = document.getElementById(location.hash.slice(1));
+  if(panel?.matches('.issues details')){
+    panel.open = true;
+    panel.scrollIntoView({block:'start'});
+    return;
+  }
   const [,system,id,number,screen,pin] = location.hash.match(/^#kilavuz\/(win|and)\/([a-z]+)(?:\/(\d+)(?:\/(\d+)\/(\d+))?)?$/) || [];
   if (system && handbook.some(p => p.id === id && p[system])) {
     $('#directory').open = false;
@@ -254,12 +313,16 @@ async function copyTopic(button) {
     box.select();
   }
 }
+$('#guide-language').onchange=e=>{
+  if(e.target.value!=='tr') location.href='guide.html?lang='+encodeURIComponent(e.target.value)+'#kilavuz/'+os+'/'+current;
+};
 field.oninput = () => { $('#directory').open = false; display(true); };
 field.onkeydown = e => {
   if (e.key === 'Enter' && $('#list button')) selectPage(current);
 };
 $('#topics').onchange = e => selectPage(e.target.value);
 document.addEventListener('click', e => {
+  if (e.target.closest('a[href="#iptal"],a[href="#surum"]')?.hash===location.hash) restore();
   const link=e.target.closest('a[href^="#kilavuz"]');
   if (link && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
     const hash=link.getAttribute('href');
@@ -285,7 +348,8 @@ document.addEventListener('click', e => {
   if (d.control) {
     const [,id,step] = d.control.match(/^([a-z]+)(\d+)$/);
     $('#directory').open = false;
-    selectPage(id,os,true,true,Number(step),b.firstChild.textContent);
+    const point=d.screen===undefined ? undefined : {screen:Number(d.screen),pin:Number(d.pin)};
+    selectPage(id,os,true,true,Number(step),b.firstChild.textContent,point);
   }
   if (d.zoom) showMedia(d.zoom,false);
   if (d.film) showMedia(d.film,true);

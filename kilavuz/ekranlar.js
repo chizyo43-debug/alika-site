@@ -3329,5 +3329,54 @@ const pictureGuide = (() => {
   also("and","aktar","banka","guncel-and-ekle");
   also("and","kutuphane","banka","guncel-and-ekle");
   also("and","kutuphane","aktar","guncel-and-araclar");
+  source('win-odak-baslat', 'ekranlar/win-odak-baslat.png', 1040,870, [0,0,1040,870], 'Soru ekranında odak oturumunu başlatma');
+  W('calisma:7', 'win-odak-baslat', 'Soru ekranında odak oturumunu başlatma', [
+    [429,806,150,48,"Odağı Başlat","Soru ekranının altındaki Odağı Başlat düğmesine basın. Düğme görünmüyorsa ebeveyn panelinde Odak Modu’nu etkinleştirin."],
+    [774,806,150,48,"Çözüm Kâğıdı","Soruyu çözerken not almak için çözüm kâğıdını açın."],
+    [115,806,120,48,"Kapat","Soru ekranını kapatın."]
+  ]);
+  source('and-odak-baslat', 'ekranlar/and-odak-baslat.png', 1081,2310, [0,0,1081,1550], 'Odak oturumuna hazırlanma');
+  A('calisma:7', 'and-odak-baslat', 'Odak oturumuna hazırlanma', [
+    [42,1164,996,147,"Hazırım, odağı başlat","Öneriyi ve gerekli en kısa süreyi okuyun. Hazır olduğunuzda bu düğmeye dokunun. Odağı bitir düğmesi oturum başladıktan sonra görünür."],
+    [73,978,344,103,"Başka öneri ver","Ekrandan uzakta yapabileceğiniz başka bir etkinlik görün."],
+    [42,1341,996,126,"Kapat","Oturumu başlatmadan geri dönün."]
+  ]);
+  source('and-anlasma-geri', 'ekranlar/and-anlasma-geri.png', 1081,2310, [0,0,1081,1430], 'Aile anlaşması · Kabulden sonra');
+  A('cocuktan:4 aile', 'and-anlasma-geri', 'Aile anlaşması · Kabulden sonra', [
+    [44,1232,396,113,"Kabulümü geri çek","Daha önce kabul ettiğin anlaşmayı aç. Verdiğin sözün altındaki Kabulümü geri çek düğmesine dokun."],
+    [42,54,201,105,"Geri","Anlaşmayı değiştirmeden dön."]
+  ]);
+  source('and-esle-ad', 'ekranlar/and-esle-ad.png', 1081,2310, [0,0,1081,1050], 'Eşleştirilen cihaza ad verme');
+  A('esle:8', 'and-esle-ad', 'Eşleştirilen cihaza ad verme', [
+    [312,891,457,105,"Adı kaydet ve bitir","İki ekrandaki kodları karşılaştırın. Aynıysa diğer cihazda onaylayın, ardından seçtiğiniz adı kaydedin. Görseldeki kod örnektir."],
+    [63,590,955,163,"Bu cihazın ailedeki adı","Listede göreceğiniz adı girin. Örneğin çocuğun adını ve cihaz türünü yazın."],
+    [328,373,425,150,"Doğrulama kodu","Bu sayı iki cihazda aynı olmalı. Eşleşmiyorsa işlemi onaylamayın."]
+  ]);
+  source('and-tekrar', 'ekranlar/and-tekrar.png', 1081,2310, [0,607,1081,1100], 'Yarım kalan dersi açma');
+  A('calisma:2', 'and-tekrar', 'Yarım kalan dersi açma', [
+    [63,1470,955,126,"Baştan başla","Yarım bıraktığın dersi açıp en alttaki düğmeyi seç. Ders ilk bölümden başlar."],
+    [63,1314,955,135,"Kaldığın yerden devam et","Dersi bıraktığın bölümden sürdür."]
+  ]);
+  source('and-mesaj-ses', 'ekranlar/and-mesaj-ses.png', 1081,2310, [0,0,442,420], 'Sessize alınmış sohbet · Menü seçenekleri');
+  A('mesaj:6', 'and-mesaj-ses', 'Sessize alınmış sohbet · Menü seçenekleri', [
+    [0,147,442,126,"Bildirim sesini aç","Sohbetin sağ üstündeki ⋮ menüsünü açın. Sessize alınmış konuşmada ikinci seçeneğe dokunun."],
+    [0,21,442,126,"Bu cihazda işlem yap","Konuştuğunuz cihaz için işlem menüsünü açın."],
+    [0,273,442,126,"Geçmişi temizle","Geçmişi silmek istiyorsanız bu seçeneği açın ve onay metnini okuyun."]
+  ]);
+  source('and-esle-yanit', 'ekranlar/and-esle-yanit.png', 1081,2310, [0,0,1081,960], 'Aileye katılma · Elle yanıt kodu');
+  A('esle:8', 'and-esle-yanit', 'Aileye katılma · Elle yanıt kodu', [
+    [63,345,955,291,"Güvenli yanıt kodu","Yanıt kodunu elle gir seçeneğinden sonra ebeveyn cihazında oluşturulan AKRSP1: ile başlayan kodu bu alana yapıştırın."],
+    [413,678,255,105,"Onayla","Kodu doğrulamak için Onayla düğmesine dokunun."],
+    [438,804,205,105,"Geri","Yanıtı girmeden önceki ekrana dönün."]
+  ]);
+  source('and-esle-katil', 'ekranlar/and-esle-katil.png', 1081,2835, [0,0,1081,2225], 'Aileye katılma · Katılım ve yanıt kodları');
+  A('esle:8','and-esle-katil','Katılım kodu ve yanıtı alma',[
+    [148,327,786,789,"Katılım QR kodu","İlk cihazda görünen QR kodunu ebeveyn cihazıyla tarayın. Buradaki örnek kod geçersizdir."],
+    [63,1270,955,506,"Güvenli katılım kodu","QR okunmuyorsa kendi ekranınızdaki katılım kodunu kullanın. Kodu yalnızca eşleştireceğiniz aile cihazına aktarın."],
+    [246,1784,300,108,"Kodu kopyala","Katılım kodunu panoya alın."],
+    [553,1784,285,108,"Kodu paylaş","Katılım kodunu yalnızca kendi aile cihazınıza gönderin."],
+    [384,1953,313,105,"Yanıtı Tara","Diğer cihaz yanıtı gösterdiğinde bu düğmeye dokunun ve yanıt kodunu tarayın."],
+    [318,2073,448,118,"Yanıt kodunu elle gir","Kamerayı kullanamıyorsanız bu seçeneğe dokunun. Açılan alana ebeveyn cihazındaki yanıt kodunu yapıştırın."]
+  ]);
   return {sources,maps};
 })();

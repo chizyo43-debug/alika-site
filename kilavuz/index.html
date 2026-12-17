@@ -14,14 +14,14 @@
   <meta property="og:image" content="https://www.alika.tr/og.jpg">
   <link rel="preload" href="../brand/Nunito-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="../brand/alika-logo.png">
-  <link rel="stylesheet" href="stil.css?v=20261216b">
-  <link rel="stylesheet" href="gorsel-rehber.css?v=20261216n">
+  <link rel="stylesheet" href="stil.css?v=20261217a">
+  <link rel="stylesheet" href="gorsel-rehber.css?v=20261217a">
   <script defer src="rehber.js?v=20261216f"></script>
   <script defer src="kontroller.js?v=20261216j"></script>
-  <script defer src="dizin.js?v=20261216j"></script>
-  <script defer src="ekranlar.js?v=20261216n"></script>
-  <script defer src="gorsel-rehber.js?v=20261216n"></script>
-  <script defer src="site.js"></script>
+  <script defer src="dizin.js?v=20261217a"></script>
+  <script defer src="ekranlar.js?v=20261217a"></script>
+  <script defer src="gorsel-rehber.js?v=20261217a"></script>
+  <script defer src="site.js?v=20261217a"></script>
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
@@ -34,7 +34,7 @@
 </svg>
 <header id="bas"><div class="wrap bar">
   <a class="brand" href="/" aria-label="AliKa ana sayfa"><img src="../brand/alika-logo.png" width="40" height="40" alt="">AliKa</a>
-  <nav aria-label="Kılavuz bölümleri"><a href="#kilavuz">Ayarları bul</a><a href="#nasil">Örnek bir gün</a><a href="#videolar">Videolar</a><a href="#sorular">Sık sorulanlar</a></nav>
+  <nav aria-label="Kılavuz bölümleri"><a href="#kilavuz">Ayarları bul</a><a href="#nasil">Örnek bir gün</a><a href="#videolar">Videolar</a><a href="#sorunlar">Sorun giderme</a></nav>
   <a class="btn ink" href="/">Ana sayfa <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div></header>
 <main id="icerik">
@@ -71,6 +71,7 @@
   <div class="head"><div><p class="eyebrow">Ayarlar ve düğmeler</p><h2>Neyi ayarlamak istiyorsunuz?</h2></div>
     <label class="search"><svg><use href="#search"/></svg><input id="query" type="search" autocomplete="off" placeholder="Uyku saati, oyun süresi, PIN…" aria-label="Kılavuzda ara"></label>
   </div>
+  <div class="edition"><select id="guide-language" aria-label="Kılavuz dili / Language"><option value="tr">Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option></select><a href="#sorunlar">Sorun giderme</a><a href="#iptal">Abonelik iptali</a><a href="/gelisim/">Güncellemeler</a><span>Görseller · Windows 1.2.11 ve Android 0.3.10</span></div>
   <div class="tools"><div class="switch" aria-label="Kılavuz için cihaz seçin" role="group"><button data-os="win" aria-pressed="true">Windows</button><button data-os="and" aria-pressed="false">Android</button></div>
     <div id="shortcuts"><span>Sık arananlar</span><button data-go="uyku">Uyku saati</button><button data-go="odul">Soru ödülü</button><button data-go="esle">Cihaz bağlama</button></div>
   </div>
@@ -85,6 +86,46 @@
   <p class="note">Menü adları sürüme ve cihazın rolüne göre değişebilir. Android’de aradığınız özellik kapalıysa Profil → Ek özellikler bölümüne bakın. TV ayarlarını Android sekmesinde bulabilirsiniz.</p>
   <noscript><p>Ayarları aramak ve işaretli ekranları görmek için JavaScript’i açın. <a href="/nasil-kullanilir/">Kurulum ve kullanım videolarına gidin.</a></p></noscript>
 </div></section>
+<section class="wrap block helpdesk" id="sorunlar">
+  <p class="eyebrow">Sorun giderme</p>
+  <h2>Nerede takıldınız?</h2>
+  <div class="issues">
+    <details id="iptal"><summary>Android aboneliğini veya ücretsiz denemeyi nasıl iptal ederim?</summary>
+      <ol>
+        <li>Aboneliği başlattığınız Google hesabını seçin. <a href="https://play.google.com/store/account/subscriptions">Google Play aboneliklerini açın</a>.</li>
+        <li>Listeden AliKa’yı seçin. Tarayıcıda <strong>Yönet</strong> düğmesi görünüyorsa açın.</li>
+        <li><strong>Aboneliği iptal et</strong> seçeneğine dokunun. Google Play’in gösterdiği adımları tamamlayıp iptali onaylayın.</li>
+        <li>AliKa’nın abonelik kaydını tekrar açıp bitiş tarihini kontrol edin. Uygulamayı kaldırmak yenilemeyi durdurmaz.</li>
+      </ol>
+      <p>AliKa listede yoksa satın alma e-postasındaki hesabı kontrol edin. Aile üyesiyseniz aboneliği başlatan kişi iptal edebilir. Windows sürümü tek seferlik satın alınır.</p>
+      <a href="https://support.google.com/googleplay/answer/7018481?hl=tr">Google Play’in iptal yardımı ↗</a>
+    </details>
+    <details><summary>PIN kodumu unuttum</summary>
+      <p>Ebeveyn girişinde PIN kurtarmayı seçin. Kurulumda sakladığınız kurtarma koduyla yeni bir PIN oluşturun. PIN veya kurtarma kodunu destek mesajlarına eklemeyin.</p>
+      <a href="#kilavuz/win/pin/6">Windows’ta kurtarma</a> · <a href="#kilavuz/and/pin/5">Android’de kurtarma</a>
+    </details>
+    <details><summary>Cihazlar birbirini görmüyor</summary>
+      <p>İki cihazı da aynı ev ağına bağlayın. Misafir ağı cihazların birbirini görmesini engelleyebilir. Ebeveyn cihazında seçili cihazın adını kontrol edin. Kamerayla tarama çalışmıyorsa kısa kodu deneyin.</p>
+      <a href="#kilavuz/win/esle/4">Windows bağlantısı</a> · <a href="#kilavuz/and/esle/7">Android’de kısa kod</a> · <a href="#kilavuz/and/tvayar/1">TV kurulumu</a>
+    </details>
+    <details><summary>Kalan süre var ama oyun açılmıyor</summary>
+      <p>Günlük ekran süresiyle oyunun kendi sınırı farklıdır. Oyunun süresini, uyku saatini ve bekleyen ödevleri sırayla kontrol edin.</p>
+      <a href="#kilavuz/win/oyun/1">Windows oyun sınırı</a> · <a href="#kilavuz/and/oyun/3">Android uygulama sınırı</a>
+    </details>
+    <details><summary>Ekran süresi sayılmıyor veya kilit çalışmıyor</summary>
+      <p>Çocuğun kullandığı cihazda doğru profilin seçili olduğuna bakın. Windows’ta koruma motorunu, Android’de kullanım erişimini ve arka plan izinlerini kontrol edin.</p>
+      <a href="#kilavuz/win/koruma/1">Windows koruması</a> · <a href="#kilavuz/and/koruma/5">Android izinleri</a>
+    </details>
+    <details><summary>Sorular görünmüyor veya ödül gelmiyor</summary>
+      <p>Önce çocuğun sınıfına uygun içeriği seçin. Ardından doğru cevap sayısını ve günlük ödül sınırını kontrol edin. Ödülsüz pratikte süre kazanılmaz.</p>
+      <a href="#kilavuz/win/odul/3">Windows soruları</a> · <a href="#kilavuz/and/odul/3">Android soruları</a> · <a href="/icerik/">Ders paketleri</a>
+    </details>
+    <details id="surum"><summary>Menüler neden farklı görünüyor?</summary>
+      <p>Görsel kılavuzun referans sürümleri Windows 1.2.11 ve Android 0.3.10. Cihaz rolüne, sürüme ve etkin özelliklere göre düğmeler değişebilir. Android’de Profil → Ek özellikler bölümüne bakın.</p>
+      <a href="/gelisim/">Sürüm değişiklikleri ve bilinen sorunlar</a> · <a href="#kilavuz/and/kurulum/10">Ek özellikler</a>
+    </details>
+  </div>
+</section>
 <section class="wrap block" id="nasil">
   <p class="eyebrow">Kısıtlamıyoruz. Planlıyoruz.</p><h2>Bir okul günü nasıl geçer?</h2>
   <div class="example">

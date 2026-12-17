@@ -307,7 +307,7 @@ const controlIndex = {
     "calisma4": "Çözüm Kâğıdı",
     "calisma5": "Plan oluştur / Kendi notumu ekle",
     "calisma6": "Çalışma Defterim / Notu kaydet",
-    "calisma7": "Odağı Başlat",
+    "calisma7": "Odağı Başlat / Odağı Bitir",
     "calisma9": "Model sesi dinle / Kaydımı dinle",
     "takvim2": "Takvimde tarih yokken",
     "takvim8": "Çakışan dönemler",
