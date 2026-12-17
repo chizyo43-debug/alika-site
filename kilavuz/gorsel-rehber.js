@@ -778,6 +778,8 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   function bounds(src,p,closeup) {
     const [x,y,w,h] = src.area;
     if (!closeup) return src.area;
+    // Aynı düğme tekrarlanıyorsa satır adını veya komşu seçenekleri de göster.
+    if (p.detail) return p.detail;
     // Çerçeve ile ekranı aynı koordinat sisteminde tut.
     const cw = Math.min(w,Math.max(w*.30,p.w*1.42,Math.min(w,h)*.48));
     const ch = Math.min(h,Math.max(p.h*1.7,cw*.61));
