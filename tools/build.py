@@ -2469,6 +2469,16 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Kat numaraları, gelir ve gider, sayı doğrusu ve ölçüm hataları üzerinden işaretin ve mutlak değerin ne anlattığını öğreniyoruz.",
             },
+            {
+                "code": "m7-t02",
+                "title": "Devirli ondalık gösterim ve kesre çevirme",
+                "youtube": "2gCHO66SNhg",
+                "duration": ("7:37", "PT7M37S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Bir litre suyu üç bardağa paylaştırırken sonlu ve devirli ondalık gösterimleri, devir çizgisini ve devirli sayıları kesre çevirmeyi öğreniyoruz.",
+            },
         )},
     )},
 )
@@ -3514,8 +3524,8 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
-    "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar ve mutlak değer",
-                            "İşaret, sayı doğrusu ve sıfıra uzaklık."),
+    "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar, mutlak değer ve devirli ondalık gösterimler",
+                            "İşaret, sayı doğrusu, sıfıra uzaklık ve devirli sayıları kesre çevirme."),
     "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
                   "Roket ve uydular, teleskop, uzay kirliliği, yıldızlar ve galaksiler."),
     "kuvvet-ve-enerji": ("fiziksel anlamda iş, kinetik ve potansiyel enerji, enerji dönüşümü ve enerjinin korunumu",
