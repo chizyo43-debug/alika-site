@@ -43,6 +43,10 @@ SUBJECT_TITLES = {
 GAME_SLUGS = ("word-wheel", "name-city")
 GAME_LANGS = ("tr", "en", "de", "es", "fr", "pt", "ru", "ja", "ko")
 GAME_PATH = re.compile(r"^games/(?P<slug>[a-z0-9-]+)/dist/(?P<lang>[a-z]{2})/(?P<band>[a-z]+)\.alika-game$")
+PRIMARY_MIN_WINDOWS = "1.2.25"
+PRIMARY_MIN_ANDROID = "0.3.21"
+PRIMARY_NARRATION = "narration"
+PRIMARY_LESSON_KINDS = ("yas", "bilsem")
 # Uygulama sürüm gereksinimleri (içerik deposu README'si): AMI/şekil ve LGS deneme Android 0.3.11 /
 # Windows 1.2.12 ister; ilkokul visualChoice v3 kartlarını yayımlanmış Android sürümü henüz çizemez.
 REQUIREMENTS = {
@@ -50,7 +54,11 @@ REQUIREMENTS = {
     "lgs": {"windows": "1.2.12", "android": "0.3.11"},
     # İki öbekli TYMM kodları ve lgsSet Windows 1.2.15'te; Android'de 0.3.19'dan beri (10 Aralık 2026'da cihazda denendi).
     "lgsPrep": {"windows": "1.2.15", "android": "0.3.19"},
-    "primary": {"windows": "1.2.12", "android": None},
+    # İlkokul yaş paketleri (yaş seçimi, sesli 6+, ilkokul soru süzgeci) gelince yükseltildi: eski Windows ≥1.2.12
+    # yaş kuralı bilmeden bütün ``primary`` girdilerini indiriyordu (istek 05 yanıtı). Sürümler, ilkokul süzgeci
+    # düzeltmesini (istek 09: ilkokulda 5+ sınıf dışlanır, kütüphane kartı yaşa göre) taşıyan mağaza sürümleridir;
+    # YAYIN GÜNÜ incelemesi biten gerçek sürüm numarasıyla doğrulanmalı.
+    "primary": {"windows": PRIMARY_MIN_WINDOWS, "android": PRIMARY_MIN_ANDROID},
     "games": {"windows": "1.2.12", "android_tv": "in-app"},
 }
 FIXED_ZIP_TIME = (2026, 9, 1, 0, 0, 0)
@@ -181,7 +189,15 @@ def _katalog_packages(content_root: Path, data_output: Path) -> list[dict]:
 
 
 def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
-    """İlkokul görsel etkinlik paketleri: dilden bağımsız, Question/Note sözleşmesi dışında."""
+    """İlkokul ``primary`` girdileri (içerik deposu KATALOG.json ``ilkokul``):
+
+    - ``gorsel-etkinlikler``: dilden bağımsız görsel etkinlik paketi (Question/Note sözleşmesi dışında).
+    - ``yas``: yaş paketleri (6+, 7+, 8+, 9+; her yaşta altı beceri alanı, 6+'da dört ilk okuma paketi).
+    - ``bilsem``: BİLSEM tarzı düşünme soruları (6–9 yaş tek paket; uygulama soruları yaşa göre süzer).
+    - ``narration``: yaş paketinin anlatım sesi ZIP'i (narration-assets.json + MP3). Uygulama ders paketi gibi
+      içe aktarmaz; aynı yaş kuralıyla ayrı plandan kurar (Windows/Android ``narration_plan``).
+    Uygulamalar ``age_min <= primary_age <= age_max`` ile seçer (shared/primary_age_table.json; 9 = 9 ve üstü).
+    """
     katalog = json.loads((content_root / "KATALOG.json").read_text(encoding="utf-8"))
     rows: list[dict] = []
     for entry in katalog.get("ilkokul") or []:
@@ -189,17 +205,46 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
         rel = Path(entry["yol"])
         if _sha256(source) != entry["sha256"]:
             raise ValueError(f"İlkokul paketi hash'i KATALOG.json ile eşleşmiyor: {rel}")
-        parsed = _read_package(source)
-        if parsed["questions"] != entry["soru"]:
-            raise ValueError(f"İlkokul paketi soru sayısı KATALOG.json ile eşleşmiyor: {rel}")
-        _copy(source, data_output / rel)
         age_min, age_max = entry["yas"]
-        rows.append({
+        common = {
             "package_id": entry["paketId"],
             "kind": entry["tur"],
             "age_min": age_min,
             "age_max": age_max,
+        }
+        if entry["tur"] == PRIMARY_NARRATION:
+            with zipfile.ZipFile(source) as archive:
+                assets = json.loads(archive.read("narration-assets.json").decode("utf-8")).get("assets") or []
+            if len(assets) != entry["dosya"]:
+                raise ValueError(f"Anlatım sesi dosya sayısı KATALOG.json ile eşleşmiyor: {rel}")
+            _copy(source, data_output / rel)
+            rows.append({
+                **common,
+                "language": "tr",
+                "filename": rel.name,
+                "download_url": f"/icerik/veri/{rel.as_posix()}",
+                "sha256": entry["sha256"],
+                "size_bytes": source.stat().st_size,
+                "files": len(assets),
+                "human_reviewed": False,
+            })
+            continue
+        parsed = _read_package(source)
+        if parsed["questions"] != entry["soru"]:
+            raise ValueError(f"İlkokul paketi soru sayısı KATALOG.json ile eşleşmiyor: {rel}")
+        _copy(source, data_output / rel)
+        public, bundle = {}, {}
+        if entry["tur"] in PRIMARY_LESSON_KINDS:
+            public = {"grade": entry.get("sinif"), "subject": entry.get("ders"), "title": entry.get("baslik"),
+                      "notes": parsed["notes"]}
+            # Demet manifesti (_write_bundle) için: BİLSEM'in yaş sınıfı yok, paket satırındaki grade yazılır.
+            bundle = {"grade": parsed["pack"].get("grade"), "license": parsed["pack"].get("license"),
+                      "country": "Türkiye", "country_code": "TR", "subject_slug": f"ilkokul-{entry['tur']}",
+                      "source_path": data_output / rel}
+        rows.append({
+            **common,
             "language": entry["lang"],
+            **public,
             "filename": rel.name,
             "download_url": f"/icerik/veri/{rel.as_posix()}",
             "sha256": entry["sha256"],
@@ -208,8 +253,42 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
             "review_status": entry["reviewStatus"],
             "human_reviewed": False,
             "child_tested": False,
+            **({"_bundle": bundle} if bundle else {}),
         })
     return rows
+
+
+def _primary_age_bundles(primary: list[dict], bundle_output: Path) -> list[dict]:
+    """Sitede elle indirme için yaş başına sınıf ZIP'i (yaş paketleri) ve BİLSEM ZIP'i.
+
+    Uygulamalar bunları okumaz (kurulum ``primary`` girdilerini tek tek indirir); yalnız içerik sayfası kullanır.
+    Anlatım sesi ZIP'leri demete girmez: uygulama kurulumu sesleri yaşa göre ayrıca indirir.
+    """
+    groups: dict[str, list[dict]] = defaultdict(list)
+    for row in primary:
+        if row["kind"] == "yas":
+            groups[f"{row['age_min']}-yas"].append(row)
+        elif row["kind"] == "bilsem":
+            groups["bilsem"].append(row)
+    bundles = []
+    for key, rows in sorted(groups.items(), key=lambda item: (item[0] == "bilsem", item[0])):
+        bundle_rows = [{**row, **row["_bundle"], "review_status": row["review_status"],
+                        "human_reviewed": False} for row in sorted(rows, key=lambda r: r["filename"])]
+        bundle = _write_bundle(bundle_output / f"turkiye-ilkokul-{key}.zip", bundle_rows)
+        bundles.append({
+            "kind": "bilsem" if key == "bilsem" else "yas",
+            "age_min": min(row["age_min"] for row in rows),
+            "age_max": max(row["age_max"] for row in rows),
+            "package_count": len(rows),
+            "notes": sum(row["notes"] for row in rows),
+            "questions": sum(row["questions"] for row in rows),
+            "packages": [{key: row[key] for key in ("package_id", "title", "subject", "questions", "notes")}
+                         for row in rows],
+            **bundle,
+        })
+    for row in primary:
+        row.pop("_bundle", None)
+    return bundles
 
 
 def _games(content_root: Path, output: Path) -> list[dict]:
@@ -416,6 +495,8 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
         lgs_prep = {"title": "LGS 2028 hazırlık", "grade": 7, **lgs_prep}
     prep_rows = [row for row in packages if row["kind"] in LGS_PREP_FOLDERS.values()]
     primary = _primary_packages(content_root, data_output)
+    primary_bundles = _primary_age_bundles(primary, bundle_output)
+    primary_lessons = [row for row in primary if row["kind"] != PRIMARY_NARRATION]
     games = _games(content_root, output)
 
     catalog = {
@@ -428,6 +509,8 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
         "lgs": lgs_section,
         "lgs_prep": lgs_prep,
         "primary": primary,
+        # Yalnız içerik sayfası okur (elle indirme demetleri); uygulamalar ``primary`` girdilerini kullanır.
+        "primary_bundles": primary_bundles,
         "games": games,
         "totals": {
             "countries": len({row["country_slug"] for row in grades}),
@@ -440,8 +523,9 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
             "lgsQuestions": lgs_section["questions"],
             "lgsPrepPackages": len(prep_rows),
             "lgsPrepQuestions": sum(row["questions"] for row in prep_rows),
-            "primaryPackages": len(primary),
-            "primaryQuestions": sum(row["questions"] for row in primary),
+            "primaryPackages": len(primary_lessons),
+            "primaryQuestions": sum(row["questions"] for row in primary_lessons),
+            "primaryNarrationPackages": len(primary) - len(primary_lessons),
             "games": len(games),
             "gamePackages": sum(len(game["packages"]) for game in games),
         },
