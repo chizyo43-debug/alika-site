@@ -57,7 +57,7 @@ const guideTargets = {
       4: ['ornek-win-ses', 'Çözüm Kâğıdı'],
       5: ['ayar-win-plan', 'Plan oluştur'],
       6: ['ayar-win-studio', 'Cevabı kontrol et'],
-      7: ['ayar-win-odak', 'Odağı Bitir'],
+      7: ['win-odak-baslat', 'Odağı Başlat'],
       9: ['ornek-win-ses', 'Model sesi dinle'],
       12: ['ornek-win-kayit', 'Kaydı tamamla'],
       13: ['ornek-win-dinle', 'Kaydımı dinle'],
@@ -369,7 +369,7 @@ const guideTargets = {
     calisma: {
       1: ['android-cocuk-ana', 'Okulda işlediklerim'],
       2: ['android-cocuk-ana', 'Kütüphanemi aç'],
-      7: ['ayar-and-odak', 'Odağı bitir'],
+      7: ['and-odak-baslat', 'Hazırım, odağı başlat'],
       8: ['android-soru-coz', 'Bugünkü kazanç'],
       9: ['ornek-and-ses', 'Model sesi dinle'],
       10: ['yanit', 'Çözüm kâğıdını aç'],
@@ -519,7 +519,7 @@ const guideTargets = {
       5: ['a-80', 'Manuel adres'],
       6: ['ayar-and-onay', 'Onayla ve Katıl'],
       7: ['ev-43', '6 haneli kısa kod'],
-      8: ['ak-82', 'Aileye Katıl'],
+      8: ['and-esle-katil', 'Güvenli katılım kodu'],
       10: ['ayar-and-ag', 'Yerel ağ erişimine izin ver']
     },
     gonder: {
@@ -563,7 +563,7 @@ const guideTargets = {
       4: ['guncel-and-tvpin', 'Aç'],
       5: ['ayar-and-tv', 'TV süre bakiyesi'],
       6: ['guncel-and-tvsaat', 'Başlangıç +30'],
-      7: ['guncel-and-tvpin', 'Son rakamı sil'],
+      7: ['guncel-and-tvpin', 'Aç'],
       8: ['guncel-and-tvilk', 'Kaydet'],
       9: ['guncel-and-tvsaat', 'Sonraki kilit saatine kadar aç'],
       10: ['guncel-and-tvac', 'Otomatik kilidi yeniden aç']
@@ -686,19 +686,94 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     const exact = targets.get(n);
     index = exact?.screen ?? defaultRoute;
     point = exact?.pin ?? ((initial[system][topic] || 1)-1);
-    const target = fold(term);
-    if (target.length < 3) return;
+    const related = {
+      "win/kurulum/Çocuk adı ve sınıf":"Çocuğun adı",
+      "win/kurulum/Bitir ve Güvenli Modu kur":"Kurulumu bitir",
+      "win/kurulum/Ebeveyn PIN’i":"PIN",
+      "win/kurulum/Açık bilgilendirme":"Onay kutusu",
+      "win/aktar/AliKa içerik paketi":"AliKa paketi",
+      "win/aktar/Boş AliKa XLSX şablonunu indir":"Excel şablonu kaydet",
+      "win/aktar/Konu anlatımı + soru CSV":"Konu ve soru CSV",
+      "win/aktar/Yapay zeka ile soru üretin":"Soru bankası hazırla",
+      "win/gorev/Kitap adı":"Görev adı · Kitap adı",
+      "win/gorev/Kontrol sorusu":"Mini quiz sorusu",
+      "win/gorev/Yeni görev":"Görev adı",
+      "win/gorev/Günlük maksimum görev":"Görev sayısını artır",
+      "win/gorev/Günlük ödül tavanı":"Ödül tavanını artır",
+      "win/havuz/Günlük kazanma tavanı":"Günlük kazanma",
+      "win/havuz/Günlük harcama tavanı":"Günlük harcama",
+      "win/havuz/Havuz bakiyesi tavanı":"Bakiye tavanı",
+      "win/gonder/Raporu getir":"Son 7 Gün Ekran Süresi",
+      "win/gonder/Cihaza sınav gönder":"Sınav planla",
+      "win/gonder/Gönderilecek kazanılmış dakika":"Ekran süresi gönder",
+      "win/koruma/Ebeveyn hesabını giriş ekranında gizle":"Ebeveyn hesabını gizle",
+      "win/koruma/Yönetici hesabını gizle":"Ebeveyn hesabını gizle",
+      "win/koruma/Yönetici yetkisini geri ver":"Yetkiyi geri ver",
+      "win/koruma/Başlangıçta başlatmayı etkinleştir":"Başlangıçta başlat",
+      "win/oyun/Uygulama listesini yenile":"Yenile",
+      "win/oyun/Yeni uygulamalar onayımı beklesin":"Yeni uygulamalar",
+      "win/odul/Günlük en fazla soru":"Soru sınırını artır",
+      "win/odul/Günde en fazla kazanılan":"Günlük kazanç",
+      "win/odul/Kaç doğru cevap 1 dakika kazandırır":"Bir dakika için doğru sayısı",
+      "win/odul/Otomatik matematik soruları":"Otomatik üret",
+      "win/ders/Çocuk kendi özel notunu ekleyebilir":"Çocuk notları",
+      "win/ders/Çocuk Öğrenme Merkezi açık":"Öğrenme Merkezi",
+      "win/ders/13+ yaş için uyku saatinde öğrenme erişimi":"Uyku saatinde ders",
+      "win/calisma/Kendi notumu ekle":"Not metni",
+      "win/calisma/Çalışma Defterim":"Konudan hatırlat",
+      "win/hediye/Bugünkü ek süreleri sıfırla":"Sıfırla",
+      "win/hediye/Süre hediye et":"Eklenecek dakika",
+      "win/mesaj/Aile sohbeti":"Sohbeti aç",
+      "win/kutuphane/Ders, konu veya başlık ara":"Ara",
+      "and/kurulum/Günlük üst sınır (kazanılan süre dahil)":"Günlük üst sınır",
+      "and/bugun/Kullanım dağılımı":"Bugünkü kullanım",
+      "and/bugun/Muaf uygulamalar":"Uygulama Yönetimi",
+      "and/esle/6 haneli kısa kodla eşleştir":"6 haneli kısa kod",
+      "and/paylasim/Çocuğa açık uygulamalar":"İzin verilen uygulama ekle",
+      "and/calisma/Konularımı seç":"Okulda işlediklerim",
+      "and/calisma/Geri al":"Çözüm kâğıdını aç",
+      "and/koruma/Erişilebilirlik ayarlarını yönet":"Erişilebilirliği aç",
+      "and/gorev/Görev hazırla":"Çocuğa görev hazırla",
+      "and/gorev/Ödev ve görev kapısı":"Ödev kapısı",
+      "and/gorev/Dış dünya görevlerini beklet":"Bitmemiş görevleri engelle",
+      "and/tv/Geçici açma":"15 dk aç",
+      'and/calisma/Odak sürüyor':'Odağı bitir',
+      'and/hediye/Süre hediye et':'+5 dk ver',
+      'and/mesaj/Yanıtla':'Yanıtla · gelen',
+      'win/mesaj/Yanıtla':'Yanıtla · gelen',
+      'win/oyun/Uygulama arama':'Uygulama ara',
+      'and/profil/Yaşa göre otomatik':'Önerilen modu kullan',
+      'and/tvayar/Kilit başlangıç saati':'Kilit başlangıcı'
+    };
+    const alias=Object.keys(related).find(key=>key.startsWith(system+'/'+topic+'/') && fold(key.split('/')[2])===fold(term));
+    const target=fold(related[alias] || term);
+    if (!target) return false;
+    // Aynı etiket farklı sayfalarda kullanılabilir. Önce adıma ait görseli dene.
     let best = 0;
     routes.forEach((route,i)=>route.points.forEach((pin,j)=>{
       const label = fold(pin.label);
-      const score = label === target ? 3 : label.includes(target) ? 2 : target.includes(label) && label.length>5 ? 1 : 0;
-      if (score>best) { best=score; index=i; point=j; }
+      const score = label === target ? 10 : target.length>=3 && label.startsWith(target+' ') ? 4 : 0;
+      if (!score) return;
+      const weight = score + (exact?.screen===i ? 2 : route.steps.includes(n) ? 1 : 0);
+      if(weight>best){best=weight;index=i;point=j;}
     }));
+    return best>0;
   }
-  locate(query || linked ? chosen.number : 0,query);
+  const matched=locate(query || linked ? chosen.number : 0,query);
   if (shared && routes[shared.screen]?.points[shared.pin]) {
     index = shared.screen;
     point = shared.pin;
+  }
+  // Dizin ayrıca birden fazla işlemi anlatan adım başlıkları içerir.
+  // Böyle bir başlığı, seçilmiş bir düğmeymiş gibi göstermeyin.
+  let contextual=!!(query && !matched && !shared && controlIndex[system][topic+chosen.number]?.split(' / ').some(s=>fold(s)===fold(query)));
+  if(contextual){
+    const summary=document.createElement('div');
+    summary.className='quick-help';
+    const name=document.createElement('strong');
+    name.textContent=query;
+    summary.append(name,document.createElement('br'),chosen.body,document.createElement('br'),'Aşağıdaki ekran bu adımla ilgilidir. Konumunu görmek için düğme listesinden seçim yapın.');
+    host.before(summary);
   }
   const clamp = (v,min,max)=>Math.max(min,Math.min(v,max));
   function bounds(src,p,closeup) {
@@ -729,7 +804,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
       '<button class="pv-item" data-action="point-'+i+'" aria-pressed="'+(i===point)+'"><span>'+(i+1)+'</span>'+p.label+'</button>').join('');
     const controls = '<div class="pv-controls"><button data-action="back" aria-label="Önceki işaret"'+(point===0 && index===0?' disabled':'')+'>←</button>'+
       '<span>'+(point+1)+' / '+route.points.length+'</span><button data-action="next" aria-label="Sonraki işaret"'+(point===route.points.length-1 && index===routes.length-1?' disabled':'')+'>→</button></div>';
-    const tool = large ? (zoom?'Ekranın tamamı':'Yakınlaştır') : 'Büyüt';
+    const tool = large && contextual ? 'Kapat' : large ? (zoom?'Ekranın tamamı':'Yakınlaştır') : 'Büyüt';
     container.innerHTML =
       '<section class="pv'+(tall?' pv-tall':'')+(large?' pv-large':'')+(large && zoom?' pv-detail':'')+'" aria-label="İşaretli AliKa ekranı">'+
         '<div class="pv-heading"><div><span class="pv-type">'+(route.entry?'Menüye giriş':'Görsel anlatım')+
@@ -744,6 +819,16 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
           '<div class="pv-read"><div class="pv-help" aria-live="polite" aria-atomic="true"><div class="pv-action"><strong>'+(point+1)+'. '+pin.label+'</strong>'+controls+'</div><p>'+(note||pin.action)+'</p></div>'+
           '<div class="pv-index" role="group" aria-label="Görseldeki işaretler">'+actions+'</div></div></div>'+
       '</section>';
+    globalThis.localGuide?.(container,topic,route,point,index,large,zoom);
+    if(contextual){
+      container.querySelector('.pv-overlay').hidden=true;
+      container.querySelector('.pv-pin').remove();
+      container.querySelector('.pv-help p').textContent='Düğmenin yerini görmek için aşağıdan adını seçin.';
+      container.querySelector('.pv-action strong').textContent='Ekrandaki düğmeler';
+      container.querySelector('.pv-item[aria-pressed=true]').setAttribute('aria-pressed','false');
+      container.querySelector('.pv-picture').setAttribute('aria-label',src.title+' · '+tool);
+      container.querySelector('.pv-controls').hidden=true;
+    }
     container.querySelector('img').onerror=()=>{
       const display=container.querySelector('.pv-display');
       display.textContent='Görsel açılamadı. Aşağıdaki adımlardan devam edebilirsiniz.';
@@ -766,7 +851,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   function openViewer() {
     // Küçük düğmeler ilk dokunuşta okunabilecek kadar büyüsün.
     const box=host.querySelector('.pv-box').getBoundingClientRect();
-    zoom=Math.min(box.width,box.height)<16;
+    zoom=!contextual && Math.min(box.width,box.height)<16;
     dialog.showModal();
     draw(dialog,true);
     dialog.querySelector('[data-action=close]').focus({preventScroll:true});
@@ -786,15 +871,18 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     if (!button) return;
     const action=button.dataset.action;
     if(action==='close') return dialog.close();
+    if(action.startsWith('point-') || action==='back'||action==='next') contextual=false;
     if(action==='back'||action==='next') return move(action==='next'?1:-1);
     if(action==='zoom'||action==='picture'){
       if(!dialog.open) return openViewer();
+      if(contextual) return dialog.close();
       zoom=!zoom;
     } else if (action.startsWith('point-')) point=Number(action.slice(6));
     paint();
   }
   function choose(event) {
     if(event.target.dataset.action!=='gallery') return;
+    contextual=false;
     index=Number(event.target.value);
     point=0;
     zoom=false;
@@ -805,7 +893,7 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
   dialog.onclick=e=>{ if(e.target===dialog)dialog.close(); else interact(e); };
   dialog.onchange=choose;
   dialog.onkeydown=e=>{
-    if(e.target.tagName==='SELECT')return;
+    if(e.target.tagName==='SELECT'||contextual)return;
     if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1);}
   };
   dialog.onclose=()=>{
@@ -823,8 +911,23 @@ function attachPictureGuide(system, topic, chosen, query, linked, shared) {
     btn.type='button';
     btn.textContent='İlgili ekranı aç';
     btn.setAttribute('aria-label','İlgili ekranı aç · '+row.querySelector('summary').lastChild.textContent);
-    btn.onclick=()=>{locate(step);openViewer();};
+    btn.onclick=()=>{contextual=false;locate(step, step===chosen.number ? query : '');draw(host,false);openViewer();};
     row.append(btn);
+    const labels=controlIndex[system][topic+step]?.split(' / ') || [];
+    if (!labels.length || globalThis.localGuide) return;
+    const available=new Set(routes.flatMap(r=>r.points.map(p=>p.label)));
+    const extras=labels.filter(l=>available.has(l) && l!==guideTargets[system][topic]?.[step]?.[1]);
+    if(!extras.length) return;
+    const links=document.createElement('div');
+    links.className='pv-other';
+    for (const label of extras) {
+      const link=document.createElement('button');
+      link.type='button';
+      link.textContent=label;
+      link.onclick=()=>{contextual=false;locate(step,label);draw(host,false);openViewer();};
+      links.append(link);
+    }
+    row.append(links);
   });
   draw(host,false);
 }

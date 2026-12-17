@@ -240,3 +240,31 @@ dialog::backdrop{background:#0b2424da}
 .status [data-clear]{margin-left:auto}
 #article .route{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.helpdesk,.manual{scroll-margin-top:16px}
+.helpdesk h2{margin-bottom:20px}
+.issues{border-top:1px solid var(--line)}
+.issues details{padding:16px 0;border-bottom:1px solid var(--line);line-height:1.55}
+.issues summary{font-weight:850;font-size:clamp(17px,2vw,21px)}
+.issues details[open] summary{color:var(--ocean);margin-bottom:12px}
+.issues ol,.issues p{max-width:76ch;margin:12px 0}
+.issues ol{padding-left:22px}
+.issues li+li{margin-top:8px}
+.issues a,.quick-help a,.edition a,.status a{color:var(--ocean);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.quick-help{padding:14px 18px;background:#fff0c8;border-radius:12px;margin-bottom:16px;line-height:1.5}
+.edition{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px;font-size:15px}
+.edition span{color:var(--muted)}
+.pv-other{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px}
+.pv-other button{padding:7px 12px;min-height:42px;border-radius:10px;border:1px solid #a7c7bc;color:var(--ocean);font-weight:750;text-align:left;overflow-wrap:anywhere}
+.pv-other button:hover{background:#e8f4ec}
+.local-guide{padding:40px 0 64px}
+.local-guide h1{font-size:clamp(28px,4vw,48px);margin:8px 0 14px;max-width:none;overflow-wrap:anywhere}
+.local-guide #intro{max-width:76ch;line-height:1.55}
+.language-tools{display:grid;grid-template-columns:170px 1fr 1.4fr;align-items:end;gap:12px;margin:18px 0}
+.language-tools label{min-width:0}
+.language-tools input,.language-tools select,#language,.edition select{width:100%;min-width:0;background:#fff;border:1px solid #90ab9e;border-radius:10px;padding:10px;min-height:46px}
+#language,.edition select{width:auto;max-width:50vw}
+.local-guide #article{padding:0}
+.local-guide #picture-guide{max-width:960px;margin:18px auto}
+.local-guide #topicLabel{display:block;font-weight:800;margin-bottom:4px}
+@media(max-width:800px){.language-tools{grid-template-columns:minmax(0,1fr)}}
+.pv-controls[hidden],.pv-overlay[hidden]{display:none}

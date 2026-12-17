@@ -2592,6 +2592,32 @@ def language_menu(locales: dict[str, dict], lang: str, slug: str = "") -> str:
     return "".join(links)
 
 
+GUIDE_LINKS = {
+    "tr": ("Kılavuz", "İçeriği AliKa’ya yükleme"),
+    "en": ("Guide", "Load lessons into AliKa"),
+    "de": ("Anleitung", "Lerninhalte in AliKa laden"),
+    "es": ("Guía", "Cargar lecciones en AliKa"),
+    "fr": ("Guide", "Importer des cours dans AliKa"),
+    "pt": ("Guia", "Carregar aulas no AliKa"),
+    "ru": ("Помощь", "Загрузка уроков в AliKa"),
+    "ja": ("使い方", "AliKa に教材を追加"),
+    "ko": ("안내", "AliKa에 학습 자료 추가"),
+}
+
+
+def visual_guide(lang: str) -> str:
+    return "/kilavuz/" if lang == "tr" else f"/kilavuz/guide.html?lang={lang}"
+
+
+def lesson_help(lang: str) -> str:
+    path = visual_guide(lang)
+    return (
+        f'<p class="guide-links">{esc(GUIDE_LINKS[lang][1])} · '
+        f'<a href="{path}#kilavuz/win/kutuphane/1">Windows</a> · '
+        f'<a href="{path}#kilavuz/and/kutuphane/3">Android</a></p>'
+    )
+
+
 def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = True) -> str:
     c = locales[lang]
     access = ACCESS_LABELS[lang]
@@ -2603,6 +2629,7 @@ def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = Tr
         (f"{home}#ozellikler", words["features"], ""),
         (f"{home}#videolar", words["videos"], ""),
         (content_href(lang), words["content"], current if slug == "content" else ""),
+        (visual_guide(lang), GUIDE_LINKS[lang][0], ""),
         (f"{home}#plan", words["plan"], ""),
         (f"{home}#sss", words["faq"], ""),
         (updates_href(lang), UPDATES_LABEL[lang], current if slug in (UPDATES_SLUG, PLAN_SLUG) else ""),
@@ -2904,6 +2931,7 @@ def updates_body(lang: str) -> str:
         <p class="eyebrow">{esc(ui["eyebrow"])}</p>
         <h1>{esc(ui["h1"])}</h1>
         <p>{esc(ui["lede"])}</p>
+        <p class="guide-links"><a href="{visual_guide(lang)}">{esc(GUIDE_LINKS[lang][0])} · Windows 1.2.11 / Android 0.3.10</a></p>
       </header>
       <p class="upd-updated">{esc(ui["updated"])}: <time datetime="{UPDATES_DATA['updated']}">{esc(format_date(UPDATES_DATA['updated'], lang))}</time></p>
       <p class="upd-jump">{jump}</p>{sections}
@@ -3929,6 +3957,7 @@ def content_page(lang: str, c: dict, catalog: dict) -> str:
               </div>
               <img src="/assets/brand/alika-logo.png" width="104" height="104" alt="AliKa">
             </header>
+            {lesson_help(lang)}
             <div class="content-book-stats" aria-label="{esc(c['content_body'])}">
               <span><strong>{country_count}</strong>{esc(book_labels[2])}</span>
               <span><strong>{grade_count}</strong>{esc(book_labels[3])}</span>
@@ -4344,7 +4373,7 @@ def build() -> None:
     lastmod[about_url] = ABOUT_UPDATED[0]
     lastmod[about_en_url] = ABOUT_EN_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
-    lastmod[f"{BASE_URL}/kilavuz/"] = "2026-12-16"
+    lastmod[f"{BASE_URL}/kilavuz/"] = "2026-12-17"
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod[activity_url] = ACTIVITY_UPDATED[0]
     lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})
