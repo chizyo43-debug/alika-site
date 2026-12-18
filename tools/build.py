@@ -2520,6 +2520,19 @@ DERS_SECTIONS = (
                 "summary": "Ölçek ve tarif problemleriyle rasyonel sayılarda bölme, çarpma, toplama ve çıkarma işlemlerini, kuvvetleri ve işlem önceliğini inceliyoruz.",
             },
         )},
+        {"key": "geometrik-nicelikler-1", "title": "4. Ünite: Geometrik Nicelikler (1)", "videos": (
+            {
+                "code": "m7-t07",
+                "title": "Küp yapılarının farklı yönlerden görünüşleri",
+                "youtube": "hGKKQWBRh1k",
+                "duration": ("5:52", "PT5M52S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Eş küplerle oluşturulan yapıların ön, üst ve yan görünüşlerini çizip aynı hizadaki sütunları karşılaştırıyor, gizlenen küpleri ve kare sayılarını buluyoruz.",
+            },
+        )},
     )},
 )
 
@@ -3592,6 +3605,8 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
+    "geometrik-nicelikler-1": ("eş küp yapılarının farklı yönlerden görünüşleri",
+                              "Ön, üst ve yan görünüşler, gizli küpler ve sütun yükseklikleri."),
     "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar, mutlak değer ve devirli ondalık gösterimler",
                             "İşaret, sayı doğrusu, sıfıra uzaklık ve devirli sayıları kesre çevirme."),
     "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
@@ -3709,7 +3724,7 @@ def ders_unit_body(section: dict, unit: dict) -> str:
     <main id="main" class="guide-main">
       <nav class="guide-breadcrumb" aria-label="Sayfa yolu"><a href="/">AliKa</a><span>›</span><a href="/{DERS_PATH}/">Konu anlatımı</a></nav>
       <header class="guide-index-hero">
-        <p class="eyebrow">{esc(section['title'])} · {index + 1}. Ünite</p>
+        <p class="eyebrow">{esc(section['title'])} · {esc(unit['title'].split(': ', 1)[0])}</p>
         <h1>{esc(ders_unit_name(unit))}: {esc(section["title"])} konu anlatımı</h1>
         <p>Bu ünitede {esc(DERS_UNIT_COPY[unit['key']][0])} anlatılıyor. {len(unit['videos'])} videoda toplam {questions} yazılı sorusu adım adım çözülüyor.</p>
       </header>
