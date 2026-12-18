@@ -2543,6 +2543,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Ön, üst ve sağ görünüşleri kullanarak eş küplerle yapılar oluşturuyor, sütun yüksekliklerinden en az küp sayısını ve aynı görünüşlere sahip farklı yapıları inceliyoruz.",
             },
+            {
+                "code": "m7-t09",
+                "title": "Dikdörtgenler prizmasının açınımı ve yüzey alanı",
+                "youtube": "TdnBzRBZWfE",
+                "duration": ("6:04", "PT6M4S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Dikdörtgenler prizmasının açınımında eş yüzleri eşleştiriyor, dikdörtgenler prizması, kare prizma ve küpün yüzey alanını hesaplıyoruz.",
+            },
         )},
     )},
 )
