@@ -2499,6 +2499,16 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Sayı doğrusunda tam sayılarla toplama ve çıkarmayı, skor değişimlerini, sıcaklık ve borç problemlerini çözüyoruz.",
             },
+            {
+                "code": "m7-t05",
+                "title": "Tam sayılarla çarpma, bölme ve üslü ifadeler",
+                "youtube": "lPkyqHRq48M",
+                "duration": ("4:39", "PT4M39S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Skor değişimleriyle tam sayılarda çarpma ve bölmenin işaret kurallarını, sıfıra bölmenin tanımsızlığını ve üslü ifadelerde parantezin etkisini inceliyoruz.",
+            },
         )},
     )},
 )
