@@ -2489,6 +2489,16 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Kesirleri ve ondalık gösterimleri sayı doğrusu, eş paydalar ve günlük örnekler üzerinden karşılaştırıp sıralıyoruz.",
             },
+            {
+                "code": "m7-t04",
+                "title": "Tam sayılarla toplama ve çıkarma problemleri",
+                "youtube": "IOWZwetYqSU",
+                "duration": ("4:58", "PT4M58S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Sayı doğrusunda tam sayılarla toplama ve çıkarmayı, skor değişimlerini, sıcaklık ve borç problemlerini çözüyoruz.",
+            },
         )},
     )},
 )
