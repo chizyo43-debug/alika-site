@@ -2598,6 +2598,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Kapalı ve kapaksız kutuları kaplama, boyanmayacak yüzleri çıkarma ve yapıştırma payını hesaba katma yoluyla günlük yüzey alanı problemlerini çözüyoruz.",
             },
+            {
+                "code": "m7-t14",
+                "title": "Hacim ve dolum problemleri",
+                "youtube": "FN1T7MqoO_M",
+                "duration": ("6:08", "PT6M8S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.6",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kapların iç ölçülerinden kapasiteyi, su seviyesinden dolu ve boş hacmi hesaplıyor, koli yerleşimi ve depo boyutlandırma problemlerini çözüyoruz.",
+            },
         )},
     )},
 )
