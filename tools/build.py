@@ -2532,6 +2532,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Eş küplerle oluşturulan yapıların ön, üst ve yan görünüşlerini çizip aynı hizadaki sütunları karşılaştırıyor, gizlenen küpleri ve kare sayılarını buluyoruz.",
             },
+            {
+                "code": "m7-t08",
+                "title": "Görünüşlerden küp yapıları oluşturma",
+                "youtube": "QQq-vcYVLCs",
+                "duration": ("6:00", "PT6M0S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Ön, üst ve sağ görünüşleri kullanarak eş küplerle yapılar oluşturuyor, sütun yüksekliklerinden en az küp sayısını ve aynı görünüşlere sahip farklı yapıları inceliyoruz.",
+            },
         )},
     )},
 )
