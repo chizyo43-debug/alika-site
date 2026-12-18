@@ -2587,6 +2587,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Hacim ve sıvı ölçme birimlerini karşılaştırıyor, litre, desilitre, santilitre, mililitre ve santimetreküp dönüşümleriyle günlük problemleri çözüyoruz.",
             },
+            {
+                "code": "m7-t13",
+                "title": "Kaplama ve yüzey alanı problemleri",
+                "youtube": "oDTDUDkmJnY",
+                "duration": ("6:51", "PT6M51S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.6",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kapalı ve kapaksız kutuları kaplama, boyanmayacak yüzleri çıkarma ve yapıştırma payını hesaba katma yoluyla günlük yüzey alanı problemlerini çözüyoruz.",
+            },
         )},
     )},
 )
