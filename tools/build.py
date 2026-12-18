@@ -2509,6 +2509,16 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Skor değişimleriyle tam sayılarda çarpma ve bölmenin işaret kurallarını, sıfıra bölmenin tanımsızlığını ve üslü ifadelerde parantezin etkisini inceliyoruz.",
             },
+            {
+                "code": "m7-t06",
+                "title": "Rasyonel sayılarla işlemler",
+                "youtube": "gL5YL7YiDrc",
+                "duration": ("5:07", "PT5M7S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Ölçek ve tarif problemleriyle rasyonel sayılarda bölme, çarpma, toplama ve çıkarma işlemlerini, kuvvetleri ve işlem önceliğini inceliyoruz.",
+            },
         )},
     )},
 )
