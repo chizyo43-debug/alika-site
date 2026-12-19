@@ -2644,6 +2644,30 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Açıklığı hesaplıyor, hazır ortalama mutlak sapma değerlerini yorumluyor, eksik veya silinen ölçümlerin karşılaştırmayı nasıl etkilediğini inceliyoruz.",
             },
+            {
+                "code": "m7-t18",
+                "title": "Verilerde hata ve yanlılık",
+                "youtube": "RGYi7d4RUXs",
+                "duration": ("6:26", "PT6M26S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Grafik eksenlerini, çoğunluk iddialarını ve örneklem seçimini sorguluyor, karşı örneklerle yanıltıcı yorumları düzeltiyoruz.",
+            },
+        )},
+        {"key": "donusum", "title": "3. Ünite: Dönüşüm", "videos": (
+            {
+                "code": "m7-t19",
+                "title": "Doğruya göre yansıma ve simetri",
+                "youtube": "eOPFh3H75Do",
+                "duration": ("6:14", "PT6M14S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.3.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Noktaları ve üçgeni doğruya göre yansıtıyor, simetri doğrusu ile dik ve eşit uzaklık ilişkisini gönye ve cetvelle inceliyoruz.",
+            },
         )},
     )},
 )
@@ -3717,8 +3741,10 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
-    "istatistiksel-arastirma-sureci": ("sürekli veri, araştırma soruları ve örneklem, nokta ve çizgi grafikleri, merkez ve yayılım ölçüleri",
-                                    "Veri toplama planı, grafik okuma, ortalama, ortanca, tepe değer, açıklık ve ortalama mutlak sapma."),
+    "donusum": ("doğruya göre yansıma ve simetri",
+                "Yansıma, dik ve eşit uzaklık, simetri doğrusu."),
+    "istatistiksel-arastirma-sureci": ("sürekli veri, araştırma soruları ve örneklem, nokta ve çizgi grafikleri, merkez ve yayılım ölçüleri, verilerde hata ve yanlılık",
+                                    "Veri toplama planı, grafik okuma, ortalama, ortanca, tepe değer, açıklık, ortalama mutlak sapma ve yanıltıcı grafikler."),
     "geometrik-nicelikler-1": ("eş küp yapılarının farklı yönlerden görünüşleri",
                               "Ön, üst ve yan görünüşler, gizli küpler ve sütun yükseklikleri."),
     "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar, mutlak değer ve devirli ondalık gösterimler",
