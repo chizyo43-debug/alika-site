@@ -1694,7 +1694,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-09", "9 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-19", "19 Aral?k 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1704,9 +1704,9 @@ HOWTO_GROUPS = (
         {
             "code": "a1",
             "title": "AliKa nasıl çalışır? Genel bakış",
-            "youtube": "6HGZH_5-seA",
-            "duration": ("1:39", "PT1M40S"),
-            "published": "2026-11-13",
+            "youtube": "mkzT1dCzTZA",
+            "duration": ("1:40", "PT1M40S"),
+            "published": "2026-12-19",
             "summary": "Ebeveyn paneli ve çocuğun gördüğü ekranlar, günlük süre, kilit ekranı, soru çözerek ek süre kazanma, süre hesabı ve kalan süreden bağımsız kurallar. Sonunda Windows ve Android’de hangi işin hangi bölümde olduğu.",
             "where": (
                 ("Windows", "Bugün: günün özeti ve ek süre verme. Kurallar: günlük süre, haftalık tablo, uyku saati. Sorular: soru ayarları. Rapor: kullanım."),
@@ -1716,9 +1716,9 @@ HOWTO_GROUPS = (
         {
             "code": "a2",
             "title": "Windows’a kurulum, adım adım",
-            "youtube": "y0oX2gJOqkA",
-            "duration": ("2:04", "PT2M5S"),
-            "published": "2026-11-14",
+            "youtube": "_IJynKWiUDA",
+            "duration": ("2:05", "PT2M5S"),
+            "published": "2026-12-19",
             "summary": "Kurulum sihirbazının 10 adımı: dil, ebeveyn PIN’i ve kurtarma kodu, rıza ve gizlilik, çocuğunuzun adı ve sınıfı, ekran süresi ve uyku saati, soru çözerek süre kazanma, uygulama ve internet korumaları, Güvenli Mod, diğer cihazları bağlama ve özet.",
             "where": (
                 ("Windows", "Kurulum sihirbazı uygulamayı ilk açtığınızda kendiliğinden başlar. Sonradan: sol menünün altındaki Kurulum sihirbazı düğmesi. Atladığınız adımlar: Bugün sayfasındaki Kurulumu tamamlayın kartı."),
@@ -1727,9 +1727,9 @@ HOWTO_GROUPS = (
         {
             "code": "a3",
             "title": "Android’e kurulum: “Bu telefon kimin?” ve izinler",
-            "youtube": "_FH-lVWxcLQ",
-            "duration": ("2:21", "PT2M21S"),
-            "published": "2026-11-14",
+            "youtube": "eBVVH5st7V4",
+            "duration": ("2:22", "PT2M22S"),
+            "published": "2026-12-19",
             "summary": "Çocuğun telefonunda kurulumun 10 adımı: dil ve “Bu telefon kimin?” sorusu, ebeveyn PIN’i ve kurtarma kodu, açık bilgilendirme, çocuğunuzun adı ve sınıfı, ekran süresi ve uyku saati, soru çözerek süre kazanma, uygulama ve internet korumaları, gerekli izinler, diğer cihazlar ve özet. Sonunda ebeveyn telefonundaki 6 adımlı kurulum.",
             "where": (
                 ("Android", "Kurulum uygulamayı ilk açtığınızda kendiliğinden başlar. Atladığınız adımlar: Panel ana ekranındaki Kurulumu tamamlayın kartı. “Bu telefon kimin?” seçimini sonradan Profil → Ayarlar’dan PIN ile değiştirebilirsiniz."),
@@ -1738,9 +1738,9 @@ HOWTO_GROUPS = (
         {
             "code": "a6",
             "title": "Android izinleri: hangisi ne için?",
-            "youtube": "dNlVHYknKH4",
+            "youtube": "7PpkxLAPXuc",
             "duration": ("2:36", "PT2M36S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "Kurulumun sonundaki İzin sihirbazında her iznin ne için gerektiği ve ne yaptığı. Kullanım erişimi, üstte gösterme ve bildirim izni her telefonda istenir; kullanım erişimi mesajları okumaz. Pil optimizasyonu muafiyeti, alarmlar ve kaldırma koruması çocuğun telefonunda istenir, ebeveyn telefonunda isteğe bağlıdır. Kamera, kendini yeniden başlatma ve ayar bekçisi isteğe bağlıdır; bazı telefonlarda üreticiye özel ayar ve arka planda ekran açma da çıkar. Bu sürümde kullanım erişimi ve üstte gösterme ebeveyn telefonunda da istenir; bir sonraki güncellemeyle ikisi orada isteğe bağlı olacak.",
             "where": (
                 ("Android", "Kurulumun sonunda İzin sihirbazı açılır; her satırdaki “Ayarlara git” ilgili Android ayarını açar, izni verip AliKa’ya dönün. Web filtresini açınca sistem VPN onayı, sesli yabancı dil sorusunda mikrofon izni istenir."),
@@ -1749,9 +1749,9 @@ HOWTO_GROUPS = (
         {
             "code": "a4",
             "title": "Windows ebeveyn paneli: hangi iş hangi menüde?",
-            "youtube": "tc7fwZvUw5s",
-            "duration": ("2:05", "PT2M5S"),
-            "published": "2026-11-14",
+            "youtube": "Tx7vxk-b49g",
+            "duration": ("2:07", "PT2M7S"),
+            "published": "2026-12-19",
             "summary": "Sol menünün 18 bölümü sırayla: Bugün, Kurallar, Takvim ve misafir, Uygulama ve internet, Görevler, Çalışma planı, Sorular, Deneme sınavı, Ödüller, Kütüphane, Öğrenme, Rapor, Bildirimler, Aile sohbeti, Cihaz ve mesajlar, Aile ve Profiller, Ayarlar ve Güvenlik. Sonunda menünün altındaki dört düğme.",
             "where": (
                 ("Windows", "Paneli açmak için görev çubuğundaki AliKa simgesine sağ tıklayıp Ebeveyn Panelini Aç’ı seçin, PIN’inizi girin. Sol menünün altında Cihaz ekle, Kurulum sihirbazı, Gelişmiş (bütün bölümler tek listede) ve Paneli kilitle düğmeleri var."),
@@ -1760,9 +1760,9 @@ HOWTO_GROUPS = (
         {
             "code": "a5",
             "title": "Android ebeveyn paneli: hangi iş hangi menüde?",
-            "youtube": "SK4fiQ2Y0u0",
+            "youtube": "qyvy-Ajwsek",
             "duration": ("1:43", "PT1M43S"),
-            "published": "2026-11-16",
+            "published": "2026-12-19",
             "summary": "Alt çubuktaki dört bölüm sırayla: Panel (günün özeti, hızlı işlemler, öğrenme, süre hediye etme, görevler), Cihazlar (Aileye Katıl, Cihaz Ekle), Kurallar (kural özeti ve ayrıntıları) ve Profil (rozetler, ebeveyn araçları, Ek özellikler, Ayarlar). Sonunda ebeveyn telefonundaki farklar.",
             "where": (
                 ("Android", "Paneli açmak için AliKa’nın ana ekranındaki Ebeveyn paneli düğmesine dokunun, PIN’inizi girin. Ek özellikler ve Ayarlar, Profil’deki Ebeveyn araçları listesinde. Ebeveyn telefonunda Kurallar bölümü yok; Cihazlar’da Uzaktan Yönetim, Profil’de Paylaşım var."),
@@ -1773,9 +1773,9 @@ HOWTO_GROUPS = (
         {
             "code": "b1",
             "title": "Günlük süre ve haftalık tablo",
-            "youtube": "FCvu-D6oh7E",
+            "youtube": "V1KzQAI4hU0",
             "duration": ("1:30", "PT1M30S"),
-            "published": "2026-11-17",
+            "published": "2026-12-19",
             "summary": "Çocuğunuzun günlük ekran süresini ve her güne ayrı süre veren haftalık tabloyu ayarlama: önce Windows’ta, sonra Android’de. Windows’ta günün üst sınırı da anlatılıyor. Sonunda günün süresinin nerede görüldüğü.",
             "where": (
                 ("Windows", "Kurallar sayfası → Günlük ekran süresi kartı: Her gün verilen süre, Bir günde en fazla ve Haftalık tablo kullan anahtarı. Değişiklikler Kaydet’e bastığınızda uygulanır. Günün süresi Bugün sayfasında."),
@@ -1785,9 +1785,9 @@ HOWTO_GROUPS = (
         {
             "code": "b2",
             "title": "Uyku saati ve okul saati",
-            "youtube": "9AYjtdcKoq8",
-            "duration": ("1:16", "PT1M16S"),
-            "published": "2026-11-19",
+            "youtube": "ELqSOLYwQ4U",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Uyku saatinde ve okul saatinde ekran kilitlenir; okul saatinde soru çözerek kazanılan süre de bu kilidi açmaz. Önce Windows’ta uyku saati ve haftalık takvimde “Okul” dilimleri, sonra Android’de Gece modu ve çalışma planı.",
             "where": (
                 ("Windows", "Kurallar sayfası → Uyku saati kartı: anahtar, Başlangıç / Bitiş ve PIN ile açınca kilitsiz süre. Okul saati: Çalışma planı sayfası → Çalışma Planı anahtarı → Haftalık takvim → Takvim dilimi ekle, türü Okul. Değişiklikler Kaydet’e bastığınızda uygulanır."),
@@ -1797,9 +1797,9 @@ HOWTO_GROUPS = (
         {
             "code": "b3",
             "title": "Takvim: tatil ve sınav haftası için ayrı süre",
-            "youtube": "hm3cuTF-JW4",
+            "youtube": "nDmP99y7u5w",
             "duration": ("1:16", "PT1M16S"),
-            "published": "2026-11-19",
+            "published": "2026-12-19",
             "summary": "Okul, tatil ve sınav haftası için ayrı günlük süre: profil takvimini açma, dönem sürelerini ve takvim dışındaki günleri seçme, tarih aralığı ekleme. Önce Windows’ta, sonra Android’de. Dönemler çakışırsa önce Sınav haftası, sonra Tatil geçerli olur.",
             "where": (
                 ("Windows", "Takvim ve misafir sayfası → Profil takvimi anahtarı → Dönemlere göre günlük süre (Okul, Tatil, Sınav haftası) ve Takvimde tarih yokken. Tarih aralıkları kartında Dönem, Başlangıç ve Bitiş seçip Tarih aralığı ekle; sonra Kaydet."),
@@ -1809,9 +1809,9 @@ HOWTO_GROUPS = (
         {
             "code": "b4",
             "title": "Misafir modu",
-            "youtube": "996w1_WVjyU",
-            "duration": ("1:01", "PT1M1S"),
-            "published": "2026-11-19",
+            "youtube": "2it9yNIMDGw",
+            "duration": ("1:06", "PT1M6S"),
+            "published": "2026-12-19",
             "summary": "Misafir geldiğinde ya da özel bir günde süre kurallarını kısa bir süre duraklatın: günlük süre, uygulama süreleri, uyku saati ve okul saati durur; engelli uygulamalar, web güvenliği, görev kapısı ve ebeveyn kilidi çalışmaya devam eder. En fazla 12 saat. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Takvim ve misafir sayfası → Misafir modu kartı: Misafir süresini eksi ve artı ile seçip Misafir modunu başlat. Bu düğme sayfanın Kaydet’ini beklemez. Açıkken kart bitiş saatini ve kalan süreyi gösterir; erken kapatmak için Misafir modunu bitir."),
@@ -1821,9 +1821,9 @@ HOWTO_GROUPS = (
         {
             "code": "b5",
             "title": "Süre bitmeden uyarı, yumuşak iniş, göz molası",
-            "youtube": "5ZLXCONhIQ4",
-            "duration": ("1:10", "PT1M10S"),
-            "published": "2026-11-19",
+            "youtube": "hfnt0Slukms",
+            "duration": ("1:11", "PT1M11S"),
+            "published": "2026-12-19",
             "summary": "Günlük süre bitmeye yaklaşınca çocuğa önceden haber verin: yumuşak inişte son dakikalarda ekran dokunmayı engellemeden yavaşça kararır ve bir bildirim gelir; göz molası belirli aralıklarla 20 saniye uzağa bakmayı hatırlatır, ekranı kilitlemez. Kalan süre köşede sayaçla ya da baloncukla görünür. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ayarlar sayfası → İyi Oluş ve Öğrenme kartı: Yumuşak iniş ve Kararma eşiği, Göz molası hatırlatması ve Hatırlatma aralığı; sonra Kaydet. Genel kartında Kalan süre sayacını ekranda göster. Süre dolmadan önce uyarı bildirimleri de kendiliğinden gelir."),
@@ -1833,9 +1833,9 @@ HOWTO_GROUPS = (
         {
             "code": "b6",
             "title": "Uygulama kuralları: limit, engelleme, yeni uygulama onayı",
-            "youtube": "L3DI7nF6jTs",
-            "duration": ("1:18", "PT1M18S"),
-            "published": "2026-11-19",
+            "youtube": "c1wr6g88hz4",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Tek tek uygulamalara kural koyun: bir uygulamaya günlük süre verdiğinizde süre dolunca o uygulama o gün kapanır; engellediğiniz uygulama ebeveyn PIN’i olmadan açılmaz. Yeni uygulama onayı açıkken bundan sonra kurulan her uygulama siz serbest bırakana kadar kilitli kalır; şu an kurulu olanlar etkilenmez. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Uygulama ve internet sayfası → Uygulama limitleri kartında Uygulama ekle (listeden seçin, süreyi eksi/artı ile ayarlayın); Engelli uygulamalar kartında Uygulama engelle ve Yeni uygulamalar onayımı beklesin; sonra Kaydet. Yeni kurulan uygulama engelli listesinde görünür; serbest bırakmak için listeden silin."),
@@ -1845,9 +1845,9 @@ HOWTO_GROUPS = (
         {
             "code": "b7",
             "title": "İnternet kuralları: web filtresi, güvenli arama, site süresi",
-            "youtube": "Wnl7jdLJBgg",
-            "duration": ("1:14", "PT1M14S"),
-            "published": "2026-11-20",
+            "youtube": "wD6qOgXeSKg",
+            "duration": ("1:15", "PT1M15S"),
+            "published": "2026-12-19",
             "summary": "Web filtresi, engel listesine eklediğiniz siteleri açtırmaz. Güvenli arama, arama motorlarında ve YouTube’da uygunsuz sonuçları gizler; web filtresi açıkken çalışır. Site süre limiti yalnız Windows’ta var: süre dolunca site gün sonuna kadar bütün tarayıcılarda kapanır. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Uygulama ve internet sayfası → Site süre limitleri kartında adresi yazıp Site ekle (süreyi eksi/artı ile ayarlayın); Web filtresi kartında anahtar, Güvenli arama ve Engelli siteler → Ekle; sonra Kaydet. Engel listesi doluyken filtre kapalıysa panel uyarır."),
@@ -1859,9 +1859,9 @@ HOWTO_GROUPS = (
         {
             "code": "c1",
             "title": "Soru çözerek süre kazanma: oran, günlük tavan, yanlış kuralı",
-            "youtube": "SrqHlCZ0dXg",
+            "youtube": "tVz9cW0ynmo",
             "duration": ("1:08", "PT1M8S"),
-            "published": "2026-11-20",
+            "published": "2026-12-19",
             "summary": "Çocuk soru çözdükçe ek süre kazanır; kaç doğru cevabın bir dakika kazandıracağını siz belirlersiniz. Günlük sınır, bir günde soruyla kazanılacak en fazla süreyi ve en fazla soru sayısını belirler. Yanlış cevap kuralı açıksa, seçtiğiniz sayıda yanlışta kazanılan süreden dakika düşülür; günlük süre bunun altına inmez. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Sorular sayfası → Soru ayarları kartında anahtar; Kaç doğru cevap 1 dakika kazandırır, Günde en fazla kazanılan ve Günlük en fazla soru (eksi/artı). Yanlış cevap kuralı kartında Kaç yanlışta ceza ve Cezada düşülecek süre (0 = ceza yok); sonra Kaydet."),
@@ -1871,9 +1871,9 @@ HOWTO_GROUPS = (
         {
             "code": "c2",
             "title": "Çocuk tarafı: kilit ekranından soru çözme",
-            "youtube": "_v90alvR530",
-            "duration": ("1:18", "PT1M18S"),
-            "published": "2026-11-20",
+            "youtube": "cPLxhDOONDM",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Günlük süre dolunca kilit ekranı açılır. Soru çözme açıksa çocuk buradan soru çözmeye başlar ve doğru cevaplarla ek süre kazanır; kazandığı süre yetince kilit kendiliğinden açılır. Yanlış cevapta doğru şık ve varsa çözüm gösterilir, o soru daha sonra yeniden sorulur. Ekrandaki oran örnektir; oranı ve sınırları ebeveyn panelinden siz seçersiniz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Kilit ekranında “Soru çöz — süre kazan” düğmesi soru ekranını açar. Doğru cevaplar süre kazandırır; süre yetince “Süre kazandın! Kilit açılıyor…” yazar."),
@@ -1883,9 +1883,9 @@ HOWTO_GROUPS = (
         {
             "code": "c3",
             "title": "İçerik ekleme ve Kütüphane",
-            "youtube": "4TfOUfUZgbA",
+            "youtube": "fv8yMF9aZ7M",
             "duration": ("1:25", "PT1M25S"),
-            "published": "2026-11-20",
+            "published": "2026-12-19",
             "summary": "Çocuğunuzun çözeceği soruları ve okuyacağı konu anlatımlarını Kütüphane’ye eklersiniz. Dosyayla eklenen içerik siz onaylamadan çocuğa gitmez; onaylanan sorular kilit ekranındaki soru çözmede kullanılır. Yapay zekânın hazırladığı soruları kullanıma açmadan önce gözden geçirin. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Kütüphane → İçerik Ekle: doğrulanmış içerik indirme, ChatGPT ile soru bankası ya da “İçe Aktar” ile CSV dosyası. Eklenen içerik Onay Bekleyenler’e düşer; “Kullanıma aç” ya da “Reddet”. Kendi sorularınız için Sorular → Soru bankası → “Soru ekle” ya da “Toplu ekle”."),
@@ -1895,9 +1895,9 @@ HOWTO_GROUPS = (
         {
             "code": "c4",
             "title": "Okulda işlenen konular ve soru kapsamı",
-            "youtube": "FMhGwh_ntfM",
-            "duration": ("1:12", "PT1M12S"),
-            "published": "2026-11-20",
+            "youtube": "bKAd6Cxd_JE",
+            "duration": ("1:13", "PT1M13S"),
+            "published": "2026-12-19",
             "summary": "Soruların yalnız okulda işlenen konulardan gelmesini sağlayabilirsiniz. “Yalnız işlenen konulardan soru sor” kapalıyken onaylı Kütüphane’nin tamamı kullanılır; açıkken ödül testi, günlük tekrar ve sınav yalnız işlendi diye işaretlenen konulardan sorar. Hiç konu işaretli değilse çocuk soru çözmeden önce kendi konularını seçer. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Sorular → “Öğrenilen konular ve soru kapsamı”. “Kütüphanedeki konular” listesinde bütün sınıfı, bir dersi ya da tek konuyu işaretlersiniz; “İşlenen konular” listesinde tarih ve “Geri al” var. Çocuk Öğrenme Merkezi → “Okulda işlediklerim” ile kendi konularını seçer."),
@@ -1907,9 +1907,9 @@ HOWTO_GROUPS = (
         {
             "code": "c5",
             "title": "Deneme sınavı ve LGS denemesi",
-            "youtube": "6g554bwbtK0",
-            "duration": ("1:22", "PT1M22S"),
-            "published": "2026-12-04",
+            "youtube": "0QbU00LlTgA",
+            "duration": ("1:23", "PT1M23S"),
+            "published": "2026-12-19",
             "summary": "İki tür sınav planlayabilirsiniz. Deneme sınavı Kütüphane’deki onaylı sorulardan hazırlanır; süreyi, soru sayısını ve dersleri siz seçersiniz. LGS denemesi, alika.tr’den Kütüphane’ye eklenen LGS paketindeki formlarla, sözel ve sayısal iki oturum hâlinde gerçek sınav sırasıyla yapılır. Bitince sonuç karnesi görünür. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Deneme sınavı: “Deneme sınavını etkinleştir”, süre, soru sayısı, dersler; tarih ve saat girip “Sınav ekle”, sonra “Kaydet”. “Sınavı başlat” sınavı hemen açar. Aynı sayfadaki “LGS denemesi” kartında form, kapsam ve ara seçilip “Takvime ekle”. Sonuçlar “Geçmiş sınav sonuçları” ve “LGS sonuçları” listelerinde."),
@@ -1921,9 +1921,9 @@ HOWTO_GROUPS = (
         {
             "code": "d1",
             "title": "Görevler ve “önce ödev” kapısı",
-            "youtube": "ofJs2U46q0E",
-            "duration": ("1:13", "PT1M13S"),
-            "published": "2026-12-04",
+            "youtube": "XfoHoZuioOA",
+            "duration": ("1:14", "PT1M14S"),
+            "published": "2026-12-19",
             "summary": "Çocuğunuza evde ya da dışarıda yapılacak görevler verirsiniz. Çocuk tamamladığını bildirir; siz onaylayınca ödül süresi eklenir. AliKa görevin yapıldığını kendisi ölçmez, son karar sizindir. Ödev kapısı açıkken bekleyen ödev veya görev bitene kadar serbest ekran süresi kullanılamaz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Görevler → “Yeni görev”: görev adı, tür (genel görev, kitap bitirme, ekran dışı görev · 2×), ödül süresi, “Görevi ekle”. “Görev listesi”nde “Onayla” ya da “Reddet”. “Görev ayarları”nda günlük sınırlar ve ödev kapısı. Çocuk Öğrenme Merkezi → “Görevler”de “Tamamladım”a basar."),
@@ -1933,9 +1933,9 @@ HOWTO_GROUPS = (
         {
             "code": "d2",
             "title": "Odak modu",
-            "youtube": "mNpi7uHlavo",
+            "youtube": "Y1TYaIYYqKc",
             "duration": ("1:04", "PT1M4S"),
-            "published": "2026-12-04",
+            "published": "2026-12-19",
             "summary": "Odak modunda çocuk ekranı kendi isteğiyle bırakır. Ekrandan uzak kaldığı süre ölçülür; ödül için en kısa süreyi geçerse ekran süresi kazanır. Ödül oranını, günlük tavanı ve iki oturum arasındaki beklemeyi siz seçersiniz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Çalışma planı → “Odak Modu”: ödül için en kısa süre, ödül oranı, günlük ödül tavanı, iki oturum arası bekleme; “Kaydet”. Çocuk soru çözme penceresindeki “Odağı Başlat” ile başlar, dönünce “Odağı Bitir”e basar. Arada başka bir pencereye geçerse oturum kesilir ve ödül verilmez."),
@@ -1945,9 +1945,9 @@ HOWTO_GROUPS = (
         {
             "code": "d3",
             "title": "Süre hediye etme ve rozetler",
-            "youtube": "r3BR8BZjAIc",
+            "youtube": "jmgOHoH6Q94",
             "duration": ("1:07", "PT1M7S"),
-            "published": "2026-12-04",
+            "published": "2026-12-19",
             "summary": "Çocuğa yalnız o gün geçerli ek süre hediye edebilirsiniz; hediye uyku saatini aşmaz. Rozetleri siz vermezsiniz: çocuk soru çözdükçe ve üst üste günlerde çalıştıkça kendiliğinden açılır. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Ödüller → “Süre hediye et”: ek sürenin hedefini seçin (toplam süre ya da süre sınırı olan bir uygulama veya site), hazır sürelerden birine basın ya da dakikayı yazıp “Ver”e basın. “Bugünkü ek süreler” kartındaki “Sıfırla”, bugün verilen ve kazanılan bütün ek süreyi siler. Seri ve açılan rozetler aynı sayfada."),
@@ -1957,9 +1957,9 @@ HOWTO_GROUPS = (
         {
             "code": "d4",
             "title": "Rapor ve Öğrenme ekranları",
-            "youtube": "qS3cmAja190",
+            "youtube": "ELdL6d6Nhzs",
             "duration": ("1:10", "PT1M10S"),
-            "published": "2026-12-05",
+            "published": "2026-12-19",
             "summary": "Rapor, cihazın ne kadar ve ne zaman kullanıldığını gösterir. Öğrenme ise çözülen soruları, güçlü ve zayıf konuları ve çalışma önerilerini bir araya getirir. Az soru çözülen konular için yorum yapılmaz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Rapor: dönemi seçin (son 7 / 30 gün); günlere göre ekran süresi, bugünün saatlik kullanımı, en çok kullanılan uygulamalar, son olaylar, konu bazlı soru başarısı (baştan beri) ve tarama geçmişi (“Yalnız video” süzgeci). Ebeveyn paneli → Öğrenme: çözülen soru, doğruluk oranı, çalışılan gün, sınav; zayıf ve güçlü konular, çalışma önceliği ve kendini geliştirme planı."),
@@ -1969,9 +1969,9 @@ HOWTO_GROUPS = (
         {
             "code": "d5",
             "title": "Çalışma planı",
-            "youtube": "hQZ5-FuZn34",
-            "duration": ("1:19", "PT1M19S"),
-            "published": "2026-12-05",
+            "youtube": "Wi7wEyPHsWs",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-19",
             "summary": "Çalışma planı, her ders için haftalık soru hedefini ve hangi gün hangi konunun çalışılacağını tutar; AliKa günün tekrar sorularını ve haftalık sınavı bu plana göre hazırlar. Plan her hafta yeniden kaydedilmelidir: kaydedilmeyen haftada günün tekrarı ve haftalık sınav durur, pazar akşamı hatırlatma gelir. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Çalışma planı: “Çalışma Planı” anahtarı; “Bu haftanın soru hedefleri”nde “Ders ekle” ile ders ve haftalık soru sayısı; “Haftalık takvim”de gün, saat, tür (Çalışma, Ödev, Sınav), ders ve konu; “Sınavlar ve zayıf konular”da haftalık sınav günü, zayıf konu eşiği ve “Zayıf konu seti yazdır”; Kaydet. Çocuk için “Günün tekrarı”, Öğrenme Merkezi kapalıyken sistem tepsisindeki AliKa menüsünde."),
@@ -1983,9 +1983,9 @@ HOWTO_GROUPS = (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
-            "youtube": "IWBuZ0jumyY",
-            "duration": ("1:27", "PT1M27S"),
-            "published": "2026-12-06",
+            "youtube": "8XfY1osaNMw",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-19",
             "summary": "Aileye yeni cihaz, abonelik hangi telefondaysa o telefondan eklenir. Katılacak cihaz bir QR kodu gösterir, abonelik telefonu bu kodu okutur; iki ekranda aynı 6 haneli doğrulama kodu görünürse eşleşmeyi onaylarsınız. Önce Windows bilgisayar, sonra çocuğun telefonu.",
             "where": (
                 ("Windows", "Ebeveyn paneli → menünün altındaki “Cihaz ekle” → “Telefonu bağla”: QR kodu ve 6 haneli kısa kod (3 dakika geçerli). Telefonda kod onaylanınca iki ekrandaki doğrulama kodunu karşılaştırıp “Kodlar aynı, onayla”. İki cihaz aynı Wi-Fi ağında olmalı."),
@@ -1995,9 +1995,9 @@ HOWTO_GROUPS = (
         {
             "code": "e3",
             "title": "Kardeşler: profil ekleme ve geçiş",
-            "youtube": "xalz9z3UUSQ",
+            "youtube": "GfgxrT7dzVE",
             "duration": ("1:19", "PT1M19S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Aynı Windows bilgisayarı kullanan kardeşlere ayrı profil açın: her profilin günlük süresi, uyku saati, soru ayarları, kazanılan süresi, raporları ve kütüphanesi ayrıdır. Yeni profil yaşına uygun önerilen ayarlarla başlar; dil, internet filtresi ve izinli siteler bütün aile için ortaktır. Bilgisayarda aynı anda tek profil etkindir. Yalnız Windows.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Aile ve Profiller: “Çocuklar” bölümünde etkin profil “Aktif” etiketiyle görünür. Yeni kardeş için “Çocuk Ekle” kartına ad ve yaş (5–18) yazıp “Çocuk Ekle”. Bilgisayarı diğer çocuk kullanacaksa onun satırında “Geç”; ardından Kurallar sayfasında o çocuğun süresine ve uyku saatine bakıp Kaydet. “Düzenle” ad ve yaşı değiştirir; “Arşivle” profili saklar, “Geri Al” ile döner; “Kalıcı Sil” yalnız arşivdeki profilde ve ebeveyn PIN’iyle."),
@@ -2007,9 +2007,9 @@ HOWTO_GROUPS = (
         {
             "code": "e4",
             "title": "Çocuğun gördüğü ekranlar: kilit, sayaç, “Aileme mesaj”",
-            "youtube": "3Bc0sGbwfiI",
+            "youtube": "dMJWmG-9euA",
             "duration": ("1:24", "PT1M24S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Süre bitince, uyku ya da okul saatinde çocuğun ekranına kilit gelir; kilitte nedeni, bugünkü kullanım ve varsa ebeveyn mesajı yazar. Kilit yokken kalan süre Windows’ta köşedeki sayaçta, Android’de bildirimde ve isteğe bağlı süre baloncuğunda görünür. Çocuk kilitten ailesine kısa bir mesaj yazabilir; mesaj kilidi açmaz ve acil yardım aracı değildir. Önce Windows, sonra Android.",
             "where": (
                 ("Windows", "Kilit ekranında “Neden kilitli?”, bugünkü kullanım ve “Ebeveyninden mesaj”; kilidi ebeveyn “Ebeveyn girişi” ve PIN ile açar. Kalan süre sayacını gizlemek için ebeveyn paneli → Ayarlar → Genel → “Kalan süre sayacını ekranda göster”. Çocuk kilitte “Aileme mesaj gönder” ile yazar; teslim, okundu ve yanıt “Mesajlarım”da görünür, okundu ve yanıtı aynı bilgisayardaki ebeveyn paneli yazar."),
@@ -2019,9 +2019,9 @@ HOWTO_GROUPS = (
         {
             "code": "e5",
             "title": "Paylaşım modu: kendi telefonunuzu çocuğa verirken",
-            "youtube": "aVK6kotzbpU",
+            "youtube": "taYBzXSsdh0",
             "duration": ("1:24", "PT1M24S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Telefon sizinse ve çocuğunuz ara sıra kullanıyorsa paylaşım modu, telefon çocuktayken yalnız izin verdiğiniz uygulamaları ve süreyi açar. “Çocuğa açık uygulamalar” listesi boşsa engellediklerinizin dışındaki bütün uygulamalar açılır; arama, mesaj ve ayarlar her zaman açıktır. Telefonu geri aldığınızda AliKa PIN’inizle kendi kullanımınıza dönersiniz; sizin kullanımınız çocuğun süresinden düşmez. Yalnız Android.",
             "where": (
                 ("Windows", "Windows’ta paylaşım modu yoktur. Aynı bilgisayarı kullanan kardeşler için “Kardeşler: profil ekleme ve geçiş” videosuna bakın."),
@@ -2031,9 +2031,9 @@ HOWTO_GROUPS = (
         {
             "code": "e6",
             "title": "Ek özellikler menüsü: isteğe bağlı özellikleri açma ve kapatma",
-            "youtube": "veNz4GaWv-g",
+            "youtube": "wSknIfvKCNc",
             "duration": ("1:17", "PT1M17S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Süre, uygulamalar, uyku saati, web filtresi ve sorular hep açıktır; odak modu, hafta sonu havuzu, çalışma planı, ödev kapısı, gerçek hayat görevleri, sınav modu, aile anlaşması, aile ligi ve Aile TV gibi isteğe bağlı özellikleri Ek özellikler menüsünden açıp kapatırsınız. Başlangıçta gerçek hayat görevleri ve Aile TV açık, diğerleri kapalıdır. Kapattığınız özellik panelde görünmez ve çocuğun telefonunda çalışmaz; ayarları silinmez, yeniden açınca kaldığı yerden devam eder. Yalnız Android.",
             "where": (
                 ("Windows", "Windows’ta bu menü yoktur; her özelliğin açma anahtarı kendi sayfasındadır."),
@@ -2043,9 +2043,9 @@ HOWTO_GROUPS = (
         {
             "code": "e7",
             "title": "AliKa TV: Android TV’yi kurma ve telefondan kilit saatlerini yönetme",
-            "youtube": "nQabUSJVBtQ",
-            "duration": ("1:43", "PT1M43S"),
-            "published": "2026-12-09",
+            "youtube": "pg0ErWux5KA",
+            "duration": ("1:45", "PT1M45S"),
+            "published": "2026-12-19",
             "summary": "AliKa TV yalnız Android TV ya da Google TV olan televizyonlarda çalışır. AliKa’yı televizyondaki Google Play’den kurar, ilk açılıştaki izinleri verir ve televizyonu QR kodla ebeveyn telefonuna eşleştirirsiniz. Kilidin başlama saatini ve eve dönüş saatinizi telefondan seçer, hafta sonunu serbest bırakabilirsiniz; saat seçmezseniz hafta içi gündüz için hazır bir kilit çalışır. Kilit saatlerinde canlı yayın ve uydu açık kalır, diğer uygulamalar kapanır. Televizyonu telefondan hemen kilitleyebilir ya da bir süre açabilir, telefon yanınızda değilken TV ebeveyn PIN’iyle kısa süre açabilirsiniz.",
             "where": (
                 ("Android TV", "Televizyondaki Google Play → AliKa. İlk açılışta “TV korumasını kur” ekranındaki izinler; ardından televizyonda çıkan QR kodu ebeveyn telefonunda Cihazlar → Cihaz ekle ile okutun, kodlar aynıysa televizyonda “Evet, eşleştir”, telefonda “Adı kaydet ve bitir”."),
@@ -2055,9 +2055,9 @@ HOWTO_GROUPS = (
         {
             "code": "e8",
             "title": "İkinci ebeveyn telefonu: eşinizin telefonunu aileye ekleme",
-            "youtube": "3GbNCIDo--0",
+            "youtube": "ioEGJFw-Ffk",
             "duration": ("1:17", "PT1M17S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "İkinci ebeveynin telefonu yeni bir abonelik almadan aynı aileye katılır. Telefonda abonelik ekranında “Aile aboneliğine katıl”ı ve “Ebeveynin telefonu”nu seçer, çıkan QR kodu abonelik telefonuna okutursunuz; iki ekrandaki kodlar aynıysa onaylarsınız. Kısa kurulumda yalnız kendi PIN’inizi belirlersiniz. İkinci ebeveyn telefonu aynı Wi-Fi ağındayken çocuk cihazlarını kilitleyebilir, ek süre verebilir ve mesaj yazabilir. Yeni cihaz eklemek, aboneliği yönetmek ve aileyi sıfırlamak yalnız abonelik telefonundan yapılır.",
             "where": (
                 ("Android", "İkinci telefonda: Google Play → AliKa → abonelik ekranında “Aile aboneliğine katıl” → “Ebeveynin telefonu”. Abonelik telefonunda: Cihazlar → Cihaz Ekle ile QR kodu okutun; ikinci telefonda “Onayla ve Katıl”, abonelik telefonunda “Adı kaydet ve bitir”. Yönetim: Cihazlar → Uzaktan Yönetim."),
@@ -2066,9 +2066,9 @@ HOWTO_GROUPS = (
         {
             "code": "e9",
             "title": "Aile anlaşması ve Aile ligi: kuralların nedenleri ve ortak ekran hedefi",
-            "youtube": "2HnGMGeHB-g",
+            "youtube": "G9Y5zIpVkTc",
             "duration": ("1:24", "PT1M24S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "İki isteğe bağlı aile özelliği; ikisi de başta kapalıdır. Aile anlaşmasında her kuralın nedenini, birlikte gözden geçirme zamanını ve kendi sözünüzü yazarsınız; kaydetmek için en az bir madde ve bir ebeveyn sözü gerekir. Anlaşma kuralları değiştirmez, süre ve engeller yine kurallardan gelir. Çocuk anlaşmayı ana ekranındaki düğmeden açar, isterse kendi sözünü ekleyip kabul eder; kabul etmemesi ceza doğurmaz. Aile liginde herkes kendine bir günlük ekran hedefi seçer, hedefte geçen her gün ortak aile halkasını doldurur; sıralama, kazanan ya da kaybeden yoktur. Tabloya dakikalar değil, yalnız hedefte geçen gün sayısı girer.",
             "where": (
                 ("Android", "Açma: ebeveyn paneli → Profil → Ebeveyn araçları → “Ek özellikler” → “Aile” başlığındaki anahtarlar. Aile anlaşması: çocuğun telefonunda ebeveyn paneli → Profil → “Aile anlaşması”. Aile ligi: çocuk hedefini ana ekrandaki “Aile ligi” düğmesinden seçer; ebeveyn telefonunda Profil → “Aile ligi” ile kendi hedefinizi ve ligde görünen adınızı belirler, tabloyu “Ligi güncelle” ile yenilersiniz (cihazlar aynı Wi-Fi ağında olmalı)."),
@@ -2079,9 +2079,9 @@ HOWTO_GROUPS = (
         {
             "code": "f2",
             "title": "Yedekleme ve geri yükleme: kuralları ve aile profillerini şifreli yedekleme",
-            "youtube": "KxZlKX8LBzo",
-            "duration": ("1:08", "PT1M8S"),
-            "published": "2026-12-10",
+            "youtube": "KSKuGfOBBoI",
+            "duration": ("1:09", "PT1M9S"),
+            "published": "2026-12-19",
             "summary": "Kurallarınızı, aile profillerini ve çocuklarınızın verilerini tek bir dosyaya, belirlediğiniz bir parolayla şifreleyerek yedeklersiniz. Yedek parolası en az 8 karakter olmalıdır; parolayı unutursanız yedek açılamaz, bir yere not edin ve yedeğin bir kopyasını ayrı bir yerde saklayın. Geri yükleme iki adımdır: önce yedeğin özeti gösterilir ve bu adımda hiçbir şey değişmez; onaylayınca bu bilgisayardaki kurallar ve aile profilleri yedektekiyle değişir. Geri yükleme PIN’inizi değiştirmez.",
             "where": (
                 ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → “Şifreli aile yedeği”: ebeveyn PIN’i, yedek parolası ve tekrarı → “Şifreli yedek oluştur”. Geri yükleme: aynı kartta “Yedekten geri yükle” → dosyayı seçin → özet → “Evet, devam et”. Yalnız kütüphane yedeği: Kütüphane → Araçlar → Yedekleme."),
@@ -2090,9 +2090,9 @@ HOWTO_GROUPS = (
         {
             "code": "f3",
             "title": "Koruma ve Güvenli Mod: çocuk hesabını standart yapma, AliKa’yı kaldırma",
-            "youtube": "zyeRbDDH4zc",
+            "youtube": "BStJFpOCILM",
             "duration": ("1:45", "PT1M45S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "Windows’ta koruma servisi AliKa ile birlikte kendiliğinden kurulur. Güvenli Mod çocuğun Windows hesabını standart hesaba çevirir ve size ayrı bir yönetici hesabı açar; böylece AliKa’yı kapatmak ya da kaldırmak yönetici onayı ister. Yönetici parolasını not edin; değişiklik oturum kapanıp açılınca geçerli olur. Windows’ta kaldırma ebeveyn PIN’i ve yönetici onayıyla yapılır ve AliKa bilgisayardaki tüm hesaplardan kaldırılır. Android’de kaldırma korumasını açarsınız; isteğe bağlı Ayar bekçisi açıkken AliKa’nın uygulama bilgisi ekranında PIN sorulur. Android’de kaldırmak için önce kaldırma korumasını kapatır, sonra Android Ayarları’ndan kaldırırsınız.",
             "where": (
                 ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → Güvenli Mod kartı → “Güvenli Modu etkinleştir” → Windows yönetici onayı → yönetici kullanıcı adı ve parolası → “Etkinleştir”. Kaldırma: aynı kartta ebeveyn PIN’i → “Yönetici onayıyla kaldır”; “AliKa’nın tüm yerel kullanıcı verilerini de sil” kutusu isteğe bağlıdır."),
