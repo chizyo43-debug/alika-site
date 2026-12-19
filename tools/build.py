@@ -2610,6 +2610,41 @@ DERS_SECTIONS = (
                 "summary": "Kapların iç ölçülerinden kapasiteyi, su seviyesinden dolu ve boş hacmi hesaplıyor, koli yerleşimi ve depo boyutlandırma problemlerini çözüyoruz.",
             },
         )},
+        {"key": "istatistiksel-arastirma-sureci", "title": "6. Ünite: İstatistiksel Araştırma Süreci", "videos": (
+            {
+                "code": "m7-t15",
+                "title": "Sürekli veri ve veri toplama planı",
+                "youtube": "RIGbNO4JMbw",
+                "duration": ("6:51", "PT6M51S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kategorik, kesikli ve sürekli veriyi ayırıyor, araştırma sorusu oluşturuyor, örneklem seçimi ve ölçüm planını denetliyor, yuvarlama ve açıklık problemlerini çözüyoruz.",
+            },
+            {
+                "code": "m7-t16",
+                "title": "Nokta ve çizgi grafikleri, ortalama, ortanca ve tepe değer",
+                "youtube": "K_d3C-AeOjQ",
+                "duration": ("6:17", "PT6M17S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Nokta grafiğinde sıklığı okuyor, çizgi grafiğinde ölçüm ve tahmini ayırıyor, aritmetik ortalama, ortanca ve tepe değeri hesaplıyoruz.",
+            },
+            {
+                "code": "m7-t17",
+                "title": "Açıklık ve ortalama mutlak sapma",
+                "youtube": "1Sy4lwQ7M_0",
+                "duration": ("6:35", "PT6M35S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Açıklığı hesaplıyor, hazır ortalama mutlak sapma değerlerini yorumluyor, eksik veya silinen ölçümlerin karşılaştırmayı nasıl etkilediğini inceliyoruz.",
+            },
+        )},
     )},
 )
 
@@ -3682,6 +3717,8 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
+    "istatistiksel-arastirma-sureci": ("sürekli veri, araştırma soruları ve örneklem, nokta ve çizgi grafikleri, merkez ve yayılım ölçüleri",
+                                    "Veri toplama planı, grafik okuma, ortalama, ortanca, tepe değer, açıklık ve ortalama mutlak sapma."),
     "geometrik-nicelikler-1": ("eş küp yapılarının farklı yönlerden görünüşleri",
                               "Ön, üst ve yan görünüşler, gizli küpler ve sütun yükseklikleri."),
     "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar, mutlak değer ve devirli ondalık gösterimler",
