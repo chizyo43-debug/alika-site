@@ -189,7 +189,6 @@ const tr: HomeCopy = {
       { title: 'Haftayı konuşun', body: 'Raporlar kullanımı ve öğrenmeyi birlikte gösterir. Pazarlık yerine konuşma.' },
     ],
     videos: 'Videolar',
-    channel: 'YouTube kanalı ↗',
     howto: 'Bütün kullanım videoları: Nasıl kullanılır sayfası →',
     firstSetup: 'İlk kurulum',
     usage: 'Kullanım',
@@ -348,6 +347,30 @@ const tr: HomeCopy = {
     copied: 'Kopyalandı',
     whatsapp: 'WhatsApp: +90 540 104 12 83',
     whatsappChannel: 'Yenilikler için WhatsApp kanalımızı takip edin →',
+  },
+  spotlight: {
+    dockLabel: 'WhatsApp, Instagram ve YouTube',
+    eyebrow: 'Sosyal medya',
+    title: 'WhatsApp, Instagram ve YouTube’da buluşalım.',
+    whatsapp: {
+      title: 'WhatsApp',
+      body: 'Sorunuzu doğrudan yazın; kurulumda takıldığınız yerde birlikte tamamlayalım. Yeni sürüm ve videolar da kanalımızda.',
+      chat: 'Mesaj yazın',
+      channel: 'Kanala katılın',
+      dock: 'WhatsApp’tan yazın',
+    },
+    instagram: {
+      title: 'Instagram',
+      body: '@alikaebeveyn: ailelere ekran süresi ipuçları, kısa videolar ve AliKa’daki yenilikler.',
+      cta: 'Instagram’da takip edin',
+    },
+    youtube: {
+      title: 'AliKa Ders',
+      body: 'YouTube ders kanalımız: konuyu kısa bir hikâye ve görsellerle anlatıyor, ardından soruları adım adım çözüyoruz.',
+      cta: 'Ders videolarını izleyin',
+      dock: 'AliKa Ders YouTube kanalı',
+    },
+    others: 'Diğer hesaplarımız',
   },
   footer: {
     tagline: 'Kısıtlamıyoruz, planlıyoruz. Windows ve Android için ebeveyn kontrolü ve öğrenme; reklamsız, AliKa hesabı gerekmez.',

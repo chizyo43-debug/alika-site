@@ -9,7 +9,10 @@ import stat
 from pathlib import Path
 from urllib.parse import quote
 
-from about_page import ABOUT_DESCRIPTION, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED, about_body, about_schemas, llms_txt, robots_txt
+from about_page import (
+    ABOUT_DESCRIPTION, ABOUT_EN_DESCRIPTION, ABOUT_EN_PATH, ABOUT_EN_TITLE, ABOUT_EN_UPDATED, ABOUT_PATH, ABOUT_TITLE, ABOUT_UPDATED,
+    about_body, about_en_body, about_en_schemas, about_schemas, llms_txt, robots_txt,
+)
 from activity_page import ACTIVITY_DESCRIPTION, ACTIVITY_PATH, ACTIVITY_TITLE, ACTIVITY_UPDATED, activity_body
 from content_catalog import build_content_catalog
 
@@ -1715,7 +1718,7 @@ ARA_TATIL_GROUP_MESSAGE = (
 )
 
 HOWTO_PATH = "nasil-kullanilir"
-HOWTO_UPDATED = ("2026-12-09", "9 Aralık 2026")
+HOWTO_UPDATED = ("2026-12-19", "19 Aralık 2026")
 # "AliKa Nasıl Kullanılır?" videoları YouTube'da durur (13 Kasım 2026 kararı: video dosyaları depoyu büyütmesin).
 # Sayfa açılınca yalnız sitedeki kapak görseli yüklenir; oynat düğmesine basılınca oynatıcı
 # youtube-nocookie.com adresinden açılır (src/scripts/site.js). "youtube" alanı boş olan video sayfaya çıkmaz.
@@ -1725,9 +1728,9 @@ HOWTO_GROUPS = (
         {
             "code": "a1",
             "title": "AliKa nasıl çalışır? Genel bakış",
-            "youtube": "6HGZH_5-seA",
-            "duration": ("1:39", "PT1M40S"),
-            "published": "2026-11-13",
+            "youtube": "fFy2bQS_DBM",
+            "duration": ("1:40", "PT1M40S"),
+            "published": "2026-12-19",
             "summary": "Ebeveyn paneli ve çocuğun gördüğü ekranlar, günlük süre, kilit ekranı, soru çözerek ek süre kazanma, süre hesabı ve kalan süreden bağımsız kurallar. Sonunda Windows ve Android’de hangi işin hangi bölümde olduğu.",
             "where": (
                 ("Windows", "Bugün: günün özeti ve ek süre verme. Kurallar: günlük süre, haftalık tablo, uyku saati. Sorular: soru ayarları. Rapor: kullanım."),
@@ -1737,9 +1740,9 @@ HOWTO_GROUPS = (
         {
             "code": "a2",
             "title": "Windows’a kurulum, adım adım",
-            "youtube": "y0oX2gJOqkA",
-            "duration": ("2:04", "PT2M5S"),
-            "published": "2026-11-14",
+            "youtube": "HhmxW0uSSJ0",
+            "duration": ("2:05", "PT2M5S"),
+            "published": "2026-12-19",
             "summary": "Kurulum sihirbazının 10 adımı: dil, ebeveyn PIN’i ve kurtarma kodu, rıza ve gizlilik, çocuğunuzun adı ve sınıfı, ekran süresi ve uyku saati, soru çözerek süre kazanma, uygulama ve internet korumaları, Güvenli Mod, diğer cihazları bağlama ve özet.",
             "where": (
                 ("Windows", "Kurulum sihirbazı uygulamayı ilk açtığınızda kendiliğinden başlar. Sonradan: sol menünün altındaki Kurulum sihirbazı düğmesi. Atladığınız adımlar: Bugün sayfasındaki Kurulumu tamamlayın kartı."),
@@ -1748,9 +1751,9 @@ HOWTO_GROUPS = (
         {
             "code": "a3",
             "title": "Android’e kurulum: “Bu telefon kimin?” ve izinler",
-            "youtube": "_FH-lVWxcLQ",
-            "duration": ("2:21", "PT2M21S"),
-            "published": "2026-11-14",
+            "youtube": "VFa7VhBNWgo",
+            "duration": ("2:22", "PT2M22S"),
+            "published": "2026-12-19",
             "summary": "Çocuğun telefonunda kurulumun 10 adımı: dil ve “Bu telefon kimin?” sorusu, ebeveyn PIN’i ve kurtarma kodu, açık bilgilendirme, çocuğunuzun adı ve sınıfı, ekran süresi ve uyku saati, soru çözerek süre kazanma, uygulama ve internet korumaları, gerekli izinler, diğer cihazlar ve özet. Sonunda ebeveyn telefonundaki 6 adımlı kurulum.",
             "where": (
                 ("Android", "Kurulum uygulamayı ilk açtığınızda kendiliğinden başlar. Atladığınız adımlar: Panel ana ekranındaki Kurulumu tamamlayın kartı. “Bu telefon kimin?” seçimini sonradan Profil → Ayarlar’dan PIN ile değiştirebilirsiniz."),
@@ -1759,9 +1762,9 @@ HOWTO_GROUPS = (
         {
             "code": "a6",
             "title": "Android izinleri: hangisi ne için?",
-            "youtube": "dNlVHYknKH4",
+            "youtube": "rhA89ampRMY",
             "duration": ("2:36", "PT2M36S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "Kurulumun sonundaki İzin sihirbazında her iznin ne için gerektiği ve ne yaptığı. Kullanım erişimi, üstte gösterme ve bildirim izni her telefonda istenir; kullanım erişimi mesajları okumaz. Pil optimizasyonu muafiyeti, alarmlar ve kaldırma koruması çocuğun telefonunda istenir, ebeveyn telefonunda isteğe bağlıdır. Kamera, kendini yeniden başlatma ve ayar bekçisi isteğe bağlıdır; bazı telefonlarda üreticiye özel ayar ve arka planda ekran açma da çıkar. Bu sürümde kullanım erişimi ve üstte gösterme ebeveyn telefonunda da istenir; bir sonraki güncellemeyle ikisi orada isteğe bağlı olacak.",
             "where": (
                 ("Android", "Kurulumun sonunda İzin sihirbazı açılır; her satırdaki “Ayarlara git” ilgili Android ayarını açar, izni verip AliKa’ya dönün. Web filtresini açınca sistem VPN onayı, sesli yabancı dil sorusunda mikrofon izni istenir."),
@@ -1770,9 +1773,9 @@ HOWTO_GROUPS = (
         {
             "code": "a4",
             "title": "Windows ebeveyn paneli: hangi iş hangi menüde?",
-            "youtube": "tc7fwZvUw5s",
-            "duration": ("2:05", "PT2M5S"),
-            "published": "2026-11-14",
+            "youtube": "GxnvTj--R0U",
+            "duration": ("2:07", "PT2M7S"),
+            "published": "2026-12-19",
             "summary": "Sol menünün 18 bölümü sırayla: Bugün, Kurallar, Takvim ve misafir, Uygulama ve internet, Görevler, Çalışma planı, Sorular, Deneme sınavı, Ödüller, Kütüphane, Öğrenme, Rapor, Bildirimler, Aile sohbeti, Cihaz ve mesajlar, Aile ve Profiller, Ayarlar ve Güvenlik. Sonunda menünün altındaki dört düğme.",
             "where": (
                 ("Windows", "Paneli açmak için görev çubuğundaki AliKa simgesine sağ tıklayıp Ebeveyn Panelini Aç’ı seçin, PIN’inizi girin. Sol menünün altında Cihaz ekle, Kurulum sihirbazı, Gelişmiş (bütün bölümler tek listede) ve Paneli kilitle düğmeleri var."),
@@ -1781,9 +1784,9 @@ HOWTO_GROUPS = (
         {
             "code": "a5",
             "title": "Android ebeveyn paneli: hangi iş hangi menüde?",
-            "youtube": "SK4fiQ2Y0u0",
+            "youtube": "g4SCYMm3ckY",
             "duration": ("1:43", "PT1M43S"),
-            "published": "2026-11-16",
+            "published": "2026-12-19",
             "summary": "Alt çubuktaki dört bölüm sırayla: Panel (günün özeti, hızlı işlemler, öğrenme, süre hediye etme, görevler), Cihazlar (Aileye Katıl, Cihaz Ekle), Kurallar (kural özeti ve ayrıntıları) ve Profil (rozetler, ebeveyn araçları, Ek özellikler, Ayarlar). Sonunda ebeveyn telefonundaki farklar.",
             "where": (
                 ("Android", "Paneli açmak için AliKa’nın ana ekranındaki Ebeveyn paneli düğmesine dokunun, PIN’inizi girin. Ek özellikler ve Ayarlar, Profil’deki Ebeveyn araçları listesinde. Ebeveyn telefonunda Kurallar bölümü yok; Cihazlar’da Uzaktan Yönetim, Profil’de Paylaşım var."),
@@ -1794,9 +1797,9 @@ HOWTO_GROUPS = (
         {
             "code": "b1",
             "title": "Günlük süre ve haftalık tablo",
-            "youtube": "FCvu-D6oh7E",
+            "youtube": "3Rzv9kffcu0",
             "duration": ("1:30", "PT1M30S"),
-            "published": "2026-11-17",
+            "published": "2026-12-19",
             "summary": "Çocuğunuzun günlük ekran süresini ve her güne ayrı süre veren haftalık tabloyu ayarlama: önce Windows’ta, sonra Android’de. Windows’ta günün üst sınırı da anlatılıyor. Sonunda günün süresinin nerede görüldüğü.",
             "where": (
                 ("Windows", "Kurallar sayfası → Günlük ekran süresi kartı: Her gün verilen süre, Bir günde en fazla ve Haftalık tablo kullan anahtarı. Değişiklikler Kaydet’e bastığınızda uygulanır. Günün süresi Bugün sayfasında."),
@@ -1806,9 +1809,9 @@ HOWTO_GROUPS = (
         {
             "code": "b2",
             "title": "Uyku saati ve okul saati",
-            "youtube": "9AYjtdcKoq8",
-            "duration": ("1:16", "PT1M16S"),
-            "published": "2026-11-19",
+            "youtube": "apNUFd7Rko0",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Uyku saatinde ve okul saatinde ekran kilitlenir; okul saatinde soru çözerek kazanılan süre de bu kilidi açmaz. Önce Windows’ta uyku saati ve haftalık takvimde “Okul” dilimleri, sonra Android’de Gece modu ve çalışma planı.",
             "where": (
                 ("Windows", "Kurallar sayfası → Uyku saati kartı: anahtar, Başlangıç / Bitiş ve PIN ile açınca kilitsiz süre. Okul saati: Çalışma planı sayfası → Çalışma Planı anahtarı → Haftalık takvim → Takvim dilimi ekle, türü Okul. Değişiklikler Kaydet’e bastığınızda uygulanır."),
@@ -1818,9 +1821,9 @@ HOWTO_GROUPS = (
         {
             "code": "b3",
             "title": "Takvim: tatil ve sınav haftası için ayrı süre",
-            "youtube": "hm3cuTF-JW4",
+            "youtube": "_-DKy_Q0e78",
             "duration": ("1:16", "PT1M16S"),
-            "published": "2026-11-19",
+            "published": "2026-12-19",
             "summary": "Okul, tatil ve sınav haftası için ayrı günlük süre: profil takvimini açma, dönem sürelerini ve takvim dışındaki günleri seçme, tarih aralığı ekleme. Önce Windows’ta, sonra Android’de. Dönemler çakışırsa önce Sınav haftası, sonra Tatil geçerli olur.",
             "where": (
                 ("Windows", "Takvim ve misafir sayfası → Profil takvimi anahtarı → Dönemlere göre günlük süre (Okul, Tatil, Sınav haftası) ve Takvimde tarih yokken. Tarih aralıkları kartında Dönem, Başlangıç ve Bitiş seçip Tarih aralığı ekle; sonra Kaydet."),
@@ -1830,9 +1833,9 @@ HOWTO_GROUPS = (
         {
             "code": "b4",
             "title": "Misafir modu",
-            "youtube": "996w1_WVjyU",
-            "duration": ("1:01", "PT1M1S"),
-            "published": "2026-11-19",
+            "youtube": "_ASr6v_Xl8o",
+            "duration": ("1:06", "PT1M6S"),
+            "published": "2026-12-19",
             "summary": "Misafir geldiğinde ya da özel bir günde süre kurallarını kısa bir süre duraklatın: günlük süre, uygulama süreleri, uyku saati ve okul saati durur; engelli uygulamalar, web güvenliği, görev kapısı ve ebeveyn kilidi çalışmaya devam eder. En fazla 12 saat. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Takvim ve misafir sayfası → Misafir modu kartı: Misafir süresini eksi ve artı ile seçip Misafir modunu başlat. Bu düğme sayfanın Kaydet’ini beklemez. Açıkken kart bitiş saatini ve kalan süreyi gösterir; erken kapatmak için Misafir modunu bitir."),
@@ -1842,9 +1845,9 @@ HOWTO_GROUPS = (
         {
             "code": "b5",
             "title": "Süre bitmeden uyarı, yumuşak iniş, göz molası",
-            "youtube": "5ZLXCONhIQ4",
-            "duration": ("1:10", "PT1M10S"),
-            "published": "2026-11-19",
+            "youtube": "Jh06TpudRCo",
+            "duration": ("1:11", "PT1M11S"),
+            "published": "2026-12-19",
             "summary": "Günlük süre bitmeye yaklaşınca çocuğa önceden haber verin: yumuşak inişte son dakikalarda ekran dokunmayı engellemeden yavaşça kararır ve bir bildirim gelir; göz molası belirli aralıklarla 20 saniye uzağa bakmayı hatırlatır, ekranı kilitlemez. Kalan süre köşede sayaçla ya da baloncukla görünür. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ayarlar sayfası → İyi Oluş ve Öğrenme kartı: Yumuşak iniş ve Kararma eşiği, Göz molası hatırlatması ve Hatırlatma aralığı; sonra Kaydet. Genel kartında Kalan süre sayacını ekranda göster. Süre dolmadan önce uyarı bildirimleri de kendiliğinden gelir."),
@@ -1854,9 +1857,9 @@ HOWTO_GROUPS = (
         {
             "code": "b6",
             "title": "Uygulama kuralları: limit, engelleme, yeni uygulama onayı",
-            "youtube": "L3DI7nF6jTs",
-            "duration": ("1:18", "PT1M18S"),
-            "published": "2026-11-19",
+            "youtube": "UgcJNf68PcE",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Tek tek uygulamalara kural koyun: bir uygulamaya günlük süre verdiğinizde süre dolunca o uygulama o gün kapanır; engellediğiniz uygulama ebeveyn PIN’i olmadan açılmaz. Yeni uygulama onayı açıkken bundan sonra kurulan her uygulama siz serbest bırakana kadar kilitli kalır; şu an kurulu olanlar etkilenmez. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Uygulama ve internet sayfası → Uygulama limitleri kartında Uygulama ekle (listeden seçin, süreyi eksi/artı ile ayarlayın); Engelli uygulamalar kartında Uygulama engelle ve Yeni uygulamalar onayımı beklesin; sonra Kaydet. Yeni kurulan uygulama engelli listesinde görünür; serbest bırakmak için listeden silin."),
@@ -1866,9 +1869,9 @@ HOWTO_GROUPS = (
         {
             "code": "b7",
             "title": "İnternet kuralları: web filtresi, güvenli arama, site süresi",
-            "youtube": "Wnl7jdLJBgg",
-            "duration": ("1:14", "PT1M14S"),
-            "published": "2026-11-20",
+            "youtube": "ZjGeXCxG_d8",
+            "duration": ("1:15", "PT1M15S"),
+            "published": "2026-12-19",
             "summary": "Web filtresi, engel listesine eklediğiniz siteleri açtırmaz. Güvenli arama, arama motorlarında ve YouTube’da uygunsuz sonuçları gizler; web filtresi açıkken çalışır. Site süre limiti yalnız Windows’ta var: süre dolunca site gün sonuna kadar bütün tarayıcılarda kapanır. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Uygulama ve internet sayfası → Site süre limitleri kartında adresi yazıp Site ekle (süreyi eksi/artı ile ayarlayın); Web filtresi kartında anahtar, Güvenli arama ve Engelli siteler → Ekle; sonra Kaydet. Engel listesi doluyken filtre kapalıysa panel uyarır."),
@@ -1880,9 +1883,9 @@ HOWTO_GROUPS = (
         {
             "code": "c1",
             "title": "Soru çözerek süre kazanma: oran, günlük tavan, yanlış kuralı",
-            "youtube": "SrqHlCZ0dXg",
+            "youtube": "u4Px0Pm07kE",
             "duration": ("1:08", "PT1M8S"),
-            "published": "2026-11-20",
+            "published": "2026-12-19",
             "summary": "Çocuk soru çözdükçe ek süre kazanır; kaç doğru cevabın bir dakika kazandıracağını siz belirlersiniz. Günlük sınır, bir günde soruyla kazanılacak en fazla süreyi ve en fazla soru sayısını belirler. Yanlış cevap kuralı açıksa, seçtiğiniz sayıda yanlışta kazanılan süreden dakika düşülür; günlük süre bunun altına inmez. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Sorular sayfası → Soru ayarları kartında anahtar; Kaç doğru cevap 1 dakika kazandırır, Günde en fazla kazanılan ve Günlük en fazla soru (eksi/artı). Yanlış cevap kuralı kartında Kaç yanlışta ceza ve Cezada düşülecek süre (0 = ceza yok); sonra Kaydet."),
@@ -1892,9 +1895,9 @@ HOWTO_GROUPS = (
         {
             "code": "c2",
             "title": "Çocuk tarafı: kilit ekranından soru çözme",
-            "youtube": "_v90alvR530",
-            "duration": ("1:18", "PT1M18S"),
-            "published": "2026-11-20",
+            "youtube": "387wrquA3l8",
+            "duration": ("1:19", "PT1M19S"),
+            "published": "2026-12-19",
             "summary": "Günlük süre dolunca kilit ekranı açılır. Soru çözme açıksa çocuk buradan soru çözmeye başlar ve doğru cevaplarla ek süre kazanır; kazandığı süre yetince kilit kendiliğinden açılır. Yanlış cevapta doğru şık ve varsa çözüm gösterilir, o soru daha sonra yeniden sorulur. Ekrandaki oran örnektir; oranı ve sınırları ebeveyn panelinden siz seçersiniz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Kilit ekranında “Soru çöz — süre kazan” düğmesi soru ekranını açar. Doğru cevaplar süre kazandırır; süre yetince “Süre kazandın! Kilit açılıyor…” yazar."),
@@ -1904,9 +1907,9 @@ HOWTO_GROUPS = (
         {
             "code": "c3",
             "title": "İçerik ekleme ve Kütüphane",
-            "youtube": "4TfOUfUZgbA",
+            "youtube": "t56p1E2xAeQ",
             "duration": ("1:25", "PT1M25S"),
-            "published": "2026-11-20",
+            "published": "2026-12-19",
             "summary": "Çocuğunuzun çözeceği soruları ve okuyacağı konu anlatımlarını Kütüphane’ye eklersiniz. Dosyayla eklenen içerik siz onaylamadan çocuğa gitmez; onaylanan sorular kilit ekranındaki soru çözmede kullanılır. Yapay zekânın hazırladığı soruları kullanıma açmadan önce gözden geçirin. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Kütüphane → İçerik Ekle: doğrulanmış içerik indirme, ChatGPT ile soru bankası ya da “İçe Aktar” ile CSV dosyası. Eklenen içerik Onay Bekleyenler’e düşer; “Kullanıma aç” ya da “Reddet”. Kendi sorularınız için Sorular → Soru bankası → “Soru ekle” ya da “Toplu ekle”."),
@@ -1916,9 +1919,9 @@ HOWTO_GROUPS = (
         {
             "code": "c4",
             "title": "Okulda işlenen konular ve soru kapsamı",
-            "youtube": "FMhGwh_ntfM",
-            "duration": ("1:12", "PT1M12S"),
-            "published": "2026-11-20",
+            "youtube": "L21ib_CTSZo",
+            "duration": ("1:13", "PT1M13S"),
+            "published": "2026-12-19",
             "summary": "Soruların yalnız okulda işlenen konulardan gelmesini sağlayabilirsiniz. “Yalnız işlenen konulardan soru sor” kapalıyken onaylı Kütüphane’nin tamamı kullanılır; açıkken ödül testi, günlük tekrar ve sınav yalnız işlendi diye işaretlenen konulardan sorar. Hiç konu işaretli değilse çocuk soru çözmeden önce kendi konularını seçer. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Sorular → “Öğrenilen konular ve soru kapsamı”. “Kütüphanedeki konular” listesinde bütün sınıfı, bir dersi ya da tek konuyu işaretlersiniz; “İşlenen konular” listesinde tarih ve “Geri al” var. Çocuk Öğrenme Merkezi → “Okulda işlediklerim” ile kendi konularını seçer."),
@@ -1928,9 +1931,9 @@ HOWTO_GROUPS = (
         {
             "code": "c5",
             "title": "Deneme sınavı ve LGS denemesi",
-            "youtube": "6g554bwbtK0",
-            "duration": ("1:22", "PT1M22S"),
-            "published": "2026-12-04",
+            "youtube": "IMMX6sJE1-M",
+            "duration": ("1:23", "PT1M23S"),
+            "published": "2026-12-19",
             "summary": "İki tür sınav planlayabilirsiniz. Deneme sınavı Kütüphane’deki onaylı sorulardan hazırlanır; süreyi, soru sayısını ve dersleri siz seçersiniz. LGS denemesi, alika.tr’den Kütüphane’ye eklenen LGS paketindeki formlarla, sözel ve sayısal iki oturum hâlinde gerçek sınav sırasıyla yapılır. Bitince sonuç karnesi görünür. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Deneme sınavı: “Deneme sınavını etkinleştir”, süre, soru sayısı, dersler; tarih ve saat girip “Sınav ekle”, sonra “Kaydet”. “Sınavı başlat” sınavı hemen açar. Aynı sayfadaki “LGS denemesi” kartında form, kapsam ve ara seçilip “Takvime ekle”. Sonuçlar “Geçmiş sınav sonuçları” ve “LGS sonuçları” listelerinde."),
@@ -1942,9 +1945,9 @@ HOWTO_GROUPS = (
         {
             "code": "d1",
             "title": "Görevler ve “önce ödev” kapısı",
-            "youtube": "ofJs2U46q0E",
-            "duration": ("1:13", "PT1M13S"),
-            "published": "2026-12-04",
+            "youtube": "Bkyxt9DTJ2Q",
+            "duration": ("1:14", "PT1M14S"),
+            "published": "2026-12-19",
             "summary": "Çocuğunuza evde ya da dışarıda yapılacak görevler verirsiniz. Çocuk tamamladığını bildirir; siz onaylayınca ödül süresi eklenir. AliKa görevin yapıldığını kendisi ölçmez, son karar sizindir. Ödev kapısı açıkken bekleyen ödev veya görev bitene kadar serbest ekran süresi kullanılamaz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Görevler → “Yeni görev”: görev adı, tür (genel görev, kitap bitirme, ekran dışı görev · 2×), ödül süresi, “Görevi ekle”. “Görev listesi”nde “Onayla” ya da “Reddet”. “Görev ayarları”nda günlük sınırlar ve ödev kapısı. Çocuk Öğrenme Merkezi → “Görevler”de “Tamamladım”a basar."),
@@ -1954,9 +1957,9 @@ HOWTO_GROUPS = (
         {
             "code": "d2",
             "title": "Odak modu",
-            "youtube": "mNpi7uHlavo",
+            "youtube": "EdUgSyKNLWo",
             "duration": ("1:04", "PT1M4S"),
-            "published": "2026-12-04",
+            "published": "2026-12-19",
             "summary": "Odak modunda çocuk ekranı kendi isteğiyle bırakır. Ekrandan uzak kaldığı süre ölçülür; ödül için en kısa süreyi geçerse ekran süresi kazanır. Ödül oranını, günlük tavanı ve iki oturum arasındaki beklemeyi siz seçersiniz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Çalışma planı → “Odak Modu”: ödül için en kısa süre, ödül oranı, günlük ödül tavanı, iki oturum arası bekleme; “Kaydet”. Çocuk soru çözme penceresindeki “Odağı Başlat” ile başlar, dönünce “Odağı Bitir”e basar. Arada başka bir pencereye geçerse oturum kesilir ve ödül verilmez."),
@@ -1966,9 +1969,9 @@ HOWTO_GROUPS = (
         {
             "code": "d3",
             "title": "Süre hediye etme ve rozetler",
-            "youtube": "r3BR8BZjAIc",
+            "youtube": "0Jn8bQGw5is",
             "duration": ("1:07", "PT1M7S"),
-            "published": "2026-12-04",
+            "published": "2026-12-19",
             "summary": "Çocuğa yalnız o gün geçerli ek süre hediye edebilirsiniz; hediye uyku saatini aşmaz. Rozetleri siz vermezsiniz: çocuk soru çözdükçe ve üst üste günlerde çalıştıkça kendiliğinden açılır. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Ödüller → “Süre hediye et”: ek sürenin hedefini seçin (toplam süre ya da süre sınırı olan bir uygulama veya site), hazır sürelerden birine basın ya da dakikayı yazıp “Ver”e basın. “Bugünkü ek süreler” kartındaki “Sıfırla”, bugün verilen ve kazanılan bütün ek süreyi siler. Seri ve açılan rozetler aynı sayfada."),
@@ -1978,9 +1981,9 @@ HOWTO_GROUPS = (
         {
             "code": "d4",
             "title": "Rapor ve Öğrenme ekranları",
-            "youtube": "qS3cmAja190",
+            "youtube": "8bo7L2YiKZ0",
             "duration": ("1:10", "PT1M10S"),
-            "published": "2026-12-05",
+            "published": "2026-12-19",
             "summary": "Rapor, cihazın ne kadar ve ne zaman kullanıldığını gösterir. Öğrenme ise çözülen soruları, güçlü ve zayıf konuları ve çalışma önerilerini bir araya getirir. Az soru çözülen konular için yorum yapılmaz. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Rapor: dönemi seçin (son 7 / 30 gün); günlere göre ekran süresi, bugünün saatlik kullanımı, en çok kullanılan uygulamalar, son olaylar, konu bazlı soru başarısı (baştan beri) ve tarama geçmişi (“Yalnız video” süzgeci). Ebeveyn paneli → Öğrenme: çözülen soru, doğruluk oranı, çalışılan gün, sınav; zayıf ve güçlü konular, çalışma önceliği ve kendini geliştirme planı."),
@@ -1990,9 +1993,9 @@ HOWTO_GROUPS = (
         {
             "code": "d5",
             "title": "Çalışma planı",
-            "youtube": "hQZ5-FuZn34",
-            "duration": ("1:19", "PT1M19S"),
-            "published": "2026-12-05",
+            "youtube": "c05NJoCARPg",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-19",
             "summary": "Çalışma planı, her ders için haftalık soru hedefini ve hangi gün hangi konunun çalışılacağını tutar; AliKa günün tekrar sorularını ve haftalık sınavı bu plana göre hazırlar. Plan her hafta yeniden kaydedilmelidir: kaydedilmeyen haftada günün tekrarı ve haftalık sınav durur, pazar akşamı hatırlatma gelir. Önce Windows’ta, sonra Android’de.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Çalışma planı: “Çalışma Planı” anahtarı; “Bu haftanın soru hedefleri”nde “Ders ekle” ile ders ve haftalık soru sayısı; “Haftalık takvim”de gün, saat, tür (Çalışma, Ödev, Sınav), ders ve konu; “Sınavlar ve zayıf konular”da haftalık sınav günü, zayıf konu eşiği ve “Zayıf konu seti yazdır”; Kaydet. Çocuk için “Günün tekrarı”, Öğrenme Merkezi kapalıyken sistem tepsisindeki AliKa menüsünde."),
@@ -2000,13 +2003,13 @@ HOWTO_GROUPS = (
             ),
         },
     )},
-    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler, AliKa TV ve ikinci ebeveyn telefonu.", "videos": (
+    {"key": "aile-ve-cihazlar", "title": "Aile ve cihazlar", "lead": "Cihaz ekleme, ebeveyn telefonundan yönetim, kardeş profilleri, çocuğun gördüğü ekranlar, kendi telefonunuzu çocuğa verirken paylaşım modu, isteğe bağlı ek özellikler, AliKa TV, ikinci ebeveyn telefonu, aile anlaşması ve aile ligi.", "videos": (
         {
             "code": "e1",
             "title": "Cihaz ekleme: QR ve 6 haneli kod",
-            "youtube": "IWBuZ0jumyY",
-            "duration": ("1:27", "PT1M27S"),
-            "published": "2026-12-06",
+            "youtube": "KDish30pEfg",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-19",
             "summary": "Aileye yeni cihaz, abonelik hangi telefondaysa o telefondan eklenir. Katılacak cihaz bir QR kodu gösterir, abonelik telefonu bu kodu okutur; iki ekranda aynı 6 haneli doğrulama kodu görünürse eşleşmeyi onaylarsınız. Önce Windows bilgisayar, sonra çocuğun telefonu.",
             "where": (
                 ("Windows", "Ebeveyn paneli → menünün altındaki “Cihaz ekle” → “Telefonu bağla”: QR kodu ve 6 haneli kısa kod (3 dakika geçerli). Telefonda kod onaylanınca iki ekrandaki doğrulama kodunu karşılaştırıp “Kodlar aynı, onayla”. İki cihaz aynı Wi-Fi ağında olmalı."),
@@ -2016,9 +2019,9 @@ HOWTO_GROUPS = (
         {
             "code": "e3",
             "title": "Kardeşler: profil ekleme ve geçiş",
-            "youtube": "xalz9z3UUSQ",
+            "youtube": "ra58e8lQ3iY",
             "duration": ("1:19", "PT1M19S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Aynı Windows bilgisayarı kullanan kardeşlere ayrı profil açın: her profilin günlük süresi, uyku saati, soru ayarları, kazanılan süresi, raporları ve kütüphanesi ayrıdır. Yeni profil yaşına uygun önerilen ayarlarla başlar; dil, internet filtresi ve izinli siteler bütün aile için ortaktır. Bilgisayarda aynı anda tek profil etkindir. Yalnız Windows.",
             "where": (
                 ("Windows", "Ebeveyn paneli → Aile ve Profiller: “Çocuklar” bölümünde etkin profil “Aktif” etiketiyle görünür. Yeni kardeş için “Çocuk Ekle” kartına ad ve yaş (5–18) yazıp “Çocuk Ekle”. Bilgisayarı diğer çocuk kullanacaksa onun satırında “Geç”; ardından Kurallar sayfasında o çocuğun süresine ve uyku saatine bakıp Kaydet. “Düzenle” ad ve yaşı değiştirir; “Arşivle” profili saklar, “Geri Al” ile döner; “Kalıcı Sil” yalnız arşivdeki profilde ve ebeveyn PIN’iyle."),
@@ -2028,9 +2031,9 @@ HOWTO_GROUPS = (
         {
             "code": "e4",
             "title": "Çocuğun gördüğü ekranlar: kilit, sayaç, “Aileme mesaj”",
-            "youtube": "3Bc0sGbwfiI",
+            "youtube": "uSoHrG8zR1U",
             "duration": ("1:24", "PT1M24S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Süre bitince, uyku ya da okul saatinde çocuğun ekranına kilit gelir; kilitte nedeni, bugünkü kullanım ve varsa ebeveyn mesajı yazar. Kilit yokken kalan süre Windows’ta köşedeki sayaçta, Android’de bildirimde ve isteğe bağlı süre baloncuğunda görünür. Çocuk kilitten ailesine kısa bir mesaj yazabilir; mesaj kilidi açmaz ve acil yardım aracı değildir. Önce Windows, sonra Android.",
             "where": (
                 ("Windows", "Kilit ekranında “Neden kilitli?”, bugünkü kullanım ve “Ebeveyninden mesaj”; kilidi ebeveyn “Ebeveyn girişi” ve PIN ile açar. Kalan süre sayacını gizlemek için ebeveyn paneli → Ayarlar → Genel → “Kalan süre sayacını ekranda göster”. Çocuk kilitte “Aileme mesaj gönder” ile yazar; teslim, okundu ve yanıt “Mesajlarım”da görünür, okundu ve yanıtı aynı bilgisayardaki ebeveyn paneli yazar."),
@@ -2040,9 +2043,9 @@ HOWTO_GROUPS = (
         {
             "code": "e5",
             "title": "Paylaşım modu: kendi telefonunuzu çocuğa verirken",
-            "youtube": "aVK6kotzbpU",
+            "youtube": "2hSM9MbSYzE",
             "duration": ("1:24", "PT1M24S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Telefon sizinse ve çocuğunuz ara sıra kullanıyorsa paylaşım modu, telefon çocuktayken yalnız izin verdiğiniz uygulamaları ve süreyi açar. “Çocuğa açık uygulamalar” listesi boşsa engellediklerinizin dışındaki bütün uygulamalar açılır; arama, mesaj ve ayarlar her zaman açıktır. Telefonu geri aldığınızda AliKa PIN’inizle kendi kullanımınıza dönersiniz; sizin kullanımınız çocuğun süresinden düşmez. Yalnız Android.",
             "where": (
                 ("Windows", "Windows’ta paylaşım modu yoktur. Aynı bilgisayarı kullanan kardeşler için “Kardeşler: profil ekleme ve geçiş” videosuna bakın."),
@@ -2052,9 +2055,9 @@ HOWTO_GROUPS = (
         {
             "code": "e6",
             "title": "Ek özellikler menüsü: isteğe bağlı özellikleri açma ve kapatma",
-            "youtube": "veNz4GaWv-g",
+            "youtube": "Wnj9BIhkA8g",
             "duration": ("1:17", "PT1M17S"),
-            "published": "2026-12-08",
+            "published": "2026-12-19",
             "summary": "Süre, uygulamalar, uyku saati, web filtresi ve sorular hep açıktır; odak modu, hafta sonu havuzu, çalışma planı, ödev kapısı, gerçek hayat görevleri, sınav modu, aile anlaşması, aile ligi ve Aile TV gibi isteğe bağlı özellikleri Ek özellikler menüsünden açıp kapatırsınız. Başlangıçta gerçek hayat görevleri ve Aile TV açık, diğerleri kapalıdır. Kapattığınız özellik panelde görünmez ve çocuğun telefonunda çalışmaz; ayarları silinmez, yeniden açınca kaldığı yerden devam eder. Yalnız Android.",
             "where": (
                 ("Windows", "Windows’ta bu menü yoktur; her özelliğin açma anahtarı kendi sayfasındadır."),
@@ -2064,9 +2067,9 @@ HOWTO_GROUPS = (
         {
             "code": "e7",
             "title": "AliKa TV: Android TV’yi kurma ve telefondan kilit saatlerini yönetme",
-            "youtube": "nQabUSJVBtQ",
-            "duration": ("1:43", "PT1M43S"),
-            "published": "2026-12-09",
+            "youtube": "zyccfy9zAmw",
+            "duration": ("1:45", "PT1M45S"),
+            "published": "2026-12-19",
             "summary": "AliKa TV yalnız Android TV ya da Google TV olan televizyonlarda çalışır. AliKa’yı televizyondaki Google Play’den kurar, ilk açılıştaki izinleri verir ve televizyonu QR kodla ebeveyn telefonuna eşleştirirsiniz. Kilidin başlama saatini ve eve dönüş saatinizi telefondan seçer, hafta sonunu serbest bırakabilirsiniz; saat seçmezseniz hafta içi gündüz için hazır bir kilit çalışır. Kilit saatlerinde canlı yayın ve uydu açık kalır, diğer uygulamalar kapanır. Televizyonu telefondan hemen kilitleyebilir ya da bir süre açabilir, telefon yanınızda değilken TV ebeveyn PIN’iyle kısa süre açabilirsiniz.",
             "where": (
                 ("Android TV", "Televizyondaki Google Play → AliKa. İlk açılışta “TV korumasını kur” ekranındaki izinler; ardından televizyonda çıkan QR kodu ebeveyn telefonunda Cihazlar → Cihaz ekle ile okutun, kodlar aynıysa televizyonda “Evet, eşleştir”, telefonda “Adı kaydet ve bitir”."),
@@ -2076,20 +2079,55 @@ HOWTO_GROUPS = (
         {
             "code": "e8",
             "title": "İkinci ebeveyn telefonu: eşinizin telefonunu aileye ekleme",
-            "youtube": "3GbNCIDo--0",
+            "youtube": "FF8UL_Gmes0",
             "duration": ("1:17", "PT1M17S"),
-            "published": "2026-12-10",
+            "published": "2026-12-19",
             "summary": "İkinci ebeveynin telefonu yeni bir abonelik almadan aynı aileye katılır. Telefonda abonelik ekranında “Aile aboneliğine katıl”ı ve “Ebeveynin telefonu”nu seçer, çıkan QR kodu abonelik telefonuna okutursunuz; iki ekrandaki kodlar aynıysa onaylarsınız. Kısa kurulumda yalnız kendi PIN’inizi belirlersiniz. İkinci ebeveyn telefonu aynı Wi-Fi ağındayken çocuk cihazlarını kilitleyebilir, ek süre verebilir ve mesaj yazabilir. Yeni cihaz eklemek, aboneliği yönetmek ve aileyi sıfırlamak yalnız abonelik telefonundan yapılır.",
             "where": (
                 ("Android", "İkinci telefonda: Google Play → AliKa → abonelik ekranında “Aile aboneliğine katıl” → “Ebeveynin telefonu”. Abonelik telefonunda: Cihazlar → Cihaz Ekle ile QR kodu okutun; ikinci telefonda “Onayla ve Katıl”, abonelik telefonunda “Adı kaydet ve bitir”. Yönetim: Cihazlar → Uzaktan Yönetim."),
             ),
         },
+        {
+            "code": "e9",
+            "title": "Aile anlaşması ve Aile ligi: kuralların nedenleri ve ortak ekran hedefi",
+            "youtube": "YRo61JneiFY",
+            "duration": ("1:24", "PT1M24S"),
+            "published": "2026-12-19",
+            "summary": "İki isteğe bağlı aile özelliği; ikisi de başta kapalıdır. Aile anlaşmasında her kuralın nedenini, birlikte gözden geçirme zamanını ve kendi sözünüzü yazarsınız; kaydetmek için en az bir madde ve bir ebeveyn sözü gerekir. Anlaşma kuralları değiştirmez, süre ve engeller yine kurallardan gelir. Çocuk anlaşmayı ana ekranındaki düğmeden açar, isterse kendi sözünü ekleyip kabul eder; kabul etmemesi ceza doğurmaz. Aile liginde herkes kendine bir günlük ekran hedefi seçer, hedefte geçen her gün ortak aile halkasını doldurur; sıralama, kazanan ya da kaybeden yoktur. Tabloya dakikalar değil, yalnız hedefte geçen gün sayısı girer.",
+            "where": (
+                ("Android", "Açma: ebeveyn paneli → Profil → Ebeveyn araçları → “Ek özellikler” → “Aile” başlığındaki anahtarlar. Aile anlaşması: çocuğun telefonunda ebeveyn paneli → Profil → “Aile anlaşması”. Aile ligi: çocuk hedefini ana ekrandaki “Aile ligi” düğmesinden seçer; ebeveyn telefonunda Profil → “Aile ligi” ile kendi hedefinizi ve ligde görünen adınızı belirler, tabloyu “Ligi güncelle” ile yenilersiniz (cihazlar aynı Wi-Fi ağında olmalı)."),
+            ),
+        },
     )},
-    {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Ebeveyn PIN’i, kurtarma kodu, yedekleme ve abonelik.", "videos": ()},
+    {"key": "guvenlik-ve-hesap", "title": "Güvenlik ve hesap", "lead": "Yedekleme ve geri yükleme, koruma ve Güvenli Mod, AliKa’yı kaldırma.", "videos": (
+        {
+            "code": "f2",
+            "title": "Yedekleme ve geri yükleme: kuralları ve aile profillerini şifreli yedekleme",
+            "youtube": "i4nxbhLzmrI",
+            "duration": ("1:09", "PT1M9S"),
+            "published": "2026-12-19",
+            "summary": "Kurallarınızı, aile profillerini ve çocuklarınızın verilerini tek bir dosyaya, belirlediğiniz bir parolayla şifreleyerek yedeklersiniz. Yedek parolası en az 8 karakter olmalıdır; parolayı unutursanız yedek açılamaz, bir yere not edin ve yedeğin bir kopyasını ayrı bir yerde saklayın. Geri yükleme iki adımdır: önce yedeğin özeti gösterilir ve bu adımda hiçbir şey değişmez; onaylayınca bu bilgisayardaki kurallar ve aile profilleri yedektekiyle değişir. Geri yükleme PIN’inizi değiştirmez.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → “Şifreli aile yedeği”: ebeveyn PIN’i, yedek parolası ve tekrarı → “Şifreli yedek oluştur”. Geri yükleme: aynı kartta “Yedekten geri yükle” → dosyayı seçin → özet → “Evet, devam et”. Yalnız kütüphane yedeği: Kütüphane → Araçlar → Yedekleme."),
+            ),
+        },
+        {
+            "code": "f3",
+            "title": "Koruma ve Güvenli Mod: çocuk hesabını standart yapma, AliKa’yı kaldırma",
+            "youtube": "ZslfzuWiCGo",
+            "duration": ("1:45", "PT1M45S"),
+            "published": "2026-12-19",
+            "summary": "Windows’ta koruma servisi AliKa ile birlikte kendiliğinden kurulur. Güvenli Mod çocuğun Windows hesabını standart hesaba çevirir ve size ayrı bir yönetici hesabı açar; böylece AliKa’yı kapatmak ya da kaldırmak yönetici onayı ister. Yönetici parolasını not edin; değişiklik oturum kapanıp açılınca geçerli olur. Windows’ta kaldırma ebeveyn PIN’i ve yönetici onayıyla yapılır ve AliKa bilgisayardaki tüm hesaplardan kaldırılır. Android’de kaldırma korumasını açarsınız; isteğe bağlı Ayar bekçisi açıkken AliKa’nın uygulama bilgisi ekranında PIN sorulur. Android’de kaldırmak için önce kaldırma korumasını kapatır, sonra Android Ayarları’ndan kaldırırsınız.",
+            "where": (
+                ("Windows", "Ebeveyn paneli → sol menü → Güvenlik → Güvenli Mod kartı → “Güvenli Modu etkinleştir” → Windows yönetici onayı → yönetici kullanıcı adı ve parolası → “Etkinleştir”. Kaldırma: aynı kartta ebeveyn PIN’i → “Yönetici onayıyla kaldır”; “AliKa’nın tüm yerel kullanıcı verilerini de sil” kutusu isteğe bağlıdır."),
+                ("Android", "Çocuğun telefonunda ebeveyn paneli → Profil → Ebeveyn araçları → Ayarlar → Koruma modülleri → “Kaldırma korumasını aç”. Kaldırmak için önce “Kaldırma korumasını kapat”, sonra Android Ayarları → Uygulamalar → AliKa."),
+            ),
+        },
+    )},
 )
 
 DERS_PATH = "ders"
-DERS_UPDATED = ("2026-12-10", "10 Aralık 2026")
+DERS_UPDATED = ("2026-12-17", "17 Aralık 2026")
 
 # Hata düzeltmeleri ve güncellemeler: src/data/gelisim.json'dan 9 dilde üretilir. Yorum ve oy bölümü
 # yalnız kullanıcı tıklayınca Firebase girişini yükler (src/gelisim/gelisim.ts → /assets/gelisim.js, Vite).
@@ -2132,29 +2170,29 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t01",
                 "title": "Uzay teknolojileri: roket, uydu, sonda ve istasyon",
-                "youtube": "iWRzSiN_C_o",
-                "duration": ("11:37", "PT11M37S"),
-                "published": "2026-11-11",
+                "youtube": "Lw_UtOMhPZ8",
+                "duration": ("5:24", "PT5M24S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.1.1",
-                "questions": 4,
+                "questions": 3,
                 "summary": "Bir astronot yörüngede uzun süre deney yapmak istiyor; kurye ona uygun aracı arıyor. Roket, uydu, uzay sondası, uzay istasyonu, uzay mekiği ve teleskobu ne işe yaradığına, nerede çalıştığına ve insan taşıyıp taşımadığına göre ayırıyoruz.",
             },
             {
                 "code": "f7-t02",
                 "title": "Gözlem aracını modelleme: teleskop ve bilimsel model",
-                "youtube": "vi4nL7MntmU",
-                "duration": ("11:22", "PT11M22S"),
-                "published": "2026-11-12",
+                "youtube": "S0fpuJbWCu8",
+                "duration": ("7:10", "PT7M10S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.1.2",
-                "questions": 4,
+                "questions": 3,
                 "summary": "Maketçi kâğıttan bir teleskop yapıyor ama kâğıt boru ışık toplamıyor. Bu yine de bilimsel bir model mi? Model nedir, parçalar neyi gösterir, kanıt modeli nasıl değiştirir sorularıyla iyi bir modeli kuruyoruz.",
             },
             {
                 "code": "f7-t03",
                 "title": "Uzay atığı ve uzay kirliliği: problem, veri ve çözüm",
-                "youtube": "3P2b8zfABSM",
-                "duration": ("12:53", "PT12M53S"),
-                "published": "2026-11-12",
+                "youtube": "J3fWn3lK0Eg",
+                "duration": ("8:07", "PT8M7S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.1.3",
                 "questions": 5,
                 "summary": "Yörüngede boş bir taşıma kutusu kaldı. Uzay atığının ne olduğunu ve ışık kirliliğinden farkını, veriden temkinli tahmin yapmayı, önleme ve izleme önerilerini karşılaştırmayı öğreniyor, kanıta dayalı kısa bir rapor yazıyoruz.",
@@ -2162,9 +2200,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t04",
                 "title": "Yıldızların yaşam döngüsü: bulutsu, kütle, süpernova",
-                "youtube": "jMg2Fa5VLj4",
-                "duration": ("12:43", "PT12M43S"),
-                "published": "2026-11-13",
+                "youtube": "jQeVNoa867A",
+                "duration": ("7:55", "PT7M55S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.1.4",
                 "questions": 5,
                 "summary": "Güneş bir gün kara deliğe dönüşecek mi? Yıldızların bulutsudan nasıl oluştuğunu, yollarının kütleye göre nasıl iki kola ayrıldığını ve görünüşün (renk, büyük görünme, ışık yılı, takımyıldız) bize ne söylediğini öğreniyoruz.",
@@ -2172,9 +2210,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t05",
                 "title": "Kozmik adresimiz: yıldız, galaksi, evren ve uzay",
-                "youtube": "UgMzWnBzGHk",
-                "duration": ("11:28", "PT11M28S"),
-                "published": "2026-11-11",
+                "youtube": "WEOPJCBVvjk",
+                "duration": ("7:11", "PT7M11S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.1.5",
                 "questions": 5,
                 "summary": "Uzaydan gelen bir mektubun zarfında yalnız “Dünya” yazıyor. Dünya’nın kozmik adresini satır satır kuruyoruz: Dünya, Güneş Sistemi, Samanyolu, evren. Yıldız, galaksi, evren ve uzay arasındaki farkı öğreniyoruz.",
@@ -2184,9 +2222,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t06",
                 "title": "Fiziksel iş: kuvvet, yer değiştirme, joule",
-                "youtube": "XFoxUDgDve8",
-                "duration": ("12:58", "PT12M58S"),
-                "published": "2026-11-14",
+                "youtube": "wkTmUIdgjII",
+                "duration": ("8:24", "PT8M24S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.2.1",
                 "questions": 5,
                 "summary": "Kutuyu yerinden oynatmadan uzun süre tutmak fiziksel iş midir? Fiziksel işin ne olduğunu, kuvvetin ne zaman iş yapmadığını ve işi neyin değiştirdiğini öğreniyoruz. İşin birimi joule.",
@@ -2194,9 +2232,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t07",
                 "title": "Kinetik ve potansiyel enerji: çekim ve esneklik",
-                "youtube": "gJUEXvGoNFE",
-                "duration": ("12:58", "PT12M58S"),
-                "published": "2026-11-14",
+                "youtube": "J_0rvSEb7dc",
+                "duration": ("8:53", "PT8M53S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.2.2",
                 "questions": 5,
                 "summary": "Rampanın üstünde kıpırdamadan duran bir kaykaycının enerjisi var mı? Kinetik enerjiyi, çekim ve esneklik potansiyel enerjisini tanıyor; yüksekliği neye göre ölçtüğümüzü ve üç enerjiyi nasıl ayırdığımızı öğreniyoruz. Karşılaştırmalar nitel, hesap yok.",
@@ -2204,9 +2242,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t08",
                 "title": "Enerji dönüşümü ve enerjinin korunumu",
-                "youtube": "0Q4KK3QJJDA",
-                "duration": ("13:33", "PT13M33S"),
-                "published": "2026-11-20",
+                "youtube": "PfrG45kGktc",
+                "duration": ("9:28", "PT9M28S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.2.3",
                 "questions": 5,
                 "summary": "Hız treni vagonu aynı yükseklikteki ikinci tepeye neden çıkamıyor? Konum ve hızın birlikte nasıl değiştiğini, kinetik ve potansiyel enerjinin birbirine dönüşmesini, mekanik enerjiyi ve sürtünmede enerjinin ısı yoluyla çevreye aktarılmasını öğreniyoruz. Çubuklar nitel, hesap yok.",
@@ -2216,113 +2254,113 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t09",
                 "title": "Sindirim sistemi: organlar ve görevleri",
-                "youtube": "P3JgufoK4ig",
-                "duration": ("13:49", "PT13M49S"),
-                "published": "2026-11-28",
+                "youtube": "Laci9Pu48mk",
+                "duration": ("9:15", "PT9M15S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.1",
                 "questions": 5,
-                "summary": "Yuttuğumuz bir lokma hemen mideye mi düşer? Aşçıyla sindirim hattının gözlem haritasını çıkarırken yedi duraklı sindirim kanalını ve organların görevlerini, fiziksel ve kimyasal sindirimin farkını, karaciğer ve pankreasın nasıl yardım ettiğini (safra enzim değildir) ve emilimin sindirimden farkını öğreniyoruz. Şemadaki kutular organların gerçek biçimini ya da uzunluğunu göstermez.",
+                "summary": "Yuttuğumuz bir lokma hemen mideye mi düşer? Sindirim hattının gözlem haritasını çıkarırken yedi duraklı sindirim kanalını ve organların görevlerini, fiziksel ve kimyasal sindirimin farkını, karaciğer ve pankreasın nasıl yardım ettiğini (safra enzim değildir) ve emilimin sindirimden farkını öğreniyoruz. Şemadaki kutular organların gerçek biçimini ya da uzunluğunu göstermez.",
             },
             {
                 "code": "f7-t10",
                 "title": "Sindirim sağlığı: bilgiyi araştırmak ve doğrulamak",
-                "youtube": "94kUoGZDpNA",
-                "duration": ("11:54", "PT11M54S"),
-                "published": "2026-12-01",
+                "youtube": "cNo73U-Jupo",
+                "duration": ("8:11", "PT8M11S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.2",
                 "questions": 5,
-                "summary": "Çok beğenilen bir sağlık paylaşımına hemen inanmalı mıyız? Araştırmacıyla sindirim sağlığı için tek bir merak sorusu seçmeyi, uygun kaynağı bulmayı, bilgiyi bağımsız bir kaynaktan doğrulamayı ve kaynağıyla kaydetmeyi öğreniyoruz; kopyalanmış sayfaların ve beğeni sayısının kanıt olmadığını görüyoruz.",
+                "summary": "Çok beğenilen bir sağlık paylaşımına hemen inanmalı mıyız? Sindirim sağlığı için tek bir merak sorusu seçmeyi, uygun kaynağı bulmayı, bilgiyi bağımsız bir kaynaktan doğrulamayı ve kaynağıyla kaydetmeyi öğreniyoruz; kopyalanmış sayfaların ve beğeni sayısının kanıt olmadığını görüyoruz.",
             },
             {
                 "code": "f7-t11",
                 "title": "Dolaşım sistemi: kalp, kan ve damarlar",
-                "youtube": "t77jCJ5E4sM",
-                "duration": ("12:01", "PT12M1S"),
-                "published": "2026-12-01",
+                "youtube": "GSzvp0yF9V4",
+                "duration": ("6:40", "PT6M40S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.3",
-                "questions": 5,
-                "summary": "Bileğimizdeki düzenli vuruş bize ne anlatır? Atölye rehberiyle kalbin, kanın ve damarların görevlerini, küçük ve büyük dolaşımı, kandaki oksijen oranının nerede artıp nerede azaldığını ve kanın bileşenlerinin görevlerini öğreniyoruz. Şemalardaki renkler kanın gerçek rengini göstermez.",
+                "questions": 3,
+                "summary": "Kan hiç mavi olur mu? Kalbin pompa görevini ve nabzı, atardamar, toplardamar ve kılcal damarları, küçük ve büyük kan dolaşımını, oksijen oranının akciğerlerde artıp dokularda azaldığını ve kanın dört bileşeninin görevlerini tek şema üzerinde görüyoruz. Şemadaki mavi ve kırmızı, kanın oksijen düzeyini gösterir.",
             },
             {
                 "code": "f7-t12",
                 "title": "Kan ve organ bağışının önemi",
-                "youtube": "yPOasu9p5EQ",
-                "duration": ("11:57", "PT11M57S"),
-                "published": "2026-12-01",
+                "youtube": "EJ_gjYrlV_k",
+                "duration": ("7:21", "PT7M21S"),
+                "published": "2026-12-16",
                 "outcome": "FB.7.3.4",
-                "questions": 5,
-                "summary": "Kan bağışı neden toplumsal bir dayanışmadır? Pano editörüyle gönüllülüğü, bir düşünceyi gerekçe ve güvenilir bilgiyle sınamayı, kan bağışı ile organ bağışı için hangi kaynağa bakacağımızı ve baskısız, saygılı bir mesaj yazmayı öğreniyoruz.",
+                "questions": 3,
+                "summary": "Kan bağışı neden toplumsal bir dayanışmadır? Gönüllülüğü, bir düşünceyi gerekçe ve güvenilir bilgiyle sınamayı, kan bağışı ile organ bağışı için hangi kaynağa bakacağımızı ve baskısız, saygılı bir mesaj yazmayı öğreniyoruz.",
             },
             {
                 "code": "f7-t13",
                 "title": "Dolaşım sağlığı: güvenilir bilgi toplama",
-                "youtube": "TeUxFup5xzw",
-                "duration": ("12:04", "PT12M4S"),
-                "published": "2026-12-01",
+                "youtube": "sIOgUI661oM",
+                "duration": ("7:20", "PT7M20S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.5",
-                "questions": 5,
-                "summary": "Bir okul bültenindeki sağlık cümlesinin dayanağı görünmüyorsa ne yaparız? Bülten editörüyle dolaşım sağlığını destekleyen alışkanlıklar üzerine açık bir soru kurmayı, uygun aracı seçmeyi, bilgiyi ikinci bir kaynakla doğrulamayı ve ölçülü bir mesaj yazmayı öğreniyoruz.",
+                "questions": 3,
+                "summary": "Bir okul bültenindeki sağlık cümlesinin dayanağı görünmüyorsa ne yaparız? Dolaşım sağlığını destekleyen alışkanlıklar üzerine açık bir soru kurmayı, uygun aracı seçmeyi, bilgiyi ikinci bir kaynakla doğrulamayı ve ölçülü bir mesaj yazmayı öğreniyoruz.",
             },
             {
                 "code": "f7-t14",
                 "title": "Solunum sistemi: organlar ve görevleri",
-                "youtube": "jP-7LRrtXLc",
-                "duration": ("11:35", "PT11M35S"),
-                "published": "2026-12-01",
+                "youtube": "D2uvHJoyCb0",
+                "duration": ("7:17", "PT7M17S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.6",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Aldığımız hava akciğerlere hangi yoldan ulaşır? Maketçiyle burun, yutak, gırtlak, soluk borusu ve akciğerlerin görevlerini, oksijen ile karbon dioksidin hangi yöne geçtiğini ve akciğerin oksijen üretmediğini öğreniyoruz. Model bütün ayrıntıları göstermez.",
             },
             {
                 "code": "f7-t15",
                 "title": "Solunum sağlığı ve bağımlılık farkındalığı",
-                "youtube": "9WRCzjvR2Ms",
-                "duration": ("12:17", "PT12M17S"),
-                "published": "2026-12-01",
+                "youtube": "l-1Uo1pm_Z4",
+                "duration": ("7:47", "PT7M47S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.7",
-                "questions": 5,
-                "summary": "Solunum sağlığımız için neye dikkat etmeliyiz? Afiş tasarımcısıyla temiz ve dumansız ortamın önemini, güvenilir bilgi aracını seçmeyi, bir iddiayı doğrulamayı ve bağımlılık konusunda suçlamayan, saygılı bir farkındalık mesajı hazırlamayı öğreniyoruz.",
+                "questions": 3,
+                "summary": "Solunum sağlığımız için neye dikkat etmeliyiz? Temiz ve dumansız ortamın önemini, güvenilir bilgi aracını seçmeyi, bir iddiayı doğrulamayı ve bağımlılık konusunda suçlamayan, saygılı bir farkındalık mesajı hazırlamayı öğreniyoruz.",
             },
             {
                 "code": "f7-t16",
                 "title": "Boşaltım sistemi: organlar ve görevleri",
-                "youtube": "PB4kYj5DL1k",
-                "duration": ("11:59", "PT11M59S"),
-                "published": "2026-12-01",
+                "youtube": "KuzmYQUCLC4",
+                "duration": ("8:05", "PT8M5S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.8",
-                "questions": 5,
-                "summary": "Vücudumuzda oluşan atıklar nasıl uzaklaştırılır? Sergi görevlisiyle böbrek, üreter, mesane ve üretranın görevlerini, idrarın izlediği yolu, akciğer, deri, karaciğer ve kalın bağırsağın katkılarını ve dışkı ile idrarın farkını öğreniyoruz.",
+                "questions": 3,
+                "summary": "Vücudumuzda oluşan atıklar nasıl uzaklaştırılır? Böbrek, üreter, mesane ve üretranın görevlerini, idrarın izlediği yolu, akciğer, deri, karaciğer ve kalın bağırsağın katkılarını ve dışkı ile idrarın farkını öğreniyoruz.",
             },
             {
                 "code": "f7-t17",
                 "title": "Boşaltım sağlığı: güvenilir bilgi toplama",
-                "youtube": "GuNHKH6Q4tA",
-                "duration": ("10:52", "PT10M52S"),
-                "published": "2026-12-01",
+                "youtube": "Npin8Ow4aQo",
+                "duration": ("7:22", "PT7M22S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.3.9",
-                "questions": 5,
-                "summary": "İki farklı sağlık önerisi görünce hangisine güveniriz? Kütüphane gönüllüsüyle boşaltım sağlığını destekleyen alışkanlıkları, herkes için tek bir su miktarı söylenemeyeceğini, bilgi aracını seçmeyi, ikinci kaynakla doğrulamayı ve kaynaklı kayıt tutmayı öğreniyoruz.",
+                "questions": 3,
+                "summary": "İki farklı sağlık önerisi görünce hangisine güveniriz? Boşaltım sağlığını destekleyen alışkanlıkları, herkes için tek bir su miktarı söylenemeyeceğini, bilgi aracını seçmeyi, ikinci kaynakla doğrulamayı ve kaynaklı kayıt tutmayı öğreniyoruz.",
             },
         )},
         {"key": "isigin-kirilmasi-ve-mercekler", "title": "4. Ünite: Işığın Kırılması ve Mercekler", "videos": (
             {
                 "code": "f7-t18",
                 "title": "Işığın kırılması: normal ve açılar",
-                "youtube": "mSSfGdOfP48",
-                "duration": ("12:11", "PT12M11S"),
-                "published": "2026-12-01",
+                "youtube": "zCCfvz0Mpfo",
+                "duration": ("7:40", "PT7M40S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.4.1",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bardaktaki kalem neden kırık gibi görünür? Sergi sorumlusuyla ortam sınırını, gelen ve kırılan ışını, normali, gelme ve kırılma açılarını, ışının normale ne zaman yaklaşıp ne zaman uzaklaştığını ve prizmanın beyaz ışıktaki renkleri ayırabildiğini öğreniyoruz. Çizimlerdeki açılar temsilîdir.",
             },
             {
                 "code": "f7-t19",
                 "title": "Mercekler: türleri ve kullanım alanları",
-                "youtube": "tx9srIKJYag",
-                "duration": ("12:02", "PT12M2S"),
-                "published": "2026-12-01",
+                "youtube": "Y-bAO5cfU_U",
+                "duration": ("7:57", "PT7M57S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.4.2, FB.7.4.3",
-                "questions": 5,
+                "questions": 3,
                 "summary": "İnce ve kalın kenarlı mercek nasıl ayırt edilir? Sergi görevlisiyle mercek türlerini, paralel ışınların mercekten sonra nereye yöneldiğini, odağı ve büyüteç, mikroskop, teleskop, kamera, gözlük gibi araçların ne işe yaradığını öğreniyoruz. Merceklerle Güneş’e asla bakılmaz.",
             },
         )},
@@ -2330,69 +2368,69 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t20",
                 "title": "Atomun yapısı: parçacıklar ve modeller",
-                "youtube": "6_mHfZw7c-U",
-                "duration": ("11:52", "PT11M52S"),
-                "published": "2026-12-02",
+                "youtube": "ku_zCdoWxy4",
+                "duration": ("7:56", "PT7M56S"),
+                "published": "2026-12-14",
                 "outcome": "FB.7.5.1, FB.7.5.2",
-                "questions": 5,
-                "summary": "Yarım kalan bir atom maketini nasıl tamamlarız? Sergi hazırlayıcısıyla atomun çekirdeğini, proton, nötron ve elektronu, proton sayısının element kimliğini belirlediğini, kütle ve yük dengesini ve atom modellerinin kanıtlarla zamanla nasıl değiştiğini öğreniyoruz. Modeller atomun gerçek boyutlarını gösteren fotoğraflar değildir.",
+                "questions": 3,
+                "summary": "Yarım kalan bir atom maketini nasıl tamamlarız? Atomun çekirdeğini, proton, nötron ve elektronu, proton sayısının element kimliğini belirlediğini, kütle ve yük dengesini ve atom modellerinin kanıtlarla zamanla nasıl değiştiğini öğreniyoruz. Modeller atomun gerçek boyutlarını gösteren fotoğraflar değildir.",
             },
             {
                 "code": "f7-t21",
                 "title": "Element ve bileşik: molekül modelleri",
-                "youtube": "D50ZWktowgc",
-                "duration": ("12:54", "PT12M54S"),
-                "published": "2026-12-02",
+                "youtube": "lWeUk5kSrXg",
+                "duration": ("9:07", "PT9M7S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.3, FB.7.5.4",
-                "questions": 5,
-                "summary": "Bir madde modeli neyi anlatır? Model ustasıyla atom türünü ve sayısını okumayı, element ile bileşiği ayırmayı, tek atomlu helyum ve sofra tuzu gibi örnekleri ve her saf maddenin moleküllerden oluşmadığını öğreniyoruz; su modellerini kâğıt dairelerle kuruyoruz.",
+                "questions": 3,
+                "summary": "Bir madde modeli neyi anlatır? Atom türünü ve sayısını okumayı, element ile bileşiği ayırmayı, tek atomlu helyum ve sofra tuzu gibi örnekleri ve her saf maddenin moleküllerden oluşmadığını öğreniyoruz; su modellerini kâğıt dairelerle kuruyoruz.",
             },
             {
                 "code": "f7-t22",
                 "title": "Periyodik tablo: semboller, gruplar ve periyotlar",
-                "youtube": "ZleWAcJebHc",
-                "duration": ("12:15", "PT12M15S"),
-                "published": "2026-12-02",
+                "youtube": "84Tqk94uxlY",
+                "duration": ("8:44", "PT8M44S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.5, FB.7.5.6",
-                "questions": 5,
-                "summary": "Aynı elementin farklı dillerdeki adlarını ortak bir işaretle nasıl anlatırız? Arşiv görevlisiyle element sembollerini, proton sayısını, katman dağılımını, elektron alışverişiyle oluşan iyonları, periyot ve grubu ve helyumun özel konumunu öğreniyoruz.",
+                "questions": 3,
+                "summary": "Aynı elementin farklı dillerdeki adlarını ortak bir işaretle nasıl anlatırız? Element sembollerini, proton sayısını, katman dağılımını, elektron alışverişiyle oluşan iyonları, periyot ve grubu ve helyumun özel konumunu öğreniyoruz.",
             },
             {
                 "code": "f7-t23",
                 "title": "Bileşik formülleri: adlar ve gösterimler",
-                "youtube": "SxogVRTLEWQ",
-                "duration": ("12:41", "PT12M41S"),
-                "published": "2026-12-02",
+                "youtube": "0R-Re-cr30s",
+                "duration": ("8:45", "PT8M45S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.7",
-                "questions": 5,
-                "summary": "Karışmış formül kartlarını adlarıyla nasıl eşleştiririz? Etiket ustasıyla element sembollerini ve alt indisi okumayı, yaygın on bileşiğin adını ve formülünü, element moleküllerinin de formülle gösterildiğini ve sodyum klorürün bir oranı anlattığını öğreniyoruz.",
+                "questions": 3,
+                "summary": "Karışmış formül kartlarını adlarıyla nasıl eşleştiririz? Element sembollerini ve alt indisi okumayı, yaygın on bileşiğin adını ve formülünü, element moleküllerinin de formülle gösterildiğini ve sodyum klorürün bir oranı anlattığını öğreniyoruz.",
             },
             {
                 "code": "f7-t24",
                 "title": "Homojen ve heterojen karışımlar",
-                "youtube": "g87oe5RBGgY",
-                "duration": ("12:24", "PT12M24S"),
-                "published": "2026-12-02",
+                "youtube": "Ryvu4RRG47g",
+                "duration": ("8:47", "PT8M47S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.8",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bir bardaktaki madde saf mı, karışım mı? Mutfak gözlemcisiyle saf madde ile karışımı, bölgelere bakarak homojen ve heterojen karışımı, çözelti, çözücü ve çözünen kavramlarını ve çözünen maddenin yok olmadığını öğreniyoruz.",
             },
             {
                 "code": "f7-t25",
                 "title": "Çözünme hızı: etkenler ve hipotez",
-                "youtube": "utiFMkJYdaY",
-                "duration": ("12:08", "PT12M8S"),
-                "published": "2026-12-02",
+                "youtube": "CnBVITWsONc",
+                "duration": ("8:33", "PT8M33S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.9",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Bir kaşık şeker suda ne kadar sürede çözünür? Deney günlükçüsüyle temas yüzeyinin, karıştırmanın ve su sıcaklığının çözünme süresine etkisini, sınanabilir hipotez kurmayı, değişkenleri belirlemeyi ve süre ölçerek tabloyu yorumlamayı öğreniyoruz. Çözünme hızı ile çözünürlük aynı şey değildir.",
             },
             {
                 "code": "f7-t26",
                 "title": "Karışımları ayırma: deney ve veri analizi",
-                "youtube": "AcEgm3aPg2E",
-                "duration": ("12:38", "PT12M38S"),
-                "published": "2026-12-02",
+                "youtube": "edmywQ4KPeA",
+                "duration": ("8:39", "PT8M39S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.5.10",
                 "questions": 5,
                 "summary": "Tuzlu sudan hangi ürünü nasıl ayırırız? Veri yazmanıyla hedef ürüne göre eleme, mıknatıs, süzme, buharlaştırma, damıtma ve katmanla ayırma yöntemlerini, deney planı kurmayı ve ölçümleri yorumlamayı öğreniyoruz. Buharlaştırmada katı kalır, damıtmada soğutulan buhar sıvı olarak toplanır.",
@@ -2402,21 +2440,21 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t27",
                 "title": "Elektriklenme ve yükler: kanıt ve yük durumu",
-                "youtube": "Kbz0LNvjHwI",
-                "duration": ("12:07", "PT12M7S"),
-                "published": "2026-12-02",
+                "youtube": "q4eZEU3AQUI",
+                "duration": ("8:53", "PT8M53S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.6.1, FB.7.6.3",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Beresini çıkaran birinin saç telleri neden birbirinden uzaklaşır? Sergi sorumlusuyla olayı araştırmayı, uygun kaynak seçip bilgiyi doğrulamayı, proton, elektron ve nötronun yükünü, nötr, pozitif ve negatif cisimleri, itme ve çekmeyi ve elektroskobu öğreniyoruz. Tek bir belirti yük türünü her zaman göstermez.",
             },
             {
                 "code": "f7-t28",
                 "title": "Elektriklenme deneyleri: temaslı ve temassız",
-                "youtube": "XjFbRyEC_BA",
-                "duration": ("11:59", "PT11M59S"),
-                "published": "2026-12-02",
+                "youtube": "2IhHL20B_bs",
+                "duration": ("8:18", "PT8M18S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.6.2",
-                "questions": 5,
+                "questions": 3,
                 "summary": "Tarak kâğıt parçalarını neden çeker? Deney gözlemcisiyle aynı ve zıt yüklerin itme ve çekmesini, sürtünme ve dokunmayla temaslı elektriklenmeyi, etki ile elektriklenmeyi ve güvenli, adil bir deney kurmayı öğreniyoruz.",
             },
         )},
@@ -2424,9 +2462,9 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t29",
                 "title": "Besin ağı ve enerji: zincir, ağ ve birikim",
-                "youtube": "rOLsSWyFmfs",
-                "duration": ("11:59", "PT11M59S"),
-                "published": "2026-12-02",
+                "youtube": "6Bhhq7MHI5Y",
+                "duration": ("8:33", "PT8M33S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.7.1",
                 "questions": 5,
                 "summary": "Bir çayırdaki canlılar birbirine nasıl bağlıdır? Doğa gözlemcisiyle üretici, tüketici ve ayrıştırıcı rollerini, okların kaynaktan tüketiciye yönünü, besin zincirini ve besin ağını, üst basamaklara aktarılan enerjinin azalmasını ve bazı maddelerin biyolojik birikimini öğreniyoruz.",
@@ -2434,12 +2472,352 @@ DERS_SECTIONS = (
             {
                 "code": "f7-t30",
                 "title": "Su tasarrufu: kanıta dayalı araştırma",
-                "youtube": "vdRFga5z7-4",
-                "duration": ("12:17", "PT12M17S"),
-                "published": "2026-12-02",
+                "youtube": "nTEuYekiiiQ",
+                "duration": ("8:52", "PT8M52S"),
+                "published": "2026-12-15",
                 "outcome": "FB.7.7.2",
                 "questions": 5,
                 "summary": "Açık bırakılan bir lavabo hakkında söylenen söz doğru mu? Su nöbetçisiyle tatlı su kaynaklarının sınırlı olduğunu, atık suyun uygun yönetilmesini, doğrudan ve dolaylı kullanımı kapsayan su ayak izini, ölçülebilir bir soru ve güvenli gözlem planı kurmayı ve eşit koşullu karşılaştırmayı öğreniyoruz.",
+            },
+        )},
+    )},
+    {"key": "7-sinif-matematik", "title": "7. Sınıf Matematik", "units": (
+        {"key": "sayilar-ve-nicelikler", "title": "1. Ünite: Sayılar ve Nicelikler", "videos": (
+            {
+                "code": "m7-t01",
+                "title": "Tam sayılar, rasyonel sayılar ve mutlak değer",
+                "youtube": "uSsGGLv-MGA",
+                "duration": ("6:35", "PT6M35S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Kat numaraları, gelir ve gider, sayı doğrusu ve ölçüm hataları üzerinden işaretin ve mutlak değerin ne anlattığını öğreniyoruz.",
+            },
+            {
+                "code": "m7-t02",
+                "title": "Devirli ondalık gösterim ve kesre çevirme",
+                "youtube": "2gCHO66SNhg",
+                "duration": ("7:37", "PT7M37S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Bir litre suyu üç bardağa paylaştırırken sonlu ve devirli ondalık gösterimleri, devir çizgisini ve devirli sayıları kesre çevirmeyi öğreniyoruz.",
+            },
+            {
+                "code": "m7-t03",
+                "title": "Rasyonel sayıları karşılaştırma ve sıralama",
+                "youtube": "342cEVkVHhE",
+                "duration": ("5:10", "PT5M10S"),
+                "published": "2026-12-17",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Kesirleri ve ondalık gösterimleri sayı doğrusu, eş paydalar ve günlük örnekler üzerinden karşılaştırıp sıralıyoruz.",
+            },
+            {
+                "code": "m7-t04",
+                "title": "Tam sayılarla toplama ve çıkarma problemleri",
+                "youtube": "IOWZwetYqSU",
+                "duration": ("4:58", "PT4M58S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Sayı doğrusunda tam sayılarla toplama ve çıkarmayı, skor değişimlerini, sıcaklık ve borç problemlerini çözüyoruz.",
+            },
+            {
+                "code": "m7-t05",
+                "title": "Tam sayılarla çarpma, bölme ve üslü ifadeler",
+                "youtube": "lPkyqHRq48M",
+                "duration": ("4:39", "PT4M39S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Skor değişimleriyle tam sayılarda çarpma ve bölmenin işaret kurallarını, sıfıra bölmenin tanımsızlığını ve üslü ifadelerde parantezin etkisini inceliyoruz.",
+            },
+            {
+                "code": "m7-t06",
+                "title": "Rasyonel sayılarla işlemler",
+                "youtube": "gL5YL7YiDrc",
+                "duration": ("5:07", "PT5M7S"),
+                "published": "2026-12-18",
+                "questions": 5,
+                "worksheet": True,
+                "summary": "Ölçek ve tarif problemleriyle rasyonel sayılarda bölme, çarpma, toplama ve çıkarma işlemlerini, kuvvetleri ve işlem önceliğini inceliyoruz.",
+            },
+        )},
+        {"key": "geometrik-nicelikler-1", "title": "4. Ünite: Geometrik Nicelikler (1)", "videos": (
+            {
+                "code": "m7-t07",
+                "title": "Küp yapılarının farklı yönlerden görünüşleri",
+                "youtube": "hGKKQWBRh1k",
+                "duration": ("5:52", "PT5M52S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Eş küplerle oluşturulan yapıların ön, üst ve yan görünüşlerini çizip aynı hizadaki sütunları karşılaştırıyor, gizlenen küpleri ve kare sayılarını buluyoruz.",
+            },
+            {
+                "code": "m7-t08",
+                "title": "Görünüşlerden küp yapıları oluşturma",
+                "youtube": "QQq-vcYVLCs",
+                "duration": ("6:00", "PT6M0S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Ön, üst ve sağ görünüşleri kullanarak eş küplerle yapılar oluşturuyor, sütun yüksekliklerinden en az küp sayısını ve aynı görünüşlere sahip farklı yapıları inceliyoruz.",
+            },
+            {
+                "code": "m7-t09",
+                "title": "Dikdörtgenler prizmasının açınımı ve yüzey alanı",
+                "youtube": "TdnBzRBZWfE",
+                "duration": ("6:04", "PT6M4S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Dikdörtgenler prizmasının açınımında eş yüzleri eşleştiriyor, dikdörtgenler prizması, kare prizma ve küpün yüzey alanını hesaplıyoruz.",
+            },
+            {
+                "code": "m7-t10",
+                "title": "Eş küplerle hacim ölçme ve karşılaştırma",
+                "youtube": "gmZqE4H5eiI",
+                "duration": ("6:37", "PT6M37S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.3",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kutuların hacmini eş küplerle ve katmanları sayarak ölçüyor, ölçü birimi değiştiğinde birim sayısı ile hacim arasındaki ilişkiyi inceliyoruz.",
+            },
+            {
+                "code": "m7-t11",
+                "title": "Dikdörtgenler prizmasının hacmi",
+                "youtube": "ASeGsXh-zsQ",
+                "duration": ("6:29", "PT6M29S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.4",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Taban alanı ve dik yüksekliğin çarpımından hacmi buluyor, farklı tabanlar ve birim küpler kullanarak prizmanın hacmini karşılaştırıyoruz.",
+            },
+            {
+                "code": "m7-t12",
+                "title": "Hacim ve sıvı ölçme birimleri",
+                "youtube": "gS0TUHs-U2A",
+                "duration": ("6:29", "PT6M29S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.5",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Hacim ve sıvı ölçme birimlerini karşılaştırıyor, litre, desilitre, santilitre, mililitre ve santimetreküp dönüşümleriyle günlük problemleri çözüyoruz.",
+            },
+            {
+                "code": "m7-t13",
+                "title": "Kaplama ve yüzey alanı problemleri",
+                "youtube": "oDTDUDkmJnY",
+                "duration": ("6:51", "PT6M51S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.6",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kapalı ve kapaksız kutuları kaplama, boyanmayacak yüzleri çıkarma ve yapıştırma payını hesaba katma yoluyla günlük yüzey alanı problemlerini çözüyoruz.",
+            },
+            {
+                "code": "m7-t14",
+                "title": "Hacim ve dolum problemleri",
+                "youtube": "FN1T7MqoO_M",
+                "duration": ("6:08", "PT6M8S"),
+                "published": "2026-12-18",
+                "outcome": "MAT.7.4.6",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kapların iç ölçülerinden kapasiteyi, su seviyesinden dolu ve boş hacmi hesaplıyor, koli yerleşimi ve depo boyutlandırma problemlerini çözüyoruz.",
+            },
+        )},
+        {"key": "istatistiksel-arastirma-sureci", "title": "6. Ünite: İstatistiksel Araştırma Süreci", "videos": (
+            {
+                "code": "m7-t15",
+                "title": "Sürekli veri ve veri toplama planı",
+                "youtube": "RIGbNO4JMbw",
+                "duration": ("6:51", "PT6M51S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Kategorik, kesikli ve sürekli veriyi ayırıyor, araştırma sorusu oluşturuyor, örneklem seçimi ve ölçüm planını denetliyor, yuvarlama ve açıklık problemlerini çözüyoruz.",
+            },
+            {
+                "code": "m7-t16",
+                "title": "Nokta ve çizgi grafikleri, ortalama, ortanca ve tepe değer",
+                "youtube": "K_d3C-AeOjQ",
+                "duration": ("6:17", "PT6M17S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Nokta grafiğinde sıklığı okuyor, çizgi grafiğinde ölçüm ve tahmini ayırıyor, aritmetik ortalama, ortanca ve tepe değeri hesaplıyoruz.",
+            },
+            {
+                "code": "m7-t17",
+                "title": "Açıklık ve ortalama mutlak sapma",
+                "youtube": "1Sy4lwQ7M_0",
+                "duration": ("6:35", "PT6M35S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Açıklığı hesaplıyor, hazır ortalama mutlak sapma değerlerini yorumluyor, eksik veya silinen ölçümlerin karşılaştırmayı nasıl etkilediğini inceliyoruz.",
+            },
+            {
+                "code": "m7-t18",
+                "title": "Verilerde hata ve yanlılık",
+                "youtube": "RGYi7d4RUXs",
+                "duration": ("6:26", "PT6M26S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.6.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Grafik eksenlerini, çoğunluk iddialarını ve örneklem seçimini sorguluyor, karşı örneklerle yanıltıcı yorumları düzeltiyoruz.",
+            },
+        )},
+        {"key": "donusum", "title": "3. Ünite: Dönüşüm", "videos": (
+            {
+                "code": "m7-t19",
+                "title": "Doğruya göre yansıma ve simetri",
+                "youtube": "eOPFh3H75Do",
+                "duration": ("6:14", "PT6M14S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.3.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Noktaları ve üçgeni doğruya göre yansıtıyor, simetri doğrusu ile dik ve eşit uzaklık ilişkisini gönye ve cetvelle inceliyoruz.",
+            },
+            {
+                "code": "m7-t20",
+                "title": "Pergelle orta dikme inşası",
+                "youtube": "fN_3OCtE1c8",
+                "duration": ("5:56", "PT5M56S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.3.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Eş uzaklığı, pergel açıklığını ve iki çemberin ortak noktalarını kullanarak orta dikmeyi inşa ediyoruz.",
+            },
+            {
+                "code": "m7-t21",
+                "title": "Pergelle açıortay inşası",
+                "youtube": "dp_owDlttCk",
+                "duration": ("5:49", "PT5M49S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.3.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Bir açının iki eş parçasını pergel ve ölçüsüz cetvelle oluşturuyor, açıortayın doğruluğunu gerekçelendiriyoruz.",
+            },
+        )},
+        {"key": "geometrik-sekiller", "title": "5. Ünite: Geometrik Şekiller", "videos": (
+            {
+                "code": "m7-t22",
+                "title": "Kenarortay, açıortay ve yükseklik",
+                "youtube": "xiqiCRiWSjM",
+                "duration": ("5:55", "PT5M55S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.5.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Üçgenin yardımcı elemanlarını tanıyor, ağırlık merkezini ve ikizkenar üçgendeki ilişkileri inceliyoruz.",
+            },
+            {
+                "code": "m7-t23",
+                "title": "Pergelle kenarortay inşası",
+                "youtube": "Dm72ItzfMvQ",
+                "duration": ("5:50", "PT5M50S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.5.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Karşı kenarın orta noktasını pergelle buluyor, köşeyi orta noktaya bağlayarak kenarortay çiziyoruz.",
+            },
+        )},
+        {"key": "sayilar-ve-nicelikler-2", "title": "1. Ünite: Sayılar ve Nicelikler (2)", "videos": (
+            {
+                "code": "m7-t24",
+                "title": "Oran ve karşılaştırma",
+                "youtube": "9GaKw0so4_k",
+                "duration": ("5:08", "PT5M8S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.1.5",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Toplamsal ve çarpımsal karşılaştırmaları, birimli ve birimsiz oranları, parça-bütün ilişkisini örneklerle inceliyoruz.",
+            },
+            {
+                "code": "m7-t25",
+                "title": "Denk oran ve birim oran",
+                "youtube": "p0K-FsZLUok",
+                "duration": ("5:21", "PT5M21S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.1.5",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Denk oranları ölçekleme, tablo, çift sayı doğrusu ve oran ışınıyla gösteriyor, birim fiyatları karşılaştırıyoruz.",
+            },
+            {
+                "code": "m7-t26",
+                "title": "Doğru ve ters orantı",
+                "youtube": "NIs4fnskEQk",
+                "duration": ("4:55", "PT4M55S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.1.6",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Doğru orantıda sabit bölümü, ters orantıda sabit çarpımı kontrol ederek orantılı durumları ayırt ediyoruz.",
+            },
+            {
+                "code": "m7-t27",
+                "title": "Doğru orantı problemleri",
+                "youtube": "_7Bk4SxEctY",
+                "duration": ("4:57", "PT4M57S"),
+                "published": "2026-12-19",
+                "outcome": "MAT.7.1.7",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Birim fiyat ve ölçekleme stratejileriyle doğru orantı problemlerini çözüyor, tablo ve grafikle sonuçları kontrol ediyoruz.",
+            },
+            {
+                "code": "m7-t28",
+                "title": "Yüzdeler",
+                "youtube": "qFgjypM4u2g",
+                "duration": ("4:17", "PT4M17S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.1.7",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Yüzdeyi tahmin ediyor, indirim ve zamları hesaplıyor, yüzdesi verilen bütünü buluyor ve yüzde değişimini başlangıç miktarına göre yorumluyoruz.",
+            },
+        )},
+        {"key": "veriden-olasiliga", "title": "7. Ünite: Veriden Olasılığa", "videos": (
+            {
+                "code": "m7-t29",
+                "title": "Olasılık ve tümleyen",
+                "youtube": "ehGFhxZTMhw",
+                "duration": ("4:31", "PT4M31S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.7.1",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Örnek uzayı, eşit olasılıklı olayları ve tümleyeni kartlarla keşfediyor, deneysel ve teorik olasılığı karşılaştırıyoruz.",
+            },
+            {
+                "code": "m7-t30",
+                "title": "Eşit olasılık",
+                "youtube": "7IwpIDYXIqM",
+                "duration": ("4:36", "PT4M36S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.7.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Çark, zar, renkli toplar ve kartlarla eşit olasılığı hesaplıyor, ortak çıktıları belirleyip ayrık olan ve olmayan olayları karşılaştırıyoruz.",
             },
         )},
     )},
@@ -2554,6 +2932,32 @@ def language_menu(locales: dict[str, dict], lang: str, slug: str = "") -> str:
     return "".join(links)
 
 
+GUIDE_LINKS = {
+    "tr": ("Kılavuz", "İçeriği AliKa’ya yükleme"),
+    "en": ("Guide", "Load lessons into AliKa"),
+    "de": ("Anleitung", "Lerninhalte in AliKa laden"),
+    "es": ("Guía", "Cargar lecciones en AliKa"),
+    "fr": ("Guide", "Importer des cours dans AliKa"),
+    "pt": ("Guia", "Carregar aulas no AliKa"),
+    "ru": ("Помощь", "Загрузка уроков в AliKa"),
+    "ja": ("使い方", "AliKa に教材を追加"),
+    "ko": ("안내", "AliKa에 학습 자료 추가"),
+}
+
+
+def visual_guide(lang: str) -> str:
+    return "/kilavuz/" if lang == "tr" else f"/kilavuz/guide.html?lang={lang}"
+
+
+def lesson_help(lang: str) -> str:
+    path = visual_guide(lang)
+    return (
+        f'<p class="guide-links">{esc(GUIDE_LINKS[lang][1])} · '
+        f'<a href="{path}#kilavuz/win/kutuphane/1">Windows</a> · '
+        f'<a href="{path}#kilavuz/and/kutuphane/3">Android</a></p>'
+    )
+
+
 def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = True) -> str:
     c = locales[lang]
     access = ACCESS_LABELS[lang]
@@ -2565,6 +2969,7 @@ def header(locales: dict[str, dict], lang: str, slug: str = "", offer: bool = Tr
         (f"{home}#ozellikler", words["features"], ""),
         (f"{home}#videolar", words["videos"], ""),
         (content_href(lang), words["content"], current if slug == "content" else ""),
+        (visual_guide(lang), GUIDE_LINKS[lang][0], ""),
         (f"{home}#plan", words["plan"], ""),
         (f"{home}#sss", words["faq"], ""),
         (updates_href(lang), UPDATES_LABEL[lang], current if slug in (UPDATES_SLUG, PLAN_SLUG) else ""),
@@ -2617,7 +3022,7 @@ def footer(locales: dict[str, dict], lang: str) -> str:
     howto_link = f'<a href="/{HOWTO_PATH}/">{esc(words["howto"])}</a>' if words.get("howto") else ""
     lessons_link = f'<a href="/{DERS_PATH}/">{esc(words["lessons"])}</a>' if words.get("lessons") else ""
     tokushoho_link = '<a href="/ja/tokushoho/">特定商取引法に基づく表記</a>' if lang == "ja" else ""
-    about_link = f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>' if lang == "tr" else ""
+    about_link = {"tr": f'<a href="/{ABOUT_PATH}/">AliKa nedir?</a>', "en": f'<a href="/{ABOUT_EN_PATH}/">What is AliKa?</a>'}.get(lang, "")
     # WhatsApp Business destek hattı: yalnız tr dil dosyasında footer.whatsapp tanımlıysa (src/home/Home.tsx ile aynı adres).
     whatsapp_link = (
         f' · <a href="{WHATSAPP_URL}" target="_blank" rel="noopener">{esc(words["whatsapp"])}</a>'
@@ -2866,6 +3271,7 @@ def updates_body(lang: str) -> str:
         <p class="eyebrow">{esc(ui["eyebrow"])}</p>
         <h1>{esc(ui["h1"])}</h1>
         <p>{esc(ui["lede"])}</p>
+        <p class="guide-links"><a href="{visual_guide(lang)}">{esc(GUIDE_LINKS[lang][0])} · Windows 1.2.11 / Android 0.3.10</a></p>
       </header>
       <p class="upd-updated">{esc(ui["updated"])}: <time datetime="{UPDATES_DATA['updated']}">{esc(format_date(UPDATES_DATA['updated'], lang))}</time></p>
       <p class="upd-jump">{jump}</p>{sections}
@@ -3475,6 +3881,7 @@ def howto_body() -> str:
       <header class="guide-index-hero">
         <p class="eyebrow">Windows ve Android · Kullanım</p>
         <h1>AliKa nasıl kullanılır?</h1>
+        <p><a href="/kilavuz/">Görsel kullanım kılavuzunu açın</a> ve aradığınız düğmeyi AliKa ekranında bulun.</p>
         <p>Her konuyu ayrı, kısa bir videoda anlatıyoruz: ne işe yarar, nasıl kullanılır, hangi iş nereden yapılır. Videolar Türkçedir.</p>
       </header>{groups}
       <p class="guide-links-note"><strong>Kurulum videoları:</strong> Windows ve Android ilk kurulum videoları <a href="/#videolar">ana sayfadaki Videolar bölümünde</a>. Ekran süresi planı için <a href="/{GUIDE_BASE}/">ebeveyn rehberlerine</a> bakabilirsiniz.</p>
@@ -3485,6 +3892,17 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
+    "veriden-olasiliga": ("örnek uzay, eşit olasılık, tümleyen ve ayrık olaylar", "Olayların olasılıklarını hesaplama, deneysel ve teorik olasılığı karşılaştırma, eşit olasılık ve ortak çıktıları inceleme."),
+    "geometrik-sekiller": ("üçgende kenarortay, açıortay ve yükseklik", "Üçgenin yardımcı elemanları ve kenarortay inşası."),
+    "sayilar-ve-nicelikler-2": ("oran, denk oran, birim oran, doğru ve ters orantı, yüzdeler", "Oranları karşılaştırma, doğru ve ters orantıyı ayırt etme, doğru orantı ve yüzde problemleri."),
+    "donusum": ("doğruya göre yansıma, simetri, orta dikme ve açıortay inşası",
+                "Yansıma, simetri doğrusu, pergelle orta dikme ve açıortay." ),
+    "istatistiksel-arastirma-sureci": ("sürekli veri, araştırma soruları ve örneklem, nokta ve çizgi grafikleri, merkez ve yayılım ölçüleri, verilerde hata ve yanlılık",
+                                    "Veri toplama planı, grafik okuma, ortalama, ortanca, tepe değer, açıklık, ortalama mutlak sapma ve yanıltıcı grafikler."),
+    "geometrik-nicelikler-1": ("eş küp yapılarının farklı yönlerden görünüşleri",
+                              "Ön, üst ve yan görünüşler, gizli küpler ve sütun yükseklikleri."),
+    "sayilar-ve-nicelikler": ("tam sayılar, rasyonel sayılar, mutlak değer ve devirli ondalık gösterimler",
+                            "İşaret, sayı doğrusu, sıfıra uzaklık ve devirli sayıları kesre çevirme."),
     "uzay-cagi": ("roket ve uydular, teleskop modeli, uzay kirliliği, yıldızların yaşam döngüsü ve galaksiler",
                   "Roket ve uydular, teleskop, uzay kirliliği, yıldızlar ve galaksiler."),
     "kuvvet-ve-enerji": ("fiziksel anlamda iş, kinetik ve potansiyel enerji, enerji dönüşümü ve enerjinin korunumu",
@@ -3517,7 +3935,12 @@ def ders_units() -> list[tuple[dict, dict]]:
 
 def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
     """Tek video. Özet ve VideoObject yalnız ünite sayfasında (detailed) yer alır; /ders/ listesinde yinelenmez."""
-    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]} · Öğrenme {"çıktıları" if "," in video["outcome"] else "çıktısı"} {video["outcome"]}'
+    meta = f'{video["questions"]} yazılı sorusu · {video["duration"][0]}'
+    if outcome := video.get("outcome"):
+        meta += f' · Öğrenme {"çıktıları" if "," in outcome else "çıktısı"} {outcome}'
+    worksheet = ""
+    if video.get("worksheet"):
+        worksheet = f'<p><a href="/assets/ders/yazili/{video["code"]}.pdf">Yazılı provası ve cevap anahtarı (PDF)</a></p>'
     extra = ""
     if detailed:
         schema = {
@@ -3543,7 +3966,7 @@ def ders_video_card(section: dict, video: dict, detailed: bool) -> str:
             <{level}>{esc(video['title'])}</{level}>
             {howto_embed(video, DERS_PATH)}
             <p class="yt-note">Oynat düğmesine bastığınızda video YouTube’dan yüklenir. <a href="/gizlilik/">Gizlilik</a></p>{extra}
-            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>
+            <p class="ders-meta">Konu anlatımı + {esc(meta)}</p>{worksheet}
           </article>"""
 
 
@@ -3595,8 +4018,8 @@ def ders_unit_body(section: dict, unit: dict) -> str:
     <main id="main" class="guide-main">
       <nav class="guide-breadcrumb" aria-label="Sayfa yolu"><a href="/">AliKa</a><span>›</span><a href="/{DERS_PATH}/">Konu anlatımı</a></nav>
       <header class="guide-index-hero">
-        <p class="eyebrow">{esc(section['title'])} · {index + 1}. Ünite</p>
-        <h1>{esc(ders_unit_name(unit))}: 7. sınıf Fen Bilimleri konu anlatımı</h1>
+        <p class="eyebrow">{esc(section['title'])} · {esc(unit['title'].split(': ', 1)[0])}</p>
+        <h1>{esc(ders_unit_name(unit))}: {esc(section["title"])} konu anlatımı</h1>
         <p>Bu ünitede {esc(DERS_UNIT_COPY[unit['key']][0])} anlatılıyor. {len(unit['videos'])} videoda toplam {questions} yazılı sorusu adım adım çözülüyor.</p>
       </header>
       <section class="howto-group ders-unit">{videos}
@@ -3922,6 +4345,7 @@ def content_page(lang: str, c: dict, catalog: dict) -> str:
               </div>
               <img src="/assets/brand/alika-logo.png" width="104" height="104" alt="AliKa">
             </header>
+            {lesson_help(lang)}
             <div class="content-book-stats" aria-label="{esc(c['content_body'])}">
               <span><strong>{country_count}</strong>{esc(book_labels[2])}</span>
               <span><strong>{grade_count}</strong>{esc(book_labels[3])}</span>
@@ -4090,6 +4514,7 @@ def build() -> None:
     DIST.mkdir(parents=True)
 
     shutil.copytree(PUBLIC, DIST / "assets")
+    shutil.copytree(ROOT / "kilavuz", DIST / "kilavuz")
     shutil.copy2(SRC / "styles" / "site.css", DIST / "assets" / "site.css")
     shutil.copy2(SRC / "scripts" / "site.js", DIST / "assets" / "site.js")
     shutil.copy2(ROOT / "CNAME", DIST / "CNAME")
@@ -4195,8 +4620,8 @@ def build() -> None:
         DIST / DERS_PATH / "index.html",
         guide_document(
             locales,
-            "Konu Anlatımı Videoları: 7. Sınıf Fen Bilimleri",
-            "7. sınıf Fen Bilimleri konu anlatımı videoları: uzay, kuvvet ve enerji, vücut sistemleri, ışık ve mercekler; her konuda çözümlü yazılı soruları.",
+            "Konu Anlatımı Videoları: 7. Sınıf Fen Bilimleri ve Matematik",
+            "7. sınıf Fen Bilimleri ve Matematik konu anlatımı videoları, yazılı soruları ve çözümleri.",
             ders_url,
             ders_body(),
             schema_type="WebPage",
@@ -4214,8 +4639,8 @@ def build() -> None:
             DIST / ders_unit_href(section, unit).strip("/") / "index.html",
             guide_document(
                 locales,
-                f"7. Sınıf Fen: {name} Konu Anlatımı",
-                f"7. sınıf Fen Bilimleri {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
+                f"{section['title']}: {name} Konu Anlatımı",
+                f"{section['title']} {name} konu anlatımı videoları ve yazılı soru çözümü. {DERS_UNIT_COPY[unit['key']][1]}",
                 unit_url,
                 ders_unit_body(section, unit),
                 schema_type="WebPage",
@@ -4258,6 +4683,22 @@ def build() -> None:
             updated=ABOUT_UPDATED,
             short_brand=True,
             extra_schemas=tuple(about_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
+        ),
+    )
+    # İngilizce "What is AliKa?": aynı olgular, İngilizce asistanlar ve aramalar için.
+    about_en_url = f"{BASE_URL}/{ABOUT_EN_PATH}/"
+    write_page(
+        DIST / ABOUT_EN_PATH / "index.html",
+        guide_document(
+            locales,
+            ABOUT_EN_TITLE,
+            ABOUT_EN_DESCRIPTION,
+            about_en_url,
+            about_en_body(microsoft_store_url("en", "site_what_is_alika_en"), play_store_url("en", "site_what_is_alika_en", "what_is_alika")),
+            "en",
+            schema_type="WebPage",
+            updated=ABOUT_EN_UPDATED,
+            extra_schemas=tuple(about_en_schemas([profile["url"] for profile in SOCIAL_PROFILES])),
         ),
     )
     # llms.txt (https://llmstxt.org): kısa ürün özeti ve önemli sayfalar, kök dizinde.
@@ -4303,7 +4744,9 @@ def build() -> None:
     urls.extend(f"{BASE_URL}/{GUIDE_BASE}/{guide['slug']}/" for guide in PUBLISHED_GUIDES)
     urls.append(school_url)
     urls.append(about_url)
+    urls.append(about_en_url)
     urls.append(howto_url)
+    urls.append(f"{BASE_URL}/kilavuz/")
     urls.append(ders_url)
     urls.append(activity_url)
     urls.extend(f"{BASE_URL}{ders_unit_href(section, unit)}" for section, unit in ders_units())
@@ -4316,7 +4759,9 @@ def build() -> None:
     lastmod.update({f"{BASE_URL}/{ja_guide['path']}/": ja_guide["updated"][0] for ja_guide in JA_GUIDES})
     lastmod[guide_index_url] = max(guide.get("updated", GUIDE_UPDATED)[0] for guide in PUBLISHED_GUIDES)
     lastmod[about_url] = ABOUT_UPDATED[0]
+    lastmod[about_en_url] = ABOUT_EN_UPDATED[0]
     lastmod[howto_url] = HOWTO_UPDATED[0]
+    lastmod[f"{BASE_URL}/kilavuz/"] = "2026-12-17"
     lastmod[ders_url] = DERS_UPDATED[0]
     lastmod[activity_url] = ACTIVITY_UPDATED[0]
     lastmod.update({f"{BASE_URL}{ders_unit_href(section, unit)}": DERS_UPDATED[0] for section, unit in ders_units()})

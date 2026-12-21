@@ -124,7 +124,6 @@ export interface HomeCopy {
     lead: string;
     steps: TitleBody[];
     videos: string;
-    channel: string;
     firstSetup: string;
     usage: string;
     /* Videolar Türkçe; diğer dillerde bunu söyleyen kısa not. */
@@ -152,6 +151,16 @@ export interface HomeCopy {
   guides?: { title: string; lead: string; all: string; items: { href: string; title: string; body: string }[] };
   /* whatsapp / whatsappChannel: yalnız WhatsApp Business destek hattı ve duyuru kanalı olan dilde (tr); bağlantı metinleri. */
   contact: { eyebrow: string; title: string; lead: string; copy: string; copied: string; whatsapp?: string; whatsappChannel?: string };
+  /* Öne çıkan sosyal medya (sağ alttaki sabit düğmeler + #sosyal bölümü). Yalnız WhatsApp hattı olan dilde (tr). */
+  spotlight?: {
+    dockLabel: string;
+    eyebrow: string;
+    title: string;
+    whatsapp: { title: string; body: string; chat: string; channel: string; dock: string };
+    instagram: { title: string; body: string; cta: string };
+    youtube: { title: string; body: string; cta: string; dock: string };
+    others: string;
+  };
   footer: {
     tagline: string;
     product: string;

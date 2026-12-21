@@ -117,6 +117,7 @@ function fallback(lang, copy, storeUrl, playUrl) {
     p(copy.cta.pitch),
     p(copy.intro.lead.join('')),
     p(copy.seo.pricing),
+    ...(lang === 'tr' ? [link('/kilavuz/', 'AliKa görsel kullanım kılavuzu')] : []),
     `<a href="${esc(storeUrl)}">Microsoft Store</a>`,
     `<a href="${esc(playUrl)}">Google Play</a>`,
     p(copy.cta.trustLine),

@@ -193,7 +193,6 @@ const ko: HomeCopy = {
       { title: '한 주를 이야기하기', body: '리포트는 사용량과 학습을 나란히 보여 줍니다. 협상 대신 대화.' },
     ],
     videos: '동영상',
-    channel: 'YouTube 채널 ↗',
     firstSetup: '첫 설정',
     usage: '사용법',
     videoNote: '동영상은 현재 튀르키예어로만 제공됩니다. 단계는 모든 언어에서 같습니다.',

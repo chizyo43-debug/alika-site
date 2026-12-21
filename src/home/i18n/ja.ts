@@ -193,7 +193,6 @@ const ja: HomeCopy = {
       { title: '1週間をふり返る', body: 'レポートは使用状況と学習を並べて見せます。交渉ではなく対話を。' },
     ],
     videos: '動画',
-    channel: 'YouTubeチャンネル ↗',
     firstSetup: '初回セットアップ',
     usage: '使い方',
     videoNote: '動画は現在トルコ語のみです。手順はどの言語でも同じです。',
