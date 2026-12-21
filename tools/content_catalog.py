@@ -43,6 +43,10 @@ SUBJECT_TITLES = {
 GAME_SLUGS = ("word-wheel", "name-city")
 GAME_LANGS = ("tr", "en", "de", "es", "fr", "pt", "ru", "ja", "ko")
 GAME_PATH = re.compile(r"^games/(?P<slug>[a-z0-9-]+)/dist/(?P<lang>[a-z]{2})/(?P<band>[a-z]+)\.alika-game$")
+PRIMARY_MIN_WINDOWS = "1.2.25"
+PRIMARY_MIN_ANDROID = "0.3.21"
+PRIMARY_NARRATION = "narration"
+PRIMARY_LESSON_KINDS = ("yas", "bilsem")
 # Uygulama sürüm gereksinimleri (içerik deposu README'si): AMI/şekil ve LGS deneme Android 0.3.11 /
 # Windows 1.2.12 ister; ilkokul visualChoice v3 kartlarını yayımlanmış Android sürümü henüz çizemez.
 REQUIREMENTS = {
@@ -50,7 +54,11 @@ REQUIREMENTS = {
     "lgs": {"windows": "1.2.12", "android": "0.3.11"},
     # İki öbekli TYMM kodları ve lgsSet Windows 1.2.15'te; Android'de 0.3.19'dan beri (10 Aralık 2026'da cihazda denendi).
     "lgsPrep": {"windows": "1.2.15", "android": "0.3.19"},
-    "primary": {"windows": "1.2.12", "android": None},
+    # İlkokul yaş paketleri (yaş seçimi, sesli 6+, ilkokul soru süzgeci) gelince yükseltildi: eski Windows ≥1.2.12
+    # yaş kuralı bilmeden bütün ``primary`` girdilerini indiriyordu (istek 05 yanıtı). Sürümler, ilkokul süzgeci
+    # düzeltmesini (istek 09: ilkokulda 5+ sınıf dışlanır, kütüphane kartı yaşa göre) taşıyan mağaza sürümleridir;
+    # YAYIN GÜNÜ incelemesi biten gerçek sürüm numarasıyla doğrulanmalı.
+    "primary": {"windows": PRIMARY_MIN_WINDOWS, "android": PRIMARY_MIN_ANDROID},
     "games": {"windows": "1.2.12", "android_tv": "in-app"},
 }
 FIXED_ZIP_TIME = (2026, 9, 1, 0, 0, 0)
@@ -181,7 +189,15 @@ def _katalog_packages(content_root: Path, data_output: Path) -> list[dict]:
 
 
 def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
-    """İlkokul görsel etkinlik paketleri: dilden bağımsız, Question/Note sözleşmesi dışında."""
+    """İlkokul ``primary`` girdileri (içerik deposu KATALOG.json ``ilkokul``):
+
+    - ``gorsel-etkinlikler``: dilden bağımsız görsel etkinlik paketi (Question/Note sözleşmesi dışında).
+    - ``yas``: yaş paketleri (6+, 7+, 8+, 9+; her yaşta altı beceri alanı, 6+'da dört ilk okuma paketi).
+    - ``bilsem``: BİLSEM tarzı düşünme soruları (6–9 yaş tek paket; uygulama soruları yaşa göre süzer).
+    - ``narration``: yaş paketinin anlatım sesi ZIP'i (narration-assets.json + MP3). Uygulama ders paketi gibi
+      içe aktarmaz; aynı yaş kuralıyla ayrı plandan kurar (Windows/Android ``narration_plan``).
+    Uygulamalar ``age_min <= primary_age <= age_max`` ile seçer (shared/primary_age_table.json; 9 = 9 ve üstü).
+    """
     katalog = json.loads((content_root / "KATALOG.json").read_text(encoding="utf-8"))
     rows: list[dict] = []
     for entry in katalog.get("ilkokul") or []:
@@ -189,17 +205,47 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
         rel = Path(entry["yol"])
         if _sha256(source) != entry["sha256"]:
             raise ValueError(f"İlkokul paketi hash'i KATALOG.json ile eşleşmiyor: {rel}")
-        parsed = _read_package(source)
-        if parsed["questions"] != entry["soru"]:
-            raise ValueError(f"İlkokul paketi soru sayısı KATALOG.json ile eşleşmiyor: {rel}")
-        _copy(source, data_output / rel)
         age_min, age_max = entry["yas"]
-        rows.append({
+        common = {
             "package_id": entry["paketId"],
             "kind": entry["tur"],
             "age_min": age_min,
             "age_max": age_max,
+        }
+        if entry["tur"] == PRIMARY_NARRATION:
+            with zipfile.ZipFile(source) as archive:
+                assets = json.loads(archive.read("narration-assets.json").decode("utf-8")).get("assets") or []
+            if len(assets) != entry["dosya"]:
+                raise ValueError(f"Anlatım sesi dosya sayısı KATALOG.json ile eşleşmiyor: {rel}")
+            _copy(source, data_output / rel)
+            rows.append({
+                **common,
+                "language": "tr",
+                "filename": rel.name,
+                "download_url": f"/icerik/veri/{rel.as_posix()}",
+                "sha256": entry["sha256"],
+                "size_bytes": source.stat().st_size,
+                "files": len(assets),
+                "human_reviewed": False,
+            })
+            continue
+        parsed = _read_package(source)
+        if parsed["questions"] != entry["soru"]:
+            raise ValueError(f"İlkokul paketi soru sayısı KATALOG.json ile eşleşmiyor: {rel}")
+        if entry["tur"] != "gorsel-etkinlikler":
+            _copy(source, data_output / rel)
+        public, bundle = ({"_source": source} if entry["tur"] == "gorsel-etkinlikler" else {}), {}
+        if entry["tur"] in PRIMARY_LESSON_KINDS:
+            public = {"grade": entry.get("sinif"), "subject": entry.get("ders"), "title": entry.get("baslik"),
+                      "notes": parsed["notes"]}
+            # Demet manifesti (_write_bundle) için: BİLSEM'in yaş sınıfı yok, paket satırındaki grade yazılır.
+            bundle = {"grade": parsed["pack"].get("grade"), "license": parsed["pack"].get("license"),
+                      "country": "Türkiye", "country_code": "TR", "subject_slug": f"ilkokul-{entry['tur']}",
+                      "source_path": data_output / rel}
+        rows.append({
+            **common,
             "language": entry["lang"],
+            **public,
             "filename": rel.name,
             "download_url": f"/icerik/veri/{rel.as_posix()}",
             "sha256": entry["sha256"],
@@ -208,8 +254,178 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
             "review_status": entry["reviewStatus"],
             "human_reviewed": False,
             "child_tested": False,
+            **({"_bundle": bundle} if bundle else {}),
         })
+    # The source validators keep the language-neutral visual contract separate.
+    # Publish a single collection with a common audio fallback for AliKa 0.3.21.
+    visuals = [r for r in rows if r["kind"] == "gorsel-etkinlikler"]
+    tests = [r for r in rows if r["kind"] == "bilsem"]
+    if len(visuals) != 1 or len(tests) != 1:
+        raise ValueError("Bir görsel kaynak ve bir BİLSEM kaynağı bekleniyor")
+    visual, test = visuals[0], tests[0]
+    path = test["_bundle"]["source_path"]
+    blocks = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    other = [json.loads(line) for line in visual["_source"].read_text(encoding="utf-8").splitlines() if line.strip()]
+    header, icons = blocks[0], other[0]
+    if any(q["type"] != "question" or not q.get("visualChoice") or q.get("grade") for q in other[1:]):
+        raise ValueError("Ortak görsel etkinlik biçimi değişti")
+    if len(other) != 601 or test["questions"] != 200:
+        raise ValueError("BİLSEM soru sayısını inceleyin")
+    for key, value in icons["labels"].items():
+        if header["labels"].setdefault(key, value) != value:
+            raise ValueError("Görsel etiket çakışması")
+    sound = next(r for r in rows if r["kind"] == PRIMARY_NARRATION and r["package_id"] == test["package_id"])
+    with zipfile.ZipFile(data_output / "ilkokul/ses" / sound["filename"]) as archive:
+        if "ilk-bilsem.sessiz" not in {a["assetId"] for a in json.loads(archive.read("narration-assets.json"))["assets"]}:
+            raise ValueError("BİLSEM ortak ses dosyası eksik")
+    # Apply reviewed device-specific edits only to the matching source revision.
+    import base64
+    patch = json.loads(Path(__file__).with_name("bilsem_200.json").read_text(encoding="utf-8"))
+    fixes = patch["items"]
+    if len(fixes) != 44 or len(patch["audio"]) != 3:
+        raise ValueError("BİLSEM X3 düzeltme sayısı değişti")
+    for question in blocks[1:]:
+        if question.get("id") not in fixes:
+            continue
+        edit = fixes.pop(question["id"])
+        digest = hashlib.sha256(json.dumps(question, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        if edit["source"] != digest or set(edit["fields"]) - {"question", "explanation", "figure", "choiceFigures"}:
+            raise ValueError("BİLSEM X3 kaynak değişikliği " + question["id"])
+        question.update(edit["fields"])
+        for key in ("reviewedContentSha256", "reviewDecisionSha256", "reviewMode", "reviewDeclaration", "contentHash"):
+            question.pop(key, None)
+        question.update(humanReviewed=False, reviewStatus="pending")
+    if fixes:
+        raise ValueError("Eksik BİLSEM kaynak sorusu")
+    audio_path = data_output / "ilkokul/ses" / sound["filename"]
+    with zipfile.ZipFile(audio_path) as zin:
+        files = {name: zin.read(name) for name in zin.namelist()}
+    manifest = json.loads(files["narration-assets.json"])
+    for asset in manifest["assets"]:
+        fix = patch["audio"].pop(asset["assetId"], None)
+        if fix:
+            content = base64.b64decode(fix["data"], validate=True)
+            files[asset["path"]] = content
+            asset.update(sha256=hashlib.sha256(content).hexdigest(), durationMs=fix["ms"])
+    if patch["audio"]:
+        raise ValueError("BİLSEM ses eşleşmesi eksik")
+    additions = json.loads(Path(__file__).with_name("bilsem_audio250.json").read_text(encoding="utf-8"))
+    if len(additions) != 250:
+        raise ValueError("BILSEM 250")
+    for asset in additions:
+        content = base64.b64decode(asset.pop("data"), validate=True)
+        if asset["path"] in files or hashlib.sha256(content).hexdigest() != asset["sha256"]:
+            raise ValueError(asset["assetId"])
+        files[asset["path"]] = content
+        manifest["assets"].append(asset)
+    sound["files"] = len(manifest["assets"])
+    files["narration-assets.json"] = json.dumps(manifest, ensure_ascii=False).encode()
+    with zipfile.ZipFile(audio_path, "w") as zout:
+        for name, content in files.items():
+            zout.writestr(zipfile.ZipInfo(name), content)
+    sound.update(size_bytes=audio_path.stat().st_size, sha256=_sha256(audio_path))
+    key = "tr-ilk-bilsem-gorsel-n001"
+    shared = dict(noteId=key, noteKey=key, topicKey="ilk-bilsem-gorsel",
+                  subtopicKey="ilk-bilsem-gorsel-ortak", unitKey="ilk-bilsem",
+                  subject=header["subject"])
+    blocks.insert(1, dict(type="note", id=key, **shared, title="Şekilleri karşılaştır",
+                          topic="Görsel düşünme", ageBand=[6, 10], lang="tr",
+                          body="Önce örneğe bak. Şekillerin rengini, yerini ve yönünü incele. "
+                               "Ne değişti? Aynı kuralı diğer şekle uygula. Sonra kurala uyan kartı seç.",
+                          visualRequirement="none", reviewStatus="pending", humanReviewed=False))
+    header["noteCount"] = header["counts"]["notes"] = 9
+    test["notes"] = 9
+    edits = json.loads(Path(__file__).with_name("bilsem_visual_edits.json").read_text(encoding="utf-8"))
+    if len(edits) != 102:
+        raise ValueError("X3 görsel düzeltme sayısı değişti")
+    for item in other[1:]:
+        if item["id"] in edits:
+            change = edits.pop(item["id"])
+            digest = hashlib.sha256(json.dumps(item, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+            if change["source"] != digest or set(change["fields"]) - {"visualChoice", "answerValue", "semanticCase", "distractorWhy"}:
+                raise ValueError("X3 incelemesini yenileyin " + item["id"])
+            item.update(change["fields"])
+        item.update(shared, grade=0)
+        item.pop("hints", None)
+        item.pop("contentHash", None)
+        item["narration"] = {"stem": "ilk-bilsem.sessiz", "required": False}
+        blocks.append(item)
+    if edits or len({item["id"] for item in blocks}) != len(blocks):
+        raise ValueError("BİLSEM kimlik çakışması")
+    for field in ("reviewedContentSha256", "reviewDecisionSha256", "provenance", "reviewMode", "reviewDeclaration"):
+        header.pop(field, None)
+    replacements = json.loads(Path(__file__).with_name("bilsem_visual300.json").read_text(encoding="utf-8"))
+    if len(replacements) != 300:
+        raise ValueError("300 görsel bekleniyor")
+    for idx, item in enumerate(blocks):
+        if item["id"] in replacements:
+            if not item.get("visualChoice"):
+                raise ValueError(item["id"])
+            blocks[idx] = replacements.pop(item["id"])
+    if replacements:
+        raise ValueError("Görsel kaynak değişti")
+    extra_path = Path(__file__).with_name("bilsem_extra200.json")
+    extra = json.loads(extra_path.read_text(encoding="utf-8"))
+    if len(extra) != 200 or any(sum(q["grade"] == g for q in extra) != 50 for g in range(1,5)):
+        raise ValueError("BİLSEM ek soru dağılımı")
+    labels = json.loads(Path(__file__).with_name("bilsem_extra_labels.json").read_text(encoding="utf-8"))
+    if header["labels"].keys() & labels.keys():
+        raise ValueError("BİLSEM etiket çakışması")
+    header["labels"].update(labels)
+    for q in extra:
+        if len(set(q["choices"])) != 4 or not 0 <= q["correct"] < 4 or len(q["figure"]["elements"]) > 40:
+            raise ValueError(q["id"])
+    blocks.extend(extra)
+    if len({q["id"] for q in blocks}) != len(blocks):
+        raise ValueError("BİLSEM tekrar")
+    header.update(version=8, title="BİLSEM tarzı sorular ve görsel etkinlikler (6–9 yaş)",
+                  questionCount=1000, reviewStatus="pending", humanReviewed=False, publishReady=False)
+    header["counts"]["questions"] = 1000
+    header["visualActivityCount"] = 600
+    verification = json.loads(Path(__file__).with_name("bilsem_release.json").read_text(encoding="utf-8"))
+    if (hashlib.sha256(json.dumps(blocks, ensure_ascii=False).encode()).hexdigest() != verification["raw"]
+            or _sha256(audio_path) != verification["audio"] or len(blocks) != len(verification["fields"])):
+        raise ValueError("BİLSEM içeriği veya sesleri değişti. İnceleme kaydını yenileyin.")
+    for record, fields in zip(blocks, verification["fields"]):
+        record.update(fields)
+    path.write_bytes("".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in blocks).encode())
+    test.update(questions=1000, title=header["title"], size_bytes=path.stat().st_size,
+                sha256=_sha256(path), review_status=header["reviewStatus"])
+    rows.remove(visual)
     return rows
+
+
+def _primary_age_bundles(primary: list[dict], bundle_output: Path) -> list[dict]:
+    """Sitede elle indirme için yaş başına sınıf ZIP'i (yaş paketleri) ve BİLSEM ZIP'i.
+
+    Uygulamalar bunları okumaz (kurulum ``primary`` girdilerini tek tek indirir); yalnız içerik sayfası kullanır.
+    Anlatım sesi ZIP'leri demete girmez: uygulama kurulumu sesleri yaşa göre ayrıca indirir.
+    """
+    groups: dict[str, list[dict]] = defaultdict(list)
+    for row in primary:
+        if row["kind"] == "yas":
+            groups[f"{row['age_min']}-yas" + ("-ingilizce" if row["age_min"] != 6 and row["filename"].endswith("-ing.jsonl") else "")].append(row)
+        elif row["kind"] == "bilsem":
+            groups["bilsem"].append(row)
+    bundles = []
+    for key, rows in sorted(groups.items(), key=lambda item: (item[0] == "bilsem", item[0])):
+        bundle_rows = [{**row, **row["_bundle"], "review_status": row["review_status"],
+                        "human_reviewed": False} for row in sorted(rows, key=lambda r: r["filename"])]
+        bundle = _write_bundle(bundle_output / f"turkiye-ilkokul-{key}.zip", bundle_rows)
+        bundles.append({
+            "kind": "bilsem" if key == "bilsem" else "yas",
+            "age_min": min(row["age_min"] for row in rows),
+            "age_max": max(row["age_max"] for row in rows),
+            "package_count": len(rows),
+            "notes": sum(row["notes"] for row in rows),
+            "questions": sum(row["questions"] for row in rows),
+            "packages": [{key: row[key] for key in ("package_id", "title", "subject", "questions", "notes")}
+                         for row in rows],
+            **bundle,
+        })
+    for row in primary:
+        row.pop("_bundle", None)
+    return bundles
 
 
 def _games(content_root: Path, output: Path) -> list[dict]:
@@ -416,6 +632,8 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
         lgs_prep = {"title": "LGS 2028 hazırlık", "grade": 7, **lgs_prep}
     prep_rows = [row for row in packages if row["kind"] in LGS_PREP_FOLDERS.values()]
     primary = _primary_packages(content_root, data_output)
+    primary_bundles = _primary_age_bundles(primary, bundle_output)
+    primary_lessons = [row for row in primary if row["kind"] != PRIMARY_NARRATION]
     games = _games(content_root, output)
 
     catalog = {
@@ -428,6 +646,8 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
         "lgs": lgs_section,
         "lgs_prep": lgs_prep,
         "primary": primary,
+        # Yalnız içerik sayfası okur (elle indirme demetleri); uygulamalar ``primary`` girdilerini kullanır.
+        "primary_bundles": primary_bundles,
         "games": games,
         "totals": {
             "countries": len({row["country_slug"] for row in grades}),
@@ -440,8 +660,9 @@ def build_content_catalog(content_root: Path, dist: Path) -> dict:
             "lgsQuestions": lgs_section["questions"],
             "lgsPrepPackages": len(prep_rows),
             "lgsPrepQuestions": sum(row["questions"] for row in prep_rows),
-            "primaryPackages": len(primary),
-            "primaryQuestions": sum(row["questions"] for row in primary),
+            "primaryPackages": len(primary_lessons),
+            "primaryQuestions": sum(row["questions"] for row in primary_lessons),
+            "primaryNarrationPackages": len(primary) - len(primary_lessons),
             "games": len(games),
             "gamePackages": sum(len(game["packages"]) for game in games),
         },

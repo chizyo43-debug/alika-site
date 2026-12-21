@@ -98,7 +98,7 @@ CONTENT_SECTION_LABELS = {
         "prep_exam_download": "Deneme paketini indir",
         "prep_units_download": "Ünite setlerini indir",
         "prep_note": "AliKa Windows 1.2.15 ya da Android 0.3.19 ve sonrası gerekir. Ünite setleri deneme paketinin takvimiyle açılır, ikisini birlikte kurun. LGS sorusu değildir.",
-        "primary_title": "İlkokul görsel etkinlikleri",
+        "primary_title": "İlkokul paketleri",
         "primary_body": "Renkli şekil kartlarıyla {} görsel soru: benzerlik, «Sıradaki ne?», «Farklı olanı bul» ve «Tabloyu tamamla». Okuma gerektirmez.",
         "primary_note": "Ön sürüm: çocuklarla deneme henüz yapılmadı. AliKa Windows 1.2.12 ve Android 0.3.12 ya da sonraki sürümlerini gerektirir.",
         "primary_download": "Etkinlik paketini indir",
@@ -400,6 +400,30 @@ CONTENT_SECTION_LABELS = {
         "word-wheel": ("낱말 돌림판", "힌트로 숨은 낱말을 찾아보세요. 연령대별로 따로 준비된 버전."),
         "name-city": ("이름·도시·동물", "익숙한 낱말 게임을 공유 화면에서. 연령대별로 따로 준비된 버전."),
     },
+}
+# İlkokul yaş paketleri ve BİLSEM (Türkçe içerik; yalnız Türkçe içerik sayfasında). 9 = 9 yaş ve üstü
+# (uygulamanın shared/primary_age_table.json'u). {windows}/{android}: katalogdaki requirements.primary.
+PRIMARY_TOP_AGE = 9
+PRIMARY_TR_LABELS = {
+    "intro": ("Kurulumda İlkokul seçeneğini ve çocuğun yaşını seçin. Paket ekleme adımında indirmeyi başlatın. "
+              "AliKa seçtiğiniz yaşın derslerini, görsel etkinlikleri içeren BİLSEM paketini ve sesleri indirir. "
+              "Aşağıdaki dosyalar elle kurulum içindir. Uygulamadan indirdiğiniz paketleri tekrar eklemeyin."),
+    "note": ("Sorular MEB ilkokul öğretim programına (Türkiye Yüzyılı Maarif Modeli) dayanır. Yapay zekâyla üretildi "
+             "ve yapay zekâ incelemesinden geçti (ilk paketler bağımsız bir incelemeden, ikinci paketler ayrı bir "
+             "denetim oturumundan); öğretmen incelemesi yapılmadı. Yaş yerleşimi çocuklarla "
+             "denenmedi. AliKa Windows {windows} ya da Android {android} ve sonrası gerekir."),
+    "age_one": "{} yaş",
+    "age_top": "{} yaş ve üstü",
+    "age_title": "{} paket · {} konu anlatımı · {} soru",
+    "age_body": "Altı beceri alanı; sorular yaşın okuma ve sayı sınırlarına göre yazıldı.",
+    "age_body_voice": ("Okumayı yeni söken çocuk için sorular ve açıklamalar sesli okunur; harf gruplarına göre dört "
+                       "ilk okuma paketi vardır. Sesler uygulama kurulumunda yaşa göre ayrıca iner."),
+    "age_download": "{} paketlerini indir",
+    "bilsem_age": "{}–{} yaş",
+    "bilsem_title": "BİLSEM · 200 soru ve 600 görsel etkinlik",
+    "bilsem_body": ("Her yaşta 600 ortak görsel etkinlik ve 50 yaşa uygun düşünme sorusu sunulur. "
+                    "Bu alıştırmalar resmî BİLSEM soruları değildir. Sonuçlar tanı amacıyla kullanılamaz."),
+    "bilsem_download": "BİLSEM paketini indir",
 }
 LANGUAGE_NATIVE_NAMES = {
     "tr": "Türkçe", "en": "English", "de": "Deutsch", "es": "Español", "fr": "Français",
@@ -4222,9 +4246,48 @@ def content_library(catalog: dict, lang: str) -> str:
             <h3>{esc(section['primary_body'].format(format_count(row['questions'], lang)))}</h3>
             <p>{esc(section['primary_note'])}</p></div>
           <a class="button direct-download" href="{esc(row['download_url'])}" download="{esc(row['filename'])}">{esc(section['primary_download'])}</a>
-        </article>""" for row in catalog.get("primary", []))
+        </article>""" for row in catalog.get("primary", []) if row.get("kind") == "gorsel-etkinlikler")
+    # İlkokul yaş paketleri ve BİLSEM Türkçedir: yalnız Türkçe içerik sayfasında, yaş başına indirme demetiyle.
+    if lang == "tr":
+        primary_rows = catalog.get("primary", [])
+        age_cards = []
+        for bundle in catalog.get("primary_bundles", []):
+            if bundle["kind"] == "bilsem":
+                rows = [row for row in primary_rows if row.get("kind") == "bilsem"]
+                age = PRIMARY_TR_LABELS["bilsem_age"].format(bundle["age_min"], bundle["age_max"])
+                title, body, button = (PRIMARY_TR_LABELS["bilsem_title"], PRIMARY_TR_LABELS["bilsem_body"],
+                                       PRIMARY_TR_LABELS["bilsem_download"])
+            else:
+                english = bundle["download_url"].endswith("-ingilizce.zip")
+                rows = [row for row in primary_rows if row.get("kind") == "yas" and row["age_min"] == bundle["age_min"]
+                        and (row["age_min"] == 6 or row["filename"].endswith("-ing.jsonl") == english)]
+                age = PRIMARY_TR_LABELS["age_top" if bundle["age_min"] == PRIMARY_TOP_AGE else "age_one"].format(bundle["age_min"])
+                title = PRIMARY_TR_LABELS["age_title"].format(len(rows), format_count(bundle["notes"], lang),
+                                                               format_count(bundle["questions"], lang))
+                body = PRIMARY_TR_LABELS["age_body_voice" if bundle["age_min"] == 6 else "age_body"]
+                if bundle["age_min"] == 6:
+                    body = "Dört ilk okuma paketi ve 50 sesli İngilizce etkinliği dahildir. Uygulamada 6+ seçilince sesler de indirilir."
+                if english:
+                    age += " · İngilizce"
+                    body = "İngilizce soru ve sesleri uygulamadaki yaş seçiminize göre indirilir."
+                elif bundle["age_min"] > 6:
+                    age += " · Türkçe"
+                button = PRIMARY_TR_LABELS["age_download"].format(age)
+            age_cards.append(f"""
+        <article class="grade-download-card">
+          <div><small>{esc(age)}</small>
+            <h3>{esc(title)}</h3>
+            <p>{esc(body)}</p></div>
+          <a class="button direct-download" href="{esc(bundle['download_url'])}" download="{esc(download_name(bundle))}" data-direct-download>{esc(button)}</a>
+        </article>
+        {content_package_list(rows, lang, section['packages'].format(len(rows)))}""")
+        if age_cards:
+            primary_cards = (f"""
+        <p>{esc(PRIMARY_TR_LABELS['intro'])}</p>
+        <p class="honesty-note">{esc(PRIMARY_TR_LABELS['note'].format(**catalog['requirements']['primary']))}</p>"""
+                             + "".join(age_cards) + primary_cards)
     # Örnek sorular sayfası yalnız Türkçedir.
-    primary_samples = f'<p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
+    primary_samples = f'<p><a class="text-link" href="/ilkokul/">Yaşa göre soru çözün ve sesleri dinleyin →</a></p><p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
     primary_section = f"""
       <section class="content-extra-section" id="ilkokul" aria-labelledby="content-primary-title">
         <div class="content-extra-heading">
@@ -4451,6 +4514,14 @@ def build() -> None:
     DIST.mkdir(parents=True)
 
     shutil.copytree(PUBLIC, DIST / "assets")
+    demo = ROOT / "ilkokul-onizleme"
+    target = DIST / "ilkokul"
+    target.mkdir(exist_ok=True)
+    shutil.copyfile(demo / "OFL.txt", target / "OFL.txt")
+    sample = (demo / "index.html").read_text(encoding="utf-8")
+    sample = sample.replace("{{PLAY}}", esc(play_store_url("tr", "site_ilkokul_tr", "guide")))
+    sample = sample.replace("{{STORE}}", esc(microsoft_store_url("tr", "site_ilkokul_tr")))
+    (target / "index.html").write_text(sample, encoding="utf-8")
     shutil.copytree(ROOT / "kilavuz", DIST / "kilavuz")
     shutil.copy2(SRC / "styles" / "site.css", DIST / "assets" / "site.css")
     shutil.copy2(SRC / "scripts" / "site.js", DIST / "assets" / "site.js")
