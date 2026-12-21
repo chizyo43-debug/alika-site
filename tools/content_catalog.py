@@ -381,10 +381,26 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
     blocks.extend(extra)
     if len({q["id"] for q in blocks}) != len(blocks):
         raise ValueError("BİLSEM tekrar")
-    header.update(version=8, title="BİLSEM tarzı sorular ve görsel etkinlikler (6–9 yaş)",
+    header.update(version=9, title="BİLSEM tarzı sorular ve görsel etkinlikler (6–9 yaş)",
                   questionCount=1000, reviewStatus="pending", humanReviewed=False, publishReady=False)
     header["counts"]["questions"] = 1000
     header["visualActivityCount"] = 600
+    # ChildLibraryActivity passes the note topic to the exact-match quiz filter.
+    topics = {row["id"]: row["topic"] for row in blocks if row["type"] == "note"}
+    counts = {}
+    for row in blocks:
+        if row["type"] != "question":
+            continue
+        target = topics[row["noteId"]]
+        if row["topic"] != target:
+            if "activityTopic" in row:
+                raise ValueError("BİLSEM alt konusu zaten tanımlı")
+            row["activityTopic"] = row["topic"]
+            row["topic"] = target
+        counts[target] = counts.get(target, 0) + 1
+    expected = {f"Düşünme oyunları ({age}+ yaş)": 100 for age in range(6, 10)}
+    if counts != {**expected, "Görsel düşünme": 600}:
+        raise ValueError("BİLSEM konu dağılımı değişti")
     verification = json.loads(Path(__file__).with_name("bilsem_release.json").read_text(encoding="utf-8"))
     if (hashlib.sha256(json.dumps(blocks, ensure_ascii=False).encode()).hexdigest() != verification["raw"]
             or _sha256(audio_path) != verification["audio"] or len(blocks) != len(verification["fields"])):
