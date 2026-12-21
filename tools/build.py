@@ -402,10 +402,9 @@ CONTENT_SECTION_LABELS = {
 # (uygulamanın shared/primary_age_table.json'u). {windows}/{android}: katalogdaki requirements.primary.
 PRIMARY_TOP_AGE = 9
 PRIMARY_TR_LABELS = {
-    "intro": ("6–9 yaş için her yaşta altı beceri alanı: Sayı ve İşlem, Şekil ve Uzay, Dikkat ve Veri, Mantık ve "
-              "Örüntü, Dil ve Okuma, Hayat ve Doğa; alan başına kısa konu anlatımı ve 50 soruluk paketler (7, 8 ve 9 yaşta "
-              "alan başına iki paket). Kurulumda «İlkokul» ve "
-              "çocuğun yaşı seçilince AliKa bu yaşın paketlerini kendisi indirir; aşağıdaki demetler elle eklemek içindir."),
+    "intro": ("Kurulumda İlkokul seçeneğini ve çocuğun yaşını seçin. Paket ekleme adımında indirmeyi başlatın. "
+              "AliKa seçtiğiniz yaşın derslerini, görsel etkinlikleri içeren BİLSEM paketini ve sesleri indirir. "
+              "Aşağıdaki dosyalar elle kurulum içindir. Uygulamadan indirdiğiniz paketleri tekrar eklemeyin."),
     "note": ("Sorular MEB ilkokul öğretim programına (Türkiye Yüzyılı Maarif Modeli) dayanır. Yapay zekâyla üretildi "
              "ve yapay zekâ incelemesinden geçti (ilk paketler bağımsız bir incelemeden, ikinci paketler ayrı bir "
              "denetim oturumundan); öğretmen incelemesi yapılmadı. Yaş yerleşimi çocuklarla "
@@ -418,10 +417,9 @@ PRIMARY_TR_LABELS = {
                        "ilk okuma paketi vardır. Sesler uygulama kurulumunda yaşa göre ayrıca iner."),
     "age_download": "{} paketlerini indir",
     "bilsem_age": "{}–{} yaş",
-    "bilsem_title": "BİLSEM tarzı düşünme soruları",
-    "bilsem_body": ("Şekillerle 200 düşünme sorusu: dizi, tablo, benzetme, farklı olanı bulma, simetri ve küpler. "
-                    "AliKa çocuğun yaşına uyan 50 soruyu açar. BİLSEM tanılama sorusu değildir, MEB ile bağlantısı "
-                    "yoktur; sonuçlar tanı değildir."),
+    "bilsem_title": "BİLSEM · 200 soru ve 600 görsel etkinlik",
+    "bilsem_body": ("Her yaşta 600 ortak görsel etkinlik ve 50 yaşa uygun düşünme sorusu sunulur. "
+                    "Bu alıştırmalar resmî BİLSEM soruları değildir. Sonuçlar tanı amacıyla kullanılamaz."),
     "bilsem_download": "BİLSEM paketini indir",
 }
 LANGUAGE_NATIVE_NAMES = {
@@ -3837,12 +3835,20 @@ def content_library(catalog: dict, lang: str) -> str:
                 title, body, button = (PRIMARY_TR_LABELS["bilsem_title"], PRIMARY_TR_LABELS["bilsem_body"],
                                        PRIMARY_TR_LABELS["bilsem_download"])
             else:
-                rows = [row for row in primary_rows if row.get("kind") == "yas" and row["age_min"] == bundle["age_min"]]
+                english = bundle["download_url"].endswith("-ingilizce.zip")
+                rows = [row for row in primary_rows if row.get("kind") == "yas" and row["age_min"] == bundle["age_min"]
+                        and (row["age_min"] == 6 or row["filename"].endswith("-ing.jsonl") == english)]
                 age = PRIMARY_TR_LABELS["age_top" if bundle["age_min"] == PRIMARY_TOP_AGE else "age_one"].format(bundle["age_min"])
                 title = PRIMARY_TR_LABELS["age_title"].format(len(rows), format_count(bundle["notes"], lang),
                                                                format_count(bundle["questions"], lang))
-                has_voice = any(row.get("kind") == "narration" and row["age_min"] == bundle["age_min"] for row in primary_rows)
-                body = PRIMARY_TR_LABELS["age_body_voice" if has_voice else "age_body"]
+                body = PRIMARY_TR_LABELS["age_body_voice" if bundle["age_min"] == 6 else "age_body"]
+                if bundle["age_min"] == 6:
+                    body = "Dört ilk okuma paketi ve 50 sesli İngilizce etkinliği dahildir. Uygulamada 6+ seçilince sesler de indirilir."
+                if english:
+                    age += " · İngilizce"
+                    body = "İngilizce soru ve sesleri uygulamadaki yaş seçiminize göre indirilir."
+                elif bundle["age_min"] > 6:
+                    age += " · Türkçe"
                 button = PRIMARY_TR_LABELS["age_download"].format(age)
             age_cards.append(f"""
         <article class="grade-download-card">

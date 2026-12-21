@@ -612,11 +612,10 @@ def main() -> None:
             "lgsPackages": 6,
             "lgsPrepPackages": 12,
             "lgsPrepQuestions": 777,
-            # İlkokul: 1 görsel etkinlik paketi + 46 yaş paketi (6+ 10; 7+–9+ 12'şer: alan başına iki paket) + BİLSEM
-            # (600 + 2.299 + 200 soru); 6+ yaş paketlerinin 10 anlatım sesi ZIP'i ayrı sayılır.
-            "primaryPackages": 48,
-            "primaryQuestions": 3099,
-            "primaryNarrationPackages": 10,
+            # 56 yaş paketi ve görselleri içeren BİLSEM
+            "primaryPackages": 58,
+            "primaryQuestions": 3799,
+            "primaryNarrationPackages": 21,
             "games": 2,
             "gamePackages": 72,
         }
@@ -706,16 +705,28 @@ def main() -> None:
         # İlkokul elle indirme demetleri: yaş başına (6, 7, 8, 9) + BİLSEM.
         primary_bundles = catalog.get("primary_bundles") or []
         if sorted((row.get("kind"), row.get("age_min")) for row in primary_bundles) != [
-            ("bilsem", 6), ("yas", 6), ("yas", 7), ("yas", 8), ("yas", 9)
+            ("bilsem", 6), ("yas", 6), ("yas", 7), ("yas", 7), ("yas", 8), ("yas", 8), ("yas", 9), ("yas", 9)
         ]:
             errors.append(f"Primary bundles must be ages 6–9 and BİLSEM: {[(r.get('kind'), r.get('age_min')) for r in primary_bundles]}")
         bundles += [("Primary", row) for row in primary_bundles]
-        # Anlatım sesi girdileri yalnız 6 yaşa ve bir yaş paketine bağlı olmalı (uygulama narration_plan).
-        primary_ids = {row.get("package_id") for row in catalog.get("primary", []) if row.get("kind") == "yas"}
-        for row in catalog.get("primary", []):
-            if row.get("kind") == "narration" and (row.get("package_id") not in primary_ids
-                                                   or (row.get("age_min"), row.get("age_max")) != (6, 6)):
-                errors.append(f"Narration entry must belong to a 6-year package: {row.get('filename')}")
+        primary_rows = catalog.get("primary", [])
+        if any(row["kind"] == "gorsel-etkinlikler" for row in primary_rows) or [row["questions"] for row in primary_rows if row["kind"] == "bilsem"] != [1000]:
+            errors.append("Expected one BİLSEM collection of 1000 questions")
+        def audio_key(row):
+            return row["package_id"], row["age_min"], row["age_max"]
+        targets = {audio_key(row) for row in primary_rows if row["kind"] == "bilsem" or
+                   (row["kind"] == "yas" and (row["filename"].endswith("-ing.jsonl") or
+                    (row["age_min"] == 6 and row["filename"] != "ilk-y6-noktalama.jsonl")))}
+        audio = [audio_key(row) for row in primary_rows if row["kind"] == "narration"]
+        if len(audio) != 21 or set(audio) != targets:
+            errors.append("Missing or mismatched narration package")
+        six = [b for b in primary_bundles if b["kind"] == "yas" and b["age_min"] == 6]
+        if len(six) != 1 or six[0]["questions"] != 849 or "tr-ilk-y6-ing" not in {p["package_id"] for p in six[0]["packages"]}:
+            errors.append("6+ English must be included in the combined bundle")
+        for age in (7, 8, 9):
+            urls = {row["download_url"] for row in primary_bundles if row["age_min"] == age}
+            if urls != {f"/icerik/paketler/turkiye-ilkokul-{age}-yas{ext}.zip" for ext in ("", "-ingilizce")}:
+                errors.append(f"Missing language bundle for {age}")
         for label, row in bundles:
             target = served_file(row, f"{label} bundle")
             if target is None:
