@@ -2784,6 +2784,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Örnek uzayı, eşit olasılıklı olayları ve tümleyeni kartlarla keşfediyor, deneysel ve teorik olasılığı karşılaştırıyoruz.",
             },
+            {
+                "code": "m7-t30",
+                "title": "Eşit olasılık",
+                "youtube": "7IwpIDYXIqM",
+                "duration": ("4:36", "PT4M36S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.7.2",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Çark, zar, renkli toplar ve kartlarla eşit olasılığı hesaplıyor, ortak çıktıları belirleyip ayrık olan ve olmayan olayları karşılaştırıyoruz.",
+            },
         )},
     )},
 )
@@ -3857,7 +3868,7 @@ def howto_body() -> str:
 
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
-    "veriden-olasiliga": ("örnek uzay, eşit olasılık ve tümleyen", "Olayların olasılıklarını hesaplama, deneysel ve teorik olasılığı karşılaştırma."),
+    "veriden-olasiliga": ("örnek uzay, eşit olasılık, tümleyen ve ayrık olaylar", "Olayların olasılıklarını hesaplama, deneysel ve teorik olasılığı karşılaştırma, eşit olasılık ve ortak çıktıları inceleme."),
     "geometrik-sekiller": ("üçgende kenarortay, açıortay ve yükseklik", "Üçgenin yardımcı elemanları ve kenarortay inşası."),
     "sayilar-ve-nicelikler-2": ("oran, denk oran, birim oran, doğru ve ters orantı, yüzdeler", "Oranları karşılaştırma, doğru ve ters orantıyı ayırt etme, doğru orantı ve yüzde problemleri."),
     "donusum": ("doğruya göre yansıma, simetri, orta dikme ve açıortay inşası",
