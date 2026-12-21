@@ -1,6 +1,6 @@
 {
   "_note": "alika.tr/gelisim (diğer diller: /<dil>/changelog/) sayfasının verisi. Her kayıtta platform başına güncel aşama ve geçmiş; metinler 9 dilde. Bildirenin adı yazılmaz; güvenlik açıkları düzeltme yayınlanmadan anlatılmaz.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-21",
   "stages": ["bildirildi", "dogrulandi", "duzeltiliyor", "duzeltildi", "gonderildi", "incelemede", "yayinda"],
   "side_stages": ["tekrarlanamadi", "kismen"],
   "firebase": {
@@ -517,62 +517,372 @@
   },
   "items": [
     {
+      "id": "android-wifi-web",
+      "kind": "sorun",
+      "votes": true,
+      "platforms": {
+        "android": {
+          "stage": "duzeltildi"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-21",
+          "platform": "android",
+          "stage": "bildirildi"
+        },
+        {
+          "date": "2026-12-21",
+          "platform": "android",
+          "stage": "dogrulandi"
+        },
+        {
+          "date": "2026-12-21",
+          "platform": "android",
+          "stage": "duzeltildi"
+        }
+      ],
+      "text": {
+        "tr": {
+          "title": "Web filtresi açıkken Wi-Fi’ye yeniden bağlanınca internet kesiliyor",
+          "summary": "Bazı TECNO ve Infinix telefonlarda Wi-Fi simgesinde ünlem beliriyor ve internet kesiliyor. Düzeltme bir sonraki Android güncellemesinde gelecek."
+        },
+        "en": {
+          "title": "Internet access lost after reconnecting to Wi-Fi with the web filter on",
+          "summary": "On some TECNO and Infinix phones an exclamation mark appears on the Wi-Fi icon and internet access stops. The fix is due in the next Android update."
+        },
+        "de": {
+          "title": "Kein Internet nach erneuter WLAN-Verbindung bei aktivem Webfilter",
+          "summary": "Auf manchen TECNO- und Infinix-Geräten erscheint ein Ausrufezeichen am WLAN-Symbol und das Internet fällt aus. Die Korrektur folgt im nächsten Android-Update."
+        },
+        "es": {
+          "title": "Sin internet al reconectar el wifi con el filtro web activo",
+          "summary": "En algunos móviles TECNO e Infinix aparece una exclamación en el icono wifi y se corta internet. La solución llegará en la próxima actualización de Android."
+        },
+        "fr": {
+          "title": "Perte d’accès à Internet après reconnexion au Wi-Fi avec le filtre web actif",
+          "summary": "Sur certains téléphones TECNO et Infinix, un point d’exclamation apparaît sur l’icône Wi-Fi et Internet devient inaccessible. Le correctif arrivera dans la prochaine mise à jour Android."
+        },
+        "pt": {
+          "title": "Sem internet ao reconectar o Wi-Fi com o filtro web ativo",
+          "summary": "Em alguns celulares TECNO e Infinix aparece uma exclamação no ícone do Wi-Fi e a internet cai. A correção virá na próxima atualização do Android."
+        },
+        "ru": {
+          "title": "Интернет пропадает после переподключения к Wi-Fi при включённом веб-фильтре",
+          "summary": "На некоторых телефонах TECNO и Infinix на значке Wi-Fi появляется восклицательный знак и пропадает интернет. Исправление выйдет в следующем обновлении Android."
+        },
+        "ja": {
+          "title": "ウェブフィルター有効時に Wi-Fi に再接続するとインターネットが使えない",
+          "summary": "一部の TECNO と Infinix 端末では Wi-Fi に感嘆符が表示され通信できなくなります。次回の Android 版の更新で修正されます。"
+        },
+        "ko": {
+          "title": "웹 필터가 켜진 상태에서 Wi-Fi 재연결 시 인터넷 끊김",
+          "summary": "일부 TECNO 및 Infinix 기기에서 Wi-Fi 아이콘에 느낌표가 뜨고 인터넷이 끊깁니다. 다음 Android 업데이트에서 수정됩니다."
+        }
+      }
+    },
+    {
+      "id": "android-0-3-21",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {
+        "android": {
+          "stage": "yayinda",
+          "version": "0.3.21"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "platform": "android",
+          "stage": "yayinda"
+        }
+      ],
+      "text": {
+        "tr": {
+          "title": "Android 0.3.21",
+          "points": [
+            "Ebeveyn telefonunda izinler artık isteğe bağlı. Çocuk cihazında ayarlar PIN ile korunmaya devam ediyor.",
+            "Yanlış yanıtlanan sorular artık art arda gelmiyor. Web koruması kapalıyken otomatik VPN isteği çıkmıyor.",
+            "Yeni simge: kepli A.",
+            "Ebeveyn telefonundan ağ üzerinden ek süre verebilirsiniz; ek süre kilidi açmazsa nedeni görünür.",
+            "Bir uygulamaya günlük toplamdan uzun süre verildiyse ya da «Toplam süreden ayrı» işaretliyse, toplam bitince o uygulama kendi süresi kadar açık kalır.",
+            "İlkokul: yaş seçimi, 6 yaş için harfler, soruları sesli okuma.",
+            "Uyku saatinde PIN ile izin verilen uygulamanın sesi kesilmez."
+          ]
+        },
+        "en": {
+          "title": "Android 0.3.21",
+          "points": [
+            "Permissions are now optional on the parent’s phone. Settings on the child’s device remain PIN-protected.",
+            "Missed questions no longer repeat back to back. VPN requests no longer appear automatically when web protection is off.",
+            "New icon: the graduation-cap A.",
+            "Give extra time from the parent phone over the network; if it does not unlock, the reason is shown.",
+            "If an app has more time than the daily total, or \"Separate from total time\" is ticked, it stays open for its own time after the total ends.",
+            "Primary school: age selection, letters for age 6, questions read aloud.",
+            "At bedtime, an app allowed with the PIN keeps its sound."
+          ]
+        },
+        "de": {
+          "title": "Android 0.3.21",
+          "points": [
+            "Berechtigungen sind auf dem Elternhandy optional. Auf dem Kindergerät bleibt der PIN-Schutz für Einstellungen aktiv.",
+            "Falsch beantwortete Fragen wiederholen sich nicht direkt. Bei deaktiviertem Webschutz entfällt die automatische VPN-Anfrage.",
+            "Neues Symbol: das A mit Doktorhut.",
+            "Extrazeit vom Elternhandy über das Netzwerk geben; entsperrt sie nicht, wird der Grund angezeigt.",
+            "Hat eine App mehr Zeit als das Tagesgesamt oder ist „Getrennt von der Gesamtzeit“ markiert, bleibt sie nach dem Gesamt für ihre eigene Zeit offen.",
+            "Grundschule: Altersauswahl, Buchstaben für 6-Jährige, vorgelesene Fragen.",
+            "Zur Schlafenszeit behält eine per PIN erlaubte App ihren Ton."
+          ]
+        },
+        "es": {
+          "title": "Android 0.3.21",
+          "points": [
+            "Los permisos son opcionales en el teléfono del adulto. Los ajustes del dispositivo infantil siguen protegidos con PIN.",
+            "Las preguntas falladas no se repiten seguidas. Sin protección web ya no se solicita la VPN automáticamente.",
+            "Nuevo icono: la A con birrete.",
+            "Da tiempo extra desde el móvil del padre por la red; si no desbloquea, se muestra el motivo.",
+            "Si una app tiene más tiempo que el total diario, o está marcado «Separado del tiempo total», sigue abierta su propio tiempo al acabar el total.",
+            "Primaria: selección de edad, letras para 6 años, preguntas leídas en voz alta.",
+            "A la hora de dormir, una app permitida con PIN conserva el sonido."
+          ]
+        },
+        "fr": {
+          "title": "Android 0.3.21",
+          "points": [
+            "Les autorisations sont facultatives sur le téléphone du parent. Les réglages de l’enfant restent protégés par un code PIN.",
+            "Les questions ratées ne se répètent plus immédiatement. La demande automatique de VPN disparaît quand la protection web est désactivée.",
+            "Nouvelle icône : le A au mortier.",
+            "Donnez du temps en plus depuis le téléphone du parent via le réseau ; s'il ne déverrouille pas, la raison s'affiche.",
+            "Si une appli a plus de temps que le total quotidien, ou si « Séparé du temps total » est coché, elle reste ouverte pour son propre temps.",
+            "École primaire : choix de l'âge, lettres pour 6 ans, questions lues à voix haute.",
+            "Au coucher, une appli autorisée par PIN garde le son."
+          ]
+        },
+        "pt": {
+          "title": "Android 0.3.21",
+          "points": [
+            "As permissões são opcionais no celular dos pais. As configurações da criança continuam protegidas por PIN.",
+            "Perguntas erradas não se repetem em sequência. Com a proteção web desligada, a VPN não é mais solicitada automaticamente.",
+            "Novo ícone: o A com capelo.",
+            "Dê tempo extra pelo celular dos pais via rede; se não desbloquear, o motivo aparece.",
+            "Se um app tem mais tempo que o total diário, ou \"Separado do tempo total\" está marcado, ele fica aberto pelo próprio tempo após o total.",
+            "Ensino fundamental I: escolha da idade, letras para 6 anos, perguntas lidas em voz alta.",
+            "Na hora de dormir, um app liberado com PIN mantém o som."
+          ]
+        },
+        "ru": {
+          "title": "Android 0.3.21",
+          "points": [
+            "На телефоне родителя разрешения теперь необязательны. Настройки ребёнка по-прежнему защищены PIN-кодом.",
+            "Вопросы с неверным ответом не повторяются подряд. При выключенной веб-защите автоматический запрос VPN не появляется.",
+            "Новый значок: буква A в академической шапочке.",
+            "Дополнительное время можно дать с телефона родителя по сети; если блокировка не снята, видна причина.",
+            "Если у приложения больше времени, чем дневной лимит, или отмечено «Отдельно от общего времени», оно остаётся открытым своё время.",
+            "Начальная школа: выбор возраста, буквы для 6 лет, чтение вопросов вслух.",
+            "Во время сна приложение, разрешённое по PIN, не теряет звук."
+          ]
+        },
+        "ja": {
+          "title": "Android 0.3.21",
+          "points": [
+            "保護者のスマートフォンでは権限の付与が任意になりました。子どもの端末の設定は引き続き PIN で保護されます。",
+            "間違えた問題は連続して出題されません。ウェブ保護がオフのときは VPN の許可を自動で求めません。",
+            "新しいアイコン：角帽をかぶった A。",
+            "保護者のスマホからネットワーク経由で追加時間をあげられます。解除されないときは理由が表示されます。",
+            "アプリに1日の合計より長い時間がある場合、または「合計時間とは別」にチェックした場合、合計が終わってもそのアプリは自分の時間だけ使えます。",
+            "小学校：年齢の選択、6歳向けの文字、問題の読み上げ。",
+            "就寝時間に PIN で許可したアプリの音が消えません。"
+          ]
+        },
+        "ko": {
+          "title": "Android 0.3.21",
+          "points": [
+            "보호자 휴대전화의 권한은 선택 사항입니다. 자녀 기기의 설정은 계속 PIN으로 보호됩니다.",
+            "틀린 문제가 연속으로 나오지 않습니다. 웹 보호가 꺼져 있으면 VPN을 자동 요청하지 않습니다.",
+            "새 아이콘: 학사모를 쓴 A.",
+            "보호자 휴대폰에서 네트워크로 추가 시간을 줄 수 있습니다. 잠금이 풀리지 않으면 이유가 표시됩니다.",
+            "앱에 하루 전체 시간보다 긴 시간이 있거나 '총 시간과 별도'를 선택하면, 전체 시간이 끝나도 그 앱은 자기 시간만큼 열려 있습니다.",
+            "초등학교: 나이 선택, 6세용 글자, 문제 소리 내어 읽기.",
+            "취침 시간에 PIN으로 허용한 앱의 소리가 꺼지지 않습니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "windows-1-2-25",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {
+        "windows": {
+          "stage": "yayinda",
+          "version": "1.2.25"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "platform": "windows",
+          "stage": "yayinda"
+        }
+      ],
+      "text": {
+        "tr": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Yanlış yanıtlanan soruların art arda gelmesi önlendi.",
+            "Harita ve sayı doğrusu sorularında etiketler artık daha kolay okunuyor.",
+            "Birim küplerin sağ ve sol görünümleri düzeltildi.",
+            "Aile anahtarının korunması ve Windows hizmetinin oturum denetimi güçlendirildi."
+          ]
+        },
+        "en": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Questions you answer incorrectly no longer repeat back to back.",
+            "Labels on maps and number lines are easier to read.",
+            "We corrected the left and right views of unit cubes, improved protection for family keys and strengthened Windows session checks."
+          ]
+        },
+        "de": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Falsch beantwortete Fragen werden nicht mehr direkt hintereinander gestellt.",
+            "Beschriftungen auf Karten und Zahlenstrahlen sind besser lesbar.",
+            "Die linke und rechte Ansicht von Einheitswürfeln wurde korrigiert.",
+            "Der Schutz des Familienschlüssels und die Prüfung von Windows-Sitzungen wurden verbessert."
+          ]
+        },
+        "es": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Las preguntas que respondes mal ya no se repiten de forma consecutiva.",
+            "Las etiquetas se leen mejor en mapas y rectas numéricas.",
+            "Corregimos las vistas izquierda y derecha de los cubos unitarios y reforzamos la protección de la clave familiar y la verificación de las sesiones de Windows."
+          ]
+        },
+        "fr": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Les questions auxquelles vous répondez mal ne se répètent plus immédiatement.",
+            "Les repères sont plus lisibles sur les cartes et les droites graduées.",
+            "Les vues de gauche et de droite des cubes unités ont été corrigées.",
+            "La protection de la clé familiale et la vérification des sessions Windows ont été renforcées."
+          ]
+        },
+        "pt": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "As perguntas que você erra não se repetem mais em sequência.",
+            "Os rótulos nos mapas e nas retas numéricas estão mais legíveis.",
+            "Corrigimos as vistas esquerda e direita dos cubos unitários e reforçamos a proteção da chave da família e a verificação das sessões do Windows."
+          ]
+        },
+        "ru": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "Вопросы с неверными ответами больше не повторяются подряд.",
+            "Подписи на картах и координатных прямых стали разборчивее.",
+            "Исправлены виды единичных кубов слева и справа.",
+            "Усилена защита семейного ключа и улучшена проверка сеансов Windows."
+          ]
+        },
+        "ja": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "間違えた問題が連続して出題されないようにしました。",
+            "地図や数直線のラベルが見やすくなりました。",
+            "単位立方体を左右から見た図を修正し、ファミリーキーの保護と Windows セッションの確認を強化しました。"
+          ]
+        },
+        "ko": {
+          "title": "Windows 1.2.25",
+          "points": [
+            "틀린 문제가 연달아 나오지 않도록 개선했습니다.",
+            "지도와 수직선의 표시를 더 쉽게 알아볼 수 있습니다.",
+            "단위 정육면체의 왼쪽과 오른쪽에서 본 모습을 바로잡고 가족 키 보호와 Windows 세션 확인을 강화했습니다."
+          ]
+        }
+      }
+    },
+    {
       "id": "android-pil-izni",
       "kind": "sorun",
       "votes": true,
-      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
+      "platforms": {
+        "android": {
+          "stage": "yayinda",
+          "version": "0.3.21"
+        }
+      },
       "history": [
-        {"date": "2026-11-27", "platform": "android", "stage": "bildirildi"},
-        {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
-        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"},
-        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
-        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
+        {
+          "date": "2026-11-27",
+          "platform": "android",
+          "stage": "bildirildi"
+        },
+        {
+          "date": "2026-11-28",
+          "platform": "android",
+          "stage": "dogrulandi"
+        },
+        {
+          "date": "2026-11-28",
+          "platform": "android",
+          "stage": "duzeltildi"
+        },
+        {
+          "date": "2026-12-06",
+          "platform": "android",
+          "stage": "gonderildi"
+        },
+        {
+          "date": "2026-12-06",
+          "platform": "android",
+          "stage": "incelemede"
+        },
+        {
+          "date": "2026-12-15",
+          "platform": "android",
+          "stage": "yayinda"
+        }
       ],
       "text": {
         "tr": {
           "title": "Pil izni verildiği hâlde “Verilmedi” görünüyor",
-          "summary": "Bazı Android telefonlarda pil kısıtlaması kaldırıldığı hâlde izin ekranındaki “Pil optimizasyonu muafiyeti” satırı “Verilmedi” görünüyor ve kurulum bu adımda ilerlemiyor. Xiaomi, Redmi ve POCO için elle onay (“Ayarı yaptım”) 0.3.19 ile geldi; Android 16 yüklü bir Galaxy A55'te 0.3.19 ile yaptığımız denemede sorun çıkmadı. Sonraki sürümde pil, tam alarm ve kaldırma koruması adımları hiçbir telefonda kurulumu durdurmayacak.",
-          "meanwhile": "Ayarlar > Uygulamalar > AliKa > Pil bölümünde “Kısıtlanmamış”ı seçin, telefonu yeniden başlatın ve AliKa'yı yeniden açın. AliKa'yı Google Play'den 0.3.19'a güncelleyin; eski uygulamayı silmenize gerek yok."
+          "summary": "Pil izni, tam alarm ve kaldırma koruması adımları artık kurulumu durdurmuyor."
         },
         "en": {
           "title": "Battery permission shows “Not granted” even though it was given",
-          "summary": "On some Android phones the “Battery optimisation exemption” row on the permissions screen shows “Not granted” even after battery restrictions are removed, and setup does not move past this step. A manual confirmation (“I did it”) for Xiaomi, Redmi and POCO came with 0.3.19, and our test of 0.3.19 on a Galaxy A55 with Android 16 showed no problem. In the next version, the battery, exact alarm and uninstall protection steps will not stop setup on any phone.",
-          "meanwhile": "In Settings > Apps > AliKa > Battery, choose “Unrestricted”, restart the phone and open AliKa again. Update AliKa to 0.3.19 from Google Play; there is no need to uninstall the old app."
+          "summary": "Battery, exact alarm and uninstall protection steps no longer block setup."
         },
         "de": {
           "title": "Akku-Berechtigung zeigt „Nicht erteilt“, obwohl sie erteilt ist",
-          "summary": "Auf manchen Android-Handys zeigt die Zeile „Ausnahme von der Akkuoptimierung“ im Berechtigungsbildschirm „Nicht erteilt“, auch wenn die Akkubeschränkung aufgehoben ist, und die Einrichtung kommt hier nicht weiter. Eine manuelle Bestätigung („Erledigt“) für Xiaomi, Redmi und POCO kam mit 0.3.19; in unserem Test von 0.3.19 auf einem Galaxy A55 mit Android 16 trat kein Problem auf. In der nächsten Version halten die Schritte Akku, exakter Alarm und Deinstallationsschutz die Einrichtung auf keinem Handy mehr auf.",
-          "meanwhile": "Wählen Sie unter Einstellungen > Apps > AliKa > Akku „Uneingeschränkt“, starten Sie das Handy neu und öffnen Sie AliKa erneut. Aktualisieren Sie AliKa bei Google Play auf 0.3.19; die alte App müssen Sie nicht deinstallieren."
+          "summary": "Akku, exakte Alarme und Deinstallationsschutz blockieren die Einrichtung nicht mehr."
         },
         "es": {
           "title": "El permiso de batería aparece como «No concedido» aunque se dio",
-          "summary": "En algunos móviles Android, la fila «Exención de optimización de batería» de la pantalla de permisos aparece como «No concedido» aunque se quitó la restricción de batería, y la configuración no avanza de este paso. Con 0.3.19 llegó una confirmación manual («Ya lo hice») para Xiaomi, Redmi y POCO, y en nuestra prueba de 0.3.19 en un Galaxy A55 con Android 16 no hubo problemas. En la próxima versión, los pasos de batería, alarma exacta y protección contra desinstalación no detendrán la configuración en ningún móvil.",
-          "meanwhile": "En Ajustes > Aplicaciones > AliKa > Batería, elige «Sin restricciones», reinicia el móvil y vuelve a abrir AliKa. Actualiza AliKa a 0.3.19 desde Google Play; no hace falta desinstalar la app anterior."
+          "summary": "La batería, las alarmas exactas y la protección contra desinstalación ya no bloquean la configuración."
         },
         "fr": {
           "title": "L'autorisation batterie affiche « Non accordée » alors qu'elle est donnée",
-          "summary": "Sur certains téléphones Android, la ligne « Exemption d'optimisation de la batterie » de l'écran des autorisations affiche « Non accordée » même après la levée des restrictions de batterie, et la configuration ne dépasse pas cette étape. Une confirmation manuelle (« C'est fait ») pour Xiaomi, Redmi et POCO est arrivée avec 0.3.19, et notre test de 0.3.19 sur un Galaxy A55 sous Android 16 n'a montré aucun problème. Dans la prochaine version, les étapes batterie, alarme exacte et protection contre la désinstallation ne bloqueront plus la configuration sur aucun téléphone.",
-          "meanwhile": "Dans Paramètres > Applications > AliKa > Batterie, choisissez « Non restreinte », redémarrez le téléphone et rouvrez AliKa. Mettez AliKa à jour vers 0.3.19 depuis Google Play ; inutile de désinstaller l'ancienne application."
+          "summary": "La batterie, les alarmes exactes et la protection contre la désinstallation ne bloquent plus la configuration."
         },
         "pt": {
           "title": "A permissão de bateria aparece como “Não concedida” mesmo depois de dada",
-          "summary": "Em alguns celulares Android, a linha “Isenção de otimização de bateria” na tela de permissões aparece como “Não concedida” mesmo depois de removida a restrição de bateria, e a configuração não passa desta etapa. Uma confirmação manual (“Já fiz”) para Xiaomi, Redmi e POCO chegou com a 0.3.19, e no nosso teste da 0.3.19 em um Galaxy A55 com Android 16 não houve problema. Na próxima versão, as etapas de bateria, alarme exato e proteção contra desinstalação não vão travar a configuração em nenhum celular.",
-          "meanwhile": "Em Configurações > Apps > AliKa > Bateria, escolha “Sem restrições”, reinicie o celular e abra o AliKa de novo. Atualize o AliKa para a 0.3.19 pelo Google Play; não é preciso desinstalar o app antigo."
+          "summary": "Bateria, alarmes exatos e proteção contra desinstalação não impedem mais a configuração."
         },
         "ru": {
           "title": "Разрешение для батареи отображается как «Не предоставлено», хотя оно дано",
-          "summary": "На некоторых телефонах Android строка «Исключение из оптимизации батареи» на экране разрешений показывает «Не предоставлено», даже когда ограничения батареи сняты, и настройка не идёт дальше этого шага. В 0.3.19 появилось ручное подтверждение («Я сделал») для Xiaomi, Redmi и POCO; в нашей проверке 0.3.19 на Galaxy A55 с Android 16 проблем не было. В следующей версии шаги «Батарея», «Точный будильник» и «Защита от удаления» не будут останавливать настройку ни на одном телефоне.",
-          "meanwhile": "В разделе Настройки > Приложения > AliKa > Батарея выберите «Без ограничений», перезагрузите телефон и снова откройте AliKa. Обновите AliKa до 0.3.19 в Google Play; удалять старое приложение не нужно."
+          "summary": "Настройки батареи, точных будильников и защиты от удаления больше не блокируют установку."
         },
         "ja": {
           "title": "電池の許可を出しても「未許可」と表示される",
-          "summary": "一部のAndroidスマホでは、電池の制限を外しても許可画面の「電池の最適化の除外」が「未許可」のままで、セットアップがこの手順から進みません。Xiaomi・Redmi・POCO向けの手動確認（「設定しました」）は0.3.19で追加済みで、Android 16のGalaxy A55で0.3.19を試したところ問題はありませんでした。次のバージョンでは、電池・正確なアラーム・削除防止の手順で、どのスマホでもセットアップが止まらなくなります。",
-          "meanwhile": "設定 > アプリ > AliKa > 電池 で「制限なし」を選び、スマホを再起動してからAliKaを開き直してください。Google PlayでAliKaを0.3.19に更新してください。古いアプリを削除する必要はありません。"
+          "summary": "バッテリー、正確なアラーム、アンインストール防止の設定で初期設定が止まらなくなりました。"
         },
         "ko": {
           "title": "배터리 권한을 허용해도 '허용 안 됨'으로 표시됨",
-          "summary": "일부 Android 휴대폰에서 배터리 제한을 해제해도 권한 화면의 '배터리 최적화 예외' 항목이 '허용 안 됨'으로 표시되고 설정이 이 단계에서 넘어가지 않습니다. Xiaomi·Redmi·POCO용 수동 확인('설정했어요')은 0.3.19에 추가되었고, Android 16 Galaxy A55에서 0.3.19를 시험했을 때 문제가 없었습니다. 다음 버전에서는 배터리, 정확한 알람, 삭제 방지 단계 때문에 어떤 휴대폰에서도 설정이 멈추지 않습니다.",
-          "meanwhile": "설정 > 애플리케이션 > AliKa > 배터리에서 '제한 없음'을 선택하고 휴대폰을 다시 시작한 뒤 AliKa를 다시 여세요. Google Play에서 AliKa를 0.3.19로 업데이트하세요. 기존 앱을 삭제할 필요는 없습니다."
+          "summary": "배터리, 정확한 알람 및 삭제 방지 단계에서 초기 설정이 중단되지 않습니다."
         }
       }
     },
@@ -580,282 +890,75 @@
       "id": "android-go-ustte-gosterme",
       "kind": "sorun",
       "votes": true,
-      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
+      "platforms": {
+        "android": {
+          "stage": "yayinda",
+          "version": "0.3.21"
+        }
+      },
       "history": [
-        {"date": "2026-11-28", "platform": "android", "stage": "dogrulandi"},
-        {"date": "2026-11-28", "platform": "android", "stage": "duzeltildi"},
-        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
-        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
+        {
+          "date": "2026-11-28",
+          "platform": "android",
+          "stage": "dogrulandi"
+        },
+        {
+          "date": "2026-11-28",
+          "platform": "android",
+          "stage": "duzeltildi"
+        },
+        {
+          "date": "2026-12-06",
+          "platform": "android",
+          "stage": "gonderildi"
+        },
+        {
+          "date": "2026-12-06",
+          "platform": "android",
+          "stage": "incelemede"
+        },
+        {
+          "date": "2026-12-15",
+          "platform": "android",
+          "stage": "yayinda"
+        }
       ],
       "text": {
         "tr": {
           "title": "Android Go telefonlarda kurulum “Üstte gösterme” adımında kalıyor",
-          "summary": "Android Go sürümlü bazı telefonlar “Diğer uygulamaların üzerinde göster” iznini vermiyor; kurulum bu adımda kilitleniyordu. Sonraki sürümde bu adım ebeveyn onayıyla geçilebilecek, kilit ekranı için de Ayar Bekçisi uyarısı gösterilecek.",
-          "meanwhile": "Düzeltme yayına çıkana kadar bu telefonlarda kurulum tamamlanamayabilir. destek@alika.tr adresine yazarsanız düzeltme çıktığında size haber veririz."
+          "summary": "Android Go’da üstte gösterme izni yoksa ebeveyn onayıyla bu adımı geçebilirsiniz."
         },
         "en": {
           "title": "On Android Go phones, setup stops at the “Display over other apps” step",
-          "summary": "Some phones running Android Go do not grant the “Display over other apps” permission, so setup got stuck at this step. In the next version this step can be passed with the parent's approval, and the settings guard will show a warning for the lock screen.",
-          "meanwhile": "Until the fix is released, setup may not finish on these phones. Write to destek@alika.tr and we will let you know when the fix is out."
+          "summary": "On Android Go, parents can approve skipping the overlay step if the permission is unavailable."
         },
         "de": {
           "title": "Auf Android-Go-Handys bleibt die Einrichtung bei „Über anderen Apps einblenden“ stehen",
-          "summary": "Manche Handys mit Android Go erteilen die Berechtigung „Über anderen Apps einblenden“ nicht, daher blieb die Einrichtung bei diesem Schritt hängen. In der nächsten Version lässt sich der Schritt mit Zustimmung der Eltern überspringen, und der Einstellungswächter zeigt für den Sperrbildschirm einen Hinweis.",
-          "meanwhile": "Bis die Korrektur erscheint, lässt sich die Einrichtung auf diesen Handys eventuell nicht abschließen. Schreiben Sie an destek@alika.tr, dann melden wir uns, sobald sie verfügbar ist."
+          "summary": "Unter Android Go können Eltern das Überspringen der Overlay-Berechtigung erlauben, falls diese fehlt."
         },
         "es": {
           "title": "En móviles Android Go, la configuración se detiene en «Mostrar sobre otras apps»",
-          "summary": "Algunos móviles con Android Go no conceden el permiso «Mostrar sobre otras apps», así que la configuración se quedaba bloqueada en este paso. En la próxima versión este paso se podrá pasar con la aprobación de los padres, y el guardián de ajustes mostrará un aviso para la pantalla de bloqueo.",
-          "meanwhile": "Hasta que salga la corrección, puede que la configuración no termine en estos móviles. Escribe a destek@alika.tr y te avisaremos cuando esté disponible."
+          "summary": "En Android Go, si no se permite la superposición, los padres pueden autorizar omitir ese paso."
         },
         "fr": {
           "title": "Sur les téléphones Android Go, la configuration bloque à « Afficher par-dessus les autres applis »",
-          "summary": "Certains téléphones sous Android Go n'accordent pas l'autorisation « Afficher par-dessus les autres applis », et la configuration restait bloquée à cette étape. Dans la prochaine version, cette étape pourra être passée avec l'accord du parent, et le gardien des réglages affichera un avertissement pour l'écran de verrouillage.",
-          "meanwhile": "En attendant la correction, la configuration peut ne pas aboutir sur ces téléphones. Écrivez à destek@alika.tr et nous vous préviendrons dès sa sortie."
+          "summary": "Sous Android Go, les parents peuvent autoriser à passer l’étape de superposition si cette autorisation est indisponible."
         },
         "pt": {
           "title": "Em celulares Android Go, a configuração para em “Sobrepor a outros apps”",
-          "summary": "Alguns celulares com Android Go não concedem a permissão “Sobrepor a outros apps”, e a configuração travava nesta etapa. Na próxima versão, esta etapa poderá ser pulada com a aprovação do responsável, e o guardião de configurações mostrará um aviso para a tela de bloqueio.",
-          "meanwhile": "Até a correção sair, a configuração pode não terminar nesses celulares. Escreva para destek@alika.tr e avisaremos quando ela estiver disponível."
+          "summary": "No Android Go, os pais podem autorizar pular a etapa de sobreposição se a permissão estiver indisponível."
         },
         "ru": {
           "title": "На телефонах с Android Go настройка останавливается на шаге «Поверх других приложений»",
-          "summary": "Некоторые телефоны с Android Go не дают разрешение «Поверх других приложений», и настройка застревала на этом шаге. В следующей версии этот шаг можно будет пройти с согласия родителя, а страж настроек покажет предупреждение для экрана блокировки.",
-          "meanwhile": "Пока исправление не вышло, настройка на этих телефонах может не завершиться. Напишите на destek@alika.tr, и мы сообщим, когда оно появится."
+          "summary": "В Android Go с согласия родителя можно пропустить недоступное разрешение на показ поверх окон."
         },
         "ja": {
           "title": "Android Goのスマホで「他のアプリの上に重ねて表示」の手順から進まない",
-          "summary": "Android Goを搭載した一部のスマホは「他のアプリの上に重ねて表示」を許可できず、セットアップがこの手順で止まっていました。次のバージョンでは保護者の承認でこの手順を進められ、ロック画面について設定ガードが注意を表示します。",
-          "meanwhile": "修正が公開されるまで、これらのスマホではセットアップを完了できない場合があります。destek@alika.tr までご連絡いただければ、公開時にお知らせします。"
+          "summary": "Android Go で重ねて表示する権限が使えない場合は、保護者の承認でスキップできます。"
         },
         "ko": {
           "title": "Android Go 휴대폰에서 '다른 앱 위에 표시' 단계에서 설정이 멈춤",
-          "summary": "Android Go를 쓰는 일부 휴대폰은 '다른 앱 위에 표시' 권한을 허용하지 않아 설정이 이 단계에서 멈췄습니다. 다음 버전에서는 부모 승인으로 이 단계를 넘어갈 수 있고, 잠금 화면에 대해 설정 가드가 안내를 표시합니다.",
-          "meanwhile": "수정이 출시될 때까지 이 휴대폰에서는 설정을 마치지 못할 수 있습니다. destek@alika.tr로 연락 주시면 출시될 때 알려 드리겠습니다."
-        }
-      }
-    },
-    {
-      "id": "android-0-3-19",
-      "kind": "guncelleme",
-      "votes": false,
-      "platforms": {"android": {"stage": "yayinda", "version": "0.3.19"}},
-      "history": [
-        {"date": "2026-11-19", "platform": "android", "stage": "gonderildi"},
-        {"date": "2026-11-19", "platform": "android", "stage": "incelemede"},
-        {"date": "2026-11-28", "platform": "android", "stage": "yayinda"}
-      ],
-      "text": {
-        "tr": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Daha güçlü koruma: AliKa zorla durdurulsa ya da bellek temizlense de kendiliğinden geri gelir; kilit ve süreler korunur. Kurulumda yeni “Kendini yeniden başlatma” adımı var.",
-            "Ayar Bekçisi kapanırsa çocuk telefonu onarım ekranına geçer, ebeveyne uyarı gider.",
-            "Paylaşım saatleri: ortak telefonda çocuk modu yalnız seçtiğiniz gün ve saatlerde açılır.",
-            "Android TV'de yeni oyun Tarih Yolu; TV kilidi ve kumanda ekranları düzeldi.",
-            "Aile cihazları birbirini daha iyi bulur.",
-            "Xiaomi, Redmi ve POCO'da pil adımı için elle onay (“Ayarı yaptım”)."
-          ]
-        },
-        "en": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Stronger protection: if AliKa is force-stopped or memory is cleared, it comes back by itself; locks and time limits are kept. Setup has a new “Restart itself” step.",
-            "If the settings guard is turned off, the child phone shows a repair screen and the parent is alerted.",
-            "Sharing hours: on a shared phone, child mode runs only in the hours you pick.",
-            "New Android TV game History Road (questions in Turkish for now); TV lock and remote screens fixed.",
-            "Family devices find each other more reliably.",
-            "Manual confirmation (“I did it”) for the battery step on Xiaomi, Redmi and POCO."
-          ]
-        },
-        "de": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Stärkerer Schutz: Wird AliKa zwangsweise beendet oder der Speicher geleert, startet es von selbst neu; Sperren und Zeitlimits bleiben. Neuer Einrichtungsschritt „Selbst neu starten“.",
-            "Ist der Einstellungswächter aus, zeigt das Kinderhandy eine Reparaturseite und die Eltern werden gewarnt.",
-            "Teilzeiten: Auf einem geteilten Handy gilt der Kindermodus nur zu den gewählten Zeiten.",
-            "Neues Android-TV-Spiel Weg der Geschichte (Fragen vorerst auf Türkisch); TV-Sperre und Fernbedienung verbessert.",
-            "Familiengeräte finden sich zuverlässiger.",
-            "Manuelle Bestätigung („Erledigt“) für den Akku-Schritt bei Xiaomi, Redmi und POCO."
-          ]
-        },
-        "es": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Protección más fuerte: si AliKa se fuerza a detener o se libera la memoria, vuelve sola; los bloqueos y límites se mantienen. Nuevo paso «Reiniciarse sola».",
-            "Si se desactiva el guardián de ajustes, el móvil del niño muestra una pantalla de reparación y se avisa a los padres.",
-            "Horario de préstamo: en un móvil compartido, el modo infantil solo funciona en las horas elegidas.",
-            "Nuevo juego de Android TV, Camino de la Historia (preguntas en turco por ahora); bloqueo de TV y mando corregidos.",
-            "Los dispositivos de la familia se encuentran con más fiabilidad.",
-            "Confirmación manual («Ya lo hice») para el paso de batería en Xiaomi, Redmi y POCO."
-          ]
-        },
-        "fr": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Protection renforcée : si AliKa est arrêtée de force ou la mémoire vidée, elle revient seule ; verrous et limites sont conservés. Nouvelle étape « Redémarrage automatique ».",
-            "Si le gardien des réglages est coupé, le mobile de l'enfant affiche un écran de réparation et le parent est averti.",
-            "Horaires de prêt : sur un mobile partagé, le mode enfant ne s'active qu'aux heures choisies.",
-            "Nouveau jeu Android TV, Route de l'Histoire (questions en turc pour l'instant) ; verrou TV corrigé.",
-            "Les appareils de la famille se trouvent plus facilement.",
-            "Confirmation manuelle (« C'est fait ») pour l'étape batterie sur Xiaomi, Redmi et POCO."
-          ]
-        },
-        "pt": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Proteção mais forte: se o AliKa for forçado a parar ou a memória for limpa, ele volta sozinho; bloqueios e limites são mantidos. Novo passo “Reiniciar sozinho”.",
-            "Se o guardião de configurações for desligado, o celular da criança mostra uma tela de reparo e o responsável é avisado.",
-            "Horário de compartilhamento: em um celular compartilhado, o modo criança só funciona nas horas escolhidas.",
-            "Novo jogo no Android TV, Caminho da História (perguntas em turco por enquanto); bloqueio da TV e controle remoto corrigidos.",
-            "Os dispositivos da família se encontram com mais confiabilidade.",
-            "Confirmação manual (“Já fiz”) para a etapa de bateria em Xiaomi, Redmi e POCO."
-          ]
-        },
-        "ru": {
-          "title": "Android 0.3.19",
-          "points": [
-            "Надёжнее защита: если AliKa принудительно остановить или очистить память, она сама запускается снова; блокировки и лимиты сохраняются. Новый шаг настройки «Самостоятельный перезапуск».",
-            "Если страж настроек выключен, телефон ребёнка показывает экран восстановления, а родитель получает предупреждение.",
-            "Часы общего доступа: на общем телефоне детский режим работает только в выбранные часы.",
-            "Новая игра для Android TV «Путь истории» (вопросы пока на турецком); исправлены блокировка ТВ и пульт.",
-            "Семейные устройства надёжнее находят друг друга.",
-            "Ручное подтверждение («Я сделал») для шага «Батарея» на Xiaomi, Redmi и POCO."
-          ]
-        },
-        "ja": {
-          "title": "Android 0.3.19",
-          "points": [
-            "保護を強化：AliKa を強制停止したりメモリを解放したりしても自動で戻り、ロックと時間制限は保たれます。設定に「自動で再起動」の手順を追加しました。",
-            "設定ガードがオフになると、子どものスマホに修復画面が出て保護者に通知されます。",
-            "共有時間：家族で共有するスマホで、子どもモードを選んだ時間だけ有効にできます。",
-            "Android TV の新ゲーム「歴史の道」（問題は現在トルコ語のみ）。TV ロックとリモコン画面を修正しました。",
-            "家族の端末同士がより確実につながります。",
-            "Xiaomi・Redmi・POCOで電池の手順に手動確認（「設定しました」）を追加しました。"
-          ]
-        },
-        "ko": {
-          "title": "Android 0.3.19",
-          "points": [
-            "보호 강화: AliKa가 강제 종료되거나 메모리가 정리되어도 스스로 다시 시작되며, 잠금과 시간 제한은 유지됩니다. 설정에 '스스로 다시 시작' 단계가 추가되었습니다.",
-            "설정 가드가 꺼지면 아이 휴대폰에 복구 화면이 나타나고 부모에게 알림이 갑니다.",
-            "공유 시간: 함께 쓰는 휴대폰에서 아이 모드가 선택한 시간에만 켜집니다.",
-            "Android TV 새 게임 '역사의 길'(문제는 현재 터키어만 제공), TV 잠금과 리모컨 화면 수정.",
-            "가족 기기끼리 더 안정적으로 연결됩니다.",
-            "Xiaomi·Redmi·POCO에서 배터리 단계에 수동 확인('설정했어요')이 추가되었습니다."
-          ]
-        }
-      }
-    },
-    {
-      "id": "windows-1-2-22",
-      "kind": "guncelleme",
-      "votes": false,
-      "platforms": {"windows": {"stage": "yayinda", "version": "1.2.22"}},
-      "history": [
-        {"date": "2026-11-19", "platform": "windows", "stage": "gonderildi"},
-        {"date": "2026-11-19", "platform": "windows", "stage": "incelemede"},
-        {"date": "2026-11-28", "platform": "windows", "stage": "yayinda"}
-      ],
-      "text": {
-        "tr": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Aile ağı daha güvenilir: ağ sıfırlanınca eski kayıtlar her cihazdan silinir, yeniden eklenen cihaz hemen kabul edilir, cihazlar birbirini bulur.",
-            "Ebeveyn panelindeki Cihazlar kutusu canlı yenilenir; ebeveyn telefonu PC'de ve ortak ekranda adıyla görünür.",
-            "PC'den gönderilen kilit, kilit kaldırma ve ödevler çocuk telefonunda doğru uygulanır.",
-            "Ortak ekran kapatılıp açılınca oyun yeniden kurulur; ortak ekran açıkken maskot ve sayaç üstte kalmaz.",
-            "Gizli bir pencere artık tam ekran sayılıp sayacı engellemez.",
-            "Kütüphanede ülke kodu yerine ülke adı görünür; «Ölçekli değildir.» notu içeriğin dilinde yazılır."
-          ]
-        },
-        "en": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "A more reliable family network: resetting it removes old entries on every device, a re-added device is accepted at once, and devices find each other.",
-            "The Devices box in the parent panel refreshes live; the parent's phone shows by name on the PC and on the shared screen.",
-            "Lock, unlock and homework sent from the PC are applied correctly on the child's phone.",
-            "Closing and reopening the shared screen sets the game up again; the mascot and timer no longer stay on top of it.",
-            "A hidden window no longer counts as full screen and blocks the timer.",
-            "The Library shows country names instead of codes; the “Not to scale.” note appears in the content's language."
-          ]
-        },
-        "de": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Zuverlässigeres Familiennetz: Beim Zurücksetzen verschwinden alte Einträge auf allen Geräten, ein neu hinzugefügtes Gerät wird sofort angenommen und die Geräte finden sich.",
-            "Das Feld Geräte im Elternbereich aktualisiert sich live; das Elternhandy erscheint auf dem PC und dem gemeinsamen Bildschirm mit Namen.",
-            "Vom PC gesendete Sperren, Entsperrungen und Hausaufgaben werden auf dem Kinderhandy richtig angewendet.",
-            "Nach Schließen und Öffnen des gemeinsamen Bildschirms wird das Spiel neu eingerichtet; Maskottchen und Zähler bleiben nicht davor.",
-            "Ein verborgenes Fenster gilt nicht mehr als Vollbild und blockiert den Zähler nicht.",
-            "Die Bibliothek zeigt Ländernamen statt Codes; der Hinweis „Nicht maßstabsgetreu.“ erscheint in der Sprache des Inhalts."
-          ]
-        },
-        "es": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Red familiar más fiable: al restablecerla se borran las entradas antiguas en todos los dispositivos, un dispositivo añadido de nuevo se acepta al momento y los dispositivos se encuentran.",
-            "El cuadro Dispositivos del panel de padres se actualiza en vivo; el móvil del padre aparece con su nombre en el PC y en la pantalla compartida.",
-            "El bloqueo, el desbloqueo y los deberes enviados desde el PC se aplican bien en el móvil del niño.",
-            "Al cerrar y volver a abrir la pantalla compartida, el juego se prepara de nuevo; la mascota y el contador ya no quedan delante.",
-            "Una ventana oculta ya no cuenta como pantalla completa ni bloquea el contador.",
-            "La Biblioteca muestra nombres de países en vez de códigos; la nota «No está a escala.» aparece en el idioma del contenido."
-          ]
-        },
-        "fr": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Réseau familial plus fiable : la réinitialisation efface les anciennes entrées sur chaque appareil, un appareil rajouté est accepté aussitôt et les appareils se trouvent.",
-            "La zone Appareils du panneau parent se met à jour en direct ; le téléphone du parent apparaît par son nom sur le PC et l'écran partagé.",
-            "Verrouillage, déverrouillage et devoirs envoyés depuis le PC s'appliquent correctement sur le téléphone de l'enfant.",
-            "Fermer puis rouvrir l'écran partagé relance le jeu ; la mascotte et le compteur ne restent plus devant.",
-            "Une fenêtre masquée ne compte plus comme plein écran et ne bloque plus le compteur.",
-            "La Bibliothèque affiche le nom des pays au lieu des codes ; la mention « Pas à l'échelle. » est dans la langue du contenu."
-          ]
-        },
-        "pt": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Rede familiar mais confiável: ao redefini-la, os registros antigos somem de todos os dispositivos, um dispositivo adicionado de novo é aceito na hora e os dispositivos se encontram.",
-            "A caixa Dispositivos do painel dos pais atualiza ao vivo; o celular do responsável aparece com o nome no PC e na tela compartilhada.",
-            "Bloqueio, desbloqueio e lições enviados pelo PC são aplicados corretamente no celular da criança.",
-            "Fechar e reabrir a tela compartilhada prepara o jogo de novo; o mascote e o contador não ficam mais na frente.",
-            "Uma janela oculta não conta mais como tela cheia nem bloqueia o contador.",
-            "A Biblioteca mostra nomes de países em vez de códigos; a nota «Fora de escala.» aparece no idioma do conteúdo."
-          ]
-        },
-        "ru": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "Надёжнее семейная сеть: при сбросе старые записи удаляются на всех устройствах, повторно добавленное устройство принимается сразу, устройства находят друг друга.",
-            "Поле «Устройства» в родительской панели обновляется на лету; телефон родителя виден по имени на ПК и на общем экране.",
-            "Блокировка, разблокировка и задания с ПК правильно применяются на телефоне ребёнка.",
-            "После закрытия и повторного открытия общего экрана игра настраивается заново; талисман и таймер больше не остаются поверх.",
-            "Скрытое окно больше не считается полноэкранным и не блокирует таймер.",
-            "В библиотеке вместо кодов стран показаны названия; пометка «Не в масштабе.» пишется на языке материала."
-          ]
-        },
-        "ja": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "家族ネットワークがより確実に：リセットすると古い登録がすべての端末から消え、追加し直した端末はすぐ受け入れられ、端末同士が互いを見つけます。",
-            "保護者パネルの「デバイス」欄がその場で更新され、保護者のスマホが PC と共有画面に名前で表示されます。",
-            "PC から送ったロック・ロック解除・宿題が子どものスマホで正しく適用されます。",
-            "共有画面を閉じて開き直すとゲームが準備し直され、マスコットとタイマーが前面に残りません。",
-            "隠れたウィンドウが全画面と見なされてタイマーを妨げることはなくなりました。",
-            "ライブラリで国コードの代わりに国名を表示し、「縮尺どおりではありません。」の注記は教材の言語で表示されます。"
-          ]
-        },
-        "ko": {
-          "title": "Windows 1.2.22",
-          "points": [
-            "가족 네트워크가 더 안정적입니다: 초기화하면 모든 기기에서 이전 기록이 지워지고, 다시 추가한 기기는 바로 승인되며, 기기끼리 서로를 찾습니다.",
-            "부모 패널의 기기 상자가 실시간으로 새로 고쳐지고, 부모 휴대폰이 PC와 공유 화면에 이름으로 표시됩니다.",
-            "PC에서 보낸 잠금, 잠금 해제, 숙제가 아이 휴대폰에 올바르게 적용됩니다.",
-            "공유 화면을 닫았다가 다시 열면 게임이 새로 준비되고, 마스코트와 타이머가 앞에 남지 않습니다.",
-            "숨겨진 창은 더 이상 전체 화면으로 간주되어 타이머를 막지 않습니다.",
-            "라이브러리에 국가 코드 대신 국가 이름이 표시되고, '실제 비율과 다릅니다.' 안내는 콘텐츠 언어로 나옵니다."
-          ]
+          "summary": "Android Go에서 다른 앱 위에 표시 권한을 사용할 수 없으면 보호자 승인으로 건너뛸 수 있습니다."
         }
       }
     },
@@ -863,10 +966,28 @@
       "id": "windows-1-2-24",
       "kind": "guncelleme",
       "votes": false,
-      "platforms": {"windows": {"stage": "incelemede", "version": "1.2.24"}},
+      "platforms": {
+        "windows": {
+          "stage": "yayinda",
+          "version": "1.2.24"
+        }
+      },
       "history": [
-        {"date": "2026-12-06", "platform": "windows", "stage": "gonderildi"},
-        {"date": "2026-12-06", "platform": "windows", "stage": "incelemede"}
+        {
+          "date": "2026-12-06",
+          "platform": "windows",
+          "stage": "gonderildi"
+        },
+        {
+          "date": "2026-12-06",
+          "platform": "windows",
+          "stage": "incelemede"
+        },
+        {
+          "date": "2026-12-15",
+          "platform": "windows",
+          "stage": "yayinda"
+        }
       ],
       "text": {
         "tr": {
@@ -989,112 +1110,259 @@
       }
     },
     {
-      "id": "android-0-3-20",
+      "id": "android-0-3-19",
       "kind": "guncelleme",
       "votes": false,
-      "platforms": {"android": {"stage": "incelemede", "version": "0.3.20"}},
+      "platforms": {
+        "android": {
+          "stage": "yayinda",
+          "version": "0.3.19"
+        }
+      },
       "history": [
-        {"date": "2026-12-06", "platform": "android", "stage": "gonderildi"},
-        {"date": "2026-12-06", "platform": "android", "stage": "incelemede"}
+        {
+          "date": "2026-11-19",
+          "platform": "android",
+          "stage": "gonderildi"
+        },
+        {
+          "date": "2026-11-19",
+          "platform": "android",
+          "stage": "incelemede"
+        },
+        {
+          "date": "2026-11-28",
+          "platform": "android",
+          "stage": "yayinda"
+        }
       ],
       "text": {
         "tr": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Yeni simge: kepli A.",
-            "Ebeveyn telefonundan ağ üzerinden ek süre verebilirsiniz; ek süre kilidi açmazsa nedeni görünür.",
-            "Bir uygulamaya günlük toplamdan uzun süre verildiyse ya da «Toplam süreden ayrı» işaretliyse, toplam bitince o uygulama kendi süresi kadar açık kalır.",
-            "İlkokul: yaş seçimi, 6 yaş için harfler, soruları sesli okuma.",
-            "Uyku saatinde PIN ile izin verilen uygulamanın sesi kesilmez.",
-            "Kurulum her telefonda tamamlanır."
+            "Daha güçlü koruma: AliKa zorla durdurulsa ya da bellek temizlense de kendiliğinden geri gelir; kilit ve süreler korunur. Kurulumda yeni “Kendini yeniden başlatma” adımı var.",
+            "Ayar Bekçisi kapanırsa çocuk telefonu onarım ekranına geçer, ebeveyne uyarı gider.",
+            "Paylaşım saatleri: ortak telefonda çocuk modu yalnız seçtiğiniz gün ve saatlerde açılır.",
+            "Android TV'de yeni oyun Tarih Yolu; TV kilidi ve kumanda ekranları düzeldi.",
+            "Aile cihazları birbirini daha iyi bulur.",
+            "Xiaomi, Redmi ve POCO'da pil adımı için elle onay (“Ayarı yaptım”)."
           ]
         },
         "en": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "New icon: the graduation-cap A.",
-            "Give extra time from the parent phone over the network; if it does not unlock, the reason is shown.",
-            "If an app has more time than the daily total, or \"Separate from total time\" is ticked, it stays open for its own time after the total ends.",
-            "Primary school: age selection, letters for age 6, questions read aloud.",
-            "At bedtime, an app allowed with the PIN keeps its sound.",
-            "Setup completes on every phone."
+            "Stronger protection: if AliKa is force-stopped or memory is cleared, it comes back by itself; locks and time limits are kept. Setup has a new “Restart itself” step.",
+            "If the settings guard is turned off, the child phone shows a repair screen and the parent is alerted.",
+            "Sharing hours: on a shared phone, child mode runs only in the hours you pick.",
+            "New Android TV game History Road (questions in Turkish for now); TV lock and remote screens fixed.",
+            "Family devices find each other more reliably.",
+            "Manual confirmation (“I did it”) for the battery step on Xiaomi, Redmi and POCO."
           ]
         },
         "de": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Neues Symbol: das A mit Doktorhut.",
-            "Extrazeit vom Elternhandy über das Netzwerk geben; entsperrt sie nicht, wird der Grund angezeigt.",
-            "Hat eine App mehr Zeit als das Tagesgesamt oder ist „Getrennt von der Gesamtzeit“ markiert, bleibt sie nach dem Gesamt für ihre eigene Zeit offen.",
-            "Grundschule: Altersauswahl, Buchstaben für 6-Jährige, vorgelesene Fragen.",
-            "Zur Schlafenszeit behält eine per PIN erlaubte App ihren Ton.",
-            "Die Einrichtung klappt auf jedem Handy."
+            "Stärkerer Schutz: Wird AliKa zwangsweise beendet oder der Speicher geleert, startet es von selbst neu; Sperren und Zeitlimits bleiben. Neuer Einrichtungsschritt „Selbst neu starten“.",
+            "Ist der Einstellungswächter aus, zeigt das Kinderhandy eine Reparaturseite und die Eltern werden gewarnt.",
+            "Teilzeiten: Auf einem geteilten Handy gilt der Kindermodus nur zu den gewählten Zeiten.",
+            "Neues Android-TV-Spiel Weg der Geschichte (Fragen vorerst auf Türkisch); TV-Sperre und Fernbedienung verbessert.",
+            "Familiengeräte finden sich zuverlässiger.",
+            "Manuelle Bestätigung („Erledigt“) für den Akku-Schritt bei Xiaomi, Redmi und POCO."
           ]
         },
         "es": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Nuevo icono: la A con birrete.",
-            "Da tiempo extra desde el móvil del padre por la red; si no desbloquea, se muestra el motivo.",
-            "Si una app tiene más tiempo que el total diario, o está marcado «Separado del tiempo total», sigue abierta su propio tiempo al acabar el total.",
-            "Primaria: selección de edad, letras para 6 años, preguntas leídas en voz alta.",
-            "A la hora de dormir, una app permitida con PIN conserva el sonido.",
-            "La configuración termina en todos los móviles."
+            "Protección más fuerte: si AliKa se fuerza a detener o se libera la memoria, vuelve sola; los bloqueos y límites se mantienen. Nuevo paso «Reiniciarse sola».",
+            "Si se desactiva el guardián de ajustes, el móvil del niño muestra una pantalla de reparación y se avisa a los padres.",
+            "Horario de préstamo: en un móvil compartido, el modo infantil solo funciona en las horas elegidas.",
+            "Nuevo juego de Android TV, Camino de la Historia (preguntas en turco por ahora); bloqueo de TV y mando corregidos.",
+            "Los dispositivos de la familia se encuentran con más fiabilidad.",
+            "Confirmación manual («Ya lo hice») para el paso de batería en Xiaomi, Redmi y POCO."
           ]
         },
         "fr": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Nouvelle icône : le A au mortier.",
-            "Donnez du temps en plus depuis le téléphone du parent via le réseau ; s'il ne déverrouille pas, la raison s'affiche.",
-            "Si une appli a plus de temps que le total quotidien, ou si « Séparé du temps total » est coché, elle reste ouverte pour son propre temps.",
-            "École primaire : choix de l'âge, lettres pour 6 ans, questions lues à voix haute.",
-            "Au coucher, une appli autorisée par PIN garde le son.",
-            "L'installation aboutit sur chaque téléphone."
+            "Protection renforcée : si AliKa est arrêtée de force ou la mémoire vidée, elle revient seule ; verrous et limites sont conservés. Nouvelle étape « Redémarrage automatique ».",
+            "Si le gardien des réglages est coupé, le mobile de l'enfant affiche un écran de réparation et le parent est averti.",
+            "Horaires de prêt : sur un mobile partagé, le mode enfant ne s'active qu'aux heures choisies.",
+            "Nouveau jeu Android TV, Route de l'Histoire (questions en turc pour l'instant) ; verrou TV corrigé.",
+            "Les appareils de la famille se trouvent plus facilement.",
+            "Confirmation manuelle (« C'est fait ») pour l'étape batterie sur Xiaomi, Redmi et POCO."
           ]
         },
         "pt": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Novo ícone: o A com capelo.",
-            "Dê tempo extra pelo celular dos pais via rede; se não desbloquear, o motivo aparece.",
-            "Se um app tem mais tempo que o total diário, ou \"Separado do tempo total\" está marcado, ele fica aberto pelo próprio tempo após o total.",
-            "Ensino fundamental I: escolha da idade, letras para 6 anos, perguntas lidas em voz alta.",
-            "Na hora de dormir, um app liberado com PIN mantém o som.",
-            "A configuração termina em qualquer celular."
+            "Proteção mais forte: se o AliKa for forçado a parar ou a memória for limpa, ele volta sozinho; bloqueios e limites são mantidos. Novo passo “Reiniciar sozinho”.",
+            "Se o guardião de configurações for desligado, o celular da criança mostra uma tela de reparo e o responsável é avisado.",
+            "Horário de compartilhamento: em um celular compartilhado, o modo criança só funciona nas horas escolhidas.",
+            "Novo jogo no Android TV, Caminho da História (perguntas em turco por enquanto); bloqueio da TV e controle remoto corrigidos.",
+            "Os dispositivos da família se encontram com mais confiabilidade.",
+            "Confirmação manual (“Já fiz”) para a etapa de bateria em Xiaomi, Redmi e POCO."
           ]
         },
         "ru": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "Новый значок: буква A в академической шапочке.",
-            "Дополнительное время можно дать с телефона родителя по сети; если блокировка не снята, видна причина.",
-            "Если у приложения больше времени, чем дневной лимит, или отмечено «Отдельно от общего времени», оно остаётся открытым своё время.",
-            "Начальная школа: выбор возраста, буквы для 6 лет, чтение вопросов вслух.",
-            "Во время сна приложение, разрешённое по PIN, не теряет звук.",
-            "Настройка завершается на любом телефоне."
+            "Надёжнее защита: если AliKa принудительно остановить или очистить память, она сама запускается снова; блокировки и лимиты сохраняются. Новый шаг настройки «Самостоятельный перезапуск».",
+            "Если страж настроек выключен, телефон ребёнка показывает экран восстановления, а родитель получает предупреждение.",
+            "Часы общего доступа: на общем телефоне детский режим работает только в выбранные часы.",
+            "Новая игра для Android TV «Путь истории» (вопросы пока на турецком); исправлены блокировка ТВ и пульт.",
+            "Семейные устройства надёжнее находят друг друга.",
+            "Ручное подтверждение («Я сделал») для шага «Батарея» на Xiaomi, Redmi и POCO."
           ]
         },
         "ja": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "新しいアイコン：角帽をかぶった A。",
-            "保護者のスマホからネットワーク経由で追加時間をあげられます。解除されないときは理由が表示されます。",
-            "アプリに1日の合計より長い時間がある場合、または「合計時間とは別」にチェックした場合、合計が終わってもそのアプリは自分の時間だけ使えます。",
-            "小学校：年齢の選択、6歳向けの文字、問題の読み上げ。",
-            "就寝時間に PIN で許可したアプリの音が消えません。",
-            "どのスマホでもセットアップを完了できます。"
+            "保護を強化：AliKa を強制停止したりメモリを解放したりしても自動で戻り、ロックと時間制限は保たれます。設定に「自動で再起動」の手順を追加しました。",
+            "設定ガードがオフになると、子どものスマホに修復画面が出て保護者に通知されます。",
+            "共有時間：家族で共有するスマホで、子どもモードを選んだ時間だけ有効にできます。",
+            "Android TV の新ゲーム「歴史の道」（問題は現在トルコ語のみ）。TV ロックとリモコン画面を修正しました。",
+            "家族の端末同士がより確実につながります。",
+            "Xiaomi・Redmi・POCOで電池の手順に手動確認（「設定しました」）を追加しました。"
           ]
         },
         "ko": {
-          "title": "Android 0.3.20",
+          "title": "Android 0.3.19",
           "points": [
-            "새 아이콘: 학사모를 쓴 A.",
-            "보호자 휴대폰에서 네트워크로 추가 시간을 줄 수 있습니다. 잠금이 풀리지 않으면 이유가 표시됩니다.",
-            "앱에 하루 전체 시간보다 긴 시간이 있거나 '총 시간과 별도'를 선택하면, 전체 시간이 끝나도 그 앱은 자기 시간만큼 열려 있습니다.",
-            "초등학교: 나이 선택, 6세용 글자, 문제 소리 내어 읽기.",
-            "취침 시간에 PIN으로 허용한 앱의 소리가 꺼지지 않습니다.",
-            "모든 휴대폰에서 설정을 마칠 수 있습니다."
+            "보호 강화: AliKa가 강제 종료되거나 메모리가 정리되어도 스스로 다시 시작되며, 잠금과 시간 제한은 유지됩니다. 설정에 '스스로 다시 시작' 단계가 추가되었습니다.",
+            "설정 가드가 꺼지면 아이 휴대폰에 복구 화면이 나타나고 부모에게 알림이 갑니다.",
+            "공유 시간: 함께 쓰는 휴대폰에서 아이 모드가 선택한 시간에만 켜집니다.",
+            "Android TV 새 게임 '역사의 길'(문제는 현재 터키어만 제공), TV 잠금과 리모컨 화면 수정.",
+            "가족 기기끼리 더 안정적으로 연결됩니다.",
+            "Xiaomi·Redmi·POCO에서 배터리 단계에 수동 확인('설정했어요')이 추가되었습니다."
+          ]
+        }
+      }
+    },
+    {
+      "id": "windows-1-2-22",
+      "kind": "guncelleme",
+      "votes": false,
+      "platforms": {
+        "windows": {
+          "stage": "yayinda",
+          "version": "1.2.22"
+        }
+      },
+      "history": [
+        {
+          "date": "2026-11-19",
+          "platform": "windows",
+          "stage": "gonderildi"
+        },
+        {
+          "date": "2026-11-19",
+          "platform": "windows",
+          "stage": "incelemede"
+        },
+        {
+          "date": "2026-11-28",
+          "platform": "windows",
+          "stage": "yayinda"
+        }
+      ],
+      "text": {
+        "tr": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Aile ağı daha güvenilir: ağ sıfırlanınca eski kayıtlar her cihazdan silinir, yeniden eklenen cihaz hemen kabul edilir, cihazlar birbirini bulur.",
+            "Ebeveyn panelindeki Cihazlar kutusu canlı yenilenir; ebeveyn telefonu PC'de ve ortak ekranda adıyla görünür.",
+            "PC'den gönderilen kilit, kilit kaldırma ve ödevler çocuk telefonunda doğru uygulanır.",
+            "Ortak ekran kapatılıp açılınca oyun yeniden kurulur; ortak ekran açıkken maskot ve sayaç üstte kalmaz.",
+            "Gizli bir pencere artık tam ekran sayılıp sayacı engellemez.",
+            "Kütüphanede ülke kodu yerine ülke adı görünür; «Ölçekli değildir.» notu içeriğin dilinde yazılır."
+          ]
+        },
+        "en": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "A more reliable family network: resetting it removes old entries on every device, a re-added device is accepted at once, and devices find each other.",
+            "The Devices box in the parent panel refreshes live; the parent's phone shows by name on the PC and on the shared screen.",
+            "Lock, unlock and homework sent from the PC are applied correctly on the child's phone.",
+            "Closing and reopening the shared screen sets the game up again; the mascot and timer no longer stay on top of it.",
+            "A hidden window no longer counts as full screen and blocks the timer.",
+            "The Library shows country names instead of codes; the “Not to scale.” note appears in the content's language."
+          ]
+        },
+        "de": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Zuverlässigeres Familiennetz: Beim Zurücksetzen verschwinden alte Einträge auf allen Geräten, ein neu hinzugefügtes Gerät wird sofort angenommen und die Geräte finden sich.",
+            "Das Feld Geräte im Elternbereich aktualisiert sich live; das Elternhandy erscheint auf dem PC und dem gemeinsamen Bildschirm mit Namen.",
+            "Vom PC gesendete Sperren, Entsperrungen und Hausaufgaben werden auf dem Kinderhandy richtig angewendet.",
+            "Nach Schließen und Öffnen des gemeinsamen Bildschirms wird das Spiel neu eingerichtet; Maskottchen und Zähler bleiben nicht davor.",
+            "Ein verborgenes Fenster gilt nicht mehr als Vollbild und blockiert den Zähler nicht.",
+            "Die Bibliothek zeigt Ländernamen statt Codes; der Hinweis „Nicht maßstabsgetreu.“ erscheint in der Sprache des Inhalts."
+          ]
+        },
+        "es": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Red familiar más fiable: al restablecerla se borran las entradas antiguas en todos los dispositivos, un dispositivo añadido de nuevo se acepta al momento y los dispositivos se encuentran.",
+            "El cuadro Dispositivos del panel de padres se actualiza en vivo; el móvil del padre aparece con su nombre en el PC y en la pantalla compartida.",
+            "El bloqueo, el desbloqueo y los deberes enviados desde el PC se aplican bien en el móvil del niño.",
+            "Al cerrar y volver a abrir la pantalla compartida, el juego se prepara de nuevo; la mascota y el contador ya no quedan delante.",
+            "Una ventana oculta ya no cuenta como pantalla completa ni bloquea el contador.",
+            "La Biblioteca muestra nombres de países en vez de códigos; la nota «No está a escala.» aparece en el idioma del contenido."
+          ]
+        },
+        "fr": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Réseau familial plus fiable : la réinitialisation efface les anciennes entrées sur chaque appareil, un appareil rajouté est accepté aussitôt et les appareils se trouvent.",
+            "La zone Appareils du panneau parent se met à jour en direct ; le téléphone du parent apparaît par son nom sur le PC et l'écran partagé.",
+            "Verrouillage, déverrouillage et devoirs envoyés depuis le PC s'appliquent correctement sur le téléphone de l'enfant.",
+            "Fermer puis rouvrir l'écran partagé relance le jeu ; la mascotte et le compteur ne restent plus devant.",
+            "Une fenêtre masquée ne compte plus comme plein écran et ne bloque plus le compteur.",
+            "La Bibliothèque affiche le nom des pays au lieu des codes ; la mention « Pas à l'échelle. » est dans la langue du contenu."
+          ]
+        },
+        "pt": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Rede familiar mais confiável: ao redefini-la, os registros antigos somem de todos os dispositivos, um dispositivo adicionado de novo é aceito na hora e os dispositivos se encontram.",
+            "A caixa Dispositivos do painel dos pais atualiza ao vivo; o celular do responsável aparece com o nome no PC e na tela compartilhada.",
+            "Bloqueio, desbloqueio e lições enviados pelo PC são aplicados corretamente no celular da criança.",
+            "Fechar e reabrir a tela compartilhada prepara o jogo de novo; o mascote e o contador não ficam mais na frente.",
+            "Uma janela oculta não conta mais como tela cheia nem bloqueia o contador.",
+            "A Biblioteca mostra nomes de países em vez de códigos; a nota «Fora de escala.» aparece no idioma do conteúdo."
+          ]
+        },
+        "ru": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "Надёжнее семейная сеть: при сбросе старые записи удаляются на всех устройствах, повторно добавленное устройство принимается сразу, устройства находят друг друга.",
+            "Поле «Устройства» в родительской панели обновляется на лету; телефон родителя виден по имени на ПК и на общем экране.",
+            "Блокировка, разблокировка и задания с ПК правильно применяются на телефоне ребёнка.",
+            "После закрытия и повторного открытия общего экрана игра настраивается заново; талисман и таймер больше не остаются поверх.",
+            "Скрытое окно больше не считается полноэкранным и не блокирует таймер.",
+            "В библиотеке вместо кодов стран показаны названия; пометка «Не в масштабе.» пишется на языке материала."
+          ]
+        },
+        "ja": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "家族ネットワークがより確実に：リセットすると古い登録がすべての端末から消え、追加し直した端末はすぐ受け入れられ、端末同士が互いを見つけます。",
+            "保護者パネルの「デバイス」欄がその場で更新され、保護者のスマホが PC と共有画面に名前で表示されます。",
+            "PC から送ったロック・ロック解除・宿題が子どものスマホで正しく適用されます。",
+            "共有画面を閉じて開き直すとゲームが準備し直され、マスコットとタイマーが前面に残りません。",
+            "隠れたウィンドウが全画面と見なされてタイマーを妨げることはなくなりました。",
+            "ライブラリで国コードの代わりに国名を表示し、「縮尺どおりではありません。」の注記は教材の言語で表示されます。"
+          ]
+        },
+        "ko": {
+          "title": "Windows 1.2.22",
+          "points": [
+            "가족 네트워크가 더 안정적입니다: 초기화하면 모든 기기에서 이전 기록이 지워지고, 다시 추가한 기기는 바로 승인되며, 기기끼리 서로를 찾습니다.",
+            "부모 패널의 기기 상자가 실시간으로 새로 고쳐지고, 부모 휴대폰이 PC와 공유 화면에 이름으로 표시됩니다.",
+            "PC에서 보낸 잠금, 잠금 해제, 숙제가 아이 휴대폰에 올바르게 적용됩니다.",
+            "공유 화면을 닫았다가 다시 열면 게임이 새로 준비되고, 마스코트와 타이머가 앞에 남지 않습니다.",
+            "숨겨진 창은 더 이상 전체 화면으로 간주되어 타이머를 막지 않습니다.",
+            "라이브러리에 국가 코드 대신 국가 이름이 표시되고, '실제 비율과 다릅니다.' 안내는 콘텐츠 언어로 나옵니다."
           ]
         }
       }
