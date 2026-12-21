@@ -4287,7 +4287,7 @@ def content_library(catalog: dict, lang: str) -> str:
         <p class="honesty-note">{esc(PRIMARY_TR_LABELS['note'].format(**catalog['requirements']['primary']))}</p>"""
                              + "".join(age_cards) + primary_cards)
     # Örnek sorular sayfası yalnız Türkçedir.
-    primary_samples = f'<p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
+    primary_samples = f'<p><a class="text-link" href="/ilkokul/">Yaşa göre soru çözün ve sesleri dinleyin →</a></p><p><a class="text-link" href="/{ACTIVITY_PATH}/">Örnek soruları görün ve yazdırın →</a></p>' if lang == "tr" else ""
     primary_section = f"""
       <section class="content-extra-section" id="ilkokul" aria-labelledby="content-primary-title">
         <div class="content-extra-heading">
@@ -4514,6 +4514,14 @@ def build() -> None:
     DIST.mkdir(parents=True)
 
     shutil.copytree(PUBLIC, DIST / "assets")
+    demo = ROOT / "ilkokul-onizleme"
+    target = DIST / "ilkokul"
+    target.mkdir(exist_ok=True)
+    shutil.copyfile(demo / "OFL.txt", target / "OFL.txt")
+    sample = (demo / "index.html").read_text(encoding="utf-8")
+    sample = sample.replace("{{PLAY}}", esc(play_store_url("tr", "site_ilkokul_tr", "guide")))
+    sample = sample.replace("{{STORE}}", esc(microsoft_store_url("tr", "site_ilkokul_tr")))
+    (target / "index.html").write_text(sample, encoding="utf-8")
     shutil.copytree(ROOT / "kilavuz", DIST / "kilavuz")
     shutil.copy2(SRC / "styles" / "site.css", DIST / "assets" / "site.css")
     shutil.copy2(SRC / "scripts" / "site.js", DIST / "assets" / "site.js")
