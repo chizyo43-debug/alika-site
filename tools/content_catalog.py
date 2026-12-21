@@ -322,7 +322,10 @@ def _primary_packages(content_root: Path, data_output: Path) -> list[dict]:
     files["narration-assets.json"] = json.dumps(manifest, ensure_ascii=False).encode()
     with zipfile.ZipFile(audio_path, "w") as zout:
         for name, content in files.items():
-            zout.writestr(zipfile.ZipInfo(name), content)
+            # Keep the reviewed ZIP byte-identical on Linux and Windows.
+            entry = zipfile.ZipInfo(name)
+            entry.create_system = 0
+            zout.writestr(entry, content)
     sound.update(size_bytes=audio_path.stat().st_size, sha256=_sha256(audio_path))
     key = "tr-ilk-bilsem-gorsel-n001"
     shared = dict(noteId=key, noteKey=key, topicKey="ilk-bilsem-gorsel",
