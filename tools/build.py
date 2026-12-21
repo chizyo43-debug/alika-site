@@ -2760,6 +2760,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Birim fiyat ve ölçekleme stratejileriyle doğru orantı problemlerini çözüyor, tablo ve grafikle sonuçları kontrol ediyoruz.",
             },
+            {
+                "code": "m7-t28",
+                "title": "Yüzdeler",
+                "youtube": "qFgjypM4u2g",
+                "duration": ("4:17", "PT4M17S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.1.7",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Yüzdeyi tahmin ediyor, indirim ve zamları hesaplıyor, yüzdesi verilen bütünü buluyor ve yüzde değişimini başlangıç miktarına göre yorumluyoruz.",
+            },
         )},
     )},
 )
@@ -3834,7 +3845,7 @@ def howto_body() -> str:
 # Ünite sayfalarının giriş cümlesi ve arama açıklaması (video başlıklarından).
 DERS_UNIT_COPY = {
     "geometrik-sekiller": ("üçgende kenarortay, açıortay ve yükseklik", "Üçgenin yardımcı elemanları ve kenarortay inşası."),
-    "sayilar-ve-nicelikler-2": ("oran, denk oran, birim oran, doğru ve ters orantı", "Oranları karşılaştırma, doğru ve ters orantıyı ayırt etme ve doğru orantı problemleri."),
+    "sayilar-ve-nicelikler-2": ("oran, denk oran, birim oran, doğru ve ters orantı, yüzdeler", "Oranları karşılaştırma, doğru ve ters orantıyı ayırt etme, doğru orantı ve yüzde problemleri."),
     "donusum": ("doğruya göre yansıma, simetri, orta dikme ve açıortay inşası",
                 "Yansıma, simetri doğrusu, pergelle orta dikme ve açıortay." ),
     "istatistiksel-arastirma-sureci": ("sürekli veri, araştırma soruları ve örneklem, nokta ve çizgi grafikleri, merkez ve yayılım ölçüleri, verilerde hata ve yanlılık",
