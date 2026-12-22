@@ -2486,12 +2486,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t01",
                 "title": "Tam sayılar, rasyonel sayılar ve mutlak değer",
-                "youtube": "uSsGGLv-MGA",
-                "duration": ("6:35", "PT6M35S"),
-                "published": "2026-12-17",
+                "youtube": "3P5gWs2doa8",
+                "duration": ("10:08", "PT10M8S"),
+                "published": "2026-12-22",
                 "questions": 5,
                 "worksheet": True,
-                "summary": "Kat numaraları, gelir ve gider, sayı doğrusu ve ölçüm hataları üzerinden işaretin ve mutlak değerin ne anlattığını öğreniyoruz.",
+                "summary": "Asansör yarışıyla konum ve uzaklığı ayırıyor, negatif kesirleri sayı doğrusunda gösteriyor ve üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t02",
