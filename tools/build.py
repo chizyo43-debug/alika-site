@@ -2819,6 +2819,17 @@ DERS_SECTIONS = (
                 "worksheet": True,
                 "summary": "Çark, zar, renkli toplar ve kartlarla eşit olasılığı hesaplıyor, ortak çıktıları belirleyip ayrık olan ve olmayan olayları karşılaştırıyoruz.",
             },
+            {
+                "code": "m7-t31",
+                "title": "Ayrık ve ayrık olmayan olaylar",
+                "youtube": "NJcXkpOOXKk",
+                "duration": ("4:40", "PT4M40S"),
+                "published": "2026-12-21",
+                "outcome": "MAT.7.7.3",
+                "questions": 3,
+                "worksheet": True,
+                "summary": "Biletler, zar ve sayı kartlarıyla olayların ortak çıktılarını belirliyor, ayrık olayları ve tümleyen olayları ayırt ediyoruz.",
+            },
         )},
     )},
 )
