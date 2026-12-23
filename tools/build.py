@@ -2496,12 +2496,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t02",
                 "title": "Devirli ondalık gösterim ve kesre çevirme",
-                "youtube": "2gCHO66SNhg",
-                "duration": ("7:37", "PT7M37S"),
-                "published": "2026-12-17",
+                "youtube": "6d6NQrsbsFY",
+                "duration": ("11:00", "PT11M"),
+                "published": "2026-12-23",
                 "questions": 5,
                 "worksheet": True,
-                "summary": "Bir litre suyu üç bardağa paylaştırırken sonlu ve devirli ondalık gösterimleri, devir çizgisini ve devirli sayıları kesre çevirmeyi öğreniyoruz.",
+                "summary": "Bir litre suyu üç bardağa paylaştırıp kalanların neden tekrar ettiğini keşfediyor, devirli ondalık gösterimleri kesre çeviriyor ve üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t03",
