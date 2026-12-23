@@ -2516,12 +2516,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t04",
                 "title": "Tam sayılarla toplama ve çıkarma problemleri",
-                "youtube": "IOWZwetYqSU",
-                "duration": ("4:58", "PT4M58S"),
-                "published": "2026-12-18",
+                "youtube": "XPqAXNawC74",
+                "duration": ("10:51", "PT10M51S"),
+                "published": "2026-12-23",
                 "questions": 5,
                 "worksheet": True,
-                "summary": "Sayı doğrusunda tam sayılarla toplama ve çıkarmayı, skor değişimlerini, sıcaklık ve borç problemlerini çözüyoruz.",
+                "summary": "Sayı doğrusunda ceza silinince puanın neden arttığını gösteriyor, sıcaklık, skor ve borçla ilgili üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t05",
