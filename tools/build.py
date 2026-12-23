@@ -2506,12 +2506,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t03",
                 "title": "Rasyonel sayıları karşılaştırma ve sıralama",
-                "youtube": "342cEVkVHhE",
-                "duration": ("5:10", "PT5M10S"),
-                "published": "2026-12-17",
-                "questions": 5,
+                "youtube": "8lLaKLjb_8I",
+                "duration": ("11:38", "PT11M38S"),
+                "published": "2026-12-23",
+                "questions": 6,
                 "worksheet": True,
-                "summary": "Kesirleri ve ondalık gösterimleri sayı doğrusu, eş paydalar ve günlük örnekler üzerinden karşılaştırıp sıralıyoruz.",
+                "summary": "0,66 litre ile 2/3 litreyi karşılaştırıyor, negatif sayıları sayı doğrusunda sıralıyor ve üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t04",
