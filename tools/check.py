@@ -608,7 +608,7 @@ def main() -> None:
             "countries": 3,
             "gradeGroups": 10,
             "subjects": 62,
-            "lessonPackages": 152,
+            "lessonPackages": 162,
             "lgsPackages": 6,
             "lgsPrepPackages": 12,
             "lgsPrepQuestions": 777,
