@@ -2526,12 +2526,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t05",
                 "title": "Tam sayılarla çarpma, bölme ve üslü ifadeler",
-                "youtube": "lPkyqHRq48M",
-                "duration": ("4:39", "PT4M39S"),
-                "published": "2026-12-18",
+                "youtube": "XXYYgxrqg1g",
+                "duration": ("11:31", "PT11M31S"),
+                "published": "2026-12-24",
                 "questions": 5,
                 "worksheet": True,
-                "summary": "Skor değişimleriyle tam sayılarda çarpma ve bölmenin işaret kurallarını, sıfıra bölmenin tanımsızlığını ve üslü ifadelerde parantezin etkisini inceliyoruz.",
+                "summary": "İki negatif sayının çarpımının neden pozitif olduğunu bir oyunla keşfediyoruz. Bölme ve üslü ifadeleri çalışıp üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t06",
