@@ -28,7 +28,7 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 <body>
 <p><a href="/">← AliKa</a> · <a href="/gizlilik/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/ja/privacy/" hreflang="ja" lang="ja">日本語</a></p>
 <h1>Privacy Policy — AliKa</h1>
-<p class="meta"><strong>Last updated:</strong> 28.11.2026<br>
+<p class="meta"><strong>Last updated:</strong> 24.12.2026<br>
 <strong>Publisher:</strong> ErenKa Software<br>
 <strong>Contact:</strong> <a href="mailto:destek@alika.tr">destek@alika.tr</a></p>
 
@@ -118,7 +118,7 @@ learning content, rules and visited-domain history remain on the device or move 
 between paired family devices on the approved local network.</li>
 <li>Apart from a problem report or a wrong-question report that is chosen to be emailed (see
 “Problem reports sent by the parent” and “Reporting a wrong question” below), AliKa sends only the limited Android family-subscription
-metadata and, if the parent enters one, the free access code described below to an AliKa-operated licensing service. It does <strong>not</strong> send child content,
+metadata, anonymous activation events and, if the parent enters one, the free access code described below to an AliKa-operated licensing service. It does <strong>not</strong> send child content,
 usage history, messages, visited domains, location, Google account name or email, IMEI or
 Android ID to that service.</li>
 <li>AliKa does not sell user data or share it with advertising or analytics providers.</li>
@@ -146,9 +146,20 @@ Inactive or expired family-license records and their device records are permanen
 deleted within 90 days. Google Play separately processes purchases under Google's own
 privacy terms.</p>
 
+<h3>Anonymous Android activation counts</h3>
+<p>When the parent subscription screen opens in the Google Play app, it automatically reports
+the first opening and campaign check result even if no trial is started. It also counts trial
+button views and taps, error categories and completion on the device. The server separately
+counts trial requests received and accepted. We use daily totals to detect problems and improve
+activation. There is no in-app opt-out for this measurement.</p>
+<p>The app sends AliKa only the day and a predefined event type over HTTPS. These measurement
+messages contain no child data, device or family identifiers, access tokens or raw errors.
+Offline events may be sent up to three days later. Event records are retained in Google Cloud
+Logging for 30 days. They are not used for advertising or personal profiles.</p>
+
 <h3>Optional free access code</h3>
 <p>AliKa may give a single-use free access code to people it offers free use to (for example,
-educators who test question quality). A code is used only if the parent enters it; nothing is
+educators who test question quality). A code is used only if the parent enters it; this code is not
 sent in the normal purchase or trial flow.</p>
 <ul>
 <li><strong>Android:</strong> the code goes to the same licensing service described above and
@@ -168,7 +179,7 @@ them. You can ask for their deletion at destek@alika.tr.</li>
 
 <h3>Problem reports sent by the parent</h3>
 <p>The parent panel has a <strong>Send a problem report</strong> button (Android: Help;
-Windows: Device Health). Nothing is sent automatically or in the background. When the
+Windows: Device Health). No problem report is sent automatically or in the background. When the
 parent taps the button, AliKa prepares one ZIP file on the device and opens the parent's
 own email app (Android share menu, or a Windows email draft with the file shown in
 Explorer) addressed to <a href="mailto:destek@alika.tr">destek@alika.tr</a>. Earlier AliKa versions address the same report
@@ -302,7 +313,7 @@ responsibility.</p>
 
 <h2>7. Website (www.alika.tr)</h2>
 <p>This section applies only to the www.alika.tr website, not to the AliKa app. The app
-does not contain Cloudflare Web Analytics or any other analytics service.</p>
+does not contain Cloudflare Web Analytics or any other third-party analytics service.</p>
 <p>To count visits to the website, ErenKa Software uses Cloudflare Web Analytics, a service
 of Cloudflare, Inc. When a page loads, a small script from Cloudflare sends information
 about the page load to Cloudflare. According to Cloudflare, this service does not use
