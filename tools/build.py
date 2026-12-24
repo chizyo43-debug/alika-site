@@ -2536,12 +2536,12 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t06",
                 "title": "Rasyonel sayılarla işlemler",
-                "youtube": "gL5YL7YiDrc",
-                "duration": ("5:07", "PT5M7S"),
-                "published": "2026-12-18",
+                "youtube": "gIHUKb-gX6I",
+                "duration": ("13:07", "PT13M7S"),
+                "published": "2026-12-24",
                 "questions": 5,
                 "worksheet": True,
-                "summary": "Ölçek ve tarif problemleriyle rasyonel sayılarda bölme, çarpma, toplama ve çıkarma işlemlerini, kuvvetleri ve işlem önceliğini inceliyoruz.",
+                "summary": "Sütü küçük ölçeklerle ölçerek kesirle bölmenin mantığını keşfediyoruz. Rasyonel sayılarla dört işlemi ve işlem önceliğini üç çözümlü yazılı sorusuyla pekiştiriyoruz.",
             },
         )},
         {"key": "geometrik-nicelikler-1", "title": "4. Ünite: Geometrik Nicelikler (1)", "videos": (
