@@ -28,7 +28,7 @@ footer{margin-top:48px;color:#777;font-size:.9em;border-top:1px solid #ddd;paddi
 <body>
 <p><a href="/">← AliKa</a> · <a href="/privacy/" hreflang="en" lang="en">English</a> · <a href="/ja/privacy/" hreflang="ja" lang="ja">日本語</a></p>
 <h1>Gizlilik Politikası — AliKa</h1>
-<p class="meta"><strong>Son güncelleme:</strong> 28.11.2026<br>
+<p class="meta"><strong>Son güncelleme:</strong> 24.12.2026<br>
 <strong>Yayıncı:</strong> ErenKa Software<br>
 <strong>İletişim:</strong> <a href="mailto:destek@alika.tr">destek@alika.tr</a></p>
 <p class="meta">Bu metin, İngilizce <a href="/privacy/" hreflang="en" lang="en">Privacy Policy</a> metninin Türkçe çevirisidir.</p>
@@ -120,7 +120,7 @@ geçmişi cihazda kalır ya da onaylanan yerel ağda eşleştirilmiş aile cihaz
 taşınır.</li>
 <li>E-postayla gönderilmesi seçilen bir hata raporu ya da hatalı soru bildirimi dışında
 (aşağıdaki “Ebeveynin gönderdiği hata raporları” ve “Hatalı soru bildirimi” bölümlerine bakın) AliKa, yalnızca aşağıda açıklanan sınırlı Android aile
-aboneliği üst verilerini ve ebeveyn girerse ücretsiz erişim kodunu AliKa’nın işlettiği bir lisans hizmetine gönderir. Bu hizmete çocuk içeriği,
+aboneliği üst verilerini, anonim aktivasyon olaylarını ve ebeveyn girerse ücretsiz erişim kodunu AliKa’nın işlettiği bir lisans hizmetine gönderir. Bu hizmete çocuk içeriği,
 kullanım geçmişi, mesajlar, ziyaret edilen alan adları, konum, Google hesap adı veya e-posta adresi,
 IMEI ya da Android ID <strong>gönderilmez</strong>.</li>
 <li>AliKa kullanıcı verilerini satmaz; reklam veya analiz sağlayıcılarıyla paylaşmaz.</li>
@@ -146,10 +146,21 @@ saklanmaz. Google hesap adları ve e-posta adresleri lisans hizmeti tarafından 
 süresi dolmuş aile lisansı kayıtları ve bunlara bağlı cihaz kayıtları 90 gün içinde kalıcı olarak
 silinir. Google Play satın alımları Google’ın kendi gizlilik koşullarına göre ayrıca işler.</p>
 
+<h3>Android’de anonim aktivasyon sayımları</h3>
+<p>Google Play sürümünde ebeveyn abonelik ekranı açıldığında, deneme başlatılmasa da
+uygulama ilk açılışı ve kampanya sorgusunun sonucunu otomatik bildirir. Deneme düğmesinin
+görünmesi ve tıklanması, hata türü ve cihazdaki tamamlanma da sayılır. Sunucu, deneme
+isteğinin ulaşmasını ve kabulünü ayrı sayar. Bu günlük toplamları aksaklıkları bulmak
+ve aktivasyonu iyileştirmek için kullanırız. Uygulamada bu ölçümü kapatma seçeneği yoktur.</p>
+<p>Uygulama AliKa’ya HTTPS üzerinden yalnızca günü ve önceden tanımlı olay türünü gönderir.
+Ölçüm iletisinde çocuk verisi, cihaz veya aile kimliği, erişim belirteci ya da ham hata metni
+bulunmaz. Çevrimdışı olaylar üç gün sonrasına kadar gönderilebilir. Olay kayıtları Google Cloud
+Logging’de 30 gün tutulur. Reklam veya kişisel profil oluşturma için kullanılmaz.</p>
+
 <h3>İsteğe bağlı ücretsiz erişim kodu</h3>
 <p>AliKa ücretsiz kullanım verdiği kişilere (örneğin soru kalitesini deneyen eğitimcilere) tek
 kullanımlık bir erişim kodu verebilir. Kod yalnızca ebeveyn onu girerse kullanılır; normal satın
-alma veya deneme akışında hiçbir şey gönderilmez.</p>
+alma veya deneme akışında bu kod gönderilmez.</p>
 <ul>
 <li><strong>Android:</strong> kod yukarıda açıklanan lisans hizmetine gider ve aynı sınırlı üst
 verileri işler (aile kimliği, AliKa cihaz kimliği, cihaz açık anahtarı özeti).</li>
@@ -167,7 +178,7 @@ destek@alika.tr adresinden isteyebilirsiniz.</li>
 
 <h3>Ebeveynin gönderdiği hata raporları</h3>
 <p>Ebeveyn panelinde bir <strong>Hata raporu gönder</strong> düğmesi vardır (Android: Yardım;
-Windows: Cihaz Sağlığı). Hiçbir şey otomatik olarak veya arka planda gönderilmez. Ebeveyn düğmeye
+Windows: Cihaz Sağlığı). Hata raporu otomatik olarak veya arka planda gönderilmez. Ebeveyn düğmeye
 dokunduğunda AliKa cihazda tek bir ZIP dosyası hazırlar ve ebeveynin kendi e-posta uygulamasını
 <a href="mailto:destek@alika.tr">destek@alika.tr</a> adresine yazılmış olarak açar
 (Android paylaşım menüsü ya da dosyanın Dosya Gezgini’nde gösterildiği bir Windows e-posta taslağı).
@@ -296,7 +307,7 @@ işletim sistemi güncellemeleri) kullanıcının sorumluluğundadır.</p>
 
 <h2>7. Web sitesi (www.alika.tr)</h2>
 <p>Bu bölüm yalnızca www.alika.tr web sitesi için geçerlidir; AliKa uygulamasını kapsamaz.
-Uygulamada Cloudflare Web Analytics ya da başka bir analiz hizmeti yoktur.</p>
+Uygulamada Cloudflare Web Analytics ya da başka bir üçüncü taraf analiz hizmeti yoktur.</p>
 <p>ErenKa Software, web sitesine yapılan ziyaretleri saymak için Cloudflare, Inc.’in hizmeti
 olan Cloudflare Web Analytics’i kullanır. Bir sayfa açıldığında Cloudflare’in küçük bir
 betiği, sayfanın yüklenmesiyle ilgili bilgileri Cloudflare’e gönderir. Cloudflare’in
