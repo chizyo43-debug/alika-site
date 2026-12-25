@@ -2559,13 +2559,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t08",
                 "title": "Görünüşlerden küp yapıları oluşturma",
-                "youtube": "QQq-vcYVLCs",
-                "duration": ("6:00", "PT6M0S"),
-                "published": "2026-12-18",
+                "youtube": "uYKSWFV-mGM",
+                "duration": ("10:36", "PT10M36S"),
+                "published": "2026-12-25",
                 "outcome": "MAT.7.4.1",
                 "questions": 3,
                 "worksheet": True,
-                "summary": "Ön, üst ve sağ görünüşleri kullanarak eş küplerle yapılar oluşturuyor, sütun yüksekliklerinden en az küp sayısını ve aynı görünüşlere sahip farklı yapıları inceliyoruz.",
+                "summary": "Aynı üç çizime hem 13 hem 15 küp nasıl uyar? Üst, ön ve yan görünüşlerden yapıyı kuruyor, en az kaç küp gerektiğini buluyor ve üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t09",
