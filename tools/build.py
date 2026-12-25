@@ -2570,13 +2570,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t09",
                 "title": "Dikdörtgenler prizmasının açınımı ve yüzey alanı",
-                "youtube": "TdnBzRBZWfE",
-                "duration": ("6:04", "PT6M4S"),
-                "published": "2026-12-18",
+                "youtube": "AY-kFA7IQAY",
+                "duration": ("11:57", "PT11M57S"),
+                "published": "2026-12-25",
                 "outcome": "MAT.7.4.2",
                 "questions": 3,
                 "worksheet": True,
-                "summary": "Dikdörtgenler prizmasının açınımında eş yüzleri eşleştiriyor, dikdörtgenler prizması, kare prizma ve küpün yüzey alanını hesaplıyoruz.",
+                "summary": "İki farklı açınımla aynı kutuyu kaplamak için neden eşit miktarda kâğıt gerekir? Yüzleri katlayarak karşılıklı çiftleri buluyor, prizmanın ve küpün yüzey alanını hesaplıyor, üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t10",
