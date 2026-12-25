@@ -2548,13 +2548,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t07",
                 "title": "Küp yapılarının farklı yönlerden görünüşleri",
-                "youtube": "hGKKQWBRh1k",
-                "duration": ("5:52", "PT5M52S"),
-                "published": "2026-12-18",
+                "youtube": "1Jyq4_XL6hY",
+                "duration": ("11:50", "PT11M50S"),
+                "published": "2026-12-25",
                 "outcome": "MAT.7.4.1",
-                "questions": 3,
+                "questions": 4,
                 "worksheet": True,
-                "summary": "Eş küplerle oluşturulan yapıların ön, üst ve yan görünüşlerini çizip aynı hizadaki sütunları karşılaştırıyor, gizlenen küpleri ve kare sayılarını buluyoruz.",
+                "summary": "Üç küp üstten nasıl iki kare görünür? Eş küplerin ön, üst ve yan görünüşlerini adım adım çiziyor, gizli küpleri buluyor ve üç yazılı sorusu çözüyoruz.",
             },
             {
                 "code": "m7-t08",
