@@ -4525,6 +4525,12 @@ def build() -> None:
     DIST.mkdir(parents=True)
 
     shutil.copytree(PUBLIC, DIST / "assets")
+    download = (ROOT / "indir" / "index.html").read_text(encoding="utf-8")
+    (DIST / "indir").mkdir(exist_ok=True)
+    (DIST / "indir" / "index.html").write_text(
+        download.replace("{{PLAY}}", esc(play_store_url("tr", "instagram_reels_tr", "social"))),
+        encoding="utf-8",
+    )
     demo = ROOT / "ilkokul-onizleme"
     target = DIST / "ilkokul"
     target.mkdir(exist_ok=True)
