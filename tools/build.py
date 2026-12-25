@@ -2581,13 +2581,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t10",
                 "title": "Eş küplerle hacim ölçme ve karşılaştırma",
-                "youtube": "gmZqE4H5eiI",
-                "duration": ("6:37", "PT6M37S"),
-                "published": "2026-12-18",
+                "youtube": "5I4-vwOqEpo",
+                "duration": ("12:21", "PT12M21S"),
+                "published": "2026-12-25",
                 "outcome": "MAT.7.4.3",
                 "questions": 3,
                 "worksheet": True,
-                "summary": "Kutuların hacmini eş küplerle ve katmanları sayarak ölçüyor, ölçü birimi değiştiğinde birim sayısı ile hacim arasındaki ilişkiyi inceliyoruz.",
+                "summary": "Üstten görünen 40 kare kutunun tamamını anlatır mı? Eş küplerle katmanları sayıyor, ölçü birimi değişince küp sayısının neden değiştiğini gösteriyor ve üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t11",
