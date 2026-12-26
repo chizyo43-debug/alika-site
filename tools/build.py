@@ -2592,13 +2592,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t11",
                 "title": "Dikdörtgenler prizmasının hacmi",
-                "youtube": "ASeGsXh-zsQ",
-                "duration": ("6:29", "PT6M29S"),
-                "published": "2026-12-18",
+                "youtube": "hz7IkGDVcOo",
+                "duration": ("12:55", "PT12M55S"),
+                "published": "2026-12-26",
                 "outcome": "MAT.7.4.4",
                 "questions": 3,
                 "worksheet": True,
-                "summary": "Taban alanı ve dik yüksekliğin çarpımından hacmi buluyor, farklı tabanlar ve birim küpler kullanarak prizmanın hacmini karşılaştırıyoruz.",
+                "summary": "Kutuyu yan yatırınca hacmi değişir mi? Birim küpleri farklı yönlerden sayarak taban alanı ile dik yüksekliği neden çarptığımızı buluyor, üç yazılı sorusunu adım adım çözüyoruz.",
             },
             {
                 "code": "m7-t12",
