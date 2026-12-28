@@ -2614,13 +2614,13 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t13",
                 "title": "Kaplama ve yüzey alanı problemleri",
-                "youtube": "oDTDUDkmJnY",
-                "duration": ("6:51", "PT6M51S"),
-                "published": "2026-12-18",
+                "youtube": "2KMgeUXMgoc",
+                "duration": ("7:08", "PT7M8S"),
+                "published": "2026-12-28",
                 "outcome": "MAT.7.4.6",
                 "questions": 3,
                 "worksheet": True,
-                "summary": "Kapalı ve kapaksız kutuları kaplama, boyanmayacak yüzleri çıkarma ve yapıştırma payını hesaba katma yoluyla günlük yüzey alanı problemlerini çözüyoruz.",
+                "summary": "Kapaksız bir kutuyu açarak her yüzün alanını buluyoruz. 200 cm² kâğıdın yetip yetmeyeceğini hesaplıyor, aynı kutuya kapak eklediğimizde sonucun neden değiştiğini inceliyoruz.",
             },
             {
                 "code": "m7-t14",
