@@ -2603,9 +2603,9 @@ DERS_SECTIONS = (
             {
                 "code": "m7-t12",
                 "title": "Hacim ve sıvı ölçme birimleri",
-                "youtube": "gS0TUHs-U2A",
-                "duration": ("6:29", "PT6M29S"),
-                "published": "2026-12-18",
+                "youtube": "q22IdRor2m8",
+                "duration": ("9:25", "PT9M25S"),
+                "published": "2026-12-28",
                 "outcome": "MAT.7.4.5",
                 "questions": 3,
                 "worksheet": True,
